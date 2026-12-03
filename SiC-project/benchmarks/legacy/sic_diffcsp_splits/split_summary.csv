@@ -1,0 +1,7 @@
+split,defect_species,n_atoms,count,sub_configs,energy_available,median_max_force_eV_A
+train,C_vacancy,63,67,sC_rat0.02;sC_rat0.05;sC_rat0.05_distMax0.03;sC_rat0.09,67,4.776538190674617
+train,Si_vacancy,63,67,sSi_rat0.02;sSi_rat0.05;sSi_rat0.05_distMax0.03;sSi_rat0.09,67,4.8918919185134015
+val,C_vacancy,63,17,sC_rat0.02;sC_rat0.05;sC_rat0.05_distMax0.03;sC_rat0.09,17,5.304893241799073
+val,Si_vacancy,63,17,sSi_rat0.02;sSi_rat0.05;sSi_rat0.05_distMax0.03;sSi_rat0.09,17,5.61895308926936
+ood_test_215,C_vacancy,215,63,sC_rat0.03_distMax0.01;sC_rat0.06_distMax0.01;sC_rat0.1_distMax0.01,63,8.158707215708802
+ood_test_215,Si_vacancy,215,63,sSi_rat0.03_distMax0.01;sSi_rat0.06_distMax0.01;sSi_rat0.1_distMax0.01,63,8.092669974683606
