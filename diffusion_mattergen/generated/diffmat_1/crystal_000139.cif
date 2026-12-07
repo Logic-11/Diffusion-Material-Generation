@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_CuTeO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.12480831
+_cell_length_b   4.98253114
+_cell_length_c   5.98492027
+_cell_angle_alpha   98.60510684
+_cell_angle_beta   84.89873870
+_cell_angle_gamma   97.12065608
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CuTeO4
+_chemical_formula_sum   'Cu2 Te2 O8'
+_cell_volume   149.55018602
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Te  Te0  1  0.77183270  0.84261882  0.32089248  1
+  O  O1  1  0.46937388  0.05088108  0.39281294  1
+  Cu  Cu2  1  0.25644517  0.34370354  0.13440739  1
+  Cu  Cu3  1  0.77058345  0.34508958  0.82633120  1
+  Te  Te4  1  0.25535354  0.84612042  0.64103276  1
+  O  O5  1  0.95509034  0.06647727  0.59792358  1
+  O  O6  1  0.56203711  0.63600326  0.56886590  1
+  O  O7  1  0.07194680  0.62586188  0.35966754  1
+  O  O8  1  0.93783170  0.08658279  0.12304915  1
+  O  O9  1  0.42563206  0.11990327  0.86744535  1
+  O  O10  1  0.08865894  0.60029346  0.83715880  1
+  O  O11  1  0.60196704  0.57004142  0.09538563  1

@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_RbNa5AgAs2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.01278030
+_cell_length_b   7.81699739
+_cell_length_c   7.89247451
+_cell_angle_alpha   66.83814032
+_cell_angle_beta   71.23599675
+_cell_angle_gamma   89.61489758
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   RbNa5AgAs2
+_chemical_formula_sum   'Rb1 Na5 Ag1 As2'
+_cell_volume   266.66437736
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.18701467  0.39966890  0.96201646  1
+  Rb  Rb1  1  0.92421532  0.07516494  0.49056119  1
+  Na  Na2  1  0.17437485  0.96358758  0.98806280  1
+  Na  Na3  1  0.63953811  0.57210571  0.05732073  1
+  Na  Na4  1  0.39465773  0.36933607  0.54345125  1
+  As  As5  1  0.02756333  0.57605714  0.27886945  1
+  As  As6  1  0.70020700  0.20094125  0.93902147  1
+  Ag  Ag7  1  0.84776866  0.53761113  0.63791621  1
+  Na  Na8  1  0.51029480  0.80979472  0.31534955  1

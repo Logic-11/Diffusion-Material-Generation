@@ -1,0 +1,41 @@
+# generated using pymatgen
+data_LiMnV3O10
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.06224247
+_cell_length_b   5.85839516
+_cell_length_c   10.01153986
+_cell_angle_alpha   91.66464016
+_cell_angle_beta   79.68537338
+_cell_angle_gamma   109.63215604
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiMnV3O10
+_chemical_formula_sum   'Li1 Mn1 V3 O10'
+_cell_volume   274.97444054
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.48694664  0.04453705  0.72737288  1
+  O  O1  1  0.03551485  0.68353862  0.32873839  1
+  O  O2  1  0.30236197  0.60494488  0.73673528  1
+  O  O3  1  0.92910123  0.82613373  0.67723483  1
+  V  V4  1  0.60252917  0.82695097  0.64689237  1
+  Mn  Mn5  1  0.13531099  0.82009310  0.83374196  1
+  V  V6  1  0.69611031  0.63152969  0.33346316  1
+  O  O7  1  0.57972461  0.81382495  0.47084436  1
+  O  O8  1  0.66305161  0.81820518  0.19957869  1
+  O  O9  1  0.96905166  0.03653699  0.92979407  1
+  O  O10  1  0.34309500  0.81973422  0.98794889  1
+  O  O11  1  0.49423137  0.32052350  0.33713037  1
+  O  O12  1  0.78729928  0.59705293  0.94072002  1
+  V  V13  1  0.66787559  0.81807399  0.02001498  1
+  Li  Li14  1  0.39882645  0.95170134  0.34492198  1

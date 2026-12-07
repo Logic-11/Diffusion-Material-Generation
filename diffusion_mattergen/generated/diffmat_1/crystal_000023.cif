@@ -1,0 +1,33 @@
+# generated using pymatgen
+data_Sc2Ru4C
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.27331374
+_cell_length_b   4.57673740
+_cell_length_c   7.13931801
+_cell_angle_alpha   106.32780447
+_cell_angle_beta   89.97283844
+_cell_angle_gamma   89.96572004
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sc2Ru4C
+_chemical_formula_sum   'Sc2 Ru4 C1'
+_cell_volume   102.64117992
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ru  Ru0  1  0.86985868  0.07510267  0.69916248  1
+  Ru  Ru1  1  0.37102681  0.84244758  0.35731661  1
+  Ru  Ru2  1  0.87066406  0.31618717  0.33450133  1
+  Ru  Ru3  1  0.86917734  0.69866371  0.01835274  1
+  C  C4  1  0.87065250  0.72096431  0.49329752  1
+  Sc  Sc5  1  0.37046552  0.54436159  0.67267036  1
+  Sc  Sc6  1  0.36986610  0.20252669  0.02450604  1

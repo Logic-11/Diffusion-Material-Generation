@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_K3Na2LaNb3O11
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.73748180
+_cell_length_b   7.61372308
+_cell_length_c   8.18003247
+_cell_angle_alpha   96.62293340
+_cell_angle_beta   83.63378828
+_cell_angle_gamma   84.19920316
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   K3Na2LaNb3O11
+_chemical_formula_sum   'K3 Na2 La1 Nb3 O11'
+_cell_volume   411.47885830
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K  K0  1  0.07011423  0.33736950  0.63843668  1
+  O  O1  1  0.07772770  0.24358892  0.27074820  1
+  K  K2  1  0.64404494  0.17969944  0.53234631  1
+  Na  Na3  1  0.23584016  0.92557150  0.15379864  1
+  Na  Na4  1  0.88739169  0.80041552  0.82312804  1
+  Nb  Nb5  1  0.19370720  0.83179790  0.50732112  1
+  O  O6  1  0.97054255  0.98116761  0.60320771  1
+  O  O7  1  0.70997936  0.57301581  0.64434767  1
+  Nb  Nb8  1  0.86897463  0.22453728  0.12804833  1
+  La  La9  1  0.29345763  0.43397102  0.12014005  1
+  O  O10  1  0.42142370  0.35789487  0.81902069  1
+  O  O11  1  0.46955028  0.69046617  0.99882603  1
+  O  O12  1  0.96651918  0.37658381  0.98411769  1
+  O  O13  1  0.60879904  0.33269343  0.22584748  1
+  K  K14  1  0.73213333  0.70715076  0.28446612  1
+  Nb  Nb15  1  0.48172414  0.58630741  0.77913892  1
+  O  O16  1  0.88178414  0.98582661  0.06668600  1
+  O  O17  1  0.14113486  0.68942636  0.31346506  1
+  O  O18  1  0.24976762  0.67915940  0.67657578  1
+  O  O19  1  0.41052917  0.94434190  0.44633999  1

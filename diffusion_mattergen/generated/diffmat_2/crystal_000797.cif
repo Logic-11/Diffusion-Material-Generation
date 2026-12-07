@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Ca2MgTi2V3O12
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.35739067
+_cell_length_b   5.07655614
+_cell_length_c   8.44989874
+_cell_angle_alpha   90.54554357
+_cell_angle_beta   91.15091386
+_cell_angle_gamma   90.19508561
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ca2MgTi2V3O12
+_chemical_formula_sum   'Ca2 Mg1 Ti2 V3 O12'
+_cell_volume   229.75443029
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ti  Ti0  1  0.49764794  0.88883132  0.11798927  1
+  Mg  Mg1  1  0.00047810  0.39080536  0.19443652  1
+  V  V2  1  0.00037990  0.89125228  0.40382555  1
+  O  O3  1  0.83643949  0.58454645  0.40837759  1
+  Ti  Ti4  1  0.99801117  0.38841733  0.60964358  1
+  O  O5  1  0.29080206  0.19942352  0.07075352  1
+  V  V6  1  0.49721637  0.89092547  0.69144660  1
+  Ca  Ca7  1  0.49951524  0.39169002  0.40137133  1
+  Ca  Ca8  1  0.99802947  0.89109761  0.90054864  1
+  O  O9  1  0.16695283  0.19752091  0.41263697  1
+  O  O10  1  0.78913146  0.09059084  0.57297450  1
+  O  O11  1  0.75036103  0.04932121  0.23752050  1
+  O  O12  1  0.25411054  0.23948887  0.73918891  1
+  O  O13  1  0.25610051  0.72494972  0.23455285  1
+  O  O14  1  0.20822008  0.69748914  0.57142723  1
+  V  V15  1  0.49996927  0.39152113  0.90805668  1
+  O  O16  1  0.74045581  0.54490590  0.73716432  1
+  O  O17  1  0.66326016  0.08536958  0.91272992  1
+  O  O18  1  0.70797956  0.58478314  0.06507529  1
+  O  O19  1  0.33234817  0.70050740  0.90818036  1

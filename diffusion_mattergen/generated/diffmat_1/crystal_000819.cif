@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_CeLuIn2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.36516870
+_cell_length_b   5.36704022
+_cell_length_c   5.36718741
+_cell_angle_alpha   60.02612974
+_cell_angle_beta   60.03255063
+_cell_angle_gamma   60.04713696
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CeLuIn2
+_chemical_formula_sum   'Ce1 Lu1 In2'
+_cell_volume   109.36970956
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ce  Ce0  1  0.45348376  0.47042251  0.71647608  1
+  In  In1  1  0.70292008  0.72158909  0.96668017  1
+  In  In2  1  0.20342600  0.22090138  0.46599329  1
+  Lu  Lu3  1  0.95369083  0.97030455  0.21635760  1

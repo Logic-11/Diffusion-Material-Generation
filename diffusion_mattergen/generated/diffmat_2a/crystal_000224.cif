@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_Ca3Pb
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.03345186
+_cell_length_b   5.02797054
+_cell_length_c   5.04552481
+_cell_angle_alpha   89.92695076
+_cell_angle_beta   89.84790558
+_cell_angle_gamma   89.97187351
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ca3Pb
+_chemical_formula_sum   'Ca3 Pb1'
+_cell_volume   127.69181335
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Pb  Pb0  1  0.85000360  0.36064434  0.43458217  1
+  Ca  Ca1  1  0.35009551  0.86077935  0.43439481  1
+  Ca  Ca2  1  0.85093796  0.86060780  0.93431032  1
+  Ca  Ca3  1  0.34965965  0.36035281  0.93393981  1

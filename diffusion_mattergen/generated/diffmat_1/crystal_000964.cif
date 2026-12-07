@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_DyCdNi4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.11815141
+_cell_length_b   5.11262591
+_cell_length_c   5.11790508
+_cell_angle_alpha   59.07270688
+_cell_angle_beta   59.23049037
+_cell_angle_gamma   59.30600275
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   DyCdNi4
+_chemical_formula_sum   'Dy1 Cd1 Ni4'
+_cell_volume   92.97639678
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cd  Cd0  1  0.75339884  0.29085755  0.38769913  1
+  Ni  Ni1  1  0.37893587  0.91717911  0.51093495  1
+  Ni  Ni2  1  0.87631065  0.91611964  0.01325537  1
+  Ni  Ni3  1  0.37865856  0.91572052  0.01345218  1
+  Dy  Dy4  1  0.00236702  0.54080844  0.63787949  1
+  Ni  Ni5  1  0.37953636  0.41304755  0.01404109  1

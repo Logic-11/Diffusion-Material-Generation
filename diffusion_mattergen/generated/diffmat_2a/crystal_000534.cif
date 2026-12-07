@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_SmErMn3Bi5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.69436572
+_cell_length_b   4.73790461
+_cell_length_c   11.46717827
+_cell_angle_alpha   90.21716930
+_cell_angle_beta   101.88636079
+_cell_angle_gamma   90.13684269
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SmErMn3Bi5
+_chemical_formula_sum   'Sm1 Er1 Mn3 Bi5'
+_cell_volume   249.57494978
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Er  Er0  1  0.12044027  0.02041017  0.06933980  1
+  Bi  Bi1  1  0.00979192  0.52033502  0.84591359  1
+  Bi  Bi2  1  0.64773005  0.52114362  0.12591951  1
+  Bi  Bi3  1  0.81318092  0.52176481  0.45511076  1
+  Mn  Mn4  1  0.72971392  0.02203344  0.28653571  1
+  Sm  Sm5  1  0.91290641  0.02130670  0.65132201  1
+  Mn  Mn6  1  0.22550677  0.52072066  0.28075126  1
+  Bi  Bi7  1  0.30499977  0.02138246  0.43697268  1
+  Mn  Mn8  1  0.41315848  0.52144092  0.65185779  1
+  Bi  Bi9  1  0.51063025  0.02062274  0.84782827  1

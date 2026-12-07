@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_NdTm2Mg
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.38241544
+_cell_length_b   5.37887691
+_cell_length_c   5.38083679
+_cell_angle_alpha   60.00188171
+_cell_angle_beta   59.95041726
+_cell_angle_gamma   59.99957535
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NdTm2Mg
+_chemical_formula_sum   'Nd1 Tm2 Mg1'
+_cell_volume   110.11472981
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Tm  Tm0  1  0.81757915  0.61941957  0.48315793  1
+  Tm  Tm1  1  0.31693581  0.12017292  0.98232996  1
+  Mg  Mg2  1  0.56682587  0.36953497  0.23340760  1
+  Nd  Nd3  1  0.06688782  0.86932176  0.73350817  1

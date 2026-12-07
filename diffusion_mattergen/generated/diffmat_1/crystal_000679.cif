@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_Sr2TlCuO5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.79467811
+_cell_length_b   3.79498261
+_cell_length_c   8.85588192
+_cell_angle_alpha   89.95681334
+_cell_angle_beta   89.99380753
+_cell_angle_gamma   90.06449729
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sr2TlCuO5
+_chemical_formula_sum   'Sr2 Tl1 Cu1 O5'
+_cell_volume   127.53111246
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr  Sr0  1  0.67673403  0.57175839  0.16165245  1
+  O  O1  1  0.67771471  0.57125872  0.87188143  1
+  O  O2  1  0.17735504  0.57166225  0.37298989  1
+  Tl  Tl3  1  0.17724489  0.07107089  0.87245023  1
+  O  O4  1  0.67756677  0.07176127  0.37252128  1
+  O  O5  1  0.17797448  0.07121895  0.10773621  1
+  O  O6  1  0.17698340  0.07127876  0.63650554  1
+  Cu  Cu7  1  0.17724177  0.07114919  0.37004751  1
+  Sr  Sr8  1  0.67749655  0.57087839  0.58134145  1

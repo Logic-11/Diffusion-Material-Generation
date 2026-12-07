@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_ZrCr3(AgS4)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.58580135
+_cell_length_b   6.87752677
+_cell_length_c   6.90210111
+_cell_angle_alpha   60.64317497
+_cell_angle_beta   63.33783255
+_cell_angle_gamma   63.91282882
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ZrCr3(AgS4)2
+_chemical_formula_sum   'Zr1 Cr3 Ag2 S8'
+_cell_volume   269.08508481
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cr  Cr0  1  0.34674701  0.64021617  0.82653528  1
+  Cr  Cr1  1  0.33225328  0.15294224  0.33778378  1
+  S  S2  1  0.12501244  0.89227098  0.05520839  1
+  Ag  Ag3  1  0.88746870  0.78255880  0.98559910  1
+  S  S4  1  0.53723496  0.91170818  0.59519148  1
+  Zr  Zr5  1  0.33664164  0.61823988  0.35004365  1
+  S  S6  1  0.55856568  0.38926965  0.60932517  1
+  S  S7  1  0.12348042  0.89213252  0.57257938  1
+  Cr  Cr8  1  0.33582848  0.14585222  0.82401347  1
+  S  S9  1  0.11003961  0.36651966  0.58661056  1
+  Ag  Ag10  1  0.83212489  0.14250618  0.32737592  1
+  S  S11  1  0.55168903  0.39631385  0.08300965  1
+  S  S12  1  0.52804583  0.92817515  0.09382440  1
+  S  S13  1  0.13745825  0.37243477  0.06526074  1

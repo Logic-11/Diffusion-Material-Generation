@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_HoSi4Ni3C2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.65231106
+_cell_length_b   5.70659733
+_cell_length_c   6.81821757
+_cell_angle_alpha   88.89149229
+_cell_angle_beta   90.04546997
+_cell_angle_gamma   108.36946023
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   HoSi4Ni3C2
+_chemical_formula_sum   'Ho1 Si4 Ni3 C2'
+_cell_volume   134.83858277
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Si  Si0  1  0.79864395  0.04085593  0.61407614  1
+  C  C1  1  0.96940255  0.36983398  0.68087465  1
+  Ho  Ho2  1  0.50822693  0.45777097  0.41863215  1
+  Si  Si3  1  0.22993711  0.90279251  0.40770820  1
+  Ni  Ni4  1  0.13321607  0.71018231  0.10767630  1
+  C  C5  1  0.96330470  0.37244874  0.15744163  1
+  Ni  Ni6  1  0.79863632  0.04117030  0.22797248  1
+  Ni  Ni7  1  0.13818018  0.72269094  0.72429746  1
+  Si  Si8  1  0.42627922  0.29787126  0.92684203  1
+  Si  Si9  1  0.69592637  0.83622664  0.92802268  1

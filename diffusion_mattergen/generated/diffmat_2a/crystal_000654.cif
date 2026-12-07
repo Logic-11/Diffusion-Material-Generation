@@ -1,0 +1,37 @@
+# generated using pymatgen
+data_Ho2In9
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.55320440
+_cell_length_b   6.53163671
+_cell_length_c   9.82826681
+_cell_angle_alpha   89.57928728
+_cell_angle_beta   89.70630175
+_cell_angle_gamma   89.47167315
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ho2In9
+_chemical_formula_sum   'Ho2 In9'
+_cell_volume   292.26740055
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  In  In0  1  0.74702477  0.75398964  0.42018506  1
+  Ho  Ho1  1  0.24559115  0.98047942  0.23075844  1
+  In  In2  1  0.74894422  0.74411350  0.72824144  1
+  In  In3  1  0.24669845  0.98325163  0.89581376  1
+  In  In4  1  0.74709195  0.21763633  0.72655511  1
+  In  In5  1  0.74623507  0.23284495  0.07078353  1
+  In  In6  1  0.24383473  0.48262611  0.25069004  1
+  Ho  Ho7  1  0.24637097  0.48399144  0.90615797  1
+  In  In8  1  0.74562645  0.21496576  0.41632229  1
+  In  In9  1  0.74511099  0.73072153  0.07370263  1
+  In  In10  1  0.24657595  0.48259601  0.56985009  1

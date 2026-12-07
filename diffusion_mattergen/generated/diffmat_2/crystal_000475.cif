@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_Ca4Tl2IrO7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.48273783
+_cell_length_b   4.70279417
+_cell_length_c   13.90354235
+_cell_angle_alpha   87.77066779
+_cell_angle_beta   89.05095472
+_cell_angle_gamma   89.81233166
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ca4Tl2IrO7
+_chemical_formula_sum   'Ca4 Tl2 Ir1 O7'
+_cell_volume   227.51618903
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca  Ca0  1  0.97947210  0.08000559  0.55571645  1
+  Tl  Tl1  1  0.48540190  0.58730185  0.17594223  1
+  O  O2  1  0.48917082  0.10001189  0.92568439  1
+  Ca  Ca3  1  0.98854679  0.09381355  0.05222178  1
+  O  O4  1  0.48396772  0.08414608  0.18337408  1
+  O  O5  1  0.48131722  0.07720544  0.43547851  1
+  Tl  Tl6  1  0.99491310  0.10322101  0.79607630  1
+  Ca  Ca7  1  0.49061805  0.60036880  0.91565263  1
+  O  O8  1  0.98663771  0.59325993  0.04414221  1
+  Ca  Ca9  1  0.98155677  0.08066158  0.31544477  1
+  Ir  Ir10  1  0.48276979  0.57804000  0.43985549  1
+  O  O11  1  0.99188775  0.60478795  0.80504972  1
+  O  O12  1  0.98344833  0.57938004  0.37544492  1
+  O  O13  1  0.47676057  0.57456958  0.57955915  1

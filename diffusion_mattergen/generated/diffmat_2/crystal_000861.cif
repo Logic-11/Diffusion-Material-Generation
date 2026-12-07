@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_GaSe2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.56826116
+_cell_length_b   6.52414082
+_cell_length_c   5.58693777
+_cell_angle_alpha   115.41435736
+_cell_angle_beta   90.65925107
+_cell_angle_gamma   115.55340399
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   GaSe2
+_chemical_formula_sum   'Ga2 Se4'
+_cell_volume   160.50293928
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ga  Ga0  1  0.96281201  0.74994588  0.96213222  1
+  Ga  Ga1  1  0.21512081  0.25366643  0.71465218  1
+  Se  Se2  1  0.82353854  0.00223341  0.83470380  1
+  Se  Se3  1  0.59356874  0.50768155  0.11193516  1
+  Se  Se4  1  0.35615560  0.00371141  0.34020442  1
+  Se  Se5  1  0.08707549  0.50461751  0.57127684  1

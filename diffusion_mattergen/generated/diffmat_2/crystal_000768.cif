@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_V2MoAs5W4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.12824466
+_cell_length_b   6.74090985
+_cell_length_c   8.56877876
+_cell_angle_alpha   73.08569967
+_cell_angle_beta   90.34189527
+_cell_angle_gamma   90.80863339
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   V2MoAs5W4
+_chemical_formula_sum   'V2 Mo1 As5 W4'
+_cell_volume   172.85759620
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  W  W0  1  0.61963803  0.25999424  0.76794136  1
+  As  As1  1  0.12191229  0.58964050  0.67657226  1
+  V  V2  1  0.62191486  0.92767602  0.59850717  1
+  V  V3  1  0.62059975  0.93114561  0.09650636  1
+  As  As4  1  0.11847237  0.94449383  0.35043806  1
+  Mo  Mo5  1  0.61901826  0.26820511  0.25890380  1
+  W  W6  1  0.62140387  0.60000628  0.92888194  1
+  W  W7  1  0.61822122  0.60627890  0.42864782  1
+  As  As8  1  0.12052654  0.26095471  0.01324797  1
+  As  As9  1  0.12033163  0.60041672  0.18241027  1
+  As  As10  1  0.11969706  0.93636924  0.83939320  1
+  W  W11  1  0.12198400  0.25694278  0.51492053  1

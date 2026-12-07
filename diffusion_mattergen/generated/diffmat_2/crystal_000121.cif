@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_BaLa(SnO4)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.62406778
+_cell_length_b   5.63054967
+_cell_length_c   7.31773090
+_cell_angle_alpha   112.05020295
+_cell_angle_beta   112.27752400
+_cell_angle_gamma   89.25437718
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BaLa(SnO4)2
+_chemical_formula_sum   'Ba1 La1 Sn2 O8'
+_cell_volume   196.47491323
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba0  1  0.20438938  0.70204598  0.51142764  1
+  Sn  Sn1  1  0.45397240  0.45032227  0.01055502  1
+  O  O2  1  0.86539584  0.25616816  0.33117554  1
+  O  O3  1  0.65119773  0.54303062  0.69127810  1
+  La  La4  1  0.95207876  0.95248842  0.01014880  1
+  O  O5  1  0.36414963  0.96539479  0.33112544  1
+  Sn  Sn6  1  0.70254558  0.20240815  0.51055586  1
+  O  O7  1  0.54707408  0.12804385  0.85466737  1
+  O  O8  1  0.93680805  0.04019686  0.68865854  1
+  O  O9  1  0.28827751  0.35556188  0.17104465  1
+  O  O10  1  0.20818554  0.62367362  0.85529035  1
+  O  O11  1  0.77994144  0.70152438  0.16774556  1

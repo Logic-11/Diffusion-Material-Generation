@@ -1,0 +1,41 @@
+# generated using pymatgen
+data_Zr7FeSi7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.43416129
+_cell_length_b   6.47085463
+_cell_length_c   7.26077240
+_cell_angle_alpha   115.66394789
+_cell_angle_beta   90.38545348
+_cell_angle_gamma   89.95784894
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Zr7FeSi7
+_chemical_formula_sum   'Zr7 Fe1 Si7'
+_cell_volume   272.46996740
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Si  Si0  1  0.77648675  0.33524454  0.26322469  1
+  Zr  Zr1  1  0.03414797  0.46579060  0.99448198  1
+  Fe  Fe2  1  0.01117712  0.19916917  0.50338715  1
+  Zr  Zr3  1  0.03043909  0.70053071  0.51888549  1
+  Zr  Zr4  1  0.51601040  0.71407646  0.51740450  1
+  Zr  Zr5  1  0.52273989  0.46600646  0.01387479  1
+  Zr  Zr6  1  0.50800312  0.22495425  0.51836991  1
+  Zr  Zr7  1  0.51165837  0.95469409  0.00203426  1
+  Si  Si8  1  0.77493638  0.57694149  0.75439990  1
+  Si  Si9  1  0.26025775  0.08861224  0.75043637  1
+  Si  Si10  1  0.26529264  0.84299201  0.26373085  1
+  Si  Si11  1  0.26227382  0.33506241  0.26898414  1
+  Zr  Zr12  1  0.01890324  0.96495140  0.01443012  1
+  Si  Si13  1  0.77622783  0.84837800  0.27262941  1
+  Si  Si14  1  0.77720559  0.09131887  0.75435060  1

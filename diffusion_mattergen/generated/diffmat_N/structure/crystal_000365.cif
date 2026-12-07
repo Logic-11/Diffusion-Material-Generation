@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_CdCu3(RuO3)4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.98288591
+_cell_length_b   6.64668442
+_cell_length_c   5.66922972
+_cell_angle_alpha   96.21360566
+_cell_angle_beta   94.37853569
+_cell_angle_gamma   96.74666147
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CdCu3(RuO3)4
+_chemical_formula_sum   'Cd1 Cu3 Ru4 O12'
+_cell_volume   221.66071146
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.96763039  0.73210061  0.91773522  1
+  O  O1  1  0.74436349  0.89494830  0.58440393  1
+  O  O2  1  0.34673572  0.93017805  0.24814244  1
+  O  O3  1  0.71743739  0.39608842  0.65470278  1
+  Ru  Ru4  1  0.80927932  0.47286549  0.99429154  1
+  O  O5  1  0.90384644  0.58432460  0.34049302  1
+  O  O6  1  0.99816513  0.07240029  0.24699470  1
+  Ru  Ru7  1  0.58322680  0.60241133  0.46176001  1
+  O  O8  1  0.20980750  0.06505646  0.72770941  1
+  Cu  Cu9  1  0.29241651  0.70389217  0.96397805  1
+  Cu  Cu10  1  0.56614637  0.11328182  0.49977732  1
+  Cd  Cd11  1  0.07440850  0.35273990  0.54451960  1
+  Ru  Ru12  1  0.07867823  0.85839152  0.46824610  1
+  Cu  Cu13  1  0.79290217  0.95970231  0.95822716  1
+  Ru  Ru14  1  0.28818092  0.17217799  0.06300641  1
+  O  O15  1  0.11284366  0.39005554  0.96982282  1
+  O  O16  1  0.55311042  0.60411280  0.10348367  1
+  O  O17  1  0.62118393  0.19658943  0.00879944  1
+  O  O18  1  0.39407918  0.32397065  0.37878996  1
+  O  O19  1  0.30704331  0.67759377  0.60317171  1

@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_Tb2AlCu3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.28104702
+_cell_length_b   5.28140286
+_cell_length_c   5.28078714
+_cell_angle_alpha   61.41151309
+_cell_angle_beta   61.42931791
+_cell_angle_gamma   61.40628349
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Tb2AlCu3
+_chemical_formula_sum   'Tb2 Al1 Cu3'
+_cell_volume   107.46016398
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Tb  Tb0  1  0.16575378  0.52204758  0.52720696  1
+  Tb  Tb1  1  0.91566062  0.27229589  0.27726951  1
+  Al  Al2  1  0.54110307  0.89800334  0.90284568  1
+  Cu  Cu3  1  0.04247066  0.89650804  0.90210778  1
+  Cu  Cu4  1  0.54077733  0.89751095  0.40258881  1
+  Cu  Cu5  1  0.54113626  0.39817148  0.90214586  1

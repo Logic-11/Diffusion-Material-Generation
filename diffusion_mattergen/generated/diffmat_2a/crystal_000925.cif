@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_Tb3Fe3(Co3Re)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.38997078
+_cell_length_b   6.39732654
+_cell_length_c   6.73947413
+_cell_angle_alpha   81.16947188
+_cell_angle_beta   83.56708814
+_cell_angle_gamma   67.24816745
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Tb3Fe3(Co3Re)2
+_chemical_formula_sum   'Tb3 Fe3 Co6 Re2'
+_cell_volume   211.40997247
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Co  Co0  1  0.77384359  0.88559902  0.31435391  1
+  Tb  Tb1  1  0.65315437  0.68683356  0.99323666  1
+  Tb  Tb2  1  0.39619657  0.08472803  0.63879746  1
+  Co  Co3  1  0.26170745  0.95952946  0.27156889  1
+  Tb  Tb4  1  0.20999984  0.49832126  0.27370030  1
+  Fe  Fe5  1  0.07917941  0.24686690  0.99876434  1
+  Re  Re6  1  0.82005191  0.26186937  0.35839355  1
+  Co  Co7  1  0.05206179  0.88854593  0.97376466  1
+  Co  Co8  1  0.93217474  0.52402049  0.63322932  1
+  Co  Co9  1  0.58894855  0.17776579  0.04887068  1
+  Co  Co10  1  0.52396315  0.61989874  0.50676280  1
+  Re  Re11  1  0.03174480  0.85709137  0.60207230  1
+  Fe  Fe12  1  0.29546252  0.51184636  0.82442355  1
+  Fe  Fe13  1  0.78664154  0.24857274  0.74144304  1

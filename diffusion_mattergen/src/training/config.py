@@ -41,6 +41,15 @@ def validate_config(cfg: DictConfig) -> None:
             raise ValueError("trainer.gpu_ids requires a CUDA device")
         num_devices = len(gpu_ids)
 
+    batch_size = cfg.data.batchsize
+    if type(batch_size) is not int or batch_size < 1:
+        raise ValueError("data.batchsize must be a positive integer")
+    if batch_size % num_devices:
+        raise ValueError("data.batchsize must be divisible by the GPU count")
+    accumulation = cfg.data.get('accumulate_grad_batches', 1)
+    if type(accumulation) is not int or accumulation < 1:
+        raise ValueError("data.accumulate_grad_batches must be a positive integer")
+
     if num_devices > 1:
         for name, batch_size in (
             ('data.batchsize', cfg.data.batchsize),

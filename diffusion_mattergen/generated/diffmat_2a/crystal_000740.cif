@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_CaMn6RuO12
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.58410893
+_cell_length_b   5.36127815
+_cell_length_c   7.77810516
+_cell_angle_alpha   90.42473931
+_cell_angle_beta   87.31332502
+_cell_angle_gamma   90.81316199
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CaMn6RuO12
+_chemical_formula_sum   'Ca1 Mn6 Ru1 O12'
+_cell_volume   232.57591722
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.37229654  0.38409805  0.63498038  1
+  O  O1  1  0.88019222  0.91012734  0.13140818  1
+  O  O2  1  0.07496845  0.47611868  0.93588930  1
+  O  O3  1  0.66512889  0.13587509  0.81583059  1
+  O  O4  1  0.18351151  0.98885232  0.83260328  1
+  O  O5  1  0.04207980  0.07928348  0.44170660  1
+  Mn  Mn6  1  0.85751730  0.79277086  0.36456132  1
+  Mn  Mn7  1  0.33567715  0.29004404  0.35233173  1
+  Mn  Mn8  1  0.76732004  0.28985736  0.56777376  1
+  Mn  Mn9  1  0.83330965  0.79132414  0.85747170  1
+  Mn  Mn10  1  0.26562747  0.79088908  0.07892893  1
+  Ru  Ru11  1  0.35320020  0.28802571  0.86793602  1
+  O  O12  1  0.68344611  0.49056023  0.31844929  1
+  Mn  Mn13  1  0.77984852  0.28644857  0.08429406  1
+  Ca  Ca14  1  0.29998928  0.79260427  0.58318126  1
+  O  O15  1  0.58598262  0.99288142  0.42706871  1
+  O  O16  1  0.87171590  0.66613191  0.59925985  1
+  O  O17  1  0.16516051  0.62832958  0.31339708  1
+  O  O18  1  0.38815355  0.16303968  0.10009497  1
+  O  O19  1  0.53883827  0.57409471  0.94530821  1

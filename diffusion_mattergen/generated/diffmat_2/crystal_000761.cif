@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_HoPd
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.89531274
+_cell_length_b   5.95749864
+_cell_length_c   8.43648266
+_cell_angle_alpha   90.43501136
+_cell_angle_beta   90.48274254
+_cell_angle_gamma   90.38291558
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   HoPd
+_chemical_formula_sum   'Ho6 Pd6'
+_cell_volume   246.01862835
+_cell_formula_units_Z   6
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Pd  Pd0  1  0.92439425  0.49091533  0.97375917  1
+  Ho  Ho1  1  0.91734958  0.98957109  0.97400641  1
+  Pd  Pd2  1  0.92381120  0.15448469  0.64464450  1
+  Pd  Pd3  1  0.92298818  0.82329983  0.30803916  1
+  Pd  Pd4  1  0.42326716  0.48838389  0.47576231  1
+  Ho  Ho5  1  0.92363572  0.65833831  0.63984209  1
+  Pd  Pd6  1  0.42450145  0.15770893  0.13931118  1
+  Ho  Ho7  1  0.92241311  0.32539660  0.30657911  1
+  Ho  Ho8  1  0.42457613  0.65753335  0.14205000  1
+  Ho  Ho9  1  0.42329213  0.99019337  0.47416896  1
+  Pd  Pd10  1  0.42452222  0.82028931  0.80819207  1
+  Ho  Ho11  1  0.42121395  0.32432985  0.80903208  1

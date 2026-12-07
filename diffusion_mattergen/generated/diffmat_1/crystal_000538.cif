@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Er5Mg(GeBi)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.67665221
+_cell_length_b   8.95691948
+_cell_length_c   7.72917261
+_cell_angle_alpha   122.19264066
+_cell_angle_beta   90.12838018
+_cell_angle_gamma   105.04386739
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Er5Mg(GeBi)2
+_chemical_formula_sum   'Er5 Mg1 Ge2 Bi2'
+_cell_volume   260.65675880
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Er  Er0  1  0.77264452  0.38598272  0.28922087  1
+  Ge  Ge1  1  0.94434893  0.72631264  0.80572474  1
+  Bi  Bi2  1  0.18537351  0.21080451  0.43218869  1
+  Er  Er3  1  0.77713323  0.39295366  0.79998040  1
+  Er  Er4  1  0.02159809  0.88163489  0.50089234  1
+  Mg  Mg5  1  0.13069244  0.10013447  0.98432416  1
+  Er  Er6  1  0.40995032  0.65818822  0.61463618  1
+  Bi  Bi7  1  0.36865908  0.57721782  0.17051096  1
+  Er  Er8  1  0.53477472  0.90873188  0.11161278  1
+  Ge  Ge9  1  0.61217070  0.06345751  0.81135315  1

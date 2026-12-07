@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_CrCo2Sb
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.88094852
+_cell_length_b   3.70715670
+_cell_length_c   3.87596106
+_cell_angle_alpha   89.98890773
+_cell_angle_beta   89.80784917
+_cell_angle_gamma   90.04190997
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CrCo2Sb
+_chemical_formula_sum   'Cr1 Co2 Sb1'
+_cell_volume   55.76422403
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Co  Co0  1  0.18515074  0.50037616  0.23603056  1
+  Co  Co1  1  0.68454891  0.50029147  0.73594809  1
+  Sb  Sb2  1  0.68520004  0.99962974  0.23588990  1
+  Cr  Cr3  1  0.18593413  0.00158945  0.73586315  1

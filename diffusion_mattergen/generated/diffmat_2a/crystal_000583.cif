@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_PrHfTiO5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.44715515
+_cell_length_b   5.47235655
+_cell_length_c   7.98543254
+_cell_angle_alpha   90.12869556
+_cell_angle_beta   90.35134554
+_cell_angle_gamma   90.23091010
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   PrHfTiO5
+_chemical_formula_sum   'Pr2 Hf2 Ti2 O10'
+_cell_volume   238.02894084
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.02164584  0.87447691  0.88335139  1
+  O  O1  1  0.01551009  0.86441576  0.26285270  1
+  O  O2  1  0.52369946  0.37337083  0.26636967  1
+  Pr  Pr3  1  0.26838571  0.61981964  0.07331243  1
+  Pr  Pr4  1  0.76817304  0.11882040  0.07380346  1
+  Ti  Ti5  1  0.26887146  0.11976271  0.81046116  1
+  Hf  Hf6  1  0.76787716  0.61897469  0.80146343  1
+  Hf  Hf7  1  0.26862341  0.11837087  0.34612203  1
+  Ti  Ti8  1  0.76900339  0.61642623  0.33329844  1
+  O  O9  1  0.02218280  0.36337063  0.88586903  1
+  O  O10  1  0.51260638  0.87526047  0.88339013  1
+  O  O11  1  0.51369733  0.36440924  0.88382399  1
+  O  O12  1  0.01547103  0.37492889  0.26286641  1
+  O  O13  1  0.76838624  0.61878991  0.55963320  1
+  O  O14  1  0.26496249  0.12089158  0.58850437  1
+  O  O15  1  0.52506775  0.86450171  0.26337150  1

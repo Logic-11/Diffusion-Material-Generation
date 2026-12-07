@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_NdSm(Mn2Si3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.01545519
+_cell_length_b   4.00849896
+_cell_length_c   12.24498475
+_cell_angle_alpha   90.03237268
+_cell_angle_beta   89.99285758
+_cell_angle_gamma   89.92392782
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NdSm(Mn2Si3)2
+_chemical_formula_sum   'Nd1 Sm1 Mn4 Si6'
+_cell_volume   197.09443083
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sm  Sm0  1  0.65905797  0.97860223  0.96799427  1
+  Nd  Nd1  1  0.16050123  0.47701785  0.38088328  1
+  Si  Si2  1  0.66112667  0.47666323  0.57987112  1
+  Si  Si3  1  0.66056722  0.47780722  0.77197146  1
+  Mn  Mn4  1  0.15933213  0.97747117  0.17390864  1
+  Mn  Mn5  1  0.66024584  0.47719276  0.17343360  1
+  Si  Si6  1  0.15964568  0.97821218  0.77234602  1
+  Mn  Mn7  1  0.15986897  0.47724286  0.86296594  1
+  Si  Si8  1  0.16048054  0.47682786  0.05823963  1
+  Mn  Mn9  1  0.65957701  0.97697580  0.49110582  1
+  Si  Si10  1  0.16100305  0.97633618  0.58021748  1
+  Si  Si11  1  0.66074920  0.97687763  0.28786376  1

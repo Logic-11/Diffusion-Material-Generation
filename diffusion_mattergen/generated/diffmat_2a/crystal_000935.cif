@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Ge7Rh3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.95623822
+_cell_length_b   6.22881252
+_cell_length_c   6.22550807
+_cell_angle_alpha   100.25111640
+_cell_angle_beta   103.74035700
+_cell_angle_gamma   74.24827345
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ge7Rh3
+_chemical_formula_sum   'Ge7 Rh3'
+_cell_volume   178.35113370
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ge  Ge0  1  0.20742798  0.66186434  0.61810547  1
+  Ge  Ge1  1  0.73970342  0.43120039  0.91595131  1
+  Ge  Ge2  1  0.96574628  0.25411743  0.50174987  1
+  Ge  Ge3  1  0.53296018  0.00760895  0.75917345  1
+  Rh  Rh4  1  0.04681222  0.03633571  0.83305287  1
+  Ge  Ge5  1  0.30865863  0.14561827  0.22134690  1
+  Rh  Rh6  1  0.75043637  0.90291005  0.41404417  1
+  Ge  Ge7  1  0.53797978  0.56813127  0.31446356  1
+  Rh  Rh8  1  0.25419343  0.41928899  0.92389208  1
+  Ge  Ge9  1  0.97150838  0.79676741  0.08894446  1

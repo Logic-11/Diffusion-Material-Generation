@@ -1,0 +1,33 @@
+# generated using pymatgen
+data_Li5P2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.17849654
+_cell_length_b   4.17963136
+_cell_length_c   5.91624778
+_cell_angle_alpha   89.95258588
+_cell_angle_beta   89.49020913
+_cell_angle_gamma   89.97261955
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li5P2
+_chemical_formula_sum   'Li5 P2'
+_cell_volume   103.32061772
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.02244499  0.18360873  0.75923586  1
+  Li  Li1  1  0.02223147  0.68178171  0.48619810  1
+  Li  Li2  1  0.52256459  0.18279640  0.48805344  1
+  P  P3  1  0.52230382  0.68247789  0.75926876  1
+  Li  Li4  1  0.52180398  0.18268667  0.03146234  1
+  Li  Li5  1  0.02318919  0.68222260  0.03209232  1
+  P  P6  1  0.02222683  0.18197021  0.25998515  1

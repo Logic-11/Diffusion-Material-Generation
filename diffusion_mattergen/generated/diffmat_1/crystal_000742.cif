@@ -1,0 +1,31 @@
+# generated using pymatgen
+data_NdBPt3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.44635493
+_cell_length_b   4.44841261
+_cell_length_c   4.44140504
+_cell_angle_alpha   90.03186539
+_cell_angle_beta   89.98368262
+_cell_angle_gamma   89.98968234
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NdBPt3
+_chemical_formula_sum   'Nd1 B1 Pt3'
+_cell_volume   87.84751465
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Pt  Pt0  1  0.18153571  0.16331178  0.93130922  1
+  B  B1  1  0.17991199  0.16213673  0.43131053  1
+  Nd  Nd2  1  0.68054849  0.66591597  0.93157929  1
+  Pt  Pt3  1  0.18205886  0.66224140  0.43164089  1
+  Pt  Pt4  1  0.68060458  0.16314775  0.43167138  1

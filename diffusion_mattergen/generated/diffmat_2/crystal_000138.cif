@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_H11O5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.99902011
+_cell_length_b   4.56437595
+_cell_length_c   6.82481762
+_cell_angle_alpha   94.18100093
+_cell_angle_beta   82.34108901
+_cell_angle_gamma   87.45041610
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   H11O5
+_chemical_formula_sum   'H11 O5'
+_cell_volume   122.94846218
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  H  H0  1  0.61562204  0.24367368  0.92366707  1
+  O  O1  1  0.61316472  0.82177651  0.39503720  1
+  H  H2  1  0.28592926  0.69159657  0.60377282  1
+  H  H3  1  0.90613616  0.98253936  0.79954702  1
+  H  H4  1  0.51149720  0.67485249  0.16207157  1
+  O  O5  1  0.75817811  0.16620103  0.77679479  1
+  O  O6  1  0.07306536  0.21253297  0.30962023  1
+  O  O7  1  0.13703601  0.66889995  0.73378342  1
+  H  H8  1  0.75075883  0.63157052  0.39621347  1
+  H  H9  1  0.89702243  0.06056437  0.28659898  1
+  H  H10  1  0.00616925  0.48587814  0.73487318  1
+  O  O11  1  0.40830123  0.55069804  0.05671098  1
+  H  H12  1  0.26961216  0.10847583  0.37833688  1
+  H  H13  1  0.63322568  0.11611055  0.65256864  1
+  H  H14  1  0.16747476  0.31926304  0.18572289  1
+  H  H15  1  0.29565024  0.66107649  0.96635121  1

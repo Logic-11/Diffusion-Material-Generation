@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Pr4Ge3PdRh2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.27547175
+_cell_length_b   7.44160332
+_cell_length_c   7.54602055
+_cell_angle_alpha   89.53205785
+_cell_angle_beta   89.86247870
+_cell_angle_gamma   90.03239888
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Pr4Ge3PdRh2
+_chemical_formula_sum   'Pr4 Ge3 Pd1 Rh2'
+_cell_volume   240.07820256
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ge  Ge0  1  0.68813390  0.17566065  0.64022112  1
+  Pr  Pr1  1  0.18738970  0.96785820  0.84246427  1
+  Rh  Rh2  1  0.68751091  0.90056801  0.13495648  1
+  Pr  Pr3  1  0.18860111  0.60063982  0.20023479  1
+  Ge  Ge4  1  0.68790859  0.78494549  0.50822765  1
+  Rh  Rh5  1  0.68907750  0.40783232  0.40165746  1
+  Pr  Pr6  1  0.18756607  0.46600547  0.69256502  1
+  Ge  Ge7  1  0.68794537  0.66444838  0.90327674  1
+  Pd  Pd8  1  0.68838042  0.28980181  0.00714266  1
+  Pr  Pr9  1  0.18797438  0.11021776  0.32509682  1

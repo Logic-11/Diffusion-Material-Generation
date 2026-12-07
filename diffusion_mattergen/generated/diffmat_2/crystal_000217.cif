@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_TmBi3O4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.86238457
+_cell_length_b   3.85806323
+_cell_length_c   9.64890813
+_cell_angle_alpha   89.97233552
+_cell_angle_beta   90.05606905
+_cell_angle_gamma   90.01249220
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   TmBi3O4
+_chemical_formula_sum   'Tm1 Bi3 O4'
+_cell_volume   143.78141642
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Bi  Bi0  1  0.04557199  0.74869263  0.57456249  1
+  O  O1  1  0.54469496  0.74768817  0.45347810  1
+  Bi  Bi2  1  0.04740834  0.74831647  0.06089756  1
+  Bi  Bi3  1  0.54650176  0.24812923  0.81787825  1
+  Tm  Tm4  1  0.54587269  0.24819399  0.31763175  1
+  O  O5  1  0.54767561  0.74789214  0.18029240  1
+  O  O6  1  0.04687828  0.24804637  0.18156238  1
+  O  O7  1  0.04510774  0.24857856  0.45509362  1

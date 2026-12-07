@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Nd5ErP6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.16217956
+_cell_length_b   10.13182888
+_cell_length_c   7.18308994
+_cell_angle_alpha   89.63496358
+_cell_angle_beta   89.92387600
+_cell_angle_gamma   89.86506940
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Nd5ErP6
+_chemical_formula_sum   'Nd5 Er1 P6'
+_cell_volume   302.90718156
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Nd  Nd0  1  0.37647146  0.02397520  0.09392412  1
+  P  P1  1  0.87608093  0.19436064  0.26437989  1
+  Nd  Nd2  1  0.87635386  0.02334299  0.59209543  1
+  Er  Er3  1  0.37583578  0.35329291  0.42408800  1
+  Nd  Nd4  1  0.37578636  0.68610662  0.75883728  1
+  P  P5  1  0.87608278  0.51647478  0.58563697  1
+  P  P6  1  0.37602562  0.85493135  0.42391199  1
+  Nd  Nd7  1  0.87507343  0.68804419  0.25892037  1
+  Nd  Nd8  1  0.87487537  0.35346720  0.92459905  1
+  P  P9  1  0.37629119  0.19052497  0.75144178  1
+  P  P10  1  0.87648392  0.85558814  0.92591017  1
+  P  P11  1  0.37627667  0.51722687  0.09828170  1

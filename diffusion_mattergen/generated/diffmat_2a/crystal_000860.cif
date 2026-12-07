@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Lu3Sc2Mn2Ge3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.81875268
+_cell_length_b   7.20944813
+_cell_length_c   7.17463861
+_cell_angle_alpha   90.33778100
+_cell_angle_beta   91.26649427
+_cell_angle_gamma   91.02258961
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Lu3Sc2Mn2Ge3
+_chemical_formula_sum   'Lu3 Sc2 Mn2 Ge3'
+_cell_volume   197.44207446
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mn  Mn0  1  0.09588348  0.54919052  0.21904063  1
+  Lu  Lu1  1  0.59534556  0.07991481  0.68580925  1
+  Lu  Lu2  1  0.59502238  0.23863474  0.18084860  1
+  Ge  Ge3  1  0.09536336  0.28690562  0.48032948  1
+  Ge  Ge4  1  0.09439710  0.78231347  0.74177992  1
+  Mn  Mn5  1  0.59588224  0.74275261  0.02693988  1
+  Sc  Sc6  1  0.09501065  0.42199853  0.86823803  1
+  Ge  Ge7  1  0.09635848  0.02948104  0.98552310  1
+  Sc  Sc8  1  0.09499025  0.89970696  0.34658945  1
+  Lu  Lu9  1  0.59559155  0.58821809  0.52824771  1

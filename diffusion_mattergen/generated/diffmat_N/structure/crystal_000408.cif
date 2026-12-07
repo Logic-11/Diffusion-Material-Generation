@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_La5SmHo5Ni5Pb4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.61288350
+_cell_length_b   7.61089682
+_cell_length_c   10.20196107
+_cell_angle_alpha   117.43575887
+_cell_angle_beta   94.15119338
+_cell_angle_gamma   110.84466178
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   La5SmHo5Ni5Pb4
+_chemical_formula_sum   'La5 Sm1 Ho5 Ni5 Pb4'
+_cell_volume   531.69735595
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ho  Ho0  1  0.50566202  0.88168353  0.31942248  1
+  Pb  Pb1  1  0.76947933  0.39710674  0.68545276  1
+  Ho  Ho2  1  0.02081116  0.20294870  0.40505937  1
+  Ho  Ho3  1  0.15401320  0.81458718  0.77050817  1
+  La  La4  1  0.87581372  0.00340189  0.65277267  1
+  La  La5  1  0.03769660  0.61003941  0.34679994  1
+  Ni  Ni6  1  0.73407048  0.08801787  0.18439506  1
+  Ni  Ni7  1  0.26430544  0.03275238  0.30505493  1
+  La  La8  1  0.08750678  0.63168907  0.01832804  1
+  Pb  Pb9  1  0.41367215  0.70148677  0.57121372  1
+  Pb  Pb10  1  0.75420779  0.70506632  0.21926908  1
+  La  La11  1  0.60607314  0.20695300  0.94300401  1
+  La  La12  1  0.61444503  0.39357254  0.39187065  1
+  Ho  Ho13  1  0.33988386  0.16299321  0.61110032  1
+  Ni  Ni14  1  0.23823509  0.27033931  0.86895007  1
+  Sm  Sm15  1  0.51783538  0.67206174  0.90668958  1
+  Ho  Ho16  1  0.28777179  0.29884741  0.14639270  1
+  Ni  Ni17  1  0.15560985  0.41365528  0.72102374  1
+  Ni  Ni18  1  0.41174826  0.99253583  0.08970176  1
+  Pb  Pb19  1  0.92198801  0.06792931  0.99191946  1

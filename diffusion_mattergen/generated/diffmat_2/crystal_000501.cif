@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Ho4Co2(GeIr)5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.20018081
+_cell_length_b   7.68439707
+_cell_length_c   8.56253188
+_cell_angle_alpha   80.54993676
+_cell_angle_beta   90.09928884
+_cell_angle_gamma   90.29751783
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ho4Co2(GeIr)5
+_chemical_formula_sum   'Ho4 Co2 Ge5 Ir5'
+_cell_volume   272.60876945
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ho  Ho0  1  0.75040519  0.68761718  0.59854573  1
+  Ge  Ge1  1  0.25030333  0.90631020  0.68172908  1
+  Ge  Ge2  1  0.75233537  0.47553581  0.93517691  1
+  Ho  Ho3  1  0.25206289  0.29365894  0.75797606  1
+  Ho  Ho4  1  0.25217631  0.30530399  0.16607179  1
+  Co  Co5  1  0.25043434  0.15607943  0.47464547  1
+  Ho  Ho6  1  0.75064468  0.70056725  0.18737322  1
+  Co  Co7  1  0.75068498  0.85859919  0.87307864  1
+  Ge  Ge8  1  0.75069648  0.05974016  0.32969630  1
+  Ir  Ir9  1  0.75014585  0.36121652  0.43432546  1
+  Ir  Ir10  1  0.25165483  0.64837569  0.90812111  1
+  Ir  Ir11  1  0.75136673  0.09369272  0.65260386  1
+  Ir  Ir12  1  0.25001135  0.87112498  0.36225405  1
+  Ge  Ge13  1  0.25110996  0.53125793  0.41844249  1
+  Ir  Ir14  1  0.75225013  0.12793747  0.99557513  1
+  Ge  Ge15  1  0.25154272  0.94003731  0.03766628  1

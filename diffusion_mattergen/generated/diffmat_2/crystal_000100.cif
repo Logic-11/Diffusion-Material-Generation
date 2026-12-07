@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Gd3Co
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.33505119
+_cell_length_b   7.27735245
+_cell_length_c   11.75987026
+_cell_angle_alpha   90.54280781
+_cell_angle_beta   93.31983642
+_cell_angle_gamma   87.83217884
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Gd3Co
+_chemical_formula_sum   'Gd15 Co5'
+_cell_volume   540.84663615
+_cell_formula_units_Z   5
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Gd  Gd0  1  0.31381404  0.28235978  0.09329446  1
+  Gd  Gd1  1  0.62385541  0.91348547  0.01894937  1
+  Gd  Gd2  1  0.83285046  0.43950057  0.00105810  1
+  Gd  Gd3  1  0.69410515  0.18102527  0.75667202  1
+  Gd  Gd4  1  0.11909043  0.90256095  0.88396662  1
+  Co  Co5  1  0.99582773  0.76021135  0.66779876  1
+  Co  Co6  1  0.45045218  0.36857748  0.59163618  1
+  Gd  Gd7  1  0.33576289  0.22857964  0.38090184  1
+  Gd  Gd8  1  0.85120881  0.43032786  0.51293516  1
+  Gd  Gd9  1  0.22152042  0.05571692  0.63251042  1
+  Gd  Gd10  1  0.60031241  0.68516046  0.74327153  1
+  Gd  Gd11  1  0.16924497  0.77043796  0.15319748  1
+  Gd  Gd12  1  0.25912532  0.68787974  0.45778888  1
+  Gd  Gd13  1  0.84943753  0.15228027  0.24680066  1
+  Gd  Gd14  1  0.18463092  0.45111984  0.77927291  1
+  Gd  Gd15  1  0.65403742  0.62846249  0.25253227  1
+  Co  Co16  1  0.48332453  0.97221816  0.25569218  1
+  Co  Co17  1  0.05674458  0.47456494  0.26761264  1
+  Gd  Gd18  1  0.73952925  0.93953145  0.50413841  1
+  Co  Co19  1  0.40676945  0.59174436  0.97066462  1

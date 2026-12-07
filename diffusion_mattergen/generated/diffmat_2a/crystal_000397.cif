@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_LiTl2Pd
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.69631169
+_cell_length_b   4.69574078
+_cell_length_c   4.69829138
+_cell_angle_alpha   60.11474150
+_cell_angle_beta   60.13566428
+_cell_angle_gamma   60.15700795
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiTl2Pd
+_chemical_formula_sum   'Li1 Tl2 Pd1'
+_cell_volume   73.48858140
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Tl  Tl0  1  0.55397248  0.84564281  0.59830827  1
+  Li  Li1  1  0.30366516  0.59634972  0.34979287  1
+  Pd  Pd2  1  0.80404860  0.09581523  0.84891897  1
+  Tl  Tl3  1  0.05426667  0.34597391  0.09843890  1

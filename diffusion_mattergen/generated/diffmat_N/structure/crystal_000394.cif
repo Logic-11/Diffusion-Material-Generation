@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_BaCu4P2RuO2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.04531505
+_cell_length_b   3.90320165
+_cell_length_c   7.24518536
+_cell_angle_alpha   89.97868751
+_cell_angle_beta   76.79473432
+_cell_angle_gamma   90.22179171
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BaCu4P2RuO2
+_chemical_formula_sum   'Ba1 Cu4 P2 Ru1 O2'
+_cell_volume   166.43612806
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cu  Cu0  1  0.87277907  0.81141669  0.14263363  1
+  Cu  Cu1  1  0.20653100  0.81070989  0.53709382  1
+  Ba  Ba2  1  0.70229632  0.31192285  0.53510833  1
+  Ru  Ru3  1  0.10457984  0.31489539  0.88015127  1
+  O  O4  1  0.41697264  0.31102979  0.89814222  1
+  Cu  Cu5  1  0.51793092  0.81166780  0.94655412  1
+  Cu  Cu6  1  0.29878220  0.30970898  0.21985254  1
+  O  O7  1  0.98258078  0.31160292  0.16879988  1
+  P  P8  1  0.46963498  0.81051403  0.28156829  1
+  P  P9  1  0.93897206  0.81411266  0.80069011  1

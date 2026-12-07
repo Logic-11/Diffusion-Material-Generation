@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Ti3Ga4CuO12
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.20450666
+_cell_length_b   6.11023126
+_cell_length_c   6.91843480
+_cell_angle_alpha   83.21527895
+_cell_angle_beta   91.64050997
+_cell_angle_gamma   93.45416715
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ti3Ga4CuO12
+_chemical_formula_sum   'Ti3 Ga4 Cu1 O12'
+_cell_volume   218.02236173
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ti  Ti0  1  0.14602579  0.27241850  0.34863034  1
+  O  O1  1  0.84653866  0.53950113  0.86947721  1
+  O  O2  1  0.77059793  0.80736756  0.49780175  1
+  O  O3  1  0.02316416  0.54808229  0.26621556  1
+  Ga  Ga4  1  0.93734401  0.85356343  0.23442918  1
+  Cu  Cu5  1  0.66816473  0.25226408  0.60798383  1
+  Ti  Ti6  1  0.92242706  0.82987100  0.74171627  1
+  Ga  Ga7  1  0.43399373  0.70892018  0.43765002  1
+  Ga  Ga8  1  0.15355256  0.40525237  0.80688053  1
+  O  O9  1  0.12026577  0.91125715  0.96909320  1
+  O  O10  1  0.48623991  0.40586656  0.39529866  1
+  O  O11  1  0.05947907  0.20556393  0.61024910  1
+  O  O12  1  0.63435358  0.01323904  0.80687404  1
+  Ti  Ti13  1  0.44850796  0.00505758  0.02554189  1
+  O  O14  1  0.59122038  0.74697739  0.14410765  1
+  O  O15  1  0.84067494  0.16259837  0.19297849  1
+  Ga  Ga16  1  0.68596900  0.44764856  0.12629846  1
+  O  O17  1  0.27972382  0.97738963  0.32034802  1
+  O  O18  1  0.23708583  0.67616725  0.66090274  1
+  O  O19  1  0.36855665  0.31181926  0.02038445  1

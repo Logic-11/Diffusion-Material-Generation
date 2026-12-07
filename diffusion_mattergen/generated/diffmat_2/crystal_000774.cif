@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_CoGe6Rh5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.25508589
+_cell_length_b   5.23347509
+_cell_length_c   7.45285398
+_cell_angle_alpha   90.06723051
+_cell_angle_beta   89.77610926
+_cell_angle_gamma   89.46535595
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CoGe6Rh5
+_chemical_formula_sum   'Co1 Ge6 Rh5'
+_cell_volume   165.95814163
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ge  Ge0  1  0.21082929  0.49355516  0.04003230  1
+  Ge  Ge1  1  0.21296518  0.16402599  0.38189122  1
+  Rh  Rh2  1  0.20890185  0.65829307  0.37878549  1
+  Ge  Ge3  1  0.21241486  0.82697374  0.70900255  1
+  Ge  Ge4  1  0.71322906  0.16332206  0.87189245  1
+  Rh  Rh5  1  0.71206522  0.65891874  0.87687778  1
+  Rh  Rh6  1  0.70852101  0.32659590  0.20940758  1
+  Ge  Ge7  1  0.71306503  0.82857001  0.21079634  1
+  Rh  Rh8  1  0.20958701  0.99527645  0.04192383  1
+  Rh  Rh9  1  0.71309471  0.99527305  0.54504162  1
+  Ge  Ge10  1  0.71332973  0.49145308  0.54777509  1
+  Co  Co11  1  0.21157670  0.32723799  0.71002698  1

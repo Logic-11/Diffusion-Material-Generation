@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_ZrSb2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.13190139
+_cell_length_b   4.26411049
+_cell_length_c   15.67957121
+_cell_angle_alpha   89.90998706
+_cell_angle_beta   90.10174041
+_cell_angle_gamma   89.74764293
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ZrSb2
+_chemical_formula_sum   'Zr4 Sb8'
+_cell_volume   276.25308796
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Zr  Zr0  1  0.67510313  0.22828697  0.49249971  1
+  Zr  Zr1  1  0.67905468  0.72418809  0.29276368  1
+  Sb  Sb2  1  0.17765257  0.72560459  0.14163758  1
+  Sb  Sb3  1  0.67882043  0.72720706  0.95956123  1
+  Sb  Sb4  1  0.67827147  0.22576797  0.14000043  1
+  Zr  Zr5  1  0.17750767  0.72621274  0.79320413  1
+  Zr  Zr6  1  0.17787839  0.22694089  0.99191642  1
+  Sb  Sb7  1  0.18010575  0.22253783  0.32679275  1
+  Sb  Sb8  1  0.17714319  0.22570384  0.64551967  1
+  Sb  Sb9  1  0.67824394  0.22318649  0.82781893  1
+  Sb  Sb10  1  0.67662859  0.72612476  0.64093316  1
+  Sb  Sb11  1  0.17345876  0.72741365  0.45934767  1

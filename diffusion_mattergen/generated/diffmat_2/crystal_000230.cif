@@ -1,0 +1,37 @@
+# generated using pymatgen
+data_V4P3SeS3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.64506917
+_cell_length_b   7.59853593
+_cell_length_c   6.50831527
+_cell_angle_alpha   101.52298129
+_cell_angle_beta   89.54628165
+_cell_angle_gamma   84.11325568
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   V4P3SeS3
+_chemical_formula_sum   'V4 P3 Se1 S3'
+_cell_volume   271.98452433
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  V  V0  1  0.16920069  0.10240952  0.91226441  1
+  P  P1  1  0.35027009  0.28819203  0.73543805  1
+  Se  Se2  1  0.08437382  0.90388846  0.16299075  1
+  V  V3  1  0.72173774  0.13318554  0.74245816  1
+  V  V4  1  0.14184588  0.09422065  0.49268439  1
+  V  V5  1  0.76305026  0.11586521  0.19608247  1
+  P  P6  1  0.53771186  0.98717219  0.42608538  1
+  S  S7  1  0.03066022  0.89190722  0.66087234  1
+  S  S8  1  0.86002374  0.32531133  0.01369187  1
+  S  S9  1  0.84325147  0.31993932  0.50755507  1
+  P  P10  1  0.53837121  0.95958209  0.93902326  1

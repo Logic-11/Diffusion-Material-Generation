@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_RbNaTiCl7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.31755309
+_cell_length_b   7.33077252
+_cell_length_c   7.33017556
+_cell_angle_alpha   59.88144056
+_cell_angle_beta   59.94232012
+_cell_angle_gamma   59.96647202
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   RbNaTiCl7
+_chemical_formula_sum   'Rb1 Na1 Ti1 Cl7'
+_cell_volume   277.60363685
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ti  Ti0  1  0.01894449  0.40508899  0.39106986  1
+  Rb  Rb1  1  0.76962805  0.15534672  0.14172684  1
+  Cl  Cl2  1  0.25188762  0.17303735  0.62375164  1
+  Cl  Cl3  1  0.26915848  0.65486717  0.63981581  1
+  Cl  Cl4  1  0.78778970  0.17295487  0.62226945  1
+  Cl  Cl5  1  0.78791159  0.63774598  0.62342727  1
+  Cl  Cl6  1  0.25170496  0.63769299  0.15951030  1
+  Cl  Cl7  1  0.78803563  0.63685668  0.15896565  1
+  Na  Na8  1  0.51970249  0.90573150  0.89141041  1
+  Cl  Cl9  1  0.25092772  0.17344558  0.15935515  1

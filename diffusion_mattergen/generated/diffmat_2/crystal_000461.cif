@@ -1,0 +1,39 @@
+# generated using pymatgen
+data_Mn2In2GaO8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.01374561
+_cell_length_b   6.04405738
+_cell_length_c   6.05269703
+_cell_angle_alpha   62.82879270
+_cell_angle_beta   63.22876170
+_cell_angle_gamma   63.38650680
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Mn2In2GaO8
+_chemical_formula_sum   'Mn2 In2 Ga1 O8'
+_cell_volume   166.41528290
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.65765411  0.72223032  0.10895047  1
+  In  In1  1  0.92899323  0.96153468  0.37085027  1
+  O  O2  1  0.65783256  0.19063430  0.63653994  1
+  Mn  Mn3  1  0.31440252  0.35401860  0.26171961  1
+  O  O4  1  0.15961991  0.22526196  0.13298227  1
+  O  O5  1  0.18538009  0.70021677  0.60940057  1
+  O  O6  1  0.69162250  0.69057131  0.60841954  1
+  In  In7  1  0.92882991  0.45766506  0.87455910  1
+  O  O8  1  0.19548061  0.19691978  0.65473390  1
+  Mn  Mn9  1  0.42461368  0.96459651  0.87644434  1
+  Ga  Ga10  1  0.54150069  0.56745917  0.48394096  1
+  O  O11  1  0.68921500  0.21469113  0.13215581  1
+  O  O12  1  0.19821537  0.74502915  0.10623971  1

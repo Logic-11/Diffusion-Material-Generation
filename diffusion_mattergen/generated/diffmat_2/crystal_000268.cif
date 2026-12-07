@@ -1,0 +1,39 @@
+# generated using pymatgen
+data_Te8Rh5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.67051810
+_cell_length_b   6.59411188
+_cell_length_c   6.59326654
+_cell_angle_alpha   89.03665117
+_cell_angle_beta   90.65384565
+_cell_angle_gamma   90.05499542
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Te8Rh5
+_chemical_formula_sum   'Te8 Rh5'
+_cell_volume   289.95240385
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Te  Te0  1  0.58359194  0.36337268  0.61376953  1
+  Rh  Rh1  1  0.94350642  0.22939603  0.74606186  1
+  Te  Te2  1  0.07615445  0.09944437  0.37546018  1
+  Te  Te3  1  0.08926421  0.57622665  0.59265077  1
+  Rh  Rh4  1  0.94219381  0.73265225  0.24830087  1
+  Rh  Rh5  1  0.11148707  0.80442357  0.88944465  1
+  Te  Te6  1  0.32562944  0.60038048  0.12364452  1
+  Te  Te7  1  0.31756753  0.11985897  0.87728089  1
+  Te  Te8  1  0.82266647  0.36303177  0.11795436  1
+  Te  Te9  1  0.57618433  0.86510080  0.37712327  1
+  Te  Te10  1  0.76709431  0.89100969  0.89981598  1
+  Rh  Rh11  1  0.45314592  0.72687036  0.73600304  1
+  Rh  Rh12  1  0.44932839  0.23362207  0.25030372  1

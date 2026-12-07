@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Ba3DyBiO5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.57706825
+_cell_length_b   3.75305564
+_cell_length_c   8.62031640
+_cell_angle_alpha   77.22366200
+_cell_angle_beta   81.94627938
+_cell_angle_gamma   106.48589777
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba3DyBiO5
+_chemical_formula_sum   'Ba3 Dy1 Bi1 O5'
+_cell_volume   194.24707576
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Dy  Dy0  1  0.39817846  0.45993873  0.21555594  1
+  Ba  Ba1  1  0.20838526  0.66591936  0.61266917  1
+  O  O2  1  0.15135105  0.79351968  0.29804277  1
+  Bi  Bi3  1  0.60474449  0.24969657  0.84045279  1
+  O  O4  1  0.87198806  0.94115132  0.72809798  1
+  Ba  Ba5  1  0.00785183  0.86421800  0.01707891  1
+  Ba  Ba6  1  0.79766434  0.05991516  0.41721094  1
+  O  O7  1  0.33801478  0.56878537  0.93676347  1
+  O  O8  1  0.65117669  0.14346686  0.10191430  1
+  O  O9  1  0.49076712  0.38540918  0.45745835  1

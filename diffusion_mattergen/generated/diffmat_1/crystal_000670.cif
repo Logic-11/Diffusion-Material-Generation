@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Li6Mn2CrO7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.26214947
+_cell_length_b   5.27635041
+_cell_length_c   6.63588272
+_cell_angle_alpha   103.05289486
+_cell_angle_beta   83.23793307
+_cell_angle_gamma   99.44773782
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li6Mn2CrO7
+_chemical_formula_sum   'Li6 Mn2 Cr1 O7'
+_cell_volume   176.42479453
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mn  Mn0  1  0.44631338  0.39868394  0.40270478  1
+  Li  Li1  1  0.59911805  0.83477503  0.15664847  1
+  Li  Li2  1  0.00330781  0.55230409  0.28846982  1
+  Li  Li3  1  0.06836972  0.07550628  0.08313249  1
+  Mn  Mn4  1  0.30029014  0.98208398  0.67016977  1
+  Li  Li5  1  0.85698181  0.26155558  0.56831360  1
+  Cr  Cr6  1  0.20684128  0.53289831  0.88139695  1
+  Li  Li7  1  0.66592968  0.29159537  0.98899257  1
+  O  O8  1  0.75746697  0.20818929  0.27738532  1
+  Li  Li9  1  0.77491444  0.73998910  0.78295755  1
+  O  O10  1  0.10533722  0.59873426  0.60363543  1
+  O  O11  1  0.92671186  0.68296021  0.03785546  1
+  O  O12  1  0.50729674  0.36827806  0.70876801  1
+  O  O13  1  0.99846357  0.18002202  0.81073958  1
+  O  O14  1  0.33218092  0.46550545  0.13046961  1
+  O  O15  1  0.43470022  0.86459154  0.91267610  1

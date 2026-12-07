@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Pr3Ti2Nb(CoO6)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.41564985
+_cell_length_b   5.62060876
+_cell_length_c   7.82114534
+_cell_angle_alpha   89.99540414
+_cell_angle_beta   90.43075858
+_cell_angle_gamma   90.65220907
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Pr3Ti2Nb(CoO6)2
+_chemical_formula_sum   'Pr3 Ti2 Nb1 Co2 O12'
+_cell_volume   238.04763852
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.41027245  0.45380595  0.43550962  1
+  Ti  Ti1  1  0.28081605  0.43632990  0.19549689  1
+  Co  Co2  1  0.27814674  0.43708962  0.69213480  1
+  Pr  Pr3  1  0.26789394  0.88304520  0.44598207  1
+  Pr  Pr4  1  0.29281855  0.99200696  0.94232661  1
+  O  O5  1  0.86846662  0.90454656  0.93672132  1
+  O  O6  1  0.58103758  0.21847935  0.74751037  1
+  O  O7  1  0.69615477  0.99433517  0.44993389  1
+  Ti  Ti8  1  0.77613473  0.93557358  0.69484109  1
+  Co  Co9  1  0.77716935  0.93337661  0.19402806  1
+  O  O10  1  0.97963351  0.61386037  0.25725412  1
+  O  O11  1  0.56267852  0.23609504  0.14846857  1
+  O  O12  1  0.06011510  0.13941206  0.64545137  1
+  Nb  Nb13  1  0.79652435  0.37163121  0.44025412  1
+  Pr  Pr14  1  0.76303029  0.48764983  0.94574803  1
+  O  O15  1  0.46691835  0.72179151  0.14709255  1
+  O  O16  1  0.95241046  0.63171619  0.62672848  1
+  O  O17  1  0.48491523  0.74196732  0.73714489  1
+  O  O18  1  0.18798210  0.41379568  0.95596582  1
+  O  O19  1  0.07446505  0.16106921  0.25139922  1

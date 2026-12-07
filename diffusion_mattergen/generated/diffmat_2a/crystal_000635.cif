@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_Zr3CoPPd3C
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.01345481
+_cell_length_b   4.00484251
+_cell_length_c   10.56884620
+_cell_angle_alpha   90.33421580
+_cell_angle_beta   90.76051525
+_cell_angle_gamma   121.08752843
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Zr3CoPPd3C
+_chemical_formula_sum   'Zr3 Co1 P1 Pd3 C1'
+_cell_volume   145.44933149
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  P  P0  1  0.42719150  0.86440217  0.66960007  1
+  Zr  Zr1  1  0.76008499  0.52888733  0.84852207  1
+  Pd  Pd2  1  0.09461246  0.19613698  0.00612835  1
+  Co  Co3  1  0.09560864  0.19554722  0.33690503  1
+  Zr  Zr4  1  0.76132470  0.52799135  0.50243127  1
+  Pd  Pd5  1  0.42744872  0.86151868  0.33720198  1
+  Zr  Zr6  1  0.76309699  0.52992278  0.16507867  1
+  C  C7  1  0.42700616  0.86289322  0.00806987  1
+  Pd  Pd8  1  0.09434438  0.19545077  0.67177927  1

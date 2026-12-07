@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_YSi2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.05825350
+_cell_length_b   4.04437726
+_cell_length_c   6.96510750
+_cell_angle_alpha   89.74905334
+_cell_angle_beta   89.72851713
+_cell_angle_gamma   89.96847407
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   YSi2
+_chemical_formula_sum   'Y2 Si4'
+_cell_volume   114.31666713
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Y  Y0  1  0.37314501  0.96649343  0.23051083  1
+  Y  Y1  1  0.87255198  0.96984601  0.72993720  1
+  Si  Si2  1  0.86801052  0.46812487  0.06121447  1
+  Si  Si3  1  0.36990136  0.46439758  0.56063086  1
+  Si  Si4  1  0.37167826  0.46539828  0.89601320  1
+  Si  Si5  1  0.86947250  0.46366841  0.39518982  1

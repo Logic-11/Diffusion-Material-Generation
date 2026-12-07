@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Sm2FeSb3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.10255388
+_cell_length_b   6.18135035
+_cell_length_c   8.71925357
+_cell_angle_alpha   105.91263061
+_cell_angle_beta   104.97629271
+_cell_angle_gamma   105.72992481
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sm2FeSb3
+_chemical_formula_sum   'Sm4 Fe2 Sb6'
+_cell_volume   284.10801426
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sb  Sb0  1  0.00394368  0.91739017  0.40067071  1
+  Sm  Sm1  1  0.95271140  0.44707897  0.50004739  1
+  Sm  Sm2  1  0.42899454  0.76281667  0.29484835  1
+  Sb  Sb3  1  0.51029897  0.23450002  0.15727356  1
+  Fe  Fe4  1  0.58803606  0.00578029  0.89261091  1
+  Sm  Sm5  1  0.09248156  0.09753933  0.79751623  1
+  Sb  Sb6  1  0.99613816  0.22778316  0.13452311  1
+  Sb  Sb7  1  0.56570554  0.17744645  0.65766042  1
+  Sm  Sm8  1  0.78049207  0.61984754  0.00034821  1
+  Sb  Sb9  1  0.56158340  0.66367912  0.63233072  1
+  Sb  Sb10  1  0.24698232  0.66805035  0.89896637  1
+  Fe  Fe11  1  0.34070271  0.25402063  0.39284292  1

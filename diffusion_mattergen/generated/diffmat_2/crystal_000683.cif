@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Sc6CoBr13
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.12465292
+_cell_length_b   9.64085691
+_cell_length_c   10.11236532
+_cell_angle_alpha   91.36633376
+_cell_angle_beta   104.50087081
+_cell_angle_gamma   98.09675406
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sc6CoBr13
+_chemical_formula_sum   'Sc6 Co1 Br13'
+_cell_volume   664.49786909
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Br  Br0  1  0.13901041  0.83111751  0.61165100  1
+  Br  Br1  1  0.40127057  0.51721096  0.55753320  1
+  Co  Co2  1  0.13959669  0.13977668  0.84203458  1
+  Sc  Sc3  1  0.16201860  0.33254257  0.99703306  1
+  Sc  Sc4  1  0.08619975  0.00011563  0.01697010  1
+  Br  Br5  1  0.85982716  0.18002968  0.07538471  1
+  Br  Br6  1  0.18915585  0.54888725  0.18814324  1
+  Br  Br7  1  0.96436352  0.19528657  0.48438394  1
+  Br  Br8  1  0.57487786  0.86179841  0.42567027  1
+  Sc  Sc9  1  0.22961006  0.71083051  0.40467039  1
+  Sc  Sc10  1  0.88561904  0.01266816  0.66092557  1
+  Br  Br11  1  0.55109364  0.15822589  0.69141454  1
+  Br  Br12  1  0.78959996  0.82512850  0.83648396  1
+  Br  Br13  1  0.00123016  0.85299152  0.23565398  1
+  Br  Br14  1  0.99170977  0.47093326  0.78555274  1
+  Br  Br15  1  0.52029455  0.44984308  0.95026958  1
+  Sc  Sc16  1  0.23957144  0.31667399  0.70878935  1
+  Sc  Sc17  1  0.46362960  0.15277800  0.94934291  1
+  Br  Br18  1  0.38700813  0.87739468  0.00479513  1
+  Br  Br19  1  0.38383752  0.19746844  0.20296773  1

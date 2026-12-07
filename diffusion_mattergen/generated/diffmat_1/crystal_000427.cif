@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_LaAuO
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.12083661
+_cell_length_b   4.10423980
+_cell_length_c   7.71879520
+_cell_angle_alpha   89.82203193
+_cell_angle_beta   90.03612575
+_cell_angle_gamma   89.99269488
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LaAuO
+_chemical_formula_sum   'La2 Au2 O2'
+_cell_volume   130.54656744
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Au  Au0  1  0.10078210  0.60501844  0.08182731  1
+  La  La1  1  0.09999095  0.60522705  0.50868845  1
+  La  La2  1  0.60144246  0.10606936  0.82496709  1
+  O  O3  1  0.59997207  0.60573024  0.66578132  1
+  O  O4  1  0.10094629  0.10546441  0.67002803  1
+  Au  Au5  1  0.60379601  0.10628743  0.25255677  1

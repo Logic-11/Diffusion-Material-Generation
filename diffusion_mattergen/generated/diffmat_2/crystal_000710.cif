@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_BaMg2B2H(ClO3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.13540956
+_cell_length_b   5.01181383
+_cell_length_c   6.43196069
+_cell_angle_alpha   90.15060448
+_cell_angle_beta   91.76430520
+_cell_angle_gamma   90.06045057
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BaMg2B2H(ClO3)2
+_chemical_formula_sum   'Ba1 Mg2 B2 H1 Cl2 O6'
+_cell_volume   197.68520029
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba0  1  0.01214677  0.13385664  0.92867202  1
+  Mg  Mg1  1  0.49950367  0.63408220  0.39206457  1
+  Cl  Cl2  1  0.23384945  0.63499939  0.73477316  1
+  B  B3  1  0.24156167  0.13473904  0.38810721  1
+  O  O4  1  0.76196045  0.89561939  0.28111848  1
+  H  H5  1  0.51275051  0.13221090  0.65385598  1
+  Cl  Cl6  1  0.73574781  0.63520604  0.72509909  1
+  O  O7  1  0.01247920  0.13776930  0.49461272  1
+  O  O8  1  0.76263225  0.36876348  0.27839118  1
+  B  B9  1  0.82671523  0.13204502  0.35347146  1
+  Mg  Mg10  1  0.00094235  0.62876928  0.40548483  1
+  O  O11  1  0.42209774  0.13967454  0.54522818  1
+  O  O12  1  0.24902767  0.89292324  0.27626991  1
+  O  O13  1  0.24901436  0.37579998  0.27367458  1

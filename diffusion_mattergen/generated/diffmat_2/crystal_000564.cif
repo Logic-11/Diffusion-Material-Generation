@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Zn3HgS4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.91964204
+_cell_length_b   6.84997388
+_cell_length_c   6.84653060
+_cell_angle_alpha   99.71161338
+_cell_angle_beta   90.24340315
+_cell_angle_gamma   106.91720131
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Zn3HgS4
+_chemical_formula_sum   'Zn6 Hg2 S8'
+_cell_volume   349.69403604
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Zn  Zn0  1  0.99010134  0.25809067  0.30633035  1
+  Hg  Hg1  1  0.49633521  0.26131228  0.30155021  1
+  Zn  Zn2  1  0.61874998  0.75586683  0.04741991  1
+  S  S3  1  0.59160751  0.66042519  0.36448947  1
+  Hg  Hg4  1  0.11495372  0.75315553  0.05179588  1
+  S  S5  1  0.08083029  0.62416160  0.38856348  1
+  S  S6  1  0.35078698  0.62430227  0.85448605  1
+  Zn  Zn7  1  0.86517006  0.76044536  0.55106920  1
+  S  S8  1  0.45598131  0.12137539  0.63596225  1
+  Zn  Zn9  1  0.36745933  0.75548792  0.55369139  1
+  Zn  Zn10  1  0.24100333  0.25774497  0.79766083  1
+  Zn  Zn11  1  0.74524534  0.25165918  0.79832739  1
+  S  S12  1  0.96327865  0.12947677  0.61086804  1
+  S  S13  1  0.81742400  0.61877614  0.84880531  1
+  S  S14  1  0.19738306  0.15111701  0.10866930  1
+  S  S15  1  0.72806382  0.12408720  0.10080266  1

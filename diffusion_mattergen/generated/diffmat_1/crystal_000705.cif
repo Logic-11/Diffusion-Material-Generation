@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Co2Ni2Sb5S3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.98936087
+_cell_length_b   5.97797255
+_cell_length_c   5.97275177
+_cell_angle_alpha   89.87984186
+_cell_angle_beta   90.80249959
+_cell_angle_gamma   89.48513281
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Co2Ni2Sb5S3
+_chemical_formula_sum   'Co2 Ni2 Sb5 S3'
+_cell_volume   213.81966982
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sb  Sb0  1  0.97999179  0.63259339  0.99535602  1
+  Ni  Ni1  1  0.09229187  0.48956910  0.62538731  1
+  Co  Co2  1  0.62577558  0.49097416  0.14892355  1
+  Sb  Sb3  1  0.24661933  0.36602831  0.25609288  1
+  Ni  Ni4  1  0.64566010  0.99321425  0.60304862  1
+  S  S5  1  0.74822462  0.12754548  0.24642350  1
+  Sb  Sb6  1  0.49135840  0.87834173  0.00383429  1
+  Co  Co7  1  0.09314200  0.01100324  0.11075139  1
+  Sb  Sb8  1  0.49586126  0.37570682  0.75480312  1
+  S  S9  1  0.73860854  0.62123245  0.49702719  1
+  Sb  Sb10  1  0.23419969  0.87689167  0.49737898  1
+  S  S11  1  0.99160188  0.12281188  0.74742573  1

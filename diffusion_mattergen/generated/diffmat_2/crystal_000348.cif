@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Ba3Ge12N
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.88231710
+_cell_length_b   6.18666363
+_cell_length_c   9.32393704
+_cell_angle_alpha   93.73787925
+_cell_angle_beta   111.48636692
+_cell_angle_gamma   89.73387753
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba3Ge12N
+_chemical_formula_sum   'Ba3 Ge12 N1'
+_cell_volume   368.54546449
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba0  1  0.26911148  0.24264270  0.77931535  1
+  Ge  Ge1  1  0.35453284  0.41337785  0.44776118  1
+  Ge  Ge2  1  0.05966341  0.08209231  0.36099318  1
+  Ge  Ge3  1  0.47710833  0.39756471  0.19894300  1
+  Ge  Ge4  1  0.68639290  0.06829218  0.11072530  1
+  Ge  Ge5  1  0.81339234  0.07910798  0.86655009  1
+  Ge  Ge6  1  0.85111517  0.41723216  0.44644588  1
+  Ge  Ge7  1  0.72423524  0.40690365  0.69098014  1
+  Ge  Ge8  1  0.39385191  0.73697609  0.03571486  1
+  Ba  Ba9  1  0.93674284  0.56660932  0.11792671  1
+  Ge  Ge10  1  0.99784541  0.74152499  0.77962470  1
+  Ge  Ge11  1  0.53915179  0.74390006  0.77622664  1
+  N  N12  1  0.27198893  0.74305272  0.78242153  1
+  Ba  Ba13  1  0.59922969  0.91925478  0.43868244  1
+  Ge  Ge14  1  0.14139041  0.74357343  0.52392703  1
+  Ge  Ge15  1  0.18309373  0.06638516  0.11159252  1

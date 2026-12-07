@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_La5Ge3Pt4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.36857279
+_cell_length_b   7.62293326
+_cell_length_c   9.07383479
+_cell_angle_alpha   89.63228800
+_cell_angle_beta   89.42419165
+_cell_angle_gamma   89.65702056
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   La5Ge3Pt4
+_chemical_formula_sum   'La5 Ge3 Pt4'
+_cell_volume   302.14406642
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  La  La0  1  0.00499064  0.76383632  0.81224579  1
+  La  La1  1  0.00675662  0.76541060  0.41005406  1
+  La  La2  1  0.50673687  0.70192283  0.11095069  1
+  Pt  Pt3  1  0.50452513  0.43190682  0.86120909  1
+  La  La4  1  0.00736255  0.31815219  0.11276138  1
+  Ge  Ge5  1  0.50616229  0.08300586  0.89833683  1
+  La  La6  1  0.00639699  0.25833079  0.61142433  1
+  Ge  Ge7  1  0.50679147  0.08370021  0.32388660  1
+  Pt  Pt8  1  0.50719059  0.43089643  0.36253256  1
+  Pt  Pt9  1  0.00787759  0.95808327  0.11201220  1
+  Pt  Pt10  1  0.50543284  0.94288814  0.60929722  1
+  Ge  Ge11  1  0.50500387  0.58307791  0.61083615  1

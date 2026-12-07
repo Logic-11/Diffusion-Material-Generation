@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_La3Gd(BO3)4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.39488087
+_cell_length_b   6.57969685
+_cell_length_c   6.60762182
+_cell_angle_alpha   101.40436486
+_cell_angle_beta   78.07086112
+_cell_angle_gamma   78.36740390
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   La3Gd(BO3)4
+_chemical_formula_sum   'La3 Gd1 B4 O12'
+_cell_volume   257.98504123
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  La  La0  1  0.40800786  0.15887959  0.82467306  1
+  B  B1  1  0.42509404  0.60582507  0.77286249  1
+  La  La2  1  0.40887862  0.65877640  0.32524359  1
+  O  O3  1  0.35770458  0.06322103  0.46090084  1
+  La  La4  1  0.95827681  0.29499593  0.45985126  1
+  O  O5  1  0.00591301  0.88688809  0.31815293  1
+  Gd  Gd6  1  0.96061218  0.79611927  0.95829904  1
+  O  O7  1  0.81032228  0.01737199  0.68255591  1
+  B  B8  1  0.92984605  0.85112089  0.51313430  1
+  B  B9  1  0.43832329  0.10002964  0.26505405  1
+  B  B10  1  0.93431765  0.35292870  0.01512166  1
+  O  O11  1  0.00953974  0.15592274  0.05057320  1
+  O  O12  1  0.34465432  0.56924975  0.96534604  1
+  O  O13  1  0.00931204  0.39451614  0.82200640  1
+  O  O14  1  0.55837041  0.43985584  0.60912204  1
+  O  O15  1  0.57759702  0.93525976  0.10298729  1
+  O  O16  1  0.80749345  0.51887542  0.18091249  1
+  O  O17  1  0.00604624  0.65943134  0.55690366  1
+  O  O18  1  0.34482265  0.79851067  0.73397899  1
+  O  O19  1  0.35788918  0.29556552  0.22819814  1

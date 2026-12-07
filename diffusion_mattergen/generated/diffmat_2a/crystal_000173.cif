@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_ReP2O9
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.21663918
+_cell_length_b   5.40833113
+_cell_length_c   6.57217477
+_cell_angle_alpha   87.10641600
+_cell_angle_beta   93.26065757
+_cell_angle_gamma   87.31147138
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ReP2O9
+_chemical_formula_sum   'Re1 P2 O9'
+_cell_volume   184.65607758
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.80938369  0.56426370  0.60008490  1
+  P  P1  1  0.95238429  0.79120034  0.67250687  1
+  Re  Re2  1  0.75501972  0.23541422  0.73957205  1
+  O  O3  1  0.08371393  0.25821710  0.88239920  1
+  O  O4  1  0.56804544  0.34493959  0.97405851  1
+  P  P5  1  0.29958001  0.26582634  0.06684008  1
+  O  O6  1  0.79781580  0.89206856  0.85577369  1
+  O  O7  1  0.23211446  0.73568958  0.70963061  1
+  O  O8  1  0.35464111  0.01618265  0.16879226  1
+  O  O9  1  0.21071135  0.46886104  0.20621188  1
+  O  O10  1  0.91402781  0.03429788  0.52779067  1
+  O  O11  1  0.47399470  0.21897961  0.59830153  1

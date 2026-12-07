@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Cs2NaAlCl6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.25739483
+_cell_length_b   7.28478725
+_cell_length_c   7.26129974
+_cell_angle_alpha   60.53627473
+_cell_angle_beta   60.82367542
+_cell_angle_gamma   60.76438451
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs2NaAlCl6
+_chemical_formula_sum   'Cs2 Na1 Al1 Cl6'
+_cell_volume   275.78889018
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cl  Cl0  1  0.17578213  0.26567915  0.89905018  1
+  Cs  Cs1  1  0.65081370  0.29049146  0.37236410  1
+  Cl  Cl2  1  0.17555545  0.81417620  0.35041818  1
+  Al  Al3  1  0.40054777  0.04039873  0.12341268  1
+  Cl  Cl4  1  0.62665164  0.26556697  0.89945322  1
+  Cl  Cl5  1  0.62517750  0.81454498  0.35042125  1
+  Cl  Cl6  1  0.62518483  0.81726730  0.89965445  1
+  Na  Na7  1  0.90054017  0.54108608  0.62618178  1
+  Cl  Cl8  1  0.17668606  0.26351351  0.34911641  1
+  Cs  Cs9  1  0.15164909  0.79059416  0.87500352  1

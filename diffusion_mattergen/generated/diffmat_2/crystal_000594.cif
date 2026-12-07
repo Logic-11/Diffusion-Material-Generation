@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Na2NdWO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.87346820
+_cell_length_b   5.62759285
+_cell_length_c   8.15559029
+_cell_angle_alpha   90.95759461
+_cell_angle_beta   91.24403144
+_cell_angle_gamma   90.97239181
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na2NdWO6
+_chemical_formula_sum   'Na4 Nd2 W2 O12'
+_cell_volume   269.42900936
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.78253525  0.86797190  0.10130157  1
+  O  O1  1  0.22176531  0.24560496  0.35199955  1
+  W  W2  1  0.26756129  0.35262939  0.11466099  1
+  Na  Na3  1  0.23824781  0.86353582  0.87292516  1
+  Na  Na4  1  0.73689306  0.36363074  0.86708111  1
+  O  O5  1  0.32812753  0.45982167  0.91069537  1
+  Nd  Nd6  1  0.33509967  0.84667146  0.36755061  1
+  Na  Na7  1  0.28302372  0.36055961  0.63726854  1
+  O  O8  1  0.72059512  0.98139066  0.38598394  1
+  O  O9  1  0.03732154  0.70142609  0.53853470  1
+  Nd  Nd10  1  0.83204734  0.37730986  0.37283111  1
+  O  O11  1  0.93233263  0.16216825  0.64656007  1
+  O  O12  1  0.53559732  0.52290541  0.19973567  1
+  O  O13  1  0.83032119  0.76500952  0.83028120  1
+  O  O14  1  0.09615880  0.63296992  0.18694803  1
+  O  O15  1  0.97826368  0.21860309  0.07299268  1
+  O  O16  1  0.59420282  0.59679729  0.55292380  1
+  O  O17  1  0.48838520  0.01255844  0.67088991  1
+  W  W18  1  0.77186513  0.87542033  0.62604040  1
+  O  O19  1  0.42611152  0.06762963  0.09651010  1

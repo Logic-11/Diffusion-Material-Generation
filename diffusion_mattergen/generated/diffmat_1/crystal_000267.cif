@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_Cs2TaCl6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.52468197
+_cell_length_b   7.53297563
+_cell_length_c   7.52676364
+_cell_angle_alpha   60.04686224
+_cell_angle_beta   59.95276014
+_cell_angle_gamma   59.92243777
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs2TaCl6
+_chemical_formula_sum   'Cs2 Ta1 Cl6'
+_cell_volume   301.50252062
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ta  Ta0  1  0.40778342  0.55116624  0.91712904  1
+  Cs  Cs1  1  0.15837720  0.30152419  0.66596740  1
+  Cl  Cl2  1  0.18191296  0.77583152  0.69018686  1
+  Cs  Cs3  1  0.66026366  0.80057299  0.16460903  1
+  Cl  Cl4  1  0.63352478  0.32599050  0.69010562  1
+  Cl  Cl5  1  0.18428950  0.32567269  0.14114507  1
+  Cl  Cl6  1  0.63239950  0.77596486  0.69085634  1
+  Cl  Cl7  1  0.18251304  0.77713335  0.14240088  1
+  Cl  Cl8  1  0.63504046  0.32668763  0.14095877  1

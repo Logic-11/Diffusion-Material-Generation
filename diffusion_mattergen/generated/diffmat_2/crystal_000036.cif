@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Mg4Si7Ge
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.21353227
+_cell_length_b   7.49177409
+_cell_length_c   6.48127575
+_cell_angle_alpha   89.94313326
+_cell_angle_beta   114.58925906
+_cell_angle_gamma   90.08626754
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Mg4Si7Ge
+_chemical_formula_sum   'Mg4 Si7 Ge1'
+_cell_volume   230.19222544
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mg  Mg0  1  0.20785077  0.52231938  0.84964871  1
+  Si  Si1  1  0.80744064  0.27529398  0.54808736  1
+  Si  Si2  1  0.59763527  0.02775122  0.64627296  1
+  Si  Si3  1  0.81235838  0.52341956  0.04560894  1
+  Si  Si4  1  0.60102111  0.27510971  0.14328893  1
+  Mg  Mg5  1  0.20459519  0.27533177  0.34450698  1
+  Ge  Ge6  1  0.82361871  0.77448159  0.55026156  1
+  Si  Si7  1  0.59432971  0.77654362  0.13776459  1
+  Si  Si8  1  0.81861019  0.02454419  0.05223359  1
+  Mg  Mg9  1  0.20642599  0.02707502  0.84783924  1
+  Mg  Mg10  1  0.20395276  0.77367675  0.34255010  1
+  Si  Si11  1  0.59415275  0.52073389  0.64512056  1

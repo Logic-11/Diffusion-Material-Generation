@@ -1,0 +1,29 @@
+# generated using pymatgen
+data_TiB2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.09294598
+_cell_length_b   3.09070484
+_cell_length_c   3.21872466
+_cell_angle_alpha   90.02113081
+_cell_angle_beta   89.96468007
+_cell_angle_gamma   119.99245867
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   TiB2
+_chemical_formula_sum   'Ti1 B2'
+_cell_volume   26.64877439
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  B  B0  1  0.73806137  0.24396984  0.49585822  1
+  Ti  Ti1  1  0.40581602  0.57551140  0.99424112  1
+  B  B2  1  0.07072742  0.91038221  0.49421796  1

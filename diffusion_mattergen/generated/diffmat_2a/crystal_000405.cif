@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_Zr4Ni3Sb2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.57770978
+_cell_length_b   6.19828936
+_cell_length_c   8.44877469
+_cell_angle_alpha   103.56526611
+_cell_angle_beta   89.79900158
+_cell_angle_gamma   89.76513635
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Zr4Ni3Sb2
+_chemical_formula_sum   'Zr4 Ni3 Sb2'
+_cell_volume   182.12723441
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Zr  Zr0  1  0.64553034  0.21467440  0.68152511  1
+  Zr  Zr1  1  0.14601476  0.72078782  0.70223182  1
+  Zr  Zr2  1  0.64552337  0.06718470  0.25149351  1
+  Ni  Ni3  1  0.14524284  0.94953835  0.46583736  1
+  Ni  Ni4  1  0.64539975  0.64210975  0.46599475  1
+  Ni  Ni5  1  0.14615475  0.33365646  0.46764812  1
+  Zr  Zr6  1  0.14512643  0.56168365  0.23043947  1
+  Sb  Sb7  1  0.64588010  0.64140254  0.96659899  1
+  Sb  Sb8  1  0.14519751  0.14083554  0.96631426  1

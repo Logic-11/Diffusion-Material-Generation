@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_PrTi2Al3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.39444491
+_cell_length_b   4.39059018
+_cell_length_c   7.10523621
+_cell_angle_alpha   90.07129768
+_cell_angle_beta   90.21617921
+_cell_angle_gamma   120.14406634
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   PrTi2Al3
+_chemical_formula_sum   'Pr1 Ti2 Al3'
+_cell_volume   118.54898081
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Al  Al0  1  0.89878851  0.08260239  0.63305700  1
+  Ti  Ti1  1  0.56389612  0.41478673  0.49855846  1
+  Pr  Pr2  1  0.89833248  0.08316107  0.13423669  1
+  Ti  Ti3  1  0.23288418  0.75053829  0.76978821  1
+  Al  Al4  1  0.23149979  0.74902105  0.40717617  1
+  Al  Al5  1  0.56680340  0.41652700  0.85965389  1

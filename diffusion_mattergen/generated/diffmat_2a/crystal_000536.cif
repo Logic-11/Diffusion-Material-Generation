@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Mg2GaSiGe4(RuRh)4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.25857631
+_cell_length_b   4.15594752
+_cell_length_c   10.50052062
+_cell_angle_alpha   90.30904640
+_cell_angle_beta   105.51453922
+_cell_angle_gamma   90.40404425
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Mg2GaSiGe4(RuRh)4
+_chemical_formula_sum   'Mg2 Ga1 Si1 Ge4 Ru4 Rh4'
+_cell_volume   221.10868957
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ge  Ge0  1  0.91444349  0.85035157  0.38442561  1
+  Ge  Ge1  1  0.26548380  0.35052016  0.76686287  1
+  Ge  Ge2  1  0.60003960  0.35005215  0.52451259  1
+  Rh  Rh3  1  0.44024456  0.85138613  0.90144968  1
+  Si  Si4  1  0.43051311  0.85065806  0.14501721  1
+  Mg  Mg5  1  0.93427569  0.85012615  0.64577025  1
+  Rh  Rh6  1  0.11521397  0.35049126  0.50602686  1
+  Ru  Ru7  1  0.65963972  0.35011137  0.27202925  1
+  Mg  Mg8  1  0.69121724  0.35030639  0.02583206  1
+  Ga  Ga9  1  0.16318041  0.35009548  0.26236460  1
+  Rh  Rh10  1  0.75091654  0.34898117  0.78041714  1
+  Rh  Rh11  1  0.40999338  0.85032314  0.38620731  1
+  Ru  Ru12  1  0.19660808  0.35077128  0.02361884  1
+  Ru  Ru13  1  0.93249243  0.85015577  0.14808632  1
+  Ge  Ge14  1  0.93756616  0.84957397  0.90832806  1
+  Ru  Ru15  1  0.42829800  0.84894115  0.64535761  1

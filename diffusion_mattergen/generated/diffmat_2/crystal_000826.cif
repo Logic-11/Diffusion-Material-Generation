@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_Cs2TlIn5IO9
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.86153896
+_cell_length_b   7.41852700
+_cell_length_c   11.04825100
+_cell_angle_alpha   85.72802413
+_cell_angle_beta   59.48399776
+_cell_angle_gamma   98.02357263
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs2TlIn5IO9
+_chemical_formula_sum   'Cs2 Tl1 In5 I1 O9'
+_cell_volume   403.83164747
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.32854179  0.06862777  0.44030908  1
+  O  O1  1  0.43690169  0.87427282  0.99640173  1
+  O  O2  1  0.99997544  0.17442065  0.31090301  1
+  In  In3  1  0.34027097  0.08053082  0.63120139  1
+  O  O4  1  0.80265582  0.08502143  0.09826501  1
+  Cs  Cs5  1  0.13799606  0.75447625  0.31431261  1
+  In  In6  1  0.75104326  0.10232177  0.91600150  1
+  In  In7  1  0.71250987  0.19433455  0.27392542  1
+  In  In8  1  0.18280746  0.03027747  0.99398029  1
+  Tl  Tl9  1  0.37125641  0.57953519  0.55235666  1
+  Cs  Cs10  1  0.58109730  0.59778565  0.81640530  1
+  O  O11  1  0.44444156  0.24655443  0.97530353  1
+  O  O12  1  0.62658501  0.33544418  0.57869864  1
+  O  O13  1  0.99590164  0.22274266  0.68829399  1
+  O  O14  1  0.08655935  0.96379066  0.84507346  1
+  I  I15  1  0.75504041  0.54517710  0.14732096  1
+  O  O16  1  0.64116198  0.90977645  0.59227765  1
+  In  In17  1  0.93478817  0.16169201  0.51437098  1

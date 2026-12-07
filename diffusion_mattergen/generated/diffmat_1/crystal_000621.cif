@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Ti9GaSn6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.68026935
+_cell_length_b   7.46136488
+_cell_length_c   7.47892923
+_cell_angle_alpha   113.52849075
+_cell_angle_beta   89.87091999
+_cell_angle_gamma   116.59295445
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ti9GaSn6
+_chemical_formula_sum   'Ti9 Ga1 Sn6'
+_cell_volume   298.46690068
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ti  Ti0  1  0.70114702  0.87436092  0.04906580  1
+  Sn  Sn1  1  0.51635700  0.00200036  0.80111116  1
+  Ga  Ga2  1  0.26671398  0.50101680  0.79921329  1
+  Ti  Ti3  1  0.33243608  0.13228682  0.55048639  1
+  Ti  Ti4  1  0.89456064  0.75415134  0.29894215  1
+  Sn  Sn5  1  0.38830402  0.75029522  0.29760048  1
+  Ti  Ti6  1  0.20761366  0.87303776  0.05204862  1
+  Ti  Ti7  1  0.57503527  0.62738037  0.54707623  1
+  Sn  Sn8  1  0.65009451  0.27232158  0.29753989  1
+  Sn  Sn9  1  0.01564738  0.99898839  0.78856796  1
+  Ti  Ti10  1  0.96231246  0.38062605  0.04800303  1
+  Sn  Sn11  1  0.13710754  0.23934388  0.30035976  1
+  Sn  Sn12  1  0.77093196  0.50691706  0.81155008  1
+  Ti  Ti13  1  0.44846848  0.37990570  0.04268606  1
+  Ti  Ti14  1  0.82921368  0.13067162  0.54855728  1
+  Ti  Ti15  1  0.08179333  0.62267739  0.55331421  1

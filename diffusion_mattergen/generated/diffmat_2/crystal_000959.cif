@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Na2Li4NiPbO2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.67970796
+_cell_length_b   4.87616998
+_cell_length_c   7.45199939
+_cell_angle_alpha   73.96947975
+_cell_angle_beta   64.46908255
+_cell_angle_gamma   69.78965044
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na2Li4NiPbO2
+_chemical_formula_sum   'Na2 Li4 Ni1 Pb1 O2'
+_cell_volume   172.78107108
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.02414340  0.10916129  0.46130097  1
+  Li  Li1  1  0.24828345  0.81592721  0.85051876  1
+  Pb  Pb2  1  0.94571340  0.36380696  0.04853010  1
+  Ni  Ni3  1  0.85036218  0.61791444  0.71972483  1
+  Li  Li4  1  0.40678355  0.53957337  0.23964430  1
+  Li  Li5  1  0.79640436  0.79129648  0.36513671  1
+  Na  Na6  1  0.58690864  0.08614635  0.94363844  1
+  Li  Li7  1  0.33383647  0.30635837  0.62500834  1
+  O  O8  1  0.59132695  0.94116640  0.66117007  1
+  O  O9  1  0.11505055  0.56421453  0.47048077  1

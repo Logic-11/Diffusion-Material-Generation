@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_AgF2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.56417388
+_cell_length_b   5.06881163
+_cell_length_c   5.02499776
+_cell_angle_alpha   89.56608098
+_cell_angle_beta   89.35868965
+_cell_angle_gamma   89.46268101
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   AgF2
+_chemical_formula_sum   'Ag2 F4'
+_cell_volume   90.77003249
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ag  Ag0  1  0.72171283  0.34190539  0.78104711  1
+  F  F1  1  0.72197312  0.03768350  0.47579980  1
+  F  F2  1  0.22141476  0.53943592  0.58376575  1
+  Ag  Ag3  1  0.22075301  0.84191525  0.28133240  1
+  F  F4  1  0.22160837  0.14434704  0.97844779  1
+  F  F5  1  0.71823198  0.64715278  0.08583073  1

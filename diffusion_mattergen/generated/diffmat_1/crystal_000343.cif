@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Li9AgBi2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.73699282
+_cell_length_b   6.69872676
+_cell_length_c   7.27278108
+_cell_angle_alpha   103.34828256
+_cell_angle_beta   90.05952251
+_cell_angle_gamma   89.98933766
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li9AgBi2
+_chemical_formula_sum   'Li9 Ag1 Bi2'
+_cell_volume   224.54390225
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.14952590  0.23467346  0.07760382  1
+  Li  Li1  1  0.14865127  0.07430930  0.42826173  1
+  Bi  Bi2  1  0.14906973  0.57037926  0.39863828  1
+  Li  Li3  1  0.64874864  0.82306159  0.43045419  1
+  Li  Li4  1  0.65002710  0.98027349  0.09417670  1
+  Li  Li5  1  0.65042692  0.32845089  0.42980087  1
+  Li  Li6  1  0.64971167  0.50292790  0.09458917  1
+  Li  Li7  1  0.14928898  0.89662582  0.75454783  1
+  Li  Li8  1  0.15075985  0.74837089  0.08026209  1
+  Li  Li9  1  0.14924408  0.42159867  0.75146735  1
+  Bi  Bi10  1  0.64976287  0.16335291  0.77183783  1
+  Ag  Ag11  1  0.64936656  0.66014820  0.77020359  1

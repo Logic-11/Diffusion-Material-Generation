@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Li2MnCrO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.02371418
+_cell_length_b   5.95518681
+_cell_length_c   6.07096211
+_cell_angle_alpha   60.51561046
+_cell_angle_beta   59.21603410
+_cell_angle_gamma   60.58601668
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li2MnCrO4
+_chemical_formula_sum   'Li4 Mn2 Cr2 O8'
+_cell_volume   154.30760657
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.23880909  0.98638535  0.63246858  1
+  Li  Li1  1  0.23817459  0.48725653  0.63231283  1
+  Mn  Mn2  1  0.73846769  0.48604858  0.13250445  1
+  O  O3  1  0.50344175  0.24386425  0.35664570  1
+  O  O4  1  0.48407853  0.71685934  0.88144761  1
+  O  O5  1  0.97241133  0.72947371  0.90936989  1
+  Li  Li6  1  0.73823959  0.98708415  0.63271534  1
+  O  O7  1  0.97813064  0.73231399  0.37627357  1
+  Cr  Cr8  1  0.73824483  0.48619816  0.63243091  1
+  Mn  Mn9  1  0.23814468  0.48733392  0.13253236  1
+  Li  Li10  1  0.23794489  0.98714530  0.13210507  1
+  O  O11  1  0.99381036  0.25606054  0.38327241  1
+  Cr  Cr12  1  0.73838782  0.98701000  0.13246028  1
+  O  O13  1  0.52001160  0.72631198  0.37713686  1
+  O  O14  1  0.95610827  0.24858537  0.88875180  1
+  O  O15  1  0.49978408  0.24055074  0.88923895  1

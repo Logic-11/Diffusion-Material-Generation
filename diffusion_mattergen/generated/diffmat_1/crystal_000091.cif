@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_Ca4GaNi10H3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.96040098
+_cell_length_b   5.60732958
+_cell_length_c   11.46400308
+_cell_angle_alpha   97.45324518
+_cell_angle_beta   90.05725629
+_cell_angle_gamma   89.91077294
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ca4GaNi10H3
+_chemical_formula_sum   'Ca4 Ga1 Ni10 H3'
+_cell_volume   252.43289336
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ni  Ni0  1  0.54468095  0.50428253  0.61169297  1
+  Ni  Ni1  1  0.54349315  0.96133822  0.44423357  1
+  Ca  Ca2  1  0.04454212  0.47022328  0.44707370  1
+  Ca  Ca3  1  0.54297918  0.05544249  0.84874052  1
+  Ca  Ca4  1  0.54228145  0.16362083  0.17696758  1
+  Ni  Ni5  1  0.54303169  0.68956792  0.27977487  1
+  Ni  Ni6  1  0.54017836  0.62290907  0.03225648  1
+  Ni  Ni7  1  0.04345382  0.94763935  0.33978918  1
+  Ni  Ni8  1  0.54552215  0.20472248  0.61660397  1
+  Ga  Ga9  1  0.04274108  0.65882152  0.16406208  1
+  Ni  Ni10  1  0.03885739  0.35395101  0.99894512  1
+  H  H11  1  0.04261032  0.18468107  0.28728551  1
+  Ni  Ni12  1  0.04598705  0.88813847  0.99880797  1
+  Ni  Ni13  1  0.04429430  0.99435085  0.57919222  1
+  H  H14  1  0.04659609  0.87513453  0.87136531  1
+  Ca  Ca15  1  0.03999674  0.53814733  0.76070708  1
+  H  H16  1  0.74985123  0.42865649  0.92651469  1
+  Ni  Ni17  1  0.54552758  0.80173451  0.61483097  1

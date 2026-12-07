@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_ZnHgSe2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.23684740
+_cell_length_b   4.23409334
+_cell_length_c   6.94855669
+_cell_angle_alpha   90.01150460
+_cell_angle_beta   89.95870208
+_cell_angle_gamma   119.96061823
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ZnHgSe2
+_chemical_formula_sum   'Zn1 Hg1 Se2'
+_cell_volume   107.99423521
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Hg  Hg0  1  0.55595171  0.84038055  0.87590206  1
+  Zn  Zn1  1  0.22089267  0.17431808  0.38310245  1
+  Se  Se2  1  0.22101310  0.17389451  0.02468393  1
+  Se  Se3  1  0.55553883  0.84003037  0.48826987  1

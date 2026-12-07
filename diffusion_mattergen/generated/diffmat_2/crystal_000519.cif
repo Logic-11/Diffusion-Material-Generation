@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_DyCO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.91873691
+_cell_length_b   5.76809175
+_cell_length_c   7.85179304
+_cell_angle_alpha   90.04719525
+_cell_angle_beta   89.25316886
+_cell_angle_gamma   90.20781744
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   DyCO3
+_chemical_formula_sum   'Dy4 C4 O12'
+_cell_volume   222.74846281
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.76486683  0.19828907  0.43917632  1
+  C  C1  1  0.53689367  0.70080346  0.50256228  1
+  C  C2  1  0.03294914  0.85988516  0.02154317  1
+  C  C3  1  0.53302395  0.19908008  0.52458686  1
+  O  O4  1  0.53415030  0.18619245  0.68687868  1
+  Dy  Dy5  1  0.03425466  0.02470883  0.67871225  1
+  O  O6  1  0.30389345  0.69585526  0.58681309  1
+  O  O7  1  0.76832396  0.69580144  0.58625352  1
+  O  O8  1  0.03364743  0.37378487  0.84149289  1
+  O  O9  1  0.26497403  0.86352956  0.93812841  1
+  Dy  Dy10  1  0.53149766  0.03835456  0.18003671  1
+  O  O11  1  0.80054712  0.36553106  0.08802896  1
+  C  C12  1  0.03213772  0.36231250  0.00510857  1
+  O  O13  1  0.03510365  0.87456477  0.18648762  1
+  Dy  Dy14  1  0.03428334  0.52468055  0.34692428  1
+  O  O15  1  0.80057663  0.86410570  0.93942505  1
+  Dy  Dy16  1  0.53269082  0.53842795  0.84688818  1
+  O  O17  1  0.26302278  0.36628541  0.08930395  1
+  O  O18  1  0.30139396  0.19807442  0.43923736  1
+  O  O19  1  0.53479207  0.68932194  0.33935079  1

@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_TbCo2GeAsSe
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.87804343
+_cell_length_b   4.12765477
+_cell_length_c   6.51221013
+_cell_angle_alpha   108.40445087
+_cell_angle_beta   89.78895983
+_cell_angle_gamma   90.01711863
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   TbCo2GeAsSe
+_chemical_formula_sum   'Tb1 Co2 Ge1 As1 Se1'
+_cell_volume   98.90985310
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Tb  Tb0  1  0.05475722  0.59316039  0.91347170  1
+  As  As1  1  0.05342434  0.88002658  0.48847619  1
+  Se  Se2  1  0.55356938  0.16890876  0.06685518  1
+  Ge  Ge3  1  0.55356234  0.40314615  0.53524137  1
+  Co  Co4  1  0.05394391  0.28648046  0.30158079  1
+  Co  Co5  1  0.55256099  0.99056947  0.70953649  1

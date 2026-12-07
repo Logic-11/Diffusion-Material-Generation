@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_Na2Sr3As4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.65984087
+_cell_length_b   6.31768992
+_cell_length_c   8.87972097
+_cell_angle_alpha   97.81298172
+_cell_angle_beta   89.93879045
+_cell_angle_gamma   90.30052716
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na2Sr3As4
+_chemical_formula_sum   'Na2 Sr3 As4'
+_cell_volume   258.98365337
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr  Sr0  1  0.98553842  0.33332068  0.48992836  1
+  Na  Na1  1  0.98635906  0.77786595  0.23744312  1
+  Na  Na2  1  0.48429647  0.83684826  0.49002695  1
+  Sr  Sr3  1  0.98497313  0.22971396  0.00408417  1
+  Sr  Sr4  1  0.48533782  0.70628029  0.89179784  1
+  As  As5  1  0.48471656  0.47422937  0.23448910  1
+  As  As6  1  0.98460490  0.88972396  0.69599575  1
+  As  As7  1  0.48623756  0.17972699  0.73762763  1
+  As  As8  1  0.48541445  0.08109892  0.22118247  1

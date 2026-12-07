@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Te4Pb3Cl3O10
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.63988854
+_cell_length_b   7.73937510
+_cell_length_c   7.88832134
+_cell_angle_alpha   105.34207503
+_cell_angle_beta   95.82004405
+_cell_angle_gamma   94.15216262
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Te4Pb3Cl3O10
+_chemical_formula_sum   'Te4 Pb3 Cl3 O10'
+_cell_volume   445.07994151
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Te  Te0  1  0.54090148  0.25157538  0.54809874  1
+  Pb  Pb1  1  0.11143707  0.37920442  0.32532907  1
+  O  O2  1  0.74664617  0.41228005  0.52009916  1
+  O  O3  1  0.44659239  0.93440729  0.81615919  1
+  Cl  Cl4  1  0.33608669  0.79809463  0.32910255  1
+  Cl  Cl5  1  0.43386191  0.30745080  0.18184914  1
+  Cl  Cl6  1  0.07312924  0.43354842  0.94010669  1
+  Te  Te7  1  0.74449891  0.67527920  0.51102293  1
+  O  O8  1  0.58115399  0.31316146  0.81223547  1
+  O  O9  1  0.73657042  0.86265415  0.02120177  1
+  O  O10  1  0.00468894  0.70907319  0.58256185  1
+  Pb  Pb11  1  0.13193545  0.02699759  0.73449832  1
+  O  O12  1  0.74769664  0.63619852  0.25957012  1
+  O  O13  1  0.34465784  0.39758626  0.57078916  1
+  Te  Te14  1  0.66801578  0.08714443  0.92099887  1
+  O  O15  1  0.79071510  0.01858146  0.71471238  1
+  Pb  Pb16  1  0.46516776  0.60370284  0.01391119  1
+  O  O17  1  0.09181640  0.00674180  0.02629845  1
+  Te  Te18  1  0.97837812  0.86143440  0.15816554  1
+  O  O19  1  0.98418814  0.08266036  0.36017931  1

@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_Ho2Co11B
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.46186418
+_cell_length_b   5.22264493
+_cell_length_c   8.00677574
+_cell_angle_alpha   93.04703717
+_cell_angle_beta   86.26987068
+_cell_angle_gamma   92.80020263
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ho2Co11B
+_chemical_formula_sum   'Ho2 Co11 B1'
+_cell_volume   185.72824439
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Co  Co0  1  0.33828163  0.42637107  0.74033636  1
+  Co  Co1  1  0.02305974  0.75990033  0.80243510  1
+  Co  Co2  1  0.44685817  0.01060009  0.22046073  1
+  Co  Co3  1  0.48378569  0.76092798  0.95392805  1
+  Co  Co4  1  0.22787648  0.44949895  0.15081213  1
+  Co  Co5  1  0.87514842  0.42134580  0.59024060  1
+  Ho  Ho6  1  0.60311824  0.89209151  0.58900535  1
+  Co  Co7  1  0.13480008  0.73470289  0.39685816  1
+  Co  Co8  1  0.97666037  0.84876865  0.09920376  1
+  Co  Co9  1  0.68164015  0.59090489  0.27180517  1
+  Co  Co10  1  0.91558748  0.17324129  0.32128993  1
+  B  B11  1  0.18168601  0.09357753  0.77140814  1
+  Co  Co12  1  0.38244784  0.33190334  0.44420782  1
+  Ho  Ho13  1  0.76008451  0.29225641  0.95425206  1

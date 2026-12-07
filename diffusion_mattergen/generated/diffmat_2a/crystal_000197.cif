@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_CuSnPd
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.37820914
+_cell_length_b   5.60054712
+_cell_length_c   6.69061263
+_cell_angle_alpha   93.30727907
+_cell_angle_beta   77.43465880
+_cell_angle_gamma   76.31955216
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CuSnPd
+_chemical_formula_sum   'Cu4 Sn4 Pd4'
+_cell_volume   189.85016499
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cu  Cu0  1  0.83883578  0.69354486  0.47260651  1
+  Pd  Pd1  1  0.48987922  0.02425615  0.81778055  1
+  Sn  Sn2  1  0.01107217  0.89865869  0.77472562  1
+  Cu  Cu3  1  0.70351440  0.72540730  0.09731973  1
+  Cu  Cu4  1  0.70570987  0.22561997  0.09776533  1
+  Sn  Sn5  1  0.12698326  0.37069950  0.15093686  1
+  Sn  Sn6  1  0.41628537  0.04842081  0.41872847  1
+  Pd  Pd7  1  0.39957508  0.55418199  0.41580296  1
+  Cu  Cu8  1  0.83954120  0.19110148  0.47188312  1
+  Sn  Sn9  1  0.53243434  0.51910967  0.79717875  1
+  Pd  Pd10  1  0.05397997  0.39306724  0.75091100  1
+  Pd  Pd11  1  0.14248380  0.86515611  0.15626034  1

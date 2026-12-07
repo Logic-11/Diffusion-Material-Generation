@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Ce10NiBi9
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.47126032
+_cell_length_b   10.22220508
+_cell_length_c   10.22766860
+_cell_angle_alpha   90.28295483
+_cell_angle_beta   90.09383915
+_cell_angle_gamma   89.96963578
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ce10NiBi9
+_chemical_formula_sum   'Ce10 Ni1 Bi9'
+_cell_volume   676.55665524
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ce  Ce0  1  0.63131303  0.10430396  0.42362097  1
+  Ce  Ce1  1  0.62620103  0.70647353  0.22203577  1
+  Ce  Ce2  1  0.62895077  0.31191918  0.02498119  1
+  Ce  Ce3  1  0.63257611  0.90515500  0.82169157  1
+  Bi  Bi4  1  0.63112587  0.21075495  0.72318763  1
+  Ce  Ce5  1  0.13113582  0.79744637  0.48928082  1
+  Ce  Ce6  1  0.12866113  0.61290479  0.94526029  1
+  Ce  Ce7  1  0.12984724  0.98581988  0.13007945  1
+  Bi  Bi8  1  0.63134110  0.00894634  0.12170061  1
+  Bi  Bi9  1  0.13491128  0.90798247  0.81994295  1
+  Ni  Ni10  1  0.13251022  0.70962834  0.22210926  1
+  Ce  Ce11  1  0.13300882  0.20848587  0.72350436  1
+  Ce  Ce12  1  0.13061735  0.42408672  0.31812277  1
+  Bi  Bi13  1  0.63320029  0.40988564  0.32217082  1
+  Bi  Bi14  1  0.13314170  0.11404581  0.42303535  1
+  Bi  Bi15  1  0.63039654  0.80907810  0.52416199  1
+  Bi  Bi16  1  0.13226674  0.30432498  0.02687001  1
+  Ce  Ce17  1  0.63141763  0.50888765  0.62467730  1
+  Bi  Bi18  1  0.13208607  0.50936276  0.62556434  1
+  Bi  Bi19  1  0.62983811  0.61202669  0.92625093  1

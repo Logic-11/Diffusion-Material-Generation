@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Tl3Au3F14
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.84818242
+_cell_length_b   7.12325600
+_cell_length_c   7.61243661
+_cell_angle_alpha   117.76217246
+_cell_angle_beta   80.72922127
+_cell_angle_gamma   97.50302805
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Tl3Au3F14
+_chemical_formula_sum   'Tl3 Au3 F14'
+_cell_volume   370.91117466
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  F  F0  1  0.47008091  0.86093634  0.92484158  1
+  F  F1  1  0.26342189  0.19366357  0.50941944  1
+  F  F2  1  0.10045797  0.45049399  0.96357334  1
+  Tl  Tl3  1  0.29134157  0.29123026  0.18697476  1
+  F  F4  1  0.32434970  0.73229647  0.27064809  1
+  Tl  Tl5  1  0.57074499  0.00481372  0.57668203  1
+  Tl  Tl6  1  0.80751234  0.66984171  0.88566816  1
+  F  F7  1  0.45755225  0.45646349  0.87708020  1
+  F  F8  1  0.22712176  0.00955975  0.76410538  1
+  Au  Au9  1  0.07094461  0.09945285  0.65433943  1
+  F  F10  1  0.87938857  0.91719902  0.70304161  1
+  Au  Au11  1  0.76358175  0.39932767  0.25625265  1
+  Au  Au12  1  0.29392624  0.67641765  0.99450338  1
+  F  F13  1  0.74639142  0.10676605  0.22982734  1
+  F  F14  1  0.11895804  0.88191408  0.09061796  1
+  F  F15  1  0.67213678  0.28000432  0.00068772  1
+  F  F16  1  0.97562689  0.46848270  0.38427359  1
+  F  F17  1  0.78554970  0.68232739  0.26207781  1
+  F  F18  1  0.57246608  0.49505070  0.45879927  1
+  F  F19  1  0.90497363  0.23493385  0.60536915  1

@@ -158,6 +158,9 @@ def save_training_checkpoint(
 
     epoch_progress = None
     if partial_epoch:
+        accumulation = loader_signature.get('accumulate_grad_batches', 1)
+        if progress.batches_completed % accumulation:
+            raise ValueError("Save partial epochs only after a completed gradient accumulation group")
         epoch_progress = {
             'batches_completed': progress.batches_completed,
             'loss_sum': progress.loss_sum,
@@ -339,16 +342,24 @@ def restore_training_state(
         logger.warning("GPU count changed. Continuing from the completed epoch with the configured seed.")
     elif partial_epoch and rank_state is not None:
         saved_progress = rank_state['epoch_progress']
+        # Older checkpoints updated once per batch and omitted the accumulation setting.
+        saved_signature = {
+            'accumulate_grad_batches': 1,
+            **({} if saved_progress is None else saved_progress['loader_signature']),
+        }
+        current_signature = {'accumulate_grad_batches': 1, **loader_signature}
         if (
             saved_progress is None
-            or saved_progress['loader_signature'] != loader_signature
+            or saved_signature != current_signature
             or not 0 < saved_progress['batches_completed'] < num_batches
+            or saved_progress['batches_completed'] % current_signature['accumulate_grad_batches']
             or saved_progress['num_crystals'] != (
                 saved_progress['batches_completed'] * loader_signature['batch_size']
             )
         ):
             raise ValueError(
-                "A partial epoch requires its saved batch cursor, cache, batch size and sampler settings"
+                "A partial epoch requires its saved batch cursor, cache, batch size, sampler "
+                "and gradient accumulation settings, at a completed optimizer update"
             )
         progress = EpochProgress(
             loader_rng_state=saved_progress['loader_rng_state'],

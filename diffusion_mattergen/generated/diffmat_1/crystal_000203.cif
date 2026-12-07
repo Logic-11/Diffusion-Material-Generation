@@ -1,0 +1,29 @@
+# generated using pymatgen
+data_ZnNiN
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   2.81617176
+_cell_length_b   2.81309188
+_cell_length_c   3.96755723
+_cell_angle_alpha   90.01550449
+_cell_angle_beta   89.98767873
+_cell_angle_gamma   89.88096374
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ZnNiN
+_chemical_formula_sum   'Zn1 Ni1 N1'
+_cell_volume   31.43151340
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Zn  Zn0  1  0.20450664  0.15380098  0.48179594  1
+  Ni  Ni1  1  0.70444816  0.65297908  0.98006600  1
+  N  N2  1  0.20449802  0.15398282  0.98058975  1

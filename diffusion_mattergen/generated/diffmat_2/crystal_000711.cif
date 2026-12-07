@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Sm9P11
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.02258054
+_cell_length_b   7.01000594
+_cell_length_c   10.70255299
+_cell_angle_alpha   109.08155796
+_cell_angle_beta   102.35663982
+_cell_angle_gamma   99.65007460
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sm9P11
+_chemical_formula_sum   'Sm9 P11'
+_cell_volume   470.00090704
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sm  Sm0  1  0.14355248  0.43032125  0.27797011  1
+  Sm  Sm1  1  0.63584989  0.03048908  0.98671097  1
+  P  P2  1  0.40084115  0.42418867  0.52534968  1
+  P  P3  1  0.64464235  0.24383196  0.37980771  1
+  Sm  Sm4  1  0.64068025  0.82920218  0.57477939  1
+  Sm  Sm5  1  0.64186025  0.63426584  0.18036075  1
+  P  P6  1  0.89218384  0.83299756  0.83069789  1
+  Sm  Sm7  1  0.63881564  0.42895904  0.77933389  1
+  Sm  Sm8  1  0.13939121  0.03074913  0.47631460  1
+  Sm  Sm9  1  0.14032148  0.62891901  0.67553806  1
+  P  P10  1  0.39063358  0.02897824  0.72886193  1
+  P  P11  1  0.88406664  0.23179224  0.62036026  1
+  Sm  Sm12  1  0.14200598  0.83791131  0.08031555  1
+  P  P13  1  0.38963649  0.63124394  0.92904371  1
+  P  P14  1  0.89616710  0.43174878  0.02708270  1
+  Sm  Sm15  1  0.14373478  0.23161894  0.87499177  1
+  P  P16  1  0.87913293  0.03891335  0.23268276  1
+  P  P17  1  0.88191891  0.61416620  0.42789808  1
+  P  P18  1  0.39671072  0.84447759  0.32868755  1
+  P  P19  1  0.39808294  0.23463096  0.13133773  1

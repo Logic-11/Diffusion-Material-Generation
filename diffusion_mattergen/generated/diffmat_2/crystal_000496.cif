@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_CuCl2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.38639400
+_cell_length_b   6.65102721
+_cell_length_c   7.17563510
+_cell_angle_alpha   92.80873614
+_cell_angle_beta   75.34430074
+_cell_angle_gamma   108.97360443
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CuCl2
+_chemical_formula_sum   'Cu4 Cl8'
+_cell_volume   278.67061916
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cu  Cu0  1  0.13484202  0.87407172  0.18846510  1
+  Cl  Cl1  1  0.84122509  0.89389658  0.43822455  1
+  Cl  Cl2  1  0.46866795  0.33353794  0.13509762  1
+  Cl  Cl3  1  0.34059072  0.86808723  0.41160592  1
+  Cu  Cu4  1  0.48097453  0.64918125  0.52426177  1
+  Cu  Cu5  1  0.71402633  0.12622079  0.04876984  1
+  Cl  Cl6  1  0.96458489  0.92643315  0.95224875  1
+  Cu  Cu7  1  0.28274620  0.36982822  0.91157395  1
+  Cl  Cl8  1  0.98105562  0.40421233  0.15880398  1
+  Cl  Cl9  1  0.11074639  0.41148224  0.67514086  1
+  Cl  Cl10  1  0.45152283  0.86620748  0.92446119  1
+  Cl  Cl11  1  0.58903754  0.39591390  0.65198612  1

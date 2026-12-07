@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_DyAl2(Ga2Co)3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.02351232
+_cell_length_b   4.00560289
+_cell_length_c   11.57861517
+_cell_angle_alpha   90.14676076
+_cell_angle_beta   90.05341574
+_cell_angle_gamma   90.11017816
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   DyAl2(Ga2Co)3
+_chemical_formula_sum   'Dy1 Al2 Ga6 Co3'
+_cell_volume   186.60678441
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ga  Ga0  1  0.60721886  0.90873432  0.58094573  1
+  Ga  Ga1  1  0.10621002  0.40950546  0.15212965  1
+  Al  Al2  1  0.60792273  0.40830800  0.74981755  1
+  Al  Al3  1  0.10806707  0.90871060  0.75116628  1
+  Ga  Ga4  1  0.60660177  0.91021526  0.15186246  1
+  Ga  Ga5  1  0.10736068  0.40920278  0.92118812  1
+  Dy  Dy6  1  0.60701287  0.40896517  0.36598673  1
+  Ga  Ga7  1  0.60685933  0.90858281  0.92145860  1
+  Co  Co8  1  0.10719192  0.90856928  0.46606523  1
+  Co  Co9  1  0.10635898  0.90931642  0.26641139  1
+  Ga  Ga10  1  0.10694396  0.40923050  0.58060074  1
+  Co  Co11  1  0.10719365  0.90948576  0.03403875  1

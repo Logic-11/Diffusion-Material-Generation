@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_BaHgPb
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.32922224
+_cell_length_b   5.32748601
+_cell_length_c   8.77544477
+_cell_angle_alpha   90.15351726
+_cell_angle_beta   90.13802749
+_cell_angle_gamma   120.02612211
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BaHgPb
+_chemical_formula_sum   'Ba2 Hg2 Pb2'
+_cell_volume   215.70782970
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba0  1  0.92780471  0.01136870  0.36804655  1
+  Ba  Ba1  1  0.92715007  0.01319077  0.86778104  1
+  Pb  Pb2  1  0.26049846  0.67887133  0.64718914  1
+  Hg  Hg3  1  0.26143759  0.67912716  0.06976996  1
+  Hg  Hg4  1  0.59494144  0.34745836  0.57107913  1
+  Pb  Pb5  1  0.59383619  0.34505847  0.14983636  1

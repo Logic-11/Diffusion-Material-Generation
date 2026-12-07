@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_Er2Co
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.83030703
+_cell_length_b   4.81479662
+_cell_length_c   6.20740336
+_cell_angle_alpha   67.39298462
+_cell_angle_beta   90.23486779
+_cell_angle_gamma   90.28134062
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Er2Co
+_chemical_formula_sum   'Er4 Co2'
+_cell_volume   133.27068567
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Co  Co0  1  0.96195805  0.75826305  0.89665341  1
+  Er  Er1  1  0.96219057  0.11771954  0.17430092  1
+  Er  Er2  1  0.46285853  0.62020111  0.17199923  1
+  Co  Co3  1  0.46163455  0.25776920  0.89843023  1
+  Er  Er4  1  0.96145034  0.39613619  0.62002045  1
+  Er  Er5  1  0.46163183  0.89788032  0.62065083  1

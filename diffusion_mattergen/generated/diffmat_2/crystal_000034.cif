@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_MgZr2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.16867593
+_cell_length_b   5.58923698
+_cell_length_c   8.50442761
+_cell_angle_alpha   110.79692261
+_cell_angle_beta   101.16951991
+_cell_angle_gamma   89.94552217
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   MgZr2
+_chemical_formula_sum   'Mg2 Zr4'
+_cell_volume   137.75862871
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Zr  Zr0  1  0.18481809  0.03940919  0.69838750  1
+  Mg  Mg1  1  0.68462229  0.53389120  0.69751263  1
+  Zr  Zr2  1  0.01802833  0.20333219  0.36530232  1
+  Zr  Zr3  1  0.85100830  0.36445677  0.03214740  1
+  Zr  Zr4  1  0.51756185  0.70351493  0.36546886  1
+  Mg  Mg5  1  0.35142887  0.86933154  0.03324926  1

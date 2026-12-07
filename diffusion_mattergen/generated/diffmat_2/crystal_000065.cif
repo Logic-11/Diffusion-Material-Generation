@@ -1,0 +1,33 @@
+# generated using pymatgen
+data_La4ErInRh
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.01286246
+_cell_length_b   5.11125157
+_cell_length_c   8.51938935
+_cell_angle_alpha   90.14577599
+_cell_angle_beta   89.40078396
+_cell_angle_gamma   89.52713622
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   La4ErInRh
+_chemical_formula_sum   'La4 Er1 In1 Rh1'
+_cell_volume   218.26367730
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rh  Rh0  1  0.62943751  0.39814165  0.75011331  1
+  La  La1  1  0.63103360  0.89234954  0.94435179  1
+  In  In2  1  0.12885076  0.89914423  0.24262859  1
+  La  La3  1  0.62904942  0.39854661  0.24140897  1
+  Er  Er4  1  0.13079318  0.39072278  0.94861639  1
+  La  La5  1  0.62743247  0.90332371  0.53632826  1
+  La  La6  1  0.12732464  0.40709555  0.54660130  1

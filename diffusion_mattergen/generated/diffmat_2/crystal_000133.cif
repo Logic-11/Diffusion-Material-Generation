@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Cs2RbPrCl6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.34229152
+_cell_length_b   8.33853849
+_cell_length_c   8.33065354
+_cell_angle_alpha   60.03206411
+_cell_angle_beta   59.97079484
+_cell_angle_gamma   59.97744151
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs2RbPrCl6
+_chemical_formula_sum   'Cs2 Rb1 Pr1 Cl6'
+_cell_volume   409.70796877
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.75077599  0.16336055  0.72172803  1
+  Cl  Cl1  1  0.26597962  0.14745522  0.70638311  1
+  Cs  Cs2  1  0.25085333  0.66351908  0.22144546  1
+  Cl  Cl3  1  0.73607957  0.14778650  0.23763449  1
+  Cl  Cl4  1  0.73554128  0.67919844  0.70614326  1
+  Cl  Cl5  1  0.73432314  0.67875659  0.23800409  1
+  Cl  Cl6  1  0.26673168  0.14845164  0.23738259  1
+  Pr  Pr7  1  0.50072765  0.91384953  0.47083813  1
+  Cl  Cl8  1  0.26705128  0.67894298  0.70638663  1
+  Rb  Rb9  1  0.00096762  0.41266888  0.97106892  1

@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_MgScCr4SeS7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.26122086
+_cell_length_b   7.27301964
+_cell_length_c   7.26766949
+_cell_angle_alpha   59.86447545
+_cell_angle_beta   59.88640619
+_cell_angle_gamma   59.94263861
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   MgScCr4SeS7
+_chemical_formula_sum   'Mg1 Sc1 Cr4 Se1 S7'
+_cell_volume   270.76742301
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  S  S0  1  0.17136411  0.57320571  0.90999496  1
+  Mg  Mg1  1  0.78346473  0.73833096  0.52307856  1
+  S  S2  1  0.64436644  0.15573035  0.38248646  1
+  S  S3  1  0.64521730  0.59843284  0.38365376  1
+  Cr  Cr4  1  0.41381410  0.36861765  0.63868588  1
+  Cr  Cr5  1  0.41519892  0.85237724  0.15325412  1
+  Sc  Sc6  1  0.02730810  0.98226935  0.76803851  1
+  Cr  Cr7  1  0.40986302  0.36378035  0.14727016  1
+  Cr  Cr8  1  0.90044308  0.36896074  0.15235095  1
+  S  S9  1  0.17229095  0.12467366  0.35735944  1
+  S  S10  1  0.61865973  0.12557493  0.91067481  1
+  Se  Se11  1  0.17009500  0.12296104  0.90789855  1
+  S  S12  1  0.20254129  0.59689766  0.38148233  1
+  S  S13  1  0.64511192  0.59768200  0.94110990  1

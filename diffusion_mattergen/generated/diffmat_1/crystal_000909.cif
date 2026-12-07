@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_DyAl
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.89109787
+_cell_length_b   5.89303485
+_cell_length_c   5.88090082
+_cell_angle_alpha   58.76426471
+_cell_angle_beta   58.67891050
+_cell_angle_gamma   58.79929115
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   DyAl
+_chemical_formula_sum   'Dy3 Al3'
+_cell_volume   140.23478006
+_cell_formula_units_Z   3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Dy  Dy0  1  0.81864339  0.88449192  0.68637109  1
+  Dy  Dy1  1  0.43852386  0.50580299  0.30770192  1
+  Dy  Dy2  1  0.06000679  0.12612051  0.92813635  1
+  Al  Al3  1  0.43868878  0.00632461  0.30672541  1
+  Al  Al4  1  0.93856877  0.50554514  0.30739909  1
+  Al  Al5  1  0.43881032  0.50523305  0.80779803  1

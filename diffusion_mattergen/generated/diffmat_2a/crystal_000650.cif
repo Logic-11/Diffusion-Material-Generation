@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_K2NO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.17746898
+_cell_length_b   6.20698393
+_cell_length_c   6.25769322
+_cell_angle_alpha   90.05692392
+_cell_angle_beta   89.91889612
+_cell_angle_gamma   90.01667428
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   K2NO3
+_chemical_formula_sum   'K4 N2 O6'
+_cell_volume   239.94118232
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K  K0  1  0.02347168  0.36099324  0.42336163  1
+  N  N1  1  0.56883305  0.80826747  0.98254532  1
+  K  K2  1  0.52181739  0.85711330  0.42459700  1
+  O  O3  1  0.08059333  0.42045885  0.98704630  1
+  K  K4  1  0.02049971  0.85757786  0.92356539  1
+  O  O5  1  0.96352845  0.29530370  0.85783362  1
+  N  N6  1  0.47021589  0.41130993  0.47518629  1
+  K  K7  1  0.52372265  0.36021584  0.92322379  1
+  O  O8  1  0.08178452  0.92443907  0.35774562  1
+  O  O9  1  0.96515542  0.79852426  0.48720357  1
+  O  O10  1  0.46971333  0.91617745  0.86361021  1
+  O  O11  1  0.58682585  0.29382041  0.36227769  1

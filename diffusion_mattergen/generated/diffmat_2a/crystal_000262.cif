@@ -1,0 +1,37 @@
+# generated using pymatgen
+data_Ca2ReAgO7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.82006424
+_cell_length_b   5.65059461
+_cell_length_c   5.81935816
+_cell_angle_alpha   86.61070465
+_cell_angle_beta   99.69871823
+_cell_angle_gamma   98.82715559
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ca2ReAgO7
+_chemical_formula_sum   'Ca2 Re1 Ag1 O7'
+_cell_volume   186.30173911
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.14928390  0.18143816  0.41165686  1
+  O  O1  1  0.02158982  0.81838763  0.06742126  1
+  Ca  Ca2  1  0.65091544  0.82253128  0.82884645  1
+  Ca  Ca3  1  0.51938444  0.42307532  0.42048973  1
+  O  O4  1  0.59823620  0.22903217  0.00883242  1
+  Re  Re5  1  0.08704896  0.86735684  0.37422985  1
+  O  O6  1  0.84021109  0.73350370  0.51302439  1
+  O  O7  1  0.46722364  0.46475419  0.01037726  1
+  O  O8  1  0.33642000  0.73625994  0.51368344  1
+  Ag  Ag9  1  0.08608252  0.39033064  0.86474288  1
+  O  O10  1  0.70308578  0.24409208  0.77866858  1

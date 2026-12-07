@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_CeAgAu2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.04069099
+_cell_length_b   5.04401907
+_cell_length_c   5.04687795
+_cell_angle_alpha   59.94045083
+_cell_angle_beta   59.94792431
+_cell_angle_gamma   59.92452547
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CeAgAu2
+_chemical_formula_sum   'Ce1 Ag1 Au2'
+_cell_volume   90.60659123
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ce  Ce0  1  0.73656917  0.83660424  0.51352036  1
+  Au  Au1  1  0.98683220  0.08763760  0.76412761  1
+  Ag  Ag2  1  0.23670694  0.33721051  0.01397445  1
+  Au  Au3  1  0.48660296  0.58695310  0.26333150  1

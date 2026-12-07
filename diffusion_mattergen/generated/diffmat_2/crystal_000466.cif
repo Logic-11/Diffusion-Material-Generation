@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_Er2CdS4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.79785301
+_cell_length_b   6.80749322
+_cell_length_c   7.90448226
+_cell_angle_alpha   90.22656177
+_cell_angle_beta   90.43308101
+_cell_angle_gamma   110.53881235
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Er2CdS4
+_chemical_formula_sum   'Er4 Cd2 S8'
+_cell_volume   342.52061920
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cd  Cd0  1  0.19648769  0.47066948  0.71646458  1
+  S  S1  1  0.60455298  0.58027184  0.21698311  1
+  S  S2  1  0.60497135  0.06105620  0.44532079  1
+  Er  Er3  1  0.84427434  0.32062459  0.21670228  1
+  Er  Er4  1  0.34456247  0.82186043  0.21645088  1
+  S  S5  1  0.08317149  0.58141083  0.98753762  1
+  Er  Er6  1  0.84602129  0.82155031  0.47257316  1
+  S  S7  1  0.08655405  0.06414586  0.71762872  1
+  S  S8  1  0.60237408  0.06004319  0.98748028  1
+  S  S9  1  0.08521309  0.06130379  0.21664116  1
+  Cd  Cd10  1  0.49062520  0.17189254  0.71618271  1
+  S  S11  1  0.08630625  0.58184355  0.44438145  1
+  Er  Er12  1  0.84339362  0.82143319  0.96105582  1
+  S  S13  1  0.60184360  0.57912350  0.71546304  1

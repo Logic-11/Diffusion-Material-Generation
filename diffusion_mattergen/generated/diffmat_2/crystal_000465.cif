@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Rb3TiCl6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.81722336
+_cell_length_b   7.84278048
+_cell_length_c   7.82243706
+_cell_angle_alpha   120.10482045
+_cell_angle_beta   90.03509255
+_cell_angle_gamma   119.90331078
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Rb3TiCl6
+_chemical_formula_sum   'Rb3 Ti1 Cl6'
+_cell_volume   338.97031326
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb  Rb0  1  0.28204447  0.01232997  0.55895931  1
+  Cl  Cl1  1  0.31312385  0.51317263  0.08946392  1
+  Cl  Cl2  1  0.31299412  0.51322818  0.52858448  1
+  Cl  Cl3  1  0.75111389  0.51210684  0.52830642  1
+  Ti  Ti4  1  0.53135592  0.51232404  0.30842775  1
+  Rb  Rb5  1  0.03184538  0.51303935  0.80836827  1
+  Rb  Rb6  1  0.78158164  0.01297886  0.05862643  1
+  Cl  Cl7  1  0.75214618  0.95288247  0.52882743  1
+  Cl  Cl8  1  0.75073045  0.51168162  0.08919460  1
+  Cl  Cl9  1  0.31221503  0.07277796  0.08931712  1

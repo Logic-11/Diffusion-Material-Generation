@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_NaSn7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.91024154
+_cell_length_b   5.95626538
+_cell_length_c   7.62108413
+_cell_angle_alpha   120.79668304
+_cell_angle_beta   83.08958932
+_cell_angle_gamma   99.91096588
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NaSn7
+_chemical_formula_sum   'Na1 Sn7'
+_cell_volume   226.85024515
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.18696137  0.34227863  0.32934946  1
+  Sn  Sn1  1  0.93387389  0.71692318  0.20322536  1
+  Sn  Sn2  1  0.18685606  0.84255749  0.82952338  1
+  Sn  Sn3  1  0.68565744  0.59451371  0.58116406  1
+  Sn  Sn4  1  0.43822509  0.46827012  0.95296121  1
+  Sn  Sn5  1  0.68494380  0.09089372  0.07741862  1
+  Sn  Sn6  1  0.43778935  0.96842390  0.45477515  1
+  Sn  Sn7  1  0.93470740  0.21758671  0.70538342  1

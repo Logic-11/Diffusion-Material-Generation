@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Cs4Ti3O2F11
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.03185486
+_cell_length_b   8.05247543
+_cell_length_c   8.43389037
+_cell_angle_alpha   101.13895159
+_cell_angle_beta   91.51254608
+_cell_angle_gamma   111.35771788
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs4Ti3O2F11
+_chemical_formula_sum   'Cs4 Ti3 O2 F11'
+_cell_volume   372.22174280
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  F  F0  1  0.37834838  0.44002217  0.80747408  1
+  Ti  Ti1  1  0.24369586  0.60785812  0.74758357  1
+  Ti  Ti2  1  0.02841255  0.25641939  0.26281649  1
+  Cs  Cs3  1  0.80530673  0.72067094  0.03715253  1
+  F  F4  1  0.74236864  0.07717906  0.22830781  1
+  Cs  Cs5  1  0.32809797  0.80184764  0.35224542  1
+  F  F6  1  0.80534357  0.75796837  0.41704926  1
+  F  F7  1  0.17019826  0.05434282  0.58064765  1
+  F  F8  1  0.14649348  0.41578335  0.47551557  1
+  O  O9  1  0.06154430  0.74220639  0.68975109  1
+  Cs  Cs10  1  0.61331356  0.36419311  0.49579048  1
+  F  F11  1  0.74199909  0.05298420  0.58342785  1
+  Ti  Ti12  1  0.88577014  0.88883001  0.64113301  1
+  F  F13  1  0.92450255  0.42133862  0.18274982  1
+  Cs  Cs14  1  0.50948906  0.13297337  0.90944898  1
+  F  F15  1  0.95650768  0.03462823  0.85473371  1
+  F  F16  1  0.95281857  0.43787527  0.79866403  1
+  F  F17  1  0.30698535  0.73153418  0.97366911  1
+  F  F18  1  0.20903176  0.12024553  0.21578041  1
+  O  O19  1  0.55278736  0.73967397  0.68842143  1

@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_La2Cu2Se3O
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.05718426
+_cell_length_b   8.84862134
+_cell_length_c   10.03295720
+_cell_angle_alpha   91.59010262
+_cell_angle_beta   89.89543065
+_cell_angle_gamma   90.17345357
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   La2Cu2Se3O
+_chemical_formula_sum   'La4 Cu4 Se6 O2'
+_cell_volume   360.04715546
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  La  La0  1  0.88003027  0.40810648  0.46384519  1
+  Cu  Cu1  1  0.37939098  0.24622302  0.71512598  1
+  Cu  Cu2  1  0.37802035  0.19357139  0.23902403  1
+  La  La3  1  0.87912816  0.89042938  0.37848771  1
+  Se  Se4  1  0.37940842  0.15028568  0.47321060  1
+  Se  Se5  1  0.37792858  0.68502486  0.53535682  1
+  La  La6  1  0.37576905  0.55876487  0.00661065  1
+  Cu  Cu7  1  0.37530711  0.86266583  0.74774384  1
+  Se  Se8  1  0.87810540  0.39122421  0.78477120  1
+  Se  Se9  1  0.37729654  0.92814982  0.16000710  1
+  La  La10  1  0.87747133  0.11688871  0.97243744  1
+  Se  Se11  1  0.87590396  0.78212041  0.87962514  1
+  O  O12  1  0.37705535  0.28375196  0.06686987  1
+  Cu  Cu13  1  0.87782931  0.64919496  0.68022108  1
+  Se  Se14  1  0.87675661  0.58263296  0.21921882  1
+  O  O15  1  0.37737200  0.06880882  0.82511717  1

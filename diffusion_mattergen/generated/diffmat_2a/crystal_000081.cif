@@ -1,0 +1,37 @@
+# generated using pymatgen
+data_Cs3InGaCl6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.50592313
+_cell_length_b   8.48820796
+_cell_length_c   9.20029355
+_cell_angle_alpha   62.34402618
+_cell_angle_beta   62.68532634
+_cell_angle_gamma   59.45599185
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs3InGaCl6
+_chemical_formula_sum   'Cs3 In1 Ga1 Cl6'
+_cell_volume   484.59456328
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  In  In0  1  0.80986089  0.41924113  0.47542125  1
+  Cl  Cl1  1  0.08339691  0.69718611  0.09010413  1
+  Ga  Ga2  1  0.90825528  0.52044165  0.16868153  1
+  Cl  Cl3  1  0.08551550  0.23260655  0.57231545  1
+  Cs  Cs4  1  0.60199159  0.21300770  0.09324111  1
+  Cs  Cs5  1  0.11091957  0.72161365  0.56843215  1
+  Cs  Cs6  1  0.35470617  0.96561241  0.83459795  1
+  Cl  Cl7  1  0.61913443  0.23199245  0.57392132  1
+  Cl  Cl8  1  0.62089634  0.69657147  0.57148838  1
+  Cl  Cl9  1  0.63753402  0.69514501  0.09118996  1
+  Cl  Cl10  1  0.08373231  0.24935766  0.08890080  1

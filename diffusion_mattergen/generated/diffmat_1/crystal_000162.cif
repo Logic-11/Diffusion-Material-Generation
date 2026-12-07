@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Li4Ni3Te2O11
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.21956319
+_cell_length_b   5.16554374
+_cell_length_c   8.31439736
+_cell_angle_alpha   84.24881331
+_cell_angle_beta   89.07000244
+_cell_angle_gamma   78.15935116
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li4Ni3Te2O11
+_chemical_formula_sum   'Li4 Ni3 Te2 O11'
+_cell_volume   218.29535565
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ni  Ni0  1  0.04200604  0.53294969  0.36490059  1
+  Te  Te1  1  0.35605961  0.90739512  0.91192222  1
+  O  O2  1  0.55540329  0.55479735  0.88360000  1
+  Li  Li3  1  0.60654926  0.25999078  0.42897433  1
+  Li  Li4  1  0.22992398  0.50114995  0.67948043  1
+  O  O5  1  0.05659843  0.83813149  0.78807068  1
+  O  O6  1  0.27618840  0.21579634  0.29241914  1
+  O  O7  1  0.22024667  0.74591357  0.11250162  1
+  O  O8  1  0.48527381  0.08402570  0.71280903  1
+  Ni  Ni9  1  0.98581946  0.08076200  0.18943386  1
+  Li  Li10  1  0.49916485  0.80515194  0.30355895  1
+  O  O11  1  0.32992345  0.59453994  0.46375054  1
+  Li  Li12  1  0.89429945  0.62473810  0.02849039  1
+  O  O13  1  0.12755087  0.24717459  0.95904565  1
+  Ni  Ni14  1  0.44094568  0.36771476  0.10153251  1
+  O  O15  1  0.90588117  0.36180514  0.58431476  1
+  O  O16  1  0.64490873  0.00991283  0.02572796  1
+  O  O17  1  0.76992309  0.43305972  0.22864586  1
+  Te  Te18  1  0.80841893  0.20115861  0.78336096  1
+  O  O19  1  0.84043521  0.87811768  0.36790469  1

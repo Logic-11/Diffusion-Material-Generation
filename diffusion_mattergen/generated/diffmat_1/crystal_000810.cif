@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_CsHg6Cl11
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.15940891
+_cell_length_b   7.28990044
+_cell_length_c   9.69506808
+_cell_angle_alpha   84.99825801
+_cell_angle_beta   94.17092978
+_cell_angle_gamma   92.10257215
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CsHg6Cl11
+_chemical_formula_sum   'Cs1 Hg6 Cl11'
+_cell_volume   572.69025791
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Hg  Hg0  1  0.77688706  0.66941941  0.25295690  1
+  Hg  Hg1  1  0.48036176  0.14103501  0.29621065  1
+  Hg  Hg2  1  0.81285918  0.28550309  0.58601302  1
+  Hg  Hg3  1  0.44086963  0.40418315  0.77173251  1
+  Cl  Cl4  1  0.74739319  0.01977654  0.43330085  1
+  Cl  Cl5  1  0.35777000  0.69916564  0.73007089  1
+  Cs  Cs6  1  0.92694002  0.20671625  0.06515492  1
+  Cl  Cl7  1  0.03567153  0.74052870  0.03693654  1
+  Cl  Cl8  1  0.49362552  0.45736516  0.42163047  1
+  Hg  Hg9  1  0.28181472  0.64903831  0.22928421  1
+  Cl  Cl10  1  0.99197614  0.48575458  0.36978015  1
+  Cl  Cl11  1  0.36252233  0.35291865  0.07958436  1
+  Cl  Cl12  1  0.09192848  0.13858262  0.73756397  1
+  Cl  Cl13  1  0.22317402  0.94461083  0.35511819  1
+  Cl  Cl14  1  0.58414918  0.13952257  0.78107780  1
+  Cl  Cl15  1  0.56556660  0.84414041  0.11950979  1
+  Hg  Hg16  1  0.06817556  0.79341155  0.75503320  1
+  Cl  Cl17  1  0.82159579  0.55639231  0.73305178  1

@@ -1,0 +1,41 @@
+# generated using pymatgen
+data_Ba2Fe4HO8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.04621842
+_cell_length_b   6.14002372
+_cell_length_c   8.16043150
+_cell_angle_alpha   89.19518143
+_cell_angle_beta   105.65724541
+_cell_angle_gamma   90.55377644
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba2Fe4HO8
+_chemical_formula_sum   'Ba2 Fe4 H1 O8'
+_cell_volume   195.19099410
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba0  1  0.96674562  0.06419918  0.70676756  1
+  O  O1  1  0.56582737  0.38765347  0.93568861  1
+  H  H2  1  0.93815428  0.77197164  0.05365096  1
+  Fe  Fe3  1  0.09648111  0.46435079  0.97933131  1
+  Fe  Fe4  1  0.28886685  0.07907968  0.37090212  1
+  Ba  Ba5  1  0.77632391  0.57894439  0.36941704  1
+  Fe  Fe6  1  0.46677727  0.60227102  0.72293389  1
+  O  O7  1  0.14172091  0.68207532  0.13940974  1
+  O  O8  1  0.59031141  0.87777859  0.90989256  1
+  Fe  Fe9  1  0.63441133  0.10706997  0.06914894  1
+  O  O10  1  0.97380042  0.57657731  0.73576546  1
+  O  O11  1  0.76364112  0.05292741  0.32519242  1
+  O  O12  1  0.36805010  0.32297337  0.53116089  1
+  O  O13  1  0.36896878  0.82300580  0.53264874  1
+  O  O14  1  0.15932523  0.18212405  0.11084084  1

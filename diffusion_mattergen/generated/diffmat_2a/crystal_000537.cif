@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_Gd2MgZr
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.30718439
+_cell_length_b   5.31316159
+_cell_length_c   5.30963180
+_cell_angle_alpha   59.97049223
+_cell_angle_beta   60.09404877
+_cell_angle_gamma   60.11089692
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Gd2MgZr
+_chemical_formula_sum   'Gd2 Mg1 Zr1'
+_cell_volume   106.00840090
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mg  Mg0  1  0.35785630  0.73899430  0.42725775  1
+  Gd  Gd1  1  0.60771245  0.98906249  0.67643458  1
+  Gd  Gd2  1  0.10794736  0.48869923  0.17635071  1
+  Zr  Zr3  1  0.85801357  0.23868844  0.92654133  1

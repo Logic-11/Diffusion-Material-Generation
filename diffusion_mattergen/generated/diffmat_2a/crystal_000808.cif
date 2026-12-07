@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Sm2YMg3Pd4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.80507638
+_cell_length_b   4.93865226
+_cell_length_c   6.21147963
+_cell_angle_alpha   89.68182855
+_cell_angle_beta   74.15541056
+_cell_angle_gamma   71.58809972
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sm2YMg3Pd4
+_chemical_formula_sum   'Sm2 Y1 Mg3 Pd4'
+_cell_volume   217.68800285
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sm  Sm0  1  0.89837116  0.21061477  0.19392078  1
+  Y  Y1  1  0.68137848  0.81872398  0.62346393  1
+  Pd  Pd2  1  0.84786123  0.23575126  0.75795370  1
+  Sm  Sm3  1  0.25197992  0.03339154  0.44960392  1
+  Mg  Mg4  1  0.66743529  0.82571930  0.11154814  1
+  Pd  Pd5  1  0.29639634  0.01159569  0.93138152  1
+  Mg  Mg6  1  0.44269145  0.43816337  0.00817544  1
+  Pd  Pd7  1  0.06808832  0.62473303  0.28448722  1
+  Mg  Mg8  1  0.09106109  0.61412764  0.79896754  1
+  Pd  Pd9  1  0.48810664  0.41547760  0.47336414  1

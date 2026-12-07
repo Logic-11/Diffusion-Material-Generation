@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_SrCa4Fe2O7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.44879781
+_cell_length_b   6.03779717
+_cell_length_c   9.77047694
+_cell_angle_alpha   88.13371052
+_cell_angle_beta   90.11081425
+_cell_angle_gamma   106.53408869
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SrCa4Fe2O7
+_chemical_formula_sum   'Sr1 Ca4 Fe2 O7'
+_cell_volume   194.93023386
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca  Ca0  1  0.60263079  0.06266116  0.94675410  1
+  O  O1  1  0.15682748  0.17106712  0.12348233  1
+  Fe  Fe2  1  0.99382758  0.84222955  0.20574419  1
+  Ca  Ca3  1  0.71301383  0.27765545  0.30407900  1
+  Fe  Fe4  1  0.32044172  0.49897146  0.04431625  1
+  Ca  Ca5  1  0.43558118  0.72622174  0.47300792  1
+  O  O6  1  0.25187138  0.35878745  0.85752845  1
+  O  O7  1  0.06841902  0.98880160  0.38933361  1
+  O  O8  1  0.92948264  0.71141458  0.00860327  1
+  Ca  Ca9  1  0.88227773  0.61710173  0.77377808  1
+  Sr  Sr10  1  0.15882936  0.17207454  0.62460268  1
+  O  O11  1  0.51589203  0.88633657  0.71458602  1
+  O  O12  1  0.38562599  0.62980437  0.24048519  1
+  O  O13  1  0.80357015  0.45573017  0.53613156  1

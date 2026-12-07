@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Ti7Cr2As11
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.14091808
+_cell_length_b   8.17700724
+_cell_length_c   8.15437932
+_cell_angle_alpha   89.85992446
+_cell_angle_beta   89.98488380
+_cell_angle_gamma   90.02792963
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ti7Cr2As11
+_chemical_formula_sum   'Ti7 Cr2 As11'
+_cell_volume   342.78721088
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ti  Ti0  1  0.34425911  0.25220138  0.64875531  1
+  Ti  Ti1  1  0.84474450  0.95392847  0.75318718  1
+  As  As2  1  0.84419066  0.25722227  0.64589322  1
+  Cr  Cr3  1  0.84397000  0.56000412  0.55079806  1
+  Ti  Ti4  1  0.84602559  0.75038898  0.15219173  1
+  Ti  Ti5  1  0.34487286  0.85082507  0.45175326  1
+  Cr  Cr6  1  0.84627295  0.14296973  0.35614499  1
+  Ti  Ti7  1  0.34450251  0.04564439  0.05297107  1
+  As  As8  1  0.84331810  0.44494992  0.26358315  1
+  As  As9  1  0.34302899  0.54937071  0.55581820  1
+  As  As10  1  0.34203511  0.35224473  0.95477986  1
+  As  As11  1  0.84495604  0.85149401  0.45368439  1
+  Ti  Ti12  1  0.34220654  0.45363179  0.25801563  1
+  As  As13  1  0.84727961  0.05403215  0.05785738  1
+  As  As14  1  0.84341156  0.65213495  0.84606504  1
+  As  As15  1  0.84149027  0.35132843  0.95452332  1
+  As  As16  1  0.34666464  0.74875236  0.15746555  1
+  As  As17  1  0.34525469  0.95462656  0.75231183  1
+  Ti  Ti18  1  0.34335411  0.65773332  0.85476148  1
+  As  As19  1  0.34676218  0.15352550  0.35136646  1

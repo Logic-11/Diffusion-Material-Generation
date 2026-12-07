@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_BaSrTiSbO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.75758065
+_cell_length_b   5.77226187
+_cell_length_c   5.76401205
+_cell_angle_alpha   59.80150542
+_cell_angle_beta   60.02212658
+_cell_angle_gamma   59.92903763
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BaSrTiSbO6
+_chemical_formula_sum   'Ba1 Sr1 Ti1 Sb1 O6'
+_cell_volume   135.20094320
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sb  Sb0  1  0.53892815  0.23233832  0.16524434  1
+  O  O1  1  0.28683063  0.48459810  0.41671607  1
+  Ba  Ba2  1  0.78871953  0.48159224  0.41514394  1
+  O  O3  1  0.79049057  0.48363024  0.91375500  1
+  Ti  Ti4  1  0.03932555  0.73154533  0.66579878  1
+  O  O5  1  0.28831291  0.97977829  0.41684172  1
+  Sr  Sr6  1  0.28875291  0.98230767  0.91488916  1
+  O  O7  1  0.28813243  0.48367223  0.91437930  1
+  O  O8  1  0.79040539  0.97967672  0.91460270  1
+  O  O9  1  0.78990024  0.98021603  0.41658622  1

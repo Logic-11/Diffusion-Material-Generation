@@ -1,0 +1,29 @@
+# generated using pymatgen
+data_TeS2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.81295727
+_cell_length_b   3.80853526
+_cell_length_c   7.06528027
+_cell_angle_alpha   73.40745731
+_cell_angle_beta   73.03291921
+_cell_angle_gamma   60.06011496
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   TeS2
+_chemical_formula_sum   'Te1 S2'
+_cell_volume   83.81795957
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Te  Te0  1  0.14420989  0.62619758  0.99212497  1
+  S  S1  1  0.40225381  0.88514590  0.21370241  1
+  S  S2  1  0.88583136  0.36817476  0.77114707  1

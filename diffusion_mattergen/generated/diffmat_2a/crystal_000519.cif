@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_CaYb3(Fe2O5)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.43384890
+_cell_length_b   6.53103685
+_cell_length_c   6.50928373
+_cell_angle_alpha   76.14811069
+_cell_angle_beta   88.48915195
+_cell_angle_gamma   89.62797462
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CaYb3(Fe2O5)2
+_chemical_formula_sum   'Ca1 Yb3 Fe4 O10'
+_cell_volume   224.20968432
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Fe  Fe0  1  0.47279721  0.98844659  0.32632530  1
+  Yb  Yb1  1  0.47035635  0.49036002  0.33072811  1
+  Yb  Yb2  1  0.46913993  0.99366361  0.82960379  1
+  O  O3  1  0.96921283  0.48388651  0.34640688  1
+  Ca  Ca4  1  0.97102123  0.24263315  0.07967533  1
+  Fe  Fe5  1  0.46475706  0.49630374  0.83537751  1
+  O  O6  1  0.80078727  0.56522149  0.89993650  1
+  O  O7  1  0.13951199  0.91932249  0.26157218  1
+  O  O8  1  0.97086197  0.00158923  0.81419379  1
+  Fe  Fe9  1  0.97095060  0.24161643  0.57928389  1
+  O  O10  1  0.27386922  0.65121031  0.99431282  1
+  O  O11  1  0.26819283  0.33753154  0.68272418  1
+  O  O12  1  0.66362089  0.83194011  0.16684295  1
+  O  O13  1  0.47044659  0.24178728  0.08050717  1
+  Fe  Fe14  1  0.96970379  0.74334931  0.08146197  1
+  O  O15  1  0.47007918  0.74110687  0.57959139  1
+  O  O16  1  0.67421377  0.14356408  0.47715902  1
+  Yb  Yb17  1  0.96902186  0.74233669  0.58058172  1

@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_ScIn2Pt5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.23154522
+_cell_length_b   4.23893530
+_cell_length_c   7.93121797
+_cell_angle_alpha   89.77724519
+_cell_angle_beta   89.66012497
+_cell_angle_gamma   89.85393558
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ScIn2Pt5
+_chemical_formula_sum   'Sc1 In2 Pt5'
+_cell_volume   142.26017903
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  In  In0  1  0.58213186  0.21787216  0.47911349  1
+  Pt  Pt1  1  0.08172375  0.71859795  0.47782192  1
+  In  In2  1  0.08145518  0.71719706  0.97552198  1
+  Pt  Pt3  1  0.08094744  0.21908149  0.72974378  1
+  Pt  Pt4  1  0.58094317  0.71653855  0.73042655  1
+  Pt  Pt5  1  0.08138165  0.21671517  0.22891861  1
+  Sc  Sc6  1  0.58244789  0.21641710  0.98209733  1
+  Pt  Pt7  1  0.58018988  0.71964473  0.22906147  1

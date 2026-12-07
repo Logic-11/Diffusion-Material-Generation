@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_CuAg9SbO9
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.02218730
+_cell_length_b   7.23933954
+_cell_length_c   8.15304211
+_cell_angle_alpha   89.47594422
+_cell_angle_beta   106.26052252
+_cell_angle_gamma   90.77041929
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CuAg9SbO9
+_chemical_formula_sum   'Cu1 Ag9 Sb1 O9'
+_cell_volume   341.19081677
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ag  Ag0  1  0.45701215  0.48867485  0.13376899  1
+  O  O1  1  0.09339575  0.22875364  0.49727339  1
+  Ag  Ag2  1  0.31306937  0.98933077  0.57222527  1
+  Ag  Ag3  1  0.32506204  0.46790591  0.55061573  1
+  Ag  Ag4  1  0.73378420  0.47576946  0.87590945  1
+  Ag  Ag5  1  0.00992134  0.71930885  0.24324818  1
+  O  O6  1  0.46255296  0.95666045  0.90548718  1
+  Cu  Cu7  1  0.80483460  0.23236535  0.54560995  1
+  Sb  Sb8  1  0.46300021  0.98988104  0.12704937  1
+  O  O9  1  0.60811955  0.21013731  0.21983232  1
+  Ag  Ag10  1  0.15946701  0.65132636  0.82205290  1
+  O  O11  1  0.07872443  0.51726186  0.05645075  1
+  Ag  Ag12  1  0.75297529  0.74590790  0.53964067  1
+  Ag  Ag13  1  0.86237997  0.00697663  0.88262278  1
+  O  O14  1  0.15183114  0.99641794  0.13349371  1
+  O  O15  1  0.70097715  0.45645612  0.59998345  1
+  O  O16  1  0.14282560  0.72240674  0.54275703  1
+  Ag  Ag17  1  0.01718338  0.28133783  0.20921412  1
+  O  O18  1  0.61336833  0.77337867  0.23487149  1
+  O  O19  1  0.69997770  0.01924643  0.61458176  1

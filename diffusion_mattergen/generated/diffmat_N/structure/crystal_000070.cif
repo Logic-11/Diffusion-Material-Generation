@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Li3Tl7Hg3Te7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.89634082
+_cell_length_b   9.28996456
+_cell_length_c   8.97866185
+_cell_angle_alpha   99.03296079
+_cell_angle_beta   90.89482133
+_cell_angle_gamma   101.02602230
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li3Tl7Hg3Te7
+_chemical_formula_sum   'Li3 Tl7 Hg3 Te7'
+_cell_volume   637.76112454
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Te  Te0  1  0.16928335  0.72478217  0.29930112  1
+  Te  Te1  1  0.27239355  0.26723480  0.37166160  1
+  Li  Li2  1  0.41986632  0.56665760  0.37850860  1
+  Tl  Tl3  1  0.03386306  0.34804896  0.06588677  1
+  Te  Te4  1  0.14586036  0.94222158  0.86574644  1
+  Te  Te5  1  0.77409226  0.25338900  0.74479187  1
+  Te  Te6  1  0.65492284  0.69504076  0.63576281  1
+  Tl  Tl7  1  0.40414965  0.70871878  0.96279055  1
+  Tl  Tl8  1  0.46283877  0.97222179  0.55122691  1
+  Li  Li9  1  0.78637028  0.97772419  0.85382855  1
+  Li  Li10  1  0.28181648  0.98873723  0.18987428  1
+  Tl  Tl11  1  0.02462259  0.06611930  0.56050467  1
+  Hg  Hg12  1  0.90695649  0.71692073  0.97991872  1
+  Tl  Tl13  1  0.74542934  0.32703680  0.38275215  1
+  Tl  Tl14  1  0.06688011  0.58391577  0.62847990  1
+  Tl  Tl15  1  0.45482263  0.20972143  0.98224998  1
+  Hg  Hg16  1  0.80259448  0.78493297  0.35051009  1
+  Hg  Hg17  1  0.43740192  0.39487013  0.67688340  1
+  Te  Te18  1  0.68253994  0.00103737  0.16417196  1
+  Te  Te19  1  0.64807099  0.52282953  0.12243374  1

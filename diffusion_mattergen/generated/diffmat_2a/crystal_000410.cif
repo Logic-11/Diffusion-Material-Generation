@@ -1,0 +1,45 @@
+# generated using pymatgen
+data_Tb2Zr2CuF14
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.87921594
+_cell_length_b   6.08458788
+_cell_length_c   8.29240861
+_cell_angle_alpha   92.25828418
+_cell_angle_beta   85.92606139
+_cell_angle_gamma   91.37458882
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Tb2Zr2CuF14
+_chemical_formula_sum   'Tb2 Zr2 Cu1 F14'
+_cell_volume   295.59488736
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  F  F0  1  0.39615020  0.91819054  0.49918944  1
+  F  F1  1  0.33934432  0.90194535  0.94152063  1
+  F  F2  1  0.44787955  0.41884235  0.49114397  1
+  Zr  Zr3  1  0.67258459  0.69244027  0.48951301  1
+  Tb  Tb4  1  0.60719001  0.67270106  0.98486799  1
+  F  F5  1  0.71522963  0.67519975  0.24060616  1
+  F  F6  1  0.11755534  0.18014993  0.70964062  1
+  F  F7  1  0.96286392  0.48273674  0.50793856  1
+  Zr  Zr8  1  0.16585228  0.19631390  0.45536262  1
+  F  F9  1  0.29171601  0.54456943  0.14398502  1
+  F  F10  1  0.47310755  0.35932049  0.88659281  1
+  Cu  Cu11  1  0.07319623  0.76778239  0.14970054  1
+  Tb  Tb12  1  0.15174530  0.21583010  0.99267465  1
+  F  F13  1  0.33141661  0.09489512  0.22711514  1
+  F  F14  1  0.95824605  0.24471436  0.25037566  1
+  F  F15  1  0.92062283  0.48452103  0.95531344  1
+  F  F16  1  0.87342453  0.94345039  0.99909216  1
+  F  F17  1  0.91102290  0.94706434  0.46890891  1
+  F  F18  1  0.67109221  0.72658235  0.72486550  1

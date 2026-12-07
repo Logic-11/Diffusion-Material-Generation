@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Li3InCl6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.56169152
+_cell_length_b   6.47699823
+_cell_length_c   6.50336086
+_cell_angle_alpha   80.39176368
+_cell_angle_beta   121.16540273
+_cell_angle_gamma   109.96409473
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li3InCl6
+_chemical_formula_sum   'Li3 In1 Cl6'
+_cell_volume   222.27462848
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cl  Cl0  1  0.93057245  0.89560992  0.00060617  1
+  Cl  Cl1  1  0.57742262  0.89390850  0.33490705  1
+  In  In2  1  0.51913142  0.64701396  0.67223603  1
+  Cl  Cl3  1  0.43595654  0.39857122  0.99939799  1
+  Cl  Cl4  1  0.75703573  0.40173674  0.68307608  1
+  Li  Li5  1  0.35647371  0.14585699  0.34727839  1
+  Li  Li6  1  0.18741103  0.64785498  0.00571821  1
+  Cl  Cl7  1  0.12288173  0.39824447  0.33142507  1
+  Li  Li8  1  0.68094760  0.14703342  0.99665582  1
+  Cl  Cl9  1  0.29093704  0.89080930  0.68225509  1

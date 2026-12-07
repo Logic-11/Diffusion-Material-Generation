@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_RbZn2As
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.50129414
+_cell_length_b   3.53300074
+_cell_length_c   7.93962450
+_cell_angle_alpha   90.14004968
+_cell_angle_beta   89.81977050
+_cell_angle_gamma   90.46920562
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   RbZn2As
+_chemical_formula_sum   'Rb1 Zn2 As1'
+_cell_volume   98.20968252
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Zn  Zn0  1  0.91273636  0.45545298  0.89479655  1
+  As  As1  1  0.91116732  0.45542848  0.56444818  1
+  Zn  Zn2  1  0.41131791  0.95421219  0.70735621  1
+  Rb  Rb3  1  0.41349941  0.95363230  0.24478003  1

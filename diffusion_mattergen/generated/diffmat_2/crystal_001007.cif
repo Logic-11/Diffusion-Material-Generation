@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_In5I11
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.02910772
+_cell_length_b   7.98774186
+_cell_length_c   11.97392714
+_cell_angle_alpha   96.23450288
+_cell_angle_beta   89.66775782
+_cell_angle_gamma   98.66411299
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   In5I11
+_chemical_formula_sum   'In5 I11'
+_cell_volume   754.64415437
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  I  I0  1  0.73349065  0.84537297  0.49454898  1
+  In  In1  1  0.89811939  0.82591230  0.05163527  1
+  I  I2  1  0.26356617  0.11362763  0.58163720  1
+  I  I3  1  0.17908880  0.57686114  0.40364859  1
+  In  In4  1  0.04489302  0.75236630  0.63221729  1
+  In  In5  1  0.63241255  0.40528327  0.09811035  1
+  I  I6  1  0.55035448  0.74386775  0.12591839  1
+  I  I7  1  0.62192631  0.28902954  0.30726129  1
+  I  I8  1  0.34995520  0.67110819  0.76423645  1
+  I  I9  1  0.90611696  0.94586313  0.84860361  1
+  I  I10  1  0.81837821  0.39995700  0.67272061  1
+  I  I11  1  0.44593829  0.20929404  0.94339418  1
+  In  In12  1  0.49328658  0.48774463  0.54358858  1
+  In  In13  1  0.95651627  0.20980425  0.44241899  1
+  I  I14  1  0.98490214  0.48870778  0.03972951  1
+  I  I15  1  0.09531786  0.02467233  0.21571815  1

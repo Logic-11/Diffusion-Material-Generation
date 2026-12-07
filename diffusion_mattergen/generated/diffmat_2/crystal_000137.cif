@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_BaDyO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.38360034
+_cell_length_b   4.37962831
+_cell_length_c   8.75104715
+_cell_angle_alpha   90.07519870
+_cell_angle_beta   90.18151284
+_cell_angle_gamma   90.19807641
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BaDyO3
+_chemical_formula_sum   'Ba2 Dy2 O6'
+_cell_volume   168.00533594
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba0  1  0.28324234  0.60379714  0.81186551  1
+  O  O1  1  0.78485608  0.60398650  0.56070811  1
+  Ba  Ba2  1  0.28428102  0.60316432  0.31323650  1
+  O  O3  1  0.78479898  0.10396930  0.31228754  1
+  Dy  Dy4  1  0.78413367  0.10306810  0.06284578  1
+  O  O5  1  0.78527582  0.10323439  0.81293166  1
+  O  O6  1  0.28455657  0.10350331  0.06256446  1
+  O  O7  1  0.78665787  0.60287517  0.06458114  1
+  Dy  Dy8  1  0.78450936  0.10373245  0.56231254  1
+  O  O9  1  0.28465548  0.10552742  0.56180519  1

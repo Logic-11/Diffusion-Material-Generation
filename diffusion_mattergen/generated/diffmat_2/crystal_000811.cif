@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Sr3Ca2Zr3O12
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.86423346
+_cell_length_b   7.19537150
+_cell_length_c   7.33014308
+_cell_angle_alpha   97.85519554
+_cell_angle_beta   92.19305473
+_cell_angle_gamma   88.60855241
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sr3Ca2Zr3O12
+_chemical_formula_sum   'Sr3 Ca2 Zr3 O12'
+_cell_volume   306.11447891
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr  Sr0  1  0.11121592  0.60862029  0.77703857  1
+  Sr  Sr1  1  0.10529038  0.36815470  0.25839111  1
+  O  O2  1  0.55957496  0.70951903  0.85173655  1
+  Ca  Ca3  1  0.63147658  0.03654611  0.00282994  1
+  O  O4  1  0.03353165  0.90896428  0.97937804  1
+  Sr  Sr5  1  0.10164837  0.12765633  0.73996663  1
+  Ca  Ca6  1  0.57661879  0.69644547  0.51451731  1
+  Zr  Zr7  1  0.60878682  0.20965931  0.48631641  1
+  Zr  Zr8  1  0.10354571  0.86771643  0.25800741  1
+  O  O9  1  0.86199486  0.08925882  0.30376261  1
+  Zr  Zr10  1  0.60211635  0.52619076  0.02922448  1
+  O  O11  1  0.37861896  0.31031114  0.96723920  1
+  O  O12  1  0.86002707  0.33902162  0.96598786  1
+  O  O13  1  0.65007180  0.02979133  0.66637558  1
+  O  O14  1  0.83710301  0.42303425  0.55088955  1
+  O  O15  1  0.35829487  0.40255401  0.54959977  1
+  O  O16  1  0.34466490  0.64930356  0.20724736  1
+  O  O17  1  0.17200840  0.82670164  0.53718799  1
+  O  O18  1  0.37862018  0.07102549  0.27811027  1
+  O  O19  1  0.82857084  0.66608143  0.23969890  1

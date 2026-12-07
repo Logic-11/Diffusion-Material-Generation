@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_LuScIn3(RhO4)3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.13324393
+_cell_length_b   6.92271705
+_cell_length_c   7.35399044
+_cell_angle_alpha   88.98935490
+_cell_angle_beta   89.45392164
+_cell_angle_gamma   89.55739000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LuScIn3(RhO4)3
+_chemical_formula_sum   'Lu1 Sc1 In3 Rh3 O12'
+_cell_volume   261.27138508
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Lu  Lu0  1  0.03705489  0.89974397  0.67280310  1
+  Sc  Sc1  1  0.48403725  0.15096410  0.42386127  1
+  In  In2  1  0.57921338  0.15125999  0.92234910  1
+  Rh  Rh3  1  0.59402990  0.65256381  0.91944742  1
+  O  O4  1  0.81957829  0.40524420  0.91516733  1
+  O  O5  1  0.28232384  0.15716967  0.71886164  1
+  O  O6  1  0.78193080  0.14292237  0.23024368  1
+  In  In7  1  0.49424446  0.65162420  0.42372817  1
+  O  O8  1  0.25969031  0.39784351  0.42817432  1
+  Rh  Rh9  1  0.03624963  0.90321970  0.17337914  1
+  O  O10  1  0.29436648  0.66018254  0.11284193  1
+  O  O11  1  0.27909058  0.14449282  0.12706810  1
+  In  In12  1  0.03538923  0.40179670  0.17140043  1
+  O  O13  1  0.29307505  0.63961732  0.73469293  1
+  O  O14  1  0.25900027  0.90442777  0.41755679  1
+  Rh  Rh15  1  0.03832131  0.39968583  0.67240638  1
+  O  O16  1  0.79001164  0.65904635  0.21686980  1
+  O  O17  1  0.78350872  0.16061482  0.61447906  1
+  O  O18  1  0.78777075  0.64151365  0.62951851  1
+  O  O19  1  0.81766403  0.89806128  0.93105286  1

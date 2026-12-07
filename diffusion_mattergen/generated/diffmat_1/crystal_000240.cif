@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_TlSeO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.76574750
+_cell_length_b   5.75924662
+_cell_length_c   5.74859587
+_cell_angle_alpha   90.68304779
+_cell_angle_beta   90.52319136
+_cell_angle_gamma   90.60246524
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   TlSeO4
+_chemical_formula_sum   'Tl2 Se2 O8'
+_cell_volume   157.75567830
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.50687987  0.36356956  0.51592058  1
+  Tl  Tl1  1  0.24127272  0.69693643  0.35141101  1
+  O  O2  1  0.97565144  0.35964224  0.18711418  1
+  Tl  Tl3  1  0.23900975  0.19705309  0.85184449  1
+  O  O4  1  0.50737524  0.53172535  0.01737550  1
+  Se  Se5  1  0.74022162  0.69622707  0.85272914  1
+  O  O6  1  0.50752354  0.86439729  0.68853801  1
+  O  O7  1  0.50650233  0.03131429  0.18654577  1
+  O  O8  1  0.97225815  0.03110846  0.51832145  1
+  O  O9  1  0.97563165  0.86157066  0.01794148  1
+  Se  Se10  1  0.74104804  0.19760925  0.35141775  1
+  O  O11  1  0.97230804  0.53041840  0.68569887  1

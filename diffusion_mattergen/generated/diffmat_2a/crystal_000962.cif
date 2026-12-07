@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_RhC3N2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.25352183
+_cell_length_b   3.24845435
+_cell_length_c   7.19866117
+_cell_angle_alpha   100.74206682
+_cell_angle_beta   101.06923634
+_cell_angle_gamma   60.93445117
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   RhC3N2
+_chemical_formula_sum   'Rh1 C3 N2'
+_cell_volume   64.87779128
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  C  C0  1  0.04960071  0.59452915  0.46295568  1
+  C  C1  1  0.11497342  0.65658820  0.64202464  1
+  Rh  Rh2  1  0.55179209  0.09247210  0.96253669  1
+  N  N3  1  0.93005466  0.47190160  0.11053317  1
+  C  C4  1  0.98960471  0.53039432  0.28426152  1
+  N  N5  1  0.17333731  0.71496743  0.81477427  1

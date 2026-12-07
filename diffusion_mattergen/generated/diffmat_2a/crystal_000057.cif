@@ -1,0 +1,31 @@
+# generated using pymatgen
+data_Si2Ni3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.78005414
+_cell_length_b   3.78575210
+_cell_length_c   4.83424810
+_cell_angle_alpha   90.32609867
+_cell_angle_beta   90.02142002
+_cell_angle_gamma   119.72072492
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Si2Ni3
+_chemical_formula_sum   'Si2 Ni3'
+_cell_volume   60.07794838
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ni  Ni0  1  0.99642241  0.94537389  0.54816431  1
+  Ni  Ni1  1  0.33003059  0.61037570  0.80100304  1
+  Si  Si2  1  0.99510837  0.94468880  0.04499387  1
+  Ni  Ni3  1  0.32908565  0.61094588  0.28991544  1
+  Si  Si4  1  0.66478968  0.27804795  0.54103696  1

@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_DyPO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.63375818
+_cell_length_b   4.59985392
+_cell_length_c   7.08622597
+_cell_angle_alpha   89.82497928
+_cell_angle_beta   89.78891988
+_cell_angle_gamma   97.56398910
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   DyPO4
+_chemical_formula_sum   'Dy2 P2 O8'
+_cell_volume   149.72389690
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Dy  Dy0  1  0.25456700  0.80489832  0.90005904  1
+  O  O1  1  0.91319895  0.46535271  0.72612637  1
+  O  O2  1  0.78284353  0.98229873  0.90175354  1
+  P  P3  1  0.47269574  0.01893201  0.40319142  1
+  O  O4  1  0.43003258  0.33511016  0.90139401  1
+  P  P5  1  0.76039261  0.31275088  0.90279418  1
+  O  O6  1  0.80246258  0.99766695  0.40136412  1
+  O  O7  1  0.31345046  0.86674333  0.57849163  1
+  Dy  Dy8  1  0.97777742  0.52851361  0.40021810  1
+  O  O9  1  0.44703603  0.35163927  0.40003523  1
+  O  O10  1  0.31959683  0.86577541  0.22547981  1
+  O  O11  1  0.91338462  0.46746203  0.07861475  1

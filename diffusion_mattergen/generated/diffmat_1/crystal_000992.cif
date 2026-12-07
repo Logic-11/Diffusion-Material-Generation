@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_LiNi2Ge2O7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.04769901
+_cell_length_b   5.59630845
+_cell_length_c   5.38114832
+_cell_angle_alpha   97.83026041
+_cell_angle_beta   99.11157936
+_cell_angle_gamma   103.08150655
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiNi2Ge2O7
+_chemical_formula_sum   'Li1 Ni2 Ge2 O7'
+_cell_volume   143.83701487
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.27643290  0.64560348  0.14194736  1
+  Li  Li1  1  0.54529756  0.70235592  0.49268341  1
+  O  O2  1  0.19429347  0.43705311  0.64107239  1
+  O  O3  1  0.73948085  0.37213174  0.21523087  1
+  Ge  Ge4  1  0.88004833  0.23069234  0.45682237  1
+  O  O5  1  0.66457945  0.15724364  0.68963933  1
+  O  O6  1  0.18477324  0.12428664  0.97642851  1
+  Ni  Ni7  1  0.47080639  0.38700044  0.90906996  1
+  O  O8  1  0.77141017  0.64230168  0.83795547  1
+  O  O9  1  0.90983796  0.92232168  0.35383290  1
+  Ge  Ge10  1  0.05116067  0.84801787  0.07425886  1
+  Ni  Ni11  1  0.97064656  0.37058276  0.94564050  1

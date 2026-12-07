@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_Ca3H2C
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.72075323
+_cell_length_b   3.70118783
+_cell_length_c   8.79781084
+_cell_angle_alpha   88.67032713
+_cell_angle_beta   89.27041432
+_cell_angle_gamma   118.46643722
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ca3H2C
+_chemical_formula_sum   'Ca3 H2 C1'
+_cell_volume   106.44051505
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  C  C0  1  0.95244038  0.00781550  0.23476020  1
+  H  H1  1  0.61835885  0.33926702  0.57917374  1
+  H  H2  1  0.28161511  0.67604303  0.89123070  1
+  Ca  Ca3  1  0.28585175  0.67334956  0.39438036  1
+  Ca  Ca4  1  0.61622518  0.34117094  0.08044755  1
+  Ca  Ca5  1  0.95255941  0.00828877  0.73717731  1

@@ -1,0 +1,33 @@
+# generated using pymatgen
+data_K2BaAgTe3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.84658186
+_cell_length_b   4.88680320
+_cell_length_c   13.80644777
+_cell_angle_alpha   100.56091649
+_cell_angle_beta   90.28432338
+_cell_angle_gamma   120.11194689
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   K2BaAgTe3
+_chemical_formula_sum   'K2 Ba1 Ag1 Te3'
+_cell_volume   276.26356894
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ag  Ag0  1  0.03769092  0.22830699  0.05611217  1
+  K  K1  1  0.63668591  0.43102527  0.86550355  1
+  K  K2  1  0.76828969  0.68620908  0.24027392  1
+  Te  Te3  1  0.48941568  0.12952267  0.40706947  1
+  Ba  Ba4  1  0.20421672  0.56139278  0.55791038  1
+  Te  Te5  1  0.36714104  0.88507688  0.04434801  1
+  Te  Te6  1  0.91939598  0.99486548  0.70787948  1

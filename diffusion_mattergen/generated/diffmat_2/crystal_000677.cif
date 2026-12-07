@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_CdSnAu5S2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.82382143
+_cell_length_b   3.87592000
+_cell_length_c   17.36341440
+_cell_angle_alpha   90.35067112
+_cell_angle_beta   89.92666395
+_cell_angle_gamma   120.64742355
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CdSnAu5S2
+_chemical_formula_sum   'Cd1 Sn1 Au5 S2'
+_cell_volume   221.39032168
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Au  Au0  1  0.89370942  0.39280698  0.41032237  1
+  Cd  Cd1  1  0.89411056  0.38725948  0.97191548  1
+  Sn  Sn2  1  0.56018269  0.73064905  0.50876874  1
+  Au  Au3  1  0.89581615  0.39032564  0.19112261  1
+  S  S4  1  0.56088835  0.72009546  0.91107744  1
+  Au  Au5  1  0.56131238  0.72694308  0.29583696  1
+  S  S6  1  0.55655283  0.73120612  0.67561626  1
+  Au  Au7  1  0.89198887  0.39434117  0.62727505  1
+  Au  Au8  1  0.56253546  0.72235149  0.08454857  1

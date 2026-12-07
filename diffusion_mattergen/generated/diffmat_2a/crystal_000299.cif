@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Hf2As5Ir3Pt2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.76390240
+_cell_length_b   5.52365552
+_cell_length_c   9.88702271
+_cell_angle_alpha   91.99202280
+_cell_angle_beta   90.25221091
+_cell_angle_gamma   90.20074903
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Hf2As5Ir3Pt2
+_chemical_formula_sum   'Hf2 As5 Ir3 Pt2'
+_cell_volume   205.42856074
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ir  Ir0  1  0.68702304  0.66748983  0.35612217  1
+  As  As1  1  0.18714057  0.94277084  0.36063156  1
+  As  As2  1  0.68754691  0.68052304  0.61696368  1
+  As  As3  1  0.68754089  0.65486938  0.09813959  1
+  Hf  Hf4  1  0.68709266  0.16207193  0.17414752  1
+  Ir  Ir5  1  0.18798557  0.40950620  0.99505037  1
+  Pt  Pt6  1  0.18739255  0.90517110  0.99144340  1
+  As  As7  1  0.18700057  0.39415661  0.35621431  1
+  Hf  Hf8  1  0.68654275  0.17422231  0.53978848  1
+  Ir  Ir9  1  0.18655348  0.92677939  0.71938312  1
+  As  As10  1  0.68708438  0.16719140  0.85718316  1
+  Pt  Pt11  1  0.18670003  0.42821991  0.72073698  1

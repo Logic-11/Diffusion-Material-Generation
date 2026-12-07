@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_NbAg2Se3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.41756125
+_cell_length_b   8.72611222
+_cell_length_c   7.69263073
+_cell_angle_alpha   126.06984316
+_cell_angle_beta   99.56061936
+_cell_angle_gamma   105.74806573
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NbAg2Se3
+_chemical_formula_sum   'Nb2 Ag4 Se6'
+_cell_volume   351.73463116
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Nb  Nb0  1  0.71542704  0.76644772  0.30819985  1
+  Ag  Ag1  1  0.32597527  0.60070068  0.67346925  1
+  Ag  Ag2  1  0.39487875  0.10618686  0.63746446  1
+  Se  Se3  1  0.02881321  0.80039006  0.22746089  1
+  Ag  Ag4  1  0.70312244  0.00205576  0.80506027  1
+  Nb  Nb5  1  0.05359193  0.67275953  0.44820863  1
+  Se  Se6  1  0.72711486  0.62728184  0.50123632  1
+  Se  Se7  1  0.34218058  0.96188056  0.85858154  1
+  Se  Se8  1  0.41345012  0.49354133  0.90784955  1
+  Se  Se9  1  0.04110156  0.31231320  0.22672229  1
+  Se  Se10  1  0.71895999  0.11601514  0.51571500  1
+  Ag  Ag11  1  0.05058227  0.40691283  0.95179546  1

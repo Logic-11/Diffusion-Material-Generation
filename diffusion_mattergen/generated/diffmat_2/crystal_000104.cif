@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_BaSrTbBiO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.10578293
+_cell_length_b   6.10669740
+_cell_length_c   6.12998708
+_cell_angle_alpha   59.83124070
+_cell_angle_beta   59.86085272
+_cell_angle_gamma   60.01272676
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BaSrTbBiO6
+_chemical_formula_sum   'Ba1 Sr1 Tb1 Bi1 O6'
+_cell_volume   161.25726473
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba0  1  0.18127871  0.13977012  0.84514976  1
+  O  O1  1  0.17389303  0.64723223  0.83766609  1
+  Bi  Bi2  1  0.93098170  0.88981462  0.59543556  1
+  O  O3  1  0.68853712  0.64707822  0.83929479  1
+  Sr  Sr4  1  0.68093163  0.64024985  0.34563565  1
+  O  O5  1  0.17450906  0.64811355  0.35139871  1
+  Tb  Tb6  1  0.43094975  0.38983020  0.09528401  1
+  O  O7  1  0.68832159  0.13323322  0.35223174  1
+  O  O8  1  0.69045073  0.13345580  0.83716977  1
+  O  O9  1  0.17428483  0.13297901  0.35140076  1

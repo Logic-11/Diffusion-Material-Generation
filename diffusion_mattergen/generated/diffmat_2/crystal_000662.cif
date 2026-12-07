@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_Y5Zn2Sb
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.22700542
+_cell_length_b   6.95745991
+_cell_length_c   8.22129917
+_cell_angle_alpha   105.23484728
+_cell_angle_beta   90.03503683
+_cell_angle_gamma   107.81959937
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Y5Zn2Sb
+_chemical_formula_sum   'Y5 Zn2 Sb1'
+_cell_volume   221.22738467
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Zn  Zn0  1  0.96249431  0.00934544  0.30800521  1
+  Y  Y1  1  0.48395252  0.04730877  0.62670279  1
+  Sb  Sb2  1  0.12506241  0.33104497  0.88446307  1
+  Y  Y3  1  0.83704853  0.75453943  0.87832588  1
+  Y  Y4  1  0.30466673  0.69185239  0.21331495  1
+  Y  Y5  1  0.56992590  0.22295532  0.14595665  1
+  Y  Y6  1  0.17909165  0.44157070  0.53607118  1
+  Zn  Zn7  1  0.81044137  0.70450163  0.47464815  1

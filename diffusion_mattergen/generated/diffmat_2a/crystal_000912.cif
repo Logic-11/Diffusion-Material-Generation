@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Ba5Sr2Cl13
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.25789790
+_cell_length_b   9.09703761
+_cell_length_c   9.41414690
+_cell_angle_alpha   97.32274498
+_cell_angle_beta   91.04847930
+_cell_angle_gamma   105.39601743
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba5Sr2Cl13
+_chemical_formula_sum   'Ba5 Sr2 Cl13'
+_cell_volume   675.26720302
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba0  1  0.72841305  0.59434336  0.24431756  1
+  Cl  Cl1  1  0.91098225  0.95730132  0.14270219  1
+  Ba  Ba2  1  0.09664269  0.23506220  0.39766192  1
+  Cl  Cl3  1  0.83772504  0.30995646  0.97128767  1
+  Cl  Cl4  1  0.71752518  0.25210869  0.36980906  1
+  Sr  Sr5  1  0.29375249  0.75196356  0.54814601  1
+  Cl  Cl6  1  0.01788399  0.50599897  0.65745199  1
+  Cl  Cl7  1  0.09759256  0.54716384  0.26309586  1
+  Cl  Cl8  1  0.36600903  0.29278561  0.12623124  1
+  Ba  Ba9  1  0.63161618  0.33380780  0.69316852  1
+  Ba  Ba10  1  0.92661226  0.91047198  0.81167305  1
+  Sr  Sr11  1  0.20428391  0.48590907  0.95278651  1
+  Ba  Ba12  1  0.56050664  0.02797538  0.06657512  1
+  Cl  Cl13  1  0.59177685  0.62277645  0.92271662  1
+  Cl  Cl14  1  0.23203512  0.21339606  0.73252159  1
+  Cl  Cl15  1  0.47326937  0.51915920  0.50761628  1
+  Cl  Cl16  1  0.48398459  0.82061285  0.29356539  1
+  Cl  Cl17  1  0.60289532  0.98595089  0.70480621  1
+  Cl  Cl18  1  0.23488295  0.81037748  0.90054524  1
+  Cl  Cl19  1  0.99334782  0.86742473  0.49165630  1

@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_MgNi3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.18813556
+_cell_length_b   5.18660842
+_cell_length_c   5.76866281
+_cell_angle_alpha   76.78499771
+_cell_angle_beta   103.04564079
+_cell_angle_gamma   90.76053169
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   MgNi3
+_chemical_formula_sum   'Mg3 Ni9'
+_cell_volume   147.09684115
+_cell_formula_units_Z   3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mg  Mg0  1  0.53259987  0.77227962  0.35135207  1
+  Ni  Ni1  1  0.87583840  0.42620450  0.66858906  1
+  Ni  Ni2  1  0.70338321  0.10309221  0.99504977  1
+  Ni  Ni3  1  0.36685938  0.42819044  0.67294931  1
+  Ni  Ni4  1  0.87749273  0.93931812  0.67334986  1
+  Ni  Ni5  1  0.20252842  0.10431093  0.99146092  1
+  Mg  Mg6  1  0.70042223  0.60757309  0.97946799  1
+  Ni  Ni7  1  0.54389191  0.26409584  0.34327617  1
+  Ni  Ni8  1  0.37131953  0.93629462  0.67996514  1
+  Ni  Ni9  1  0.03931922  0.76694781  0.34274527  1
+  Mg  Mg10  1  0.04889877  0.25719509  0.34233433  1
+  Ni  Ni11  1  0.20209865  0.60397577  0.99074233  1

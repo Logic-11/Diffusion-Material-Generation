@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_EuGeAu
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.49896740
+_cell_length_b   6.22335652
+_cell_length_c   6.20212729
+_cell_angle_alpha   76.87456177
+_cell_angle_beta   110.72627626
+_cell_angle_gamma   111.20597494
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   EuGeAu
+_chemical_formula_sum   'Eu2 Ge2 Au2'
+_cell_volume   150.43486471
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Au  Au0  1  0.71044433  0.86735016  0.47981051  1
+  Eu  Eu1  1  0.96135294  0.45147878  0.39713481  1
+  Eu  Eu2  1  0.46291181  0.95350486  0.89698738  1
+  Ge  Ge3  1  0.20971686  0.03438197  0.31322002  1
+  Au  Au4  1  0.21339506  0.37111628  0.98496401  1
+  Ge  Ge5  1  0.71591777  0.53691834  0.81511557  1

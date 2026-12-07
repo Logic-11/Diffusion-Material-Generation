@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_SbAs4Rh4Se3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.07663916
+_cell_length_b   6.06771085
+_cell_length_c   6.08021117
+_cell_angle_alpha   89.83652660
+_cell_angle_beta   89.73528675
+_cell_angle_gamma   90.18098496
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SbAs4Rh4Se3
+_chemical_formula_sum   'Sb1 As4 Rh4 Se3'
+_cell_volume   224.18079222
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Se  Se0  1  0.56633526  0.75271070  0.03539246  1
+  Se  Se1  1  0.30761933  0.25925422  0.79591304  1
+  Rh  Rh2  1  0.18382986  0.13613127  0.42658377  1
+  Sb  Sb3  1  0.06061396  0.01086549  0.04437601  1
+  Rh  Rh4  1  0.18407419  0.62932003  0.91710109  1
+  As  As5  1  0.30270362  0.75454849  0.53865832  1
+  As  As6  1  0.06793169  0.51696271  0.30348164  1
+  As  As7  1  0.80630857  0.51714528  0.79884231  1
+  Rh  Rh8  1  0.68156761  0.13998726  0.91220653  1
+  As  As9  1  0.80430532  0.01831315  0.53899837  1
+  Se  Se10  1  0.56704968  0.25467721  0.29887867  1
+  Rh  Rh11  1  0.68720853  0.63893402  0.42335784  1

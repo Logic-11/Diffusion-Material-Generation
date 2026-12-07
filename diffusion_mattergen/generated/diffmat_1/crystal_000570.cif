@@ -1,0 +1,31 @@
+# generated using pymatgen
+data_Lu(SiIr)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.99997591
+_cell_length_b   3.98282683
+_cell_length_c   5.64173863
+_cell_angle_alpha   110.69306356
+_cell_angle_beta   111.06180302
+_cell_angle_gamma   90.16262550
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Lu(SiIr)2
+_chemical_formula_sum   'Lu1 Si2 Ir2'
+_cell_volume   77.59158579
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Lu  Lu0  1  0.29416141  0.23233055  0.71279007  1
+  Si  Si1  1  0.67599672  0.61332816  0.47606626  1
+  Si  Si2  1  0.91228700  0.85172719  0.94926673  1
+  Ir  Ir3  1  0.04401140  0.48204419  0.21401775  1
+  Ir  Ir4  1  0.54292685  0.98206097  0.21139246  1

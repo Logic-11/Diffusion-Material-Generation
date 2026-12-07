@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_CeAlFe3Rh
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.26754157
+_cell_length_b   5.17409143
+_cell_length_c   5.17975467
+_cell_angle_alpha   119.86484061
+_cell_angle_beta   89.57813581
+_cell_angle_gamma   89.92417086
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CeAlFe3Rh
+_chemical_formula_sum   'Ce1 Al1 Fe3 Rh1'
+_cell_volume   99.17965649
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Al  Al0  1  0.80720401  0.15585507  0.19948414  1
+  Ce  Ce1  1  0.30660823  0.65794384  0.69876820  1
+  Fe  Fe2  1  0.30798343  0.33094484  0.02646502  1
+  Rh  Rh3  1  0.30759507  0.98888803  0.36828679  1
+  Fe  Fe4  1  0.80710161  0.15828939  0.70825094  1
+  Fe  Fe5  1  0.80688947  0.64884704  0.19745688  1

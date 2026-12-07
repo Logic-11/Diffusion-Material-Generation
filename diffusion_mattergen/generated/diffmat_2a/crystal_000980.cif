@@ -1,0 +1,33 @@
+# generated using pymatgen
+data_CuPF5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.15270306
+_cell_length_b   4.04137025
+_cell_length_c   5.17018217
+_cell_angle_alpha   113.20991107
+_cell_angle_beta   81.93913060
+_cell_angle_gamma   113.02194515
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CuPF5
+_chemical_formula_sum   'Cu1 P1 F5'
+_cell_volume   91.05706339
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cu  Cu0  1  0.53644329  0.27339831  0.29022023  1
+  F  F1  1  0.21929161  0.23500904  0.60635144  1
+  F  F2  1  0.85398525  0.23697940  0.97626430  1
+  P  P3  1  0.03253307  0.02236278  0.79042405  1
+  F  F4  1  0.84953386  0.62545735  0.60312665  1
+  F  F5  1  0.53658086  0.77341717  0.28981087  1
+  F  F6  1  0.22158949  0.99419618  0.97379375  1

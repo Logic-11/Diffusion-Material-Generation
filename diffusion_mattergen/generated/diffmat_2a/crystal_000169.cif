@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_PrTl9
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.83286975
+_cell_length_b   4.83702121
+_cell_length_c   13.18469609
+_cell_angle_alpha   79.52353529
+_cell_angle_beta   90.08829544
+_cell_angle_gamma   90.01979384
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   PrTl9
+_chemical_formula_sum   'Pr1 Tl9'
+_cell_volume   303.07620326
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Tl  Tl0  1  0.21080990  0.05292170  0.51347172  1
+  Pr  Pr1  1  0.21158203  0.64994532  0.31568623  1
+  Tl  Tl2  1  0.71213478  0.74880123  0.12104093  1
+  Tl  Tl3  1  0.71280730  0.34765977  0.91986924  1
+  Tl  Tl4  1  0.21252291  0.24616079  0.12118696  1
+  Tl  Tl5  1  0.71067941  0.94908082  0.71679932  1
+  Tl  Tl6  1  0.71171188  0.55076694  0.51318270  1
+  Tl  Tl7  1  0.71273017  0.14977199  0.31911403  1
+  Tl  Tl8  1  0.21058068  0.84591568  0.92312890  1
+  Tl  Tl9  1  0.21321313  0.44866052  0.71625417  1

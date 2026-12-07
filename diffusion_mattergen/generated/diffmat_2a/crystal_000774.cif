@@ -1,0 +1,37 @@
+# generated using pymatgen
+data_Gd3Cl8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.65828185
+_cell_length_b   6.66527053
+_cell_length_c   6.68189959
+_cell_angle_alpha   89.97393312
+_cell_angle_beta   89.81219334
+_cell_angle_gamma   89.37439479
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Gd3Cl8
+_chemical_formula_sum   'Gd3 Cl8'
+_cell_volume   296.51839550
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Gd  Gd0  1  0.92622930  0.68588781  0.55901802  1
+  Cl  Cl1  1  0.68227303  0.44118887  0.30168414  1
+  Gd  Gd2  1  0.42626682  0.68561721  0.05661804  1
+  Cl  Cl3  1  0.17083476  0.93013328  0.81289458  1
+  Cl  Cl4  1  0.16954990  0.92936975  0.30170533  1
+  Cl  Cl5  1  0.68387198  0.44282210  0.81431538  1
+  Cl  Cl6  1  0.16880843  0.44145170  0.81484938  1
+  Cl  Cl7  1  0.17018944  0.44050086  0.30126297  1
+  Cl  Cl8  1  0.68300682  0.92948103  0.30025175  1
+  Gd  Gd9  1  0.92639923  0.18567452  0.05840913  1
+  Cl  Cl10  1  0.68153781  0.92949164  0.81364673  1

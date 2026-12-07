@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_MnGeRh2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.01331401
+_cell_length_b   3.59309317
+_cell_length_c   5.39005092
+_cell_angle_alpha   88.93712200
+_cell_angle_beta   89.12108877
+_cell_angle_gamma   88.61998276
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   MnGeRh2
+_chemical_formula_sum   'Mn1 Ge1 Rh2'
+_cell_volume   58.32527708
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rh  Rh0  1  0.38130000  0.94421679  0.54171771  1
+  Mn  Mn1  1  0.38103527  0.94253498  0.02776772  1
+  Ge  Ge2  1  0.88133663  0.44333541  0.74817145  1
+  Rh  Rh3  1  0.88194460  0.44366217  0.23257975  1

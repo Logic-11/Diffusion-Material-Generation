@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_La3Ga5Ni4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.20888035
+_cell_length_b   6.98485817
+_cell_length_c   8.11848696
+_cell_angle_alpha   104.30082229
+_cell_angle_beta   90.04430522
+_cell_angle_gamma   89.90970645
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   La3Ga5Ni4
+_chemical_formula_sum   'La3 Ga5 Ni4'
+_cell_volume   231.27459821
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  La  La0  1  0.44445935  0.30790919  0.32520378  1
+  Ga  Ga1  1  0.94651920  0.68408370  0.36328810  1
+  Ni  Ni2  1  0.44491741  0.41847393  0.69538260  1
+  La  La3  1  0.94718337  0.58144158  0.98025632  1
+  Ga  Ga4  1  0.94382828  0.20304577  0.64459902  1
+  Ni  Ni5  1  0.94848222  0.98474818  0.28476056  1
+  Ni  Ni6  1  0.44666561  0.76305699  0.26190156  1
+  Ga  Ga7  1  0.94797456  0.09768572  0.98235065  1
+  Ga  Ga8  1  0.94408715  0.53544110  0.60152996  1
+  Ni  Ni9  1  0.44724381  0.23134755  0.90617722  1
+  La  La10  1  0.44554925  0.88873941  0.64060760  1
+  Ga  Ga11  1  0.44832483  0.93608510  0.05466396  1

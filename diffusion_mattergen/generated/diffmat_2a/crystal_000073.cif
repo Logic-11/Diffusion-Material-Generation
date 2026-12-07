@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_La2PrSmHoSc
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.63169472
+_cell_length_b   3.64207540
+_cell_length_c   17.49071383
+_cell_angle_alpha   89.84509586
+_cell_angle_beta   89.92023500
+_cell_angle_gamma   119.66390979
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   La2PrSmHoSc
+_chemical_formula_sum   'La2 Pr1 Sm1 Ho1 Sc1'
+_cell_volume   201.02662134
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sm  Sm0  1  0.81589246  0.65605700  0.78521109  1
+  Pr  Pr1  1  0.81538039  0.65745193  0.47262967  1
+  La  La2  1  0.14790322  0.32065588  0.95667845  1
+  Sc  Sc3  1  0.48216546  0.98738796  0.63044864  1
+  La  La4  1  0.81444728  0.65793878  0.14121237  1
+  Ho  Ho5  1  0.14746049  0.32368091  0.30416980  1

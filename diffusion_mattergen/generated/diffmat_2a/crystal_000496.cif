@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Ce3Ge8Ir
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.35674403
+_cell_length_b   4.36153568
+_cell_length_c   13.56815097
+_cell_angle_alpha   80.67072989
+_cell_angle_beta   90.01057288
+_cell_angle_gamma   89.96915367
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ce3Ge8Ir
+_chemical_formula_sum   'Ce3 Ge8 Ir1'
+_cell_volume   254.41302005
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ce  Ce0  1  0.78605694  0.38979253  0.75633007  1
+  Ce  Ce1  1  0.28413796  0.06994007  0.39167750  1
+  Ce  Ce2  1  0.28402182  0.25041968  0.03327298  1
+  Ge  Ge3  1  0.28594932  0.48507184  0.56409031  1
+  Ge  Ge4  1  0.78601795  0.98477405  0.56552255  1
+  Ge  Ge5  1  0.78439647  0.55682921  0.41972694  1
+  Ge  Ge6  1  0.78291869  0.15583427  0.22140521  1
+  Ge  Ge7  1  0.28597277  0.84982139  0.83899480  1
+  Ge  Ge8  1  0.78508115  0.80081773  0.93270892  1
+  Ge  Ge9  1  0.28295058  0.65678829  0.21980947  1
+  Ir  Ir10  1  0.28623882  0.94091213  0.65362906  1
+  Ge  Ge11  1  0.78242308  0.71094197  0.11138678  1

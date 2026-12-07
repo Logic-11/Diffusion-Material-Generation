@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_Al11Fe3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.88687258
+_cell_length_b   6.88550079
+_cell_length_c   6.85706969
+_cell_angle_alpha   76.25715389
+_cell_angle_beta   69.71699272
+_cell_angle_gamma   68.71134022
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Al11Fe3
+_chemical_formula_sum   'Al11 Fe3'
+_cell_volume   200.00144784
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Al  Al0  1  0.60253185  0.21896777  0.02005204  1
+  Al  Al1  1  0.76640236  0.74714804  0.21859822  1
+  Fe  Fe2  1  0.38708213  0.62549102  0.09873369  1
+  Al  Al3  1  0.65399194  0.54812437  0.69339103  1
+  Al  Al4  1  0.12153254  0.70129412  0.50085098  1
+  Al  Al5  1  0.00814977  0.50244308  0.97696531  1
+  Al  Al6  1  0.14570741  0.86828125  0.85268402  1
+  Al  Al7  1  0.88628429  0.12585083  0.59764749  1
+  Al  Al8  1  0.51070929  0.99869883  0.47226021  1
+  Al  Al9  1  0.26128826  0.25286007  0.72320843  1
+  Fe  Fe10  1  0.12951733  0.37086439  0.35172418  1
+  Al  Al11  1  0.62990081  0.37724453  0.33892226  1
+  Al  Al12  1  0.17080711  0.03104896  0.17388025  1
+  Fe  Fe13  1  0.64234841  0.87957519  0.84302235  1

@@ -1,0 +1,41 @@
+# generated using pymatgen
+data_RbNd2Zr3O9
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.78514563
+_cell_length_b   5.94215053
+_cell_length_c   7.19370332
+_cell_angle_alpha   84.86976493
+_cell_angle_beta   68.81252968
+_cell_angle_gamma   91.21600300
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   RbNd2Zr3O9
+_chemical_formula_sum   'Rb1 Nd2 Zr3 O9'
+_cell_volume   229.27032206
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.97263497  0.32201520  0.02127772  1
+  O  O1  1  0.31696290  0.09782065  0.21008238  1
+  Nd  Nd2  1  0.70042962  0.00635889  0.21470127  1
+  O  O3  1  0.36991400  0.81956655  0.52185732  1
+  Rb  Rb4  1  0.37418377  0.03155984  0.83947730  1
+  Nd  Nd5  1  0.18478122  0.46695623  0.21932521  1
+  Zr  Zr6  1  0.06775890  0.99914467  0.51730782  1
+  O  O7  1  0.52530390  0.49974284  0.81834352  1
+  O  O8  1  0.23823631  0.32506865  0.54223657  1
+  Zr  Zr9  1  0.80446357  0.55709738  0.91070294  1
+  O  O10  1  0.90185779  0.74293321  0.40233248  1
+  O  O11  1  0.58478057  0.61089236  0.19295768  1
+  O  O12  1  0.80237657  0.23331177  0.44564146  1
+  Zr  Zr13  1  0.55389786  0.51612616  0.51961970  1
+  O  O14  1  0.88125020  0.90147471  0.82900220  1

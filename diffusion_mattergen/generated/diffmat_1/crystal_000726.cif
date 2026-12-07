@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_Li2PrSn
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.98098647
+_cell_length_b   4.97971115
+_cell_length_c   4.97948760
+_cell_angle_alpha   59.98629979
+_cell_angle_beta   59.99501901
+_cell_angle_gamma   60.00364975
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li2PrSn
+_chemical_formula_sum   'Li2 Pr1 Sn1'
+_cell_volume   87.32524486
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.62478226  0.31922361  0.66434318  1
+  Pr  Pr1  1  0.87474620  0.56974196  0.91386729  1
+  Li  Li2  1  0.12503780  0.81951255  0.16481684  1
+  Sn  Sn3  1  0.37504774  0.06937943  0.41424015  1

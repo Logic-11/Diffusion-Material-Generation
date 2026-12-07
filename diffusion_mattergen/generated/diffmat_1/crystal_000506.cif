@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_ScAlRh2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.40728852
+_cell_length_b   4.40365060
+_cell_length_c   4.40495857
+_cell_angle_alpha   60.43180206
+_cell_angle_beta   60.38549887
+_cell_angle_gamma   60.44741551
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ScAlRh2
+_chemical_formula_sum   'Sc1 Al1 Rh2'
+_cell_volume   61.02828099
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sc  Sc0  1  0.20877996  0.47378474  0.26220024  1
+  Rh  Rh1  1  0.45966202  0.72533548  0.51226556  1
+  Al  Al2  1  0.70965308  0.97449732  0.76280010  1
+  Rh  Rh3  1  0.95904976  0.22422133  0.01337035  1

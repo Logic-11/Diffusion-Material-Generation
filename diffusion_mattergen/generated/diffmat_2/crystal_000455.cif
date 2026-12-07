@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_Hf(AlNi2)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.98118982
+_cell_length_b   6.48862028
+_cell_length_c   7.45053342
+_cell_angle_alpha   77.85470676
+_cell_angle_beta   90.35068391
+_cell_angle_gamma   72.77999875
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Hf(AlNi2)2
+_chemical_formula_sum   'Hf2 Al4 Ni8'
+_cell_volume   179.24044991
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ni  Ni0  1  0.70665842  0.10740735  0.82678968  1
+  Ni  Ni1  1  0.93352753  0.65362173  0.47585076  1
+  Al  Al2  1  0.87313372  0.77420926  0.11571506  1
+  Ni  Ni3  1  0.10060735  0.31740883  0.74633873  1
+  Ni  Ni4  1  0.40033993  0.71885866  0.28555652  1
+  Ni  Ni5  1  0.73169547  0.05595206  0.29196775  1
+  Al  Al6  1  0.20818211  0.10378288  0.08434426  1
+  Hf  Hf7  1  0.26345417  0.99122608  0.53588039  1
+  Al  Al8  1  0.90192133  0.71584040  0.77749187  1
+  Al  Al9  1  0.58798879  0.34155646  0.48679003  1
+  Ni  Ni10  1  0.32831994  0.86063594  0.89993519  1
+  Ni  Ni11  1  0.47790933  0.56560999  0.67996830  1
+  Hf  Hf12  1  0.54189277  0.43739447  0.03741313  1
+  Ni  Ni13  1  0.07258384  0.37594509  0.28289589  1

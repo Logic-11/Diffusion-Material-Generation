@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Er3SiBRu2C3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.61690962
+_cell_length_b   5.89456231
+_cell_length_c   6.94377953
+_cell_angle_alpha   99.76925314
+_cell_angle_beta   89.87798200
+_cell_angle_gamma   90.16533184
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Er3SiBRu2C3
+_chemical_formula_sum   'Er3 Si1 B1 Ru2 C3'
+_cell_volume   145.89451478
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  C  C0  1  0.37443554  0.95239419  0.01879513  1
+  Ru  Ru1  1  0.37500128  0.33500102  0.67232275  1
+  Si  Si2  1  0.87459350  0.54237562  0.59639913  1
+  Ru  Ru3  1  0.37466910  0.67177737  0.41008028  1
+  Er  Er4  1  0.87415975  0.99785334  0.75789487  1
+  Er  Er5  1  0.87537217  0.59650314  0.03039673  1
+  B  B6  1  0.37548810  0.22865525  0.99955809  1
+  C  C7  1  0.37657756  0.41594940  0.18531083  1
+  C  C8  1  0.37442857  0.01782293  0.51028603  1
+  Er  Er9  1  0.87401998  0.14289011  0.29092398  1

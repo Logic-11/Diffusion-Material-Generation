@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_Mg3(Al2Si)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.13716010
+_cell_length_b   5.79922849
+_cell_length_c   11.17002079
+_cell_angle_alpha   81.92078184
+_cell_angle_beta   90.07798302
+_cell_angle_gamma   73.33837417
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Mg3(Al2Si)2
+_chemical_formula_sum   'Mg6 Al8 Si4'
+_cell_volume   315.33211783
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mg  Mg0  1  0.74889928  0.16297163  0.47509825  1
+  Mg  Mg1  1  0.41246819  0.16316643  0.81017464  1
+  Al  Al2  1  0.29685932  0.50836551  0.58028740  1
+  Mg  Mg3  1  0.96114701  0.99165547  0.92703992  1
+  Si  Si4  1  0.85373926  0.83668125  0.70011955  1
+  Si  Si5  1  0.64150238  0.48884305  0.25420561  1
+  Mg  Mg6  1  0.86194122  0.34096086  0.69284624  1
+  Al  Al7  1  0.96622670  0.49293697  0.92482215  1
+  Al  Al8  1  0.07804865  0.16464052  0.14517872  1
+  Mg  Mg9  1  0.63163257  0.98242670  0.25458500  1
+  Al  Al10  1  0.30168474  0.99881542  0.58224982  1
+  Si  Si11  1  0.18383282  0.83410561  0.36289442  1
+  Al  Al12  1  0.52184117  0.32783827  0.03840913  1
+  Mg  Mg13  1  0.41177619  0.66373336  0.80920941  1
+  Al  Al14  1  0.08116435  0.65329397  0.14408535  1
+  Si  Si15  1  0.74293822  0.66525292  0.48089528  1
+  Al  Al16  1  0.19203955  0.33899015  0.36260283  1
+  Al  Al17  1  0.52102494  0.81934398  0.03818266  1

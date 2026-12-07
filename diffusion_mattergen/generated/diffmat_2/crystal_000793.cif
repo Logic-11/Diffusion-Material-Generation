@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_Ce2EuIn
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.79712852
+_cell_length_b   4.84618065
+_cell_length_c   4.79620846
+_cell_angle_alpha   90.49790531
+_cell_angle_beta   90.32726663
+_cell_angle_gamma   90.18632185
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ce2EuIn
+_chemical_formula_sum   'Ce2 Eu1 In1'
+_cell_volume   111.49442531
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Eu  Eu0  1  0.15570965  0.55965811  0.93720025  1
+  Ce  Ce1  1  0.65561390  0.05931447  0.93798262  1
+  Ce  Ce2  1  0.15556410  0.05946134  0.43750727  1
+  In  In3  1  0.65567267  0.55957097  0.43730268  1

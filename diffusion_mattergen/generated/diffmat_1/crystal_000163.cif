@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_NbBi2ClO5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.95008935
+_cell_length_b   3.95673229
+_cell_length_c   9.81219804
+_cell_angle_alpha   90.00046016
+_cell_angle_beta   89.83847457
+_cell_angle_gamma   90.01090794
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NbBi2ClO5
+_chemical_formula_sum   'Nb1 Bi2 Cl1 O5'
+_cell_volume   153.35860780
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Bi  Bi0  1  0.60424042  0.09165855  0.87462926  1
+  Nb  Nb1  1  0.10387088  0.59260988  0.61227697  1
+  Bi  Bi2  1  0.10252582  0.59082264  0.14172126  1
+  Cl  Cl3  1  0.60323125  0.09299657  0.25710762  1
+  O  O4  1  0.10383849  0.09309266  0.66710967  1
+  O  O5  1  0.10421723  0.59339845  0.43476468  1
+  O  O6  1  0.10385066  0.09197488  0.99824941  1
+  O  O7  1  0.60436708  0.59240508  0.99745446  1
+  O  O8  1  0.60402822  0.59343821  0.67107660  1

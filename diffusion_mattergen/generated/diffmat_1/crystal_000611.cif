@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Na6LiO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.68477007
+_cell_length_b   7.27646915
+_cell_length_c   7.05820866
+_cell_angle_alpha   91.79651990
+_cell_angle_beta   89.92305541
+_cell_angle_gamma   90.02993563
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na6LiO3
+_chemical_formula_sum   'Na6 Li1 O3'
+_cell_volume   189.15229485
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.14563783  0.79011863  0.02979429  1
+  Na  Na1  1  0.64616340  0.94456452  0.73485041  1
+  Na  Na2  1  0.64395428  0.95754451  0.33181155  1
+  Li  Li3  1  0.14505745  0.68083578  0.52652431  1
+  Na  Na4  1  0.14543724  0.18686925  0.02962457  1
+  O  O5  1  0.14564347  0.48677137  0.02164980  1
+  O  O6  1  0.64552909  0.69088376  0.52596128  1
+  Na  Na7  1  0.64468771  0.50179070  0.23864545  1
+  Na  Na8  1  0.64620239  0.49373868  0.80420721  1
+  O  O9  1  0.64646369  0.98767370  0.03410622  1

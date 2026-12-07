@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Ba2SmMnFeCo(CuO6)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.60222364
+_cell_length_b   6.47419366
+_cell_length_c   8.92933829
+_cell_angle_alpha   98.29315931
+_cell_angle_beta   87.01201585
+_cell_angle_gamma   94.45712819
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba2SmMnFeCo(CuO6)2
+_chemical_formula_sum   'Ba2 Sm1 Mn1 Fe1 Co1 Cu2 O12'
+_cell_volume   319.23524042
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mn  Mn0  1  0.99337947  0.32733732  0.60802305  1
+  O  O1  1  0.74435127  0.44119108  0.15371156  1
+  Co  Co2  1  0.58737236  0.98917109  0.82417315  1
+  O  O3  1  0.26323467  0.03360882  0.84374601  1
+  Ba  Ba4  1  0.46822995  0.50254411  0.92772627  1
+  O  O5  1  0.71924597  0.94097960  0.00254928  1
+  O  O6  1  0.18685424  0.77768075  0.12090410  1
+  Fe  Fe7  1  0.02915001  0.55923927  0.25117686  1
+  O  O8  1  0.76285976  0.20724879  0.74476689  1
+  O  O9  1  0.28804582  0.65398484  0.41921663  1
+  Ba  Ba10  1  0.52575916  0.08183537  0.28560799  1
+  Cu  Cu11  1  0.59395403  0.62400562  0.47959241  1
+  O  O12  1  0.81084931  0.39672002  0.45320067  1
+  O  O13  1  0.82959360  0.80011934  0.39309362  1
+  O  O14  1  0.19174705  0.29424274  0.15544547  1
+  O  O15  1  0.13095507  0.54826266  0.72995168  1
+  O  O16  1  0.66043025  0.75050807  0.69474804  1
+  Cu  Cu17  1  0.06762687  0.01613486  0.03831234  1
+  O  O18  1  0.21568535  0.14228891  0.53455657  1
+  Sm  Sm19  1  0.07014745  0.84183073  0.62272334  1

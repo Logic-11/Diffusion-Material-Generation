@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Li2Co3SbO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.25463471
+_cell_length_b   5.30267651
+_cell_length_c   5.27849123
+_cell_angle_alpha   69.49682871
+_cell_angle_beta   79.85979320
+_cell_angle_gamma   59.86727703
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li2Co3SbO6
+_chemical_formula_sum   'Li2 Co3 Sb1 O6'
+_cell_volume   119.14459296
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.71015108  0.35160804  0.18476462  1
+  O  O1  1  0.03171561  0.72237712  0.19137700  1
+  Li  Li2  1  0.02743377  0.45394969  0.92116517  1
+  Sb  Sb3  1  0.02232155  0.95726079  0.42128426  1
+  Co  Co4  1  0.69561481  0.62028050  0.42154899  1
+  O  O5  1  0.02932648  0.18450020  0.65108663  1
+  O  O6  1  0.33815041  0.56805229  0.65659767  1
+  Co  Co7  1  0.36916542  0.78340662  0.92147315  1
+  Li  Li8  1  0.68779904  0.12623209  0.92071950  1
+  O  O9  1  0.33863163  0.03032265  0.18452829  1
+  Co  Co10  1  0.36078781  0.28800917  0.42133477  1
+  O  O11  1  0.71000266  0.87474954  0.65975213  1

@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_PrMg4In3Ni2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.03315625
+_cell_length_b   6.08691626
+_cell_length_c   9.18755038
+_cell_angle_alpha   109.27180747
+_cell_angle_beta   90.42111520
+_cell_angle_gamma   89.79646075
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   PrMg4In3Ni2
+_chemical_formula_sum   'Pr1 Mg4 In3 Ni2'
+_cell_volume   212.90470312
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mg  Mg0  1  0.21826588  0.68569887  0.15169698  1
+  In  In1  1  0.71695328  0.82969087  0.94588405  1
+  Mg  Mg2  1  0.21601933  0.47333691  0.72961223  1
+  Pr  Pr3  1  0.71623427  0.57465672  0.43812376  1
+  Ni  Ni4  1  0.71626502  0.16371977  0.61367750  1
+  In  In5  1  0.71597272  0.32820266  0.93509221  1
+  In  In6  1  0.21713693  0.19222377  0.15756753  1
+  Mg  Mg7  1  0.21658653  0.07695571  0.44126466  1
+  Ni  Ni8  1  0.71793735  0.99141985  0.26673168  1
+  Mg  Mg9  1  0.21520033  0.97223282  0.73104686  1

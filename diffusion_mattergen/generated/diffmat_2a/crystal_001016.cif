@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_K2Eu2(PS3)3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.64464942
+_cell_length_b   7.28437689
+_cell_length_c   8.27728235
+_cell_angle_alpha   100.91453165
+_cell_angle_beta   113.76598344
+_cell_angle_gamma   90.03832874
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   K2Eu2(PS3)3
+_chemical_formula_sum   'K2 Eu2 P3 S9'
+_cell_volume   412.69216424
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Eu  Eu0  1  0.68838185  0.86716199  0.16636935  1
+  S  S1  1  0.53058374  0.05551031  0.77677464  1
+  S  S2  1  0.27356350  0.76236755  0.06775033  1
+  K  K3  1  0.12021687  0.85137385  0.68338430  1
+  S  S4  1  0.66351658  0.73056841  0.49690109  1
+  S  S5  1  0.05545592  0.68327069  0.29661593  1
+  Eu  Eu6  1  0.35871980  0.42847899  0.29277039  1
+  K  K7  1  0.84074354  0.45603514  0.82453144  1
+  P  P8  1  0.50830805  0.96376258  0.49469465  1
+  S  S9  1  0.63109875  0.43213090  0.09345137  1
+  P  P10  1  0.42075810  0.31642586  0.85720509  1
+  S  S11  1  0.05989079  0.11132466  0.23652822  1
+  P  P12  1  0.21245140  0.89198345  0.26748031  1
+  S  S13  1  0.20184791  0.24829297  0.90469593  1
+  S  S14  1  0.36701107  0.47751594  0.67817420  1
+  S  S15  1  0.63866776  0.16114639  0.42670771  1

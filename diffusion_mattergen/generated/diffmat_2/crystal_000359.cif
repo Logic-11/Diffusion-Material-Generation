@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Mn2P
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.48510412
+_cell_length_b   6.86430696
+_cell_length_c   5.79876907
+_cell_angle_alpha   89.69069515
+_cell_angle_beta   89.98172088
+_cell_angle_gamma   89.68872080
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Mn2P
+_chemical_formula_sum   'Mn8 P4'
+_cell_volume   138.71886013
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mn  Mn0  1  0.45225105  0.69597089  0.83357352  1
+  P  P1  1  0.95275712  0.65375906  0.12475881  1
+  Mn  Mn2  1  0.45268416  0.46490294  0.22559884  1
+  Mn  Mn3  1  0.45119449  0.08537080  0.72616571  1
+  P  P4  1  0.45241940  0.15449846  0.11667532  1
+  Mn  Mn5  1  0.95211327  0.96418709  0.01190043  1
+  Mn  Mn6  1  0.95246959  0.58517212  0.51371282  1
+  Mn  Mn7  1  0.45209268  0.85364562  0.33405900  1
+  P  P8  1  0.45177028  0.39560694  0.61342418  1
+  Mn  Mn9  1  0.95205152  0.35430995  0.90551710  1
+  P  P10  1  0.95129460  0.89633512  0.62097818  1
+  Mn  Mn11  1  0.95189774  0.19538583  0.40406817  1

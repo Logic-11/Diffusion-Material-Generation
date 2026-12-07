@@ -1,0 +1,33 @@
+# generated using pymatgen
+data_Cs2PrSe4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.47588962
+_cell_length_b   9.39080171
+_cell_length_c   7.52661798
+_cell_angle_alpha   113.32615461
+_cell_angle_beta   107.51129543
+_cell_angle_gamma   89.97270500
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs2PrSe4
+_chemical_formula_sum   'Cs2 Pr1 Se4'
+_cell_volume   274.48479861
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Se  Se0  1  0.46877572  0.21057890  0.22659846  1
+  Cs  Cs1  1  0.18691166  0.21026789  0.66249430  1
+  Pr  Pr2  1  0.52467918  0.53696263  0.34212112  1
+  Cs  Cs3  1  0.86571491  0.86469269  0.02302884  1
+  Se  Se4  1  0.16967374  0.58905905  0.63179123  1
+  Se  Se5  1  0.58144855  0.86344057  0.45563436  1
+  Se  Se6  1  0.88027751  0.48555616  0.05308791  1

@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Sc2InCo2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.23766405
+_cell_length_b   7.23232756
+_cell_length_c   6.73923489
+_cell_angle_alpha   90.03525647
+_cell_angle_beta   89.95428038
+_cell_angle_gamma   89.85275473
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sc2InCo2
+_chemical_formula_sum   'Sc8 In4 Co8'
+_cell_volume   352.76496515
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  In  In0  1  0.05678781  0.36500254  0.83624113  1
+  Sc  Sc1  1  0.39686286  0.52462554  0.08709988  1
+  Sc  Sc2  1  0.24772273  0.05616916  0.08622306  1
+  Co  Co3  1  0.93909633  0.98268616  0.30253881  1
+  In  In4  1  0.55625618  0.86384892  0.83753544  1
+  Co  Co5  1  0.17487849  0.74861205  0.87273753  1
+  Co  Co6  1  0.67534173  0.48224214  0.37313408  1
+  Co  Co7  1  0.17510600  0.74911612  0.30088496  1
+  Co  Co8  1  0.93985981  0.98165172  0.87116414  1
+  Co  Co9  1  0.43909383  0.24907430  0.80298811  1
+  Sc  Sc10  1  0.21846817  0.02518200  0.58650321  1
+  Co  Co11  1  0.67315948  0.48139453  0.80065978  1
+  Sc  Sc12  1  0.89676726  0.70562178  0.58692712  1
+  Sc  Sc13  1  0.86562979  0.67344087  0.08699782  1
+  In  In14  1  0.05725265  0.36529225  0.33627108  1
+  Sc  Sc15  1  0.74718690  0.17401813  0.58692902  1
+  Sc  Sc16  1  0.71750808  0.20540899  0.08691731  1
+  Sc  Sc17  1  0.36706871  0.55522239  0.58655638  1
+  Co  Co18  1  0.43931025  0.24689671  0.37040427  1
+  In  In19  1  0.55718619  0.86496162  0.33665463  1

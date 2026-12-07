@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_PrSbAu
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.73028717
+_cell_length_b   4.75279706
+_cell_length_c   8.12718400
+_cell_angle_alpha   89.84625518
+_cell_angle_beta   89.68530345
+_cell_angle_gamma   119.48134968
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   PrSbAu
+_chemical_formula_sum   'Pr2 Sb2 Au2'
+_cell_volume   159.05185268
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Pr  Pr0  1  0.18929376  0.01265774  0.29334164  1
+  Pr  Pr1  1  0.18896042  0.01240608  0.79265296  1
+  Au  Au2  1  0.52297330  0.68001783  0.54480863  1
+  Au  Au3  1  0.85466594  0.34577140  0.04227773  1
+  Sb  Sb4  1  0.85533375  0.34671503  0.54267597  1
+  Sb  Sb5  1  0.52256024  0.67910588  0.04275707  1

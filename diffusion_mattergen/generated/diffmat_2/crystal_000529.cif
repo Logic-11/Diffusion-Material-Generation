@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_ZrMoN3F4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.51276782
+_cell_length_b   5.81407654
+_cell_length_c   5.82304309
+_cell_angle_alpha   63.08362529
+_cell_angle_beta   63.03311108
+_cell_angle_gamma   62.22335830
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ZrMoN3F4
+_chemical_formula_sum   'Zr1 Mo1 N3 F4'
+_cell_volume   140.11379698
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  F  F0  1  0.43205544  0.87199128  0.28176558  1
+  Mo  Mo1  1  0.68650740  0.61493880  0.03315970  1
+  F  F2  1  0.93562138  0.36519122  0.77724844  1
+  N  N3  1  0.90055484  0.35344079  0.29455453  1
+  N  N4  1  0.46730390  0.35603225  0.29367200  1
+  N  N5  1  0.68469095  0.30428699  0.34181520  1
+  F  F6  1  0.93154413  0.86332369  0.78252286  1
+  Zr  Zr7  1  0.18646844  0.13517031  0.51340485  1
+  F  F8  1  0.43326393  0.85642725  0.78937733  1

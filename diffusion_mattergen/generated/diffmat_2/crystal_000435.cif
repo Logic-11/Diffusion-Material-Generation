@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_CaLa2CuAg2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.26667391
+_cell_length_b   5.26940880
+_cell_length_c   6.41710001
+_cell_angle_alpha   90.35341640
+_cell_angle_beta   89.99762118
+_cell_angle_gamma   60.23492001
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CaLa2CuAg2
+_chemical_formula_sum   'Ca1 La2 Cu1 Ag2'
+_cell_volume   154.58947755
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  La  La0  1  0.15394144  0.80294758  0.50498235  1
+  La  La1  1  0.48586601  0.13645002  0.85883731  1
+  Ag  Ag2  1  0.15344211  0.80321652  0.01620735  1
+  Ca  Ca3  1  0.81985116  0.46910515  0.19114567  1
+  Ag  Ag4  1  0.81949115  0.46921787  0.68736494  1
+  Cu  Cu5  1  0.48628697  0.13630173  0.35112339  1

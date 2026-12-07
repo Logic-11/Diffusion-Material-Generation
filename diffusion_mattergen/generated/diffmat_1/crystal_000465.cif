@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Hf3Ga3Cu3Ni
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.43872872
+_cell_length_b   4.44094160
+_cell_length_c   9.49848368
+_cell_angle_alpha   76.60593244
+_cell_angle_beta   89.94077245
+_cell_angle_gamma   120.04114003
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Hf3Ga3Cu3Ni
+_chemical_formula_sum   'Hf3 Ga3 Cu3 Ni1'
+_cell_volume   156.14541258
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Hf  Hf0  1  0.52982426  0.37067714  0.93297070  1
+  Cu  Cu1  1  0.22585446  0.75896198  0.84875274  1
+  Cu  Cu2  1  0.02519223  0.35702601  0.45256332  1
+  Cu  Cu3  1  0.42762986  0.16216922  0.24469279  1
+  Hf  Hf4  1  0.72692394  0.76048386  0.34653538  1
+  Ga  Ga5  1  0.12522674  0.55633003  0.15335821  1
+  Hf  Hf6  1  0.32089633  0.95043600  0.56129718  1
+  Ga  Ga7  1  0.92827010  0.16496304  0.73983634  1
+  Ga  Ga8  1  0.82789087  0.96270889  0.04307888  1
+  Ni  Ni9  1  0.62708908  0.56323588  0.64340442  1

@@ -1,0 +1,39 @@
+# generated using pymatgen
+data_Ca2H5O6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.83199071
+_cell_length_b   5.79353510
+_cell_length_c   5.40130077
+_cell_angle_alpha   70.45666066
+_cell_angle_beta   82.58864375
+_cell_angle_gamma   73.18574795
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ca2H5O6
+_chemical_formula_sum   'Ca2 H5 O6'
+_cell_volume   164.52651476
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  H  H0  1  0.61330909  0.54583681  0.14559226  1
+  Ca  Ca1  1  0.28347927  0.73325825  0.71023047  1
+  Ca  Ca2  1  0.90816057  0.35111392  0.70370996  1
+  H  H3  1  0.22936361  0.26319677  0.17479834  1
+  H  H4  1  0.79967934  0.83107269  0.94544679  1
+  O  O5  1  0.97104508  0.75108051  0.46524438  1
+  H  H6  1  0.46080214  0.30862492  0.48557436  1
+  O  O7  1  0.26805609  0.16411982  0.48603985  1
+  O  O8  1  0.20326601  0.33384335  0.97733510  1
+  O  O9  1  0.92902070  0.92081428  0.94967628  1
+  O  O10  1  0.63883835  0.61440015  0.94618571  1
+  O  O11  1  0.54770350  0.44959298  0.47887656  1
+  H  H12  1  0.95191610  0.83025301  0.27181083  1

@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Ba(FeO2)3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.73207447
+_cell_length_b   5.53235659
+_cell_length_c   7.80152804
+_cell_angle_alpha   90.22681665
+_cell_angle_beta   90.46649121
+_cell_angle_gamma   89.69032520
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba(FeO2)3
+_chemical_formula_sum   'Ba2 Fe6 O12'
+_cell_volume   247.38741162
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Fe  Fe0  1  0.02713174  0.24381010  0.03119546  1
+  Fe  Fe1  1  0.03014380  0.23790826  0.52708751  1
+  O  O2  1  0.23783240  0.95591110  0.07823876  1
+  Ba  Ba3  1  0.02915675  0.73466271  0.77746469  1
+  O  O4  1  0.74054736  0.44878045  0.57818013  1
+  O  O5  1  0.31697097  0.43536183  0.96354032  1
+  O  O6  1  0.82033020  0.92756891  0.45801139  1
+  Ba  Ba7  1  0.52932453  0.23508595  0.27787286  1
+  O  O8  1  0.02062537  0.40081915  0.27846590  1
+  Fe  Fe9  1  0.52567714  0.74187684  0.02693130  1
+  O  O10  1  0.52837920  0.88789755  0.77723914  1
+  Fe  Fe11  1  0.56799442  0.27652559  0.78005648  1
+  O  O12  1  0.81677598  0.93258160  0.09832194  1
+  Fe  Fe13  1  0.06119108  0.77854156  0.27525610  1
+  O  O14  1  0.73897201  0.45375445  0.97996616  1
+  Fe  Fe15  1  0.53074890  0.73760331  0.52565676  1
+  O  O16  1  0.32134020  0.42602730  0.59492213  1
+  O  O17  1  0.44890046  0.69223583  0.27687562  1
+  O  O18  1  0.95055538  0.18768811  0.78049356  1
+  O  O19  1  0.23926076  0.94552290  0.47807375  1

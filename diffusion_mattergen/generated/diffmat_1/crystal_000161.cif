@@ -1,0 +1,31 @@
+# generated using pymatgen
+data_KNbO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.04833567
+_cell_length_b   4.05008165
+_cell_length_c   4.04821229
+_cell_angle_alpha   90.05693284
+_cell_angle_beta   90.11724683
+_cell_angle_gamma   90.04952141
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   KNbO3
+_chemical_formula_sum   'K1 Nb1 O3'
+_cell_volume   66.37465640
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.93667597  0.80783951  0.22627212  1
+  K  K1  1  0.93682516  0.30789775  0.72661769  1
+  O  O2  1  0.43686479  0.80798107  0.72701192  1
+  O  O3  1  0.43674096  0.30702084  0.22667347  1
+  Nb  Nb4  1  0.43699378  0.80769962  0.22685680  1

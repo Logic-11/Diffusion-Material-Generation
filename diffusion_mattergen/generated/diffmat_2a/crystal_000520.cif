@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_CaYbCuAu
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.01002630
+_cell_length_b   5.01039102
+_cell_length_c   5.00210959
+_cell_angle_alpha   60.45817861
+_cell_angle_beta   60.45135703
+_cell_angle_gamma   60.49010223
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CaYbCuAu
+_chemical_formula_sum   'Ca1 Yb1 Cu1 Au1'
+_cell_volume   89.72343417
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Yb  Yb0  1  0.22089171  0.99316287  0.27742061  1
+  Cu  Cu1  1  0.47067931  0.24302344  0.52817959  1
+  Ca  Ca2  1  0.72124523  0.49332371  0.77726340  1
+  Au  Au3  1  0.97161919  0.74268848  0.02655149  1

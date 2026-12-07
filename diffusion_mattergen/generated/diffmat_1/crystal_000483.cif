@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_La3Co
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.35258202
+_cell_length_b   8.79700857
+_cell_length_c   8.90173903
+_cell_angle_alpha   89.85712876
+_cell_angle_beta   88.11010263
+_cell_angle_gamma   83.64066955
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   La3Co
+_chemical_formula_sum   'La12 Co4'
+_cell_volume   494.13202051
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  La  La0  1  0.25175288  0.94574952  0.81444514  1
+  La  La1  1  0.95618153  0.60804427  0.87879217  1
+  La  La2  1  0.77293938  0.94712597  0.60871166  1
+  La  La3  1  0.58941704  0.28227061  0.86534673  1
+  La  La4  1  0.05293049  0.30823252  0.58548343  1
+  La  La5  1  0.70472527  0.95435321  0.06652794  1
+  Co  Co6  1  0.47819892  0.21019992  0.60237032  1
+  Co  Co7  1  0.05475224  0.67570174  0.60139626  1
+  Co  Co8  1  0.88418293  0.02670621  0.32071364  1
+  La  La9  1  0.48335168  0.58026445  0.60234463  1
+  Co  Co10  1  0.15464827  0.87303120  0.10129473  1
+  La  La11  1  0.09598611  0.23397531  0.10958257  1
+  La  La12  1  0.29948747  0.93983090  0.38781288  1
+  La  La13  1  0.59419650  0.27411079  0.33067507  1
+  La  La14  1  0.93369526  0.64926893  0.31410164  1
+  La  La15  1  0.42602724  0.61723787  0.09285193  1

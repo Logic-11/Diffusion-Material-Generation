@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_K3Na2BH6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.86559972
+_cell_length_b   5.44150697
+_cell_length_c   8.86105079
+_cell_angle_alpha   90.41849278
+_cell_angle_beta   108.93196286
+_cell_angle_gamma   90.23964900
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   K3Na2BH6
+_chemical_formula_sum   'K3 Na2 B1 H6'
+_cell_volume   221.90448791
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  H  H0  1  0.40501249  0.69079506  0.41554007  1
+  K  K1  1  0.96007788  0.89668572  0.61274523  1
+  K  K2  1  0.68105394  0.89916408  0.98929316  1
+  Na  Na3  1  0.14096311  0.39753354  0.92741847  1
+  Na  Na4  1  0.49408895  0.39716542  0.65126485  1
+  B  B5  1  0.28187674  0.89961129  0.36441553  1
+  H  H6  1  0.14580578  0.89802241  0.92331243  1
+  H  H7  1  0.98568672  0.39485642  0.64770365  1
+  H  H8  1  0.00391853  0.90023690  0.29880920  1
+  H  H9  1  0.66185796  0.39878035  0.96474588  1
+  H  H10  1  0.40177184  0.11036754  0.41047433  1
+  K  K11  1  0.82853127  0.39870080  0.31343478  1

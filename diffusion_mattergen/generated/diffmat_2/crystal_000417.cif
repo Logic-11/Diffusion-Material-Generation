@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_YbEr3(HS)3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.83527797
+_cell_length_b   3.81452357
+_cell_length_c   12.77086929
+_cell_angle_alpha   90.01374452
+_cell_angle_beta   90.01214828
+_cell_angle_gamma   119.61716634
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   YbEr3(HS)3
+_chemical_formula_sum   'Yb1 Er3 H3 S3'
+_cell_volume   162.42417738
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  S  S0  1  0.40607056  0.92700595  0.51262856  1
+  H  H1  1  0.07155194  0.26021203  0.69408333  1
+  H  H2  1  0.07516383  0.26279980  0.21772806  1
+  S  S3  1  0.40567482  0.92834175  0.80925930  1
+  Er  Er4  1  0.07311550  0.26202828  0.39071971  1
+  S  S5  1  0.74083269  0.59683406  0.04184781  1
+  Yb  Yb6  1  0.73840600  0.59321290  0.66288829  1
+  H  H7  1  0.74149781  0.59425873  0.30837291  1
+  Er  Er8  1  0.40713567  0.92997956  0.17588261  1
+  Er  Er9  1  0.07161213  0.26103330  0.91326684  1

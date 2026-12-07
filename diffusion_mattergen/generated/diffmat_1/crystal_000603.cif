@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Rb2CoAgF6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.14631282
+_cell_length_b   6.13990816
+_cell_length_c   6.14561242
+_cell_angle_alpha   89.98607518
+_cell_angle_beta   60.12793722
+_cell_angle_gamma   59.95536108
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Rb2CoAgF6
+_chemical_formula_sum   'Rb2 Co1 Ag1 F6'
+_cell_volume   164.21925635
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Co  Co0  1  0.80166012  0.81084239  0.58867246  1
+  Rb  Rb1  1  0.30216423  0.56285191  0.83952403  1
+  F  F2  1  0.80188805  0.03507192  0.81323707  1
+  Rb  Rb3  1  0.30205414  0.06219613  0.33878037  1
+  F  F4  1  0.80160099  0.58692253  0.81350595  1
+  Ag  Ag5  1  0.80102205  0.31155059  0.08968305  1
+  F  F6  1  0.80181432  0.03567183  0.36459276  1
+  F  F7  1  0.25026926  0.58745593  0.36445028  1
+  F  F8  1  0.80133939  0.58696699  0.36486423  1
+  F  F9  1  0.35295561  0.03567322  0.81298769  1

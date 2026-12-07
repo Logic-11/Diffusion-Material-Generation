@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Nd2MnGe6C
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.26978500
+_cell_length_b   4.44927420
+_cell_length_c   10.31742753
+_cell_angle_alpha   90.08569590
+_cell_angle_beta   89.88740232
+_cell_angle_gamma   89.69762298
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Nd2MnGe6C
+_chemical_formula_sum   'Nd2 Mn1 Ge6 C1'
+_cell_volume   196.00142383
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  C  C0  1  0.17188606  0.46690628  0.33115828  1
+  Mn  Mn1  1  0.67077923  0.46753573  0.40923426  1
+  Ge  Ge2  1  0.17028525  0.46535259  0.81003743  1
+  Nd  Nd3  1  0.17125060  0.96538186  0.56766945  1
+  Ge  Ge4  1  0.67057627  0.46538293  0.64476019  1
+  Ge  Ge5  1  0.67018026  0.96294749  0.80864310  1
+  Ge  Ge6  1  0.17000113  0.96583539  0.94532287  1
+  Nd  Nd7  1  0.67062414  0.46639752  0.07101472  1
+  Ge  Ge8  1  0.67125762  0.96740180  0.32612595  1
+  Ge  Ge9  1  0.17028034  0.96781462  0.18964130  1

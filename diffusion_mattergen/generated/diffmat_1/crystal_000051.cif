@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_ErGa4Ni
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.14749547
+_cell_length_b   4.13292934
+_cell_length_c   13.02677175
+_cell_angle_alpha   90.07752727
+_cell_angle_beta   80.49080745
+_cell_angle_gamma   89.97384802
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ErGa4Ni
+_chemical_formula_sum   'Er2 Ga8 Ni2'
+_cell_volume   220.22733863
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Er  Er0  1  0.66833091  0.44996074  0.38579410  1
+  Ga  Ga1  1  0.18947318  0.95110130  0.34090477  1
+  Er  Er2  1  0.89803463  0.94786435  0.93600011  1
+  Ga  Ga3  1  0.80629385  0.44910565  0.11212880  1
+  Ga  Ga4  1  0.08475035  0.44887078  0.55604655  1
+  Ga  Ga5  1  0.58776444  0.95050651  0.55511320  1
+  Ga  Ga6  1  0.41457886  0.44879693  0.89933968  1
+  Ga  Ga7  1  0.48840168  0.94970465  0.75325656  1
+  Ga  Ga8  1  0.98846537  0.44988725  0.75460684  1
+  Ni  Ni9  1  0.75689399  0.94939154  0.21309477  1
+  Ga  Ga10  1  0.31140175  0.94964045  0.10568236  1
+  Ni  Ni11  1  0.25094059  0.44933575  0.22179979  1

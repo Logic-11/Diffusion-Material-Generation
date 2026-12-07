@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_Ca2ZnHg
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.16904323
+_cell_length_b   5.16432845
+_cell_length_c   5.17472767
+_cell_angle_alpha   60.48148672
+_cell_angle_beta   60.48800463
+_cell_angle_gamma   60.38714618
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ca2ZnHg
+_chemical_formula_sum   'Ca2 Zn1 Hg1'
+_cell_volume   98.67633296
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Zn  Zn0  1  0.26754069  0.62401634  0.50826335  1
+  Ca  Ca1  1  0.51834852  0.87223893  0.76061183  1
+  Ca  Ca2  1  0.01773069  0.37387332  0.25871798  1
+  Hg  Hg3  1  0.76715964  0.12490529  0.00836090  1

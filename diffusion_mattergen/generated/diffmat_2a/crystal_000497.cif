@@ -1,0 +1,33 @@
+# generated using pymatgen
+data_TiVGaSi4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.60813171
+_cell_length_b   4.64063331
+_cell_length_c   6.36386210
+_cell_angle_alpha   100.35887896
+_cell_angle_beta   90.70466333
+_cell_angle_gamma   113.37777179
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   TiVGaSi4
+_chemical_formula_sum   'Ti1 V1 Ga1 Si4'
+_cell_volume   95.80128357
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  V  V0  1  0.57972515  0.85673833  0.09702870  1
+  Si  Si1  1  0.42272916  0.54531950  0.68241376  1
+  Si  Si2  1  0.12992513  0.96055794  0.80753022  1
+  Si  Si3  1  0.70216990  0.10909621  0.51245266  1
+  Ga  Ga4  1  0.85236269  0.40179244  0.96388823  1
+  Si  Si5  1  0.27925783  0.25718555  0.23753735  1
+  Ti  Ti6  1  0.98123145  0.66693920  0.39519995  1

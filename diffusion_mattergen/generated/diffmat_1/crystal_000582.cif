@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_LaSmCu2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.04794095
+_cell_length_b   5.05106239
+_cell_length_c   5.04633209
+_cell_angle_alpha   59.98688824
+_cell_angle_beta   59.95706707
+_cell_angle_gamma   59.95392351
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LaSmCu2
+_chemical_formula_sum   'La1 Sm1 Cu2'
+_cell_volume   90.91224023
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  La  La0  1  0.27338007  0.77685940  0.22064832  1
+  Cu  Cu1  1  0.52285570  0.02762583  0.46987638  1
+  Sm  Sm2  1  0.77349192  0.27501732  0.72011662  1
+  Cu  Cu3  1  0.02402652  0.52577817  0.97062254  1

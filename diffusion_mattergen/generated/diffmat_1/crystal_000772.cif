@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_KTa2AgO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.00806194
+_cell_length_b   4.00861308
+_cell_length_c   7.96095039
+_cell_angle_alpha   90.08317450
+_cell_angle_beta   89.98641251
+_cell_angle_gamma   89.99334354
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   KTa2AgO6
+_chemical_formula_sum   'K1 Ta2 Ag1 O6'
+_cell_volume   127.90661577
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.34979704  0.01831645  0.81645519  1
+  Ag  Ag1  1  0.84978241  0.51834351  0.31726828  1
+  Ta  Ta2  1  0.34990385  0.01821884  0.06759616  1
+  K  K3  1  0.84952885  0.51784402  0.81659192  1
+  O  O4  1  0.34894848  0.51776278  0.07083838  1
+  O  O5  1  0.34997389  0.51823848  0.56327134  1
+  O  O6  1  0.84978974  0.01861765  0.07068627  1
+  Ta  Ta7  1  0.34979334  0.01808352  0.56586182  1
+  O  O8  1  0.34944996  0.01839273  0.31669903  1
+  O  O9  1  0.84990501  0.01843454  0.56365633  1

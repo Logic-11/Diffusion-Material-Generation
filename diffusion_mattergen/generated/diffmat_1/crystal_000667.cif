@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_TlAg4Te2Se5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.30176424
+_cell_length_b   7.30381532
+_cell_length_c   8.81924831
+_cell_angle_alpha   87.55836666
+_cell_angle_beta   87.86462871
+_cell_angle_gamma   90.20693200
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   TlAg4Te2Se5
+_chemical_formula_sum   'Tl1 Ag4 Te2 Se5'
+_cell_volume   340.95709446
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Te  Te0  1  0.56899315  0.83105636  0.48289105  1
+  Ag  Ag1  1  0.82388484  0.43096438  0.22784446  1
+  Ag  Ag2  1  0.98085439  0.41233674  0.56531858  1
+  Se  Se3  1  0.91008514  0.73476815  0.68933266  1
+  Ag  Ag4  1  0.13778792  0.07282341  0.74057055  1
+  Se  Se5  1  0.36293107  0.38239354  0.36282808  1
+  Tl  Tl6  1  0.44806284  0.56502080  0.89874494  1
+  Se  Se7  1  0.89267373  0.26267052  0.96058029  1
+  Te  Te8  1  0.92072445  0.80847657  0.21833229  1
+  Se  Se9  1  0.55612707  0.19008258  0.57699364  1
+  Ag  Ag10  1  0.22024745  0.12140895  0.18481539  1
+  Se  Se11  1  0.59979302  0.98686916  0.01297475  1

@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_Cs3Na
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.74195113
+_cell_length_b   6.83595988
+_cell_length_c   6.93756312
+_cell_angle_alpha   92.85188797
+_cell_angle_beta   90.63296798
+_cell_angle_gamma   90.29938017
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs3Na
+_chemical_formula_sum   'Cs3 Na1'
+_cell_volume   319.31555724
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.87499714  0.57147378  0.88013709  1
+  Cs  Cs1  1  0.37491283  0.57180542  0.38196135  1
+  Cs  Cs2  1  0.37478369  0.07194887  0.88151264  1
+  Na  Na3  1  0.87533611  0.07251973  0.38081309  1

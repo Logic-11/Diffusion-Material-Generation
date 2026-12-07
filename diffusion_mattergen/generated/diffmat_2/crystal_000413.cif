@@ -1,0 +1,43 @@
+# generated using pymatgen
+data_Ho4Si8Ni5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.75365703
+_cell_length_b   5.63311703
+_cell_length_c   8.84019032
+_cell_angle_alpha   98.51812560
+_cell_angle_beta   81.36826241
+_cell_angle_gamma   105.24008416
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ho4Si8Ni5
+_chemical_formula_sum   'Ho4 Si8 Ni5'
+_cell_volume   271.53301585
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Si  Si0  1  0.79035920  0.56769985  0.16254383  1
+  Si  Si1  1  0.30747193  0.11141471  0.63104725  1
+  Si  Si2  1  0.35955384  0.61402661  0.12816615  1
+  Si  Si3  1  0.95221651  0.22329511  0.54841852  1
+  Ho  Ho4  1  0.63433778  0.08316522  0.30087498  1
+  Ni  Ni5  1  0.63351458  0.40687448  0.60381317  1
+  Si  Si6  1  0.00901864  0.24307944  0.04014359  1
+  Si  Si7  1  0.49320486  0.56286836  0.40793285  1
+  Ni  Ni8  1  0.58566302  0.90128845  0.58892334  1
+  Ho  Ho9  1  0.02928722  0.72631097  0.43839070  1
+  Si  Si10  1  0.13621357  0.92490518  0.13098618  1
+  Ni  Ni11  1  0.98616254  0.06982212  0.78367364  1
+  Si  Si12  1  0.69539726  0.72863847  0.77389109  1
+  Ho  Ho13  1  0.54181898  0.22808886  0.91296494  1
+  Ho  Ho14  1  0.17062096  0.61123163  0.80095834  1
+  Ni  Ni15  1  0.18779097  0.27697411  0.28417265  1
+  Ni  Ni16  1  0.75524974  0.82174873  0.00561305  1

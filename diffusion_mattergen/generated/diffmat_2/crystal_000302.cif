@@ -1,0 +1,31 @@
+# generated using pymatgen
+data_PrNiSbSe2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.78597239
+_cell_length_b   4.78945833
+_cell_length_c   4.96365237
+_cell_angle_alpha   89.94001758
+_cell_angle_beta   89.77046451
+_cell_angle_gamma   89.87786337
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   PrNiSbSe2
+_chemical_formula_sum   'Pr1 Ni1 Sb1 Se2'
+_cell_volume   113.77667557
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ni  Ni0  1  0.97196245  0.73382443  0.04238907  1
+  Se  Se1  1  0.97027713  0.23351318  0.04091531  1
+  Sb  Sb2  1  0.96928585  0.73206317  0.54243439  1
+  Pr  Pr3  1  0.47006443  0.23261666  0.54277581  1
+  Se  Se4  1  0.47099859  0.73268473  0.04445171  1

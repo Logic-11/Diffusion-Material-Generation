@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_Pr(Ga3Cu)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.12722207
+_cell_length_b   4.12388140
+_cell_length_c   9.56570519
+_cell_angle_alpha   102.45795518
+_cell_angle_beta   102.48478670
+_cell_angle_gamma   90.32275005
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Pr(Ga3Cu)2
+_chemical_formula_sum   'Pr1 Ga6 Cu2'
+_cell_volume   154.98384233
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ga  Ga0  1  0.09243141  0.69511235  0.85717827  1
+  Cu  Cu1  1  0.79195839  0.39058584  0.25189939  1
+  Ga  Ga2  1  0.20572346  0.30350262  0.07795396  1
+  Pr  Pr3  1  0.94125843  0.03874255  0.55147994  1
+  Ga  Ga4  1  0.50724024  0.60547292  0.67969984  1
+  Ga  Ga5  1  0.36793497  0.46636325  0.40305626  1
+  Ga  Ga6  1  0.59400511  0.19493631  0.85856795  1
+  Cu  Cu7  1  0.29245606  0.88974971  0.25172654  1
+  Ga  Ga8  1  0.70912725  0.80616564  0.08350943  1

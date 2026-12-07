@@ -1,0 +1,33 @@
+# generated using pymatgen
+data_BaCa6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.06836595
+_cell_length_b   7.11187151
+_cell_length_c   7.02581117
+_cell_angle_alpha   99.58129361
+_cell_angle_beta   99.23774951
+_cell_angle_gamma   99.69839692
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BaCa6
+_chemical_formula_sum   'Ba1 Ca6'
+_cell_volume   336.75614489
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba0  1  0.23191276  0.02298939  0.26126373  1
+  Ca  Ca1  1  0.37641305  0.59442580  0.54431188  1
+  Ca  Ca2  1  0.52279156  0.16761912  0.83004785  1
+  Ca  Ca3  1  0.08899991  0.45293283  0.96887034  1
+  Ca  Ca4  1  0.80345148  0.31568936  0.39629036  1
+  Ca  Ca5  1  0.65701532  0.73457128  0.11012781  1
+  Ca  Ca6  1  0.93778467  0.87635088  0.68264383  1

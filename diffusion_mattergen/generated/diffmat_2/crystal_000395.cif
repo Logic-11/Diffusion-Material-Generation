@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_TbHoZn7AgS10
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.80194146
+_cell_length_b   6.85260757
+_cell_length_c   10.42135267
+_cell_angle_alpha   71.15521610
+_cell_angle_beta   108.33156141
+_cell_angle_gamma   98.78489180
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   TbHoZn7AgS10
+_chemical_formula_sum   'Tb1 Ho1 Zn7 Ag1 S10'
+_cell_volume   435.67561837
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Zn  Zn0  1  0.85007250  0.17161626  0.97991830  1
+  Zn  Zn1  1  0.34577724  0.06517734  0.67559159  1
+  S  S2  1  0.20902666  0.57770675  0.24880092  1
+  S  S3  1  0.21871765  0.01632442  0.45007899  1
+  S  S4  1  0.21904299  0.20769154  0.05342530  1
+  Zn  Zn5  1  0.35338497  0.46575511  0.87835568  1
+  Zn  Zn6  1  0.85705394  0.97273529  0.37807834  1
+  S  S7  1  0.23769404  0.37630638  0.66842669  1
+  Ho  Ho8  1  0.85116869  0.36968336  0.58049190  1
+  Zn  Zn9  1  0.34347284  0.26868537  0.27868816  1
+  S  S10  1  0.71172708  0.29325774  0.34208778  1
+  S  S11  1  0.72008818  0.49425501  0.94930667  1
+  Zn  Zn12  1  0.84347236  0.56616884  0.17082734  1
+  S  S13  1  0.21845388  0.78833532  0.84050745  1
+  Zn  Zn14  1  0.84941167  0.76417357  0.77869081  1
+  S  S15  1  0.74539930  0.89363962  0.15907365  1
+  S  S16  1  0.71956378  0.08038317  0.76188660  1
+  Ag  Ag17  1  0.34895822  0.67283618  0.47850510  1
+  Tb  Tb18  1  0.35020134  0.86722541  0.07633702  1
+  S  S19  1  0.74041122  0.71282697  0.55378634  1

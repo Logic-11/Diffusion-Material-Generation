@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Nd3Cr2O7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.80237599
+_cell_length_b   6.00780409
+_cell_length_c   6.66329315
+_cell_angle_alpha   112.67860976
+_cell_angle_beta   103.06717939
+_cell_angle_gamma   100.29634636
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Nd3Cr2O7
+_chemical_formula_sum   'Nd3 Cr2 O7'
+_cell_volume   199.42417805
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.95560992  0.44390669  0.31333894  1
+  Cr  Cr1  1  0.34263855  0.10461601  0.71730292  1
+  O  O2  1  0.84482360  0.77279615  0.96872926  1
+  Nd  Nd3  1  0.95868486  0.44172031  0.67643118  1
+  O  O4  1  0.31513217  0.39446208  0.96185744  1
+  Cr  Cr5  1  0.58727592  0.79380918  0.75147623  1
+  Nd  Nd6  1  0.71734971  0.69873440  0.26338041  1
+  O  O7  1  0.55610931  0.49721253  0.48140982  1
+  O  O8  1  0.08302406  0.07154569  0.46651682  1
+  Nd  Nd9  1  0.18784504  0.17843823  0.18047068  1
+  O  O10  1  0.31018323  0.86243516  0.84937894  1
+  O  O11  1  0.64978653  0.06192866  0.65653288  1

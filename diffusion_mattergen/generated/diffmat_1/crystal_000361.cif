@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Li5Mn3OF11
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.27740184
+_cell_length_b   5.67212726
+_cell_length_c   7.68972929
+_cell_angle_alpha   84.56354253
+_cell_angle_beta   89.75662412
+_cell_angle_gamma   90.31302620
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li5Mn3OF11
+_chemical_formula_sum   'Li5 Mn3 O1 F11'
+_cell_volume   229.14364075
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.75071502  0.13511011  0.12530801  1
+  Mn  Mn1  1  0.72538131  0.56986660  0.82782906  1
+  F  F2  1  0.03899619  0.38429353  0.72266966  1
+  Li  Li3  1  0.71717411  0.13520353  0.60068798  1
+  F  F4  1  0.42125323  0.38243520  0.22580560  1
+  F  F5  1  0.07241197  0.72691858  0.37649581  1
+  Li  Li6  1  0.22276737  0.08671625  0.30264717  1
+  Mn  Mn7  1  0.22122020  0.07088900  0.83542335  1
+  Li  Li8  1  0.22143163  0.67068207  0.60076267  1
+  F  F9  1  0.88746804  0.53261667  0.07434814  1
+  Li  Li10  1  0.22688121  0.68775141  0.12696747  1
+  O  O11  1  0.08772732  0.03139277  0.05914112  1
+  F  F12  1  0.91420311  0.88062942  0.72133172  1
+  F  F13  1  0.88459694  0.22218078  0.37963292  1
+  F  F14  1  0.37618157  0.71517509  0.88834965  1
+  F  F15  1  0.53933817  0.87995291  0.23551613  1
+  F  F16  1  0.57698166  0.21775329  0.88308299  1
+  F  F17  1  0.37033990  0.02354034  0.59583902  1
+  F  F18  1  0.55863416  0.52956665  0.57556558  1
+  Mn  Mn19  1  0.72505629  0.57027662  0.32450277  1

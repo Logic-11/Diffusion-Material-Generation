@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_Ca3S(BrF)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.97726946
+_cell_length_b   3.97179700
+_cell_length_c   13.13854939
+_cell_angle_alpha   90.11405203
+_cell_angle_beta   90.21447921
+_cell_angle_gamma   120.48764417
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ca3S(BrF)2
+_chemical_formula_sum   'Ca3 S1 Br2 F2'
+_cell_volume   178.84942666
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca  Ca0  1  0.00136884  0.33698744  0.94133228  1
+  Ca  Ca1  1  0.00131064  0.33194238  0.43710795  1
+  F  F2  1  0.66794509  0.66513354  0.37899461  1
+  Ca  Ca3  1  0.66712970  0.66530848  0.19258663  1
+  Br  Br4  1  0.66901737  0.66822904  0.82406896  1
+  S  S5  1  0.33350509  0.00145767  0.06085664  1
+  Br  Br6  1  0.33409077  0.99817526  0.56209034  1
+  F  F7  1  0.00262713  0.33270895  0.25310364  1

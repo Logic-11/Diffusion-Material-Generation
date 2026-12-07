@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_Gd2PdAu
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.11310503
+_cell_length_b   5.11206823
+_cell_length_c   5.12440052
+_cell_angle_alpha   59.64550797
+_cell_angle_beta   59.92737205
+_cell_angle_gamma   59.83036857
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Gd2PdAu
+_chemical_formula_sum   'Gd2 Pd1 Au1'
+_cell_volume   94.28409729
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Pd  Pd0  1  0.61489654  0.39192113  0.29343256  1
+  Au  Au1  1  0.11472861  0.89262158  0.79350150  1
+  Gd  Gd2  1  0.36482370  0.14227799  0.04383690  1
+  Gd  Gd3  1  0.86544526  0.64193356  0.54347056  1

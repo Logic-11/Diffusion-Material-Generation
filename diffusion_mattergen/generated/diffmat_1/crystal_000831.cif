@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Sm5TiBiO13
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.76763762
+_cell_length_b   6.83287475
+_cell_length_c   11.93557979
+_cell_angle_alpha   91.48181255
+_cell_angle_beta   90.04332507
+_cell_angle_gamma   106.13528126
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sm5TiBiO13
+_chemical_formula_sum   'Sm5 Ti1 Bi1 O13'
+_cell_volume   295.05452736
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sm  Sm0  1  0.48480314  0.87901878  0.39168590  1
+  O  O1  1  0.57710779  0.07432920  0.67461199  1
+  Sm  Sm2  1  0.72046518  0.35959512  0.53796178  1
+  Ti  Ti3  1  0.06692842  0.05543618  0.68320906  1
+  Sm  Sm4  1  0.91473985  0.74583089  0.11952177  1
+  O  O5  1  0.23991995  0.40023544  0.66040409  1
+  Sm  Sm6  1  0.18994798  0.29397240  0.23404971  1
+  Bi  Bi7  1  0.35739717  0.63567710  0.80696350  1
+  Sm  Sm8  1  0.62265587  0.16636561  0.96360993  1
+  O  O9  1  0.66459370  0.24289417  0.35329875  1
+  O  O10  1  0.43775895  0.79428518  0.99182659  1
+  O  O11  1  0.37078092  0.65631938  0.23466450  1
+  O  O12  1  0.87472826  0.66659909  0.45561549  1
+  O  O13  1  0.92011279  0.76349360  0.69949144  1
+  O  O14  1  0.08603384  0.09337418  0.51634133  1
+  O  O15  1  0.01692054  0.94781643  0.28292543  1
+  O  O16  1  0.78019762  0.48715332  0.87828493  1
+  O  O17  1  0.08560565  0.09249399  0.07048928  1
+  O  O18  1  0.09612238  0.11478298  0.84126079  1
+  O  O19  1  0.73625040  0.38804179  0.12004970  1

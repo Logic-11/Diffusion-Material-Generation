@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_V3BiO8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.18210871
+_cell_length_b   5.17835029
+_cell_length_c   6.85228365
+_cell_angle_alpha   90.34894116
+_cell_angle_beta   89.88148136
+_cell_angle_gamma   112.44747394
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   V3BiO8
+_chemical_formula_sum   'V3 Bi1 O8'
+_cell_volume   169.94377164
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Bi  Bi0  1  0.64282537  0.92212445  0.96058613  1
+  V  V1  1  0.28164321  0.28364480  0.68422878  1
+  O  O2  1  0.90773326  0.13823669  0.67131019  1
+  O  O3  1  0.85754699  0.18720971  0.25134853  1
+  V  V4  1  0.00272851  0.56173652  0.23845217  1
+  V  V5  1  0.64251387  0.92355883  0.46076748  1
+  O  O6  1  0.36883906  0.19615456  0.90688026  1
+  O  O7  1  0.86631644  0.69941801  0.41676649  1
+  O  O8  1  0.42699489  0.65833390  0.67119807  1
+  O  O9  1  0.37702829  0.70762491  0.25165936  1
+  O  O10  1  0.41864333  0.14521530  0.50669557  1
+  O  O11  1  0.91622788  0.64901227  0.01579615  1

@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Mg7Si3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.31379521
+_cell_length_b   4.29153226
+_cell_length_c   9.83959121
+_cell_angle_alpha   65.18886488
+_cell_angle_beta   75.64628920
+_cell_angle_gamma   66.73226871
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Mg7Si3
+_chemical_formula_sum   'Mg7 Si3'
+_cell_volume   186.19855412
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mg  Mg0  1  0.47597218  0.26979849  0.92056990  1
+  Mg  Mg1  1  0.70513320  0.89580071  0.68284047  1
+  Mg  Mg2  1  0.23143721  0.69875723  0.11340132  1
+  Mg  Mg3  1  0.98588449  0.10666457  0.32871521  1
+  Mg  Mg4  1  0.61130625  0.87724262  0.24439853  1
+  Si  Si5  1  0.37700066  0.34516001  0.39544520  1
+  Mg  Mg6  1  0.31710246  0.68638033  0.58751237  1
+  Si  Si7  1  0.85253793  0.49764511  0.00714803  1
+  Si  Si8  1  0.93241751  0.43427387  0.53100634  1
+  Mg  Mg9  1  0.07123773  0.07926193  0.81704962  1

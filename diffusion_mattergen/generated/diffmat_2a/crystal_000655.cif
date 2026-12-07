@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_AlRuPt2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.82748623
+_cell_length_b   3.83932048
+_cell_length_c   3.86956896
+_cell_angle_alpha   89.99569812
+_cell_angle_beta   90.05013169
+_cell_angle_gamma   90.02045433
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   AlRuPt2
+_chemical_formula_sum   'Al1 Ru1 Pt2'
+_cell_volume   56.86308243
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Al  Al0  1  0.81138462  0.44893181  0.24859200  1
+  Pt  Pt1  1  0.31071702  0.44924411  0.74890161  1
+  Ru  Ru2  1  0.31112808  0.94960427  0.24985585  1
+  Pt  Pt3  1  0.81075859  0.94907117  0.74894965  1

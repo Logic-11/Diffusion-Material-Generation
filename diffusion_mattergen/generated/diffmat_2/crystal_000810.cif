@@ -1,0 +1,45 @@
+# generated using pymatgen
+data_Ba3TaBi3SbO11
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.95458306
+_cell_length_b   7.11213704
+_cell_length_c   8.04336566
+_cell_angle_alpha   92.21009245
+_cell_angle_beta   90.77592425
+_cell_angle_gamma   91.00857431
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba3TaBi3SbO11
+_chemical_formula_sum   'Ba3 Ta1 Bi3 Sb1 O11'
+_cell_volume   397.44273733
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba0  1  0.99909323  0.24102592  0.41959852  1
+  Ba  Ba1  1  0.51276946  0.15729286  0.17571014  1
+  O  O2  1  0.13911563  0.26102626  0.11265478  1
+  Bi  Bi3  1  0.11310859  0.78520805  0.20304067  1
+  O  O4  1  0.76495242  0.85239929  0.65738577  1
+  Ba  Ba5  1  0.16497575  0.81326717  0.68156856  1
+  O  O6  1  0.46557835  0.56848937  0.73487008  1
+  Bi  Bi7  1  0.53208590  0.26493964  0.69091767  1
+  Bi  Bi8  1  0.68422377  0.69292378  0.42023602  1
+  O  O9  1  0.03206693  0.59889007  0.93812072  1
+  O  O10  1  0.44759321  0.93297231  0.89764833  1
+  O  O11  1  0.64692694  0.35027507  0.45092225  1
+  O  O12  1  0.27450645  0.96695542  0.38498735  1
+  Sb  Sb13  1  0.64542955  0.74847364  0.86865526  1
+  O  O14  1  0.99713862  0.61475688  0.40324387  1
+  O  O15  1  0.11642591  0.22417273  0.73952657  1
+  O  O16  1  0.74686480  0.29099664  0.91508615  1
+  O  O17  1  0.82672811  0.92499346  0.25703061  1
+  Ta  Ta18  1  0.01432519  0.33956853  0.92470950  1

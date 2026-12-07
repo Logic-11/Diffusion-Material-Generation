@@ -1,0 +1,31 @@
+# generated using pymatgen
+data_CsPbCl3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.74247645
+_cell_length_b   5.73060722
+_cell_length_c   5.72699264
+_cell_angle_alpha   89.96001171
+_cell_angle_beta   89.84276507
+_cell_angle_gamma   89.93965480
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CsPbCl3
+_chemical_formula_sum   'Cs1 Pb1 Cl3'
+_cell_volume   188.46230969
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cl  Cl0  1  0.52896440  0.66873801  0.62910104  1
+  Cs  Cs1  1  0.02875023  0.16932057  0.62863642  1
+  Cl  Cl2  1  0.02914350  0.66962892  0.12899423  1
+  Cl  Cl3  1  0.52874964  0.16912034  0.13000746  1
+  Pb  Pb4  1  0.52899641  0.66936213  0.12847270  1

@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_MnCu(AgTe2)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.28304358
+_cell_length_b   6.28957498
+_cell_length_c   7.61200461
+_cell_angle_alpha   114.51000935
+_cell_angle_beta   114.23248553
+_cell_angle_gamma   89.89017389
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   MnCu(AgTe2)2
+_chemical_formula_sum   'Mn1 Cu1 Ag2 Te4'
+_cell_volume   244.39401051
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mn  Mn0  1  0.90056747  0.00121015  0.05392589  1
+  Cu  Cu1  1  0.14834297  0.74938619  0.55328292  1
+  Te  Te2  1  0.02205556  0.65274543  0.80157650  1
+  Ag  Ag3  1  0.64898741  0.25228992  0.55204928  1
+  Te  Te4  1  0.80272973  0.87542439  0.30644009  1
+  Ag  Ag5  1  0.39760265  0.49939096  0.05384669  1
+  Te  Te6  1  0.24506101  0.37783405  0.30636260  1
+  Te  Te7  1  0.51976383  0.09530640  0.80038786  1

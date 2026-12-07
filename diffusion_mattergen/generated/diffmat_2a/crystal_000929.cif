@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_Ti2CoP
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.94759430
+_cell_length_b   3.94892028
+_cell_length_c   6.74766007
+_cell_angle_alpha   90.34240473
+_cell_angle_beta   90.08998479
+_cell_angle_gamma   89.89864287
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ti2CoP
+_chemical_formula_sum   'Ti4 Co2 P2'
+_cell_volume   105.18531502
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ti  Ti0  1  0.47847068  0.06223486  0.30634236  1
+  P  P1  1  0.98024410  0.06126103  0.55836493  1
+  Co  Co2  1  0.98032206  0.06131097  0.05662686  1
+  Ti  Ti3  1  0.47991261  0.06153999  0.80737954  1
+  Ti  Ti4  1  0.98037148  0.56081164  0.80674541  1
+  Co  Co5  1  0.48013398  0.55972618  0.05749138  1
+  Ti  Ti6  1  0.97992396  0.55943501  0.30489576  1
+  P  P7  1  0.48059040  0.56010252  0.55795312  1

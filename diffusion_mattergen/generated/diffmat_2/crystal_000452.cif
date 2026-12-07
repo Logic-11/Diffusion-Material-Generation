@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Ho2CoGe2Ir
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.37769484
+_cell_length_b   5.43444064
+_cell_length_c   7.26345947
+_cell_angle_alpha   90.14663946
+_cell_angle_beta   89.76396641
+_cell_angle_gamma   89.89418779
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ho2CoGe2Ir
+_chemical_formula_sum   'Ho4 Co2 Ge4 Ir2'
+_cell_volume   212.27002172
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ho  Ho0  1  0.19842327  0.81460261  0.38864034  1
+  Ho  Ho1  1  0.19793911  0.31435585  0.65341836  1
+  Ir  Ir2  1  0.69935703  0.56366146  0.52045113  1
+  Co  Co3  1  0.19817446  0.06447036  0.02117918  1
+  Co  Co4  1  0.19861056  0.56488734  0.02098749  1
+  Ge  Ge5  1  0.95150113  0.31445259  0.26528376  1
+  Ho  Ho6  1  0.69837403  0.81485039  0.15054269  1
+  Ge  Ge7  1  0.95218986  0.81493211  0.77661079  1
+  Ge  Ge8  1  0.44463563  0.31505764  0.26531705  1
+  Ge  Ge9  1  0.44483581  0.81423753  0.77613342  1
+  Ho  Ho10  1  0.69797450  0.31460261  0.89224768  1
+  Ir  Ir11  1  0.69766772  0.06580443  0.52019525  1

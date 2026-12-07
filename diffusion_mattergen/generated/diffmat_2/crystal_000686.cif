@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_TmCo
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.40203753
+_cell_length_b   5.42545529
+_cell_length_c   5.18276320
+_cell_angle_alpha   59.15751939
+_cell_angle_beta   58.92726679
+_cell_angle_gamma   60.15297277
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   TmCo
+_chemical_formula_sum   'Tm3 Co3'
+_cell_volume   105.94511908
+_cell_formula_units_Z   3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Co  Co0  1  0.70175719  0.05519121  0.60104322  1
+  Co  Co1  1  0.20393720  0.55429125  0.60022879  1
+  Tm  Tm2  1  0.70336109  0.55518359  0.10060244  1
+  Tm  Tm3  1  0.32683697  0.17903787  0.22935605  1
+  Tm  Tm4  1  0.08094170  0.93289757  0.96703374  1
+  Co  Co5  1  0.70126587  0.55498171  0.60218447  1

@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Nb3TlTe8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.74908188
+_cell_length_b   7.25219624
+_cell_length_c   7.88986991
+_cell_angle_alpha   89.98031481
+_cell_angle_beta   90.20352150
+_cell_angle_gamma   88.81834517
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Nb3TlTe8
+_chemical_formula_sum   'Nb3 Tl1 Te8'
+_cell_volume   386.09034490
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Nb  Nb0  1  0.33939669  0.92097950  0.75133431  1
+  Tl  Tl1  1  0.84955525  0.40716949  0.45604259  1
+  Nb  Nb2  1  0.91709906  0.91717184  0.95428252  1
+  Te  Te3  1  0.03583623  0.67896038  0.71301180  1
+  Te  Te4  1  0.48571557  0.71232808  0.45848161  1
+  Te  Te5  1  0.02933122  0.67471695  0.19819242  1
+  Te  Te6  1  0.21825922  0.12317237  0.45554751  1
+  Nb  Nb7  1  0.33335149  0.91279322  0.16268893  1
+  Te  Te8  1  0.55968839  0.68583983  0.95537180  1
+  Te  Te9  1  0.67983854  0.12474838  0.18136449  1
+  Te  Te10  1  0.68405145  0.13037553  0.72965449  1
+  Te  Te11  1  0.18378167  0.20095247  0.95806819  1

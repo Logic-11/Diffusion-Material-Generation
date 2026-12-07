@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_NaZn2F7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.40747363
+_cell_length_b   5.22248537
+_cell_length_c   5.56263257
+_cell_angle_alpha   107.79077812
+_cell_angle_beta   79.20629117
+_cell_angle_gamma   86.07628330
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NaZn2F7
+_chemical_formula_sum   'Na1 Zn2 F7'
+_cell_volume   145.60074732
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  F  F0  1  0.15802376  0.22903538  0.91259706  1
+  Zn  Zn1  1  0.46792528  0.07212176  0.95456982  1
+  F  F2  1  0.42313239  0.73187679  0.67595613  1
+  Na  Na3  1  0.05020604  0.42138690  0.64801133  1
+  Zn  Zn4  1  0.63242644  0.77423418  0.34655005  1
+  F  F5  1  0.67587161  0.11746468  0.62638861  1
+  F  F6  1  0.32466802  0.00338699  0.28765962  1
+  F  F7  1  0.54963845  0.42318875  0.15165144  1
+  F  F8  1  0.93960923  0.61460769  0.38811266  1
+  F  F9  1  0.77544445  0.84518307  0.01418272  1

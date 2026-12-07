@@ -1,0 +1,37 @@
+# generated using pymatgen
+data_La2Si2O7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.85306566
+_cell_length_b   6.00892735
+_cell_length_c   5.98883062
+_cell_angle_alpha   105.06746428
+_cell_angle_beta   97.38624674
+_cell_angle_gamma   96.62512151
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   La2Si2O7
+_chemical_formula_sum   'La2 Si2 O7'
+_cell_volume   165.20986482
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Si  Si0  1  0.56516111  0.28916529  0.91275132  1
+  La  La1  1  0.15096010  0.38151145  0.39386433  1
+  O  O2  1  0.85755479  0.44658786  0.06574029  1
+  Si  Si3  1  0.73332554  0.86665952  0.48492008  1
+  O  O4  1  0.65037698  0.07787988  0.69950831  1
+  La  La5  1  0.14824794  0.77279216  0.00411844  1
+  O  O6  1  0.91172004  0.98984563  0.32010162  1
+  O  O7  1  0.92222089  0.70634556  0.60652393  1
+  O  O8  1  0.44116086  0.70867306  0.33125821  1
+  O  O9  1  0.38537559  0.16585265  0.07823353  1
+  O  O10  1  0.37596738  0.44883141  0.79036248  1

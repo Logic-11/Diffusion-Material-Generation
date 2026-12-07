@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_ZnFeO2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.37645339
+_cell_length_b   5.34964131
+_cell_length_c   5.32368403
+_cell_angle_alpha   80.33110671
+_cell_angle_beta   70.54815904
+_cell_angle_gamma   59.83590827
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ZnFeO2
+_chemical_formula_sum   'Zn3 Fe3 O6'
+_cell_volume   124.82986213
+_cell_formula_units_Z   3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.97981834  0.86284429  0.04162873  1
+  O  O1  1  0.14837833  0.54683721  0.54865742  1
+  O  O2  1  0.29429087  0.23023684  0.04259859  1
+  Zn  Zn3  1  0.54615402  0.21314731  0.29240796  1
+  Zn  Zn4  1  0.87953931  0.54652095  0.29172990  1
+  Fe  Fe5  1  0.38097566  0.54691887  0.79108334  1
+  Fe  Fe6  1  0.71501261  0.87997949  0.79037356  1
+  Fe  Fe7  1  0.05036402  0.21214886  0.79138631  1
+  O  O8  1  0.46604839  0.86294281  0.54022670  1
+  Zn  Zn9  1  0.21462998  0.87955940  0.29240507  1
+  O  O10  1  0.78334260  0.22563906  0.54463345  1
+  O  O11  1  0.61424309  0.54902697  0.03393911  1

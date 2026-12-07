@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_Al2Cu3Te4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.06389515
+_cell_length_b   6.12460198
+_cell_length_c   6.05999573
+_cell_angle_alpha   90.09952428
+_cell_angle_beta   90.21933340
+_cell_angle_gamma   90.11558671
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Al2Cu3Te4
+_chemical_formula_sum   'Al2 Cu3 Te4'
+_cell_volume   225.05939359
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Al  Al0  1  0.04866017  0.01217774  0.14915252  1
+  Te  Te1  1  0.79994005  0.27106369  0.40127343  1
+  Cu  Cu2  1  0.54994875  0.50995237  0.14886951  1
+  Te  Te3  1  0.80197698  0.74774253  0.89638102  1
+  Te  Te4  1  0.29736730  0.27168477  0.89758313  1
+  Cu  Cu5  1  0.55078793  0.00915466  0.14726536  1
+  Te  Te6  1  0.29828322  0.75053287  0.40000737  1
+  Cu  Cu7  1  0.04965756  0.51020622  0.64635766  1
+  Al  Al8  1  0.55062342  0.01216326  0.64980054  1

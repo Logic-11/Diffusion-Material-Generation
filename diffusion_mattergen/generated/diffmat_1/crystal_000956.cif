@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Cs4Na2TiO5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.62258084
+_cell_length_b   6.77924143
+_cell_length_c   6.22902901
+_cell_angle_alpha   98.40181429
+_cell_angle_beta   118.62239894
+_cell_angle_gamma   86.63883156
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs4Na2TiO5
+_chemical_formula_sum   'Cs4 Na2 Ti1 O5'
+_cell_volume   279.49472607
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.95470375  0.59099680  0.08673707  1
+  Cs  Cs1  1  0.76846480  0.86888373  0.52726251  1
+  Cs  Cs2  1  0.26767400  0.06767320  0.36024517  1
+  Na  Na3  1  0.46912223  0.54375142  0.51878870  1
+  Na  Na4  1  0.01568045  0.29457080  0.67494011  1
+  Ti  Ti5  1  0.32470095  0.75431246  0.85840797  1
+  Cs  Cs6  1  0.55301052  0.26338986  0.02527078  1
+  O  O7  1  0.56389779  0.79760081  0.86656356  1
+  O  O8  1  0.36817649  0.67735291  0.15155891  1
+  O  O9  1  0.18984112  0.99591106  0.81287885  1
+  O  O10  1  0.69205558  0.29400301  0.60359997  1
+  O  O11  1  0.18138216  0.54189247  0.61568207  1

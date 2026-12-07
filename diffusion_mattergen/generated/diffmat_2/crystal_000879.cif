@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_NaCrO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.77934061
+_cell_length_b   6.04367072
+_cell_length_c   6.10638592
+_cell_angle_alpha   120.27209983
+_cell_angle_beta   89.58344938
+_cell_angle_gamma   89.36422490
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NaCrO3
+_chemical_formula_sum   'Na2 Cr2 O6'
+_cell_volume   184.17120292
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cr  Cr0  1  0.59063798  0.97637361  0.53734499  1
+  Na  Na1  1  0.94484872  0.47172651  0.53825217  1
+  O  O2  1  0.12578113  0.70347446  0.90268904  1
+  O  O3  1  0.43962455  0.97196221  0.28676736  1
+  Na  Na4  1  0.93755680  0.47421470  0.03701712  1
+  Cr  Cr5  1  0.28350186  0.97049600  0.03454405  1
+  O  O6  1  0.11516903  0.23237225  0.16561009  1
+  O  O7  1  0.43865445  0.97436893  0.78675497  1
+  O  O8  1  0.74881440  0.24057758  0.66905171  1
+  O  O9  1  0.75936061  0.71599388  0.41121700  1

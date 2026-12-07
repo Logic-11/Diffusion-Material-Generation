@@ -1,0 +1,33 @@
+# generated using pymatgen
+data_CsErCuO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.56713065
+_cell_length_b   5.50111788
+_cell_length_c   7.20038805
+_cell_angle_alpha   84.18112474
+_cell_angle_beta   74.08687108
+_cell_angle_gamma   82.52635555
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CsErCuO4
+_chemical_formula_sum   'Cs1 Er1 Cu1 O4'
+_cell_volume   134.40533980
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Er  Er0  1  0.04567701  0.61783779  0.42803675  1
+  Cu  Cu1  1  0.54719794  0.11765941  0.42570627  1
+  Cs  Cs2  1  0.04518472  0.11312924  0.92677736  1
+  O  O3  1  0.48809025  0.40661389  0.56715608  1
+  O  O4  1  0.78329438  0.93880939  0.60579354  1
+  O  O5  1  0.31390500  0.29829374  0.24591200  1
+  O  O6  1  0.60562420  0.82720208  0.28479990  1

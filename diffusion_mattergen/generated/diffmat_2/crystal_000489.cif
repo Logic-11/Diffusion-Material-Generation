@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_Y(SiI3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.61730863
+_cell_length_b   7.65921209
+_cell_length_c   7.22934054
+_cell_angle_alpha   91.04714547
+_cell_angle_beta   91.68058982
+_cell_angle_gamma   115.08423253
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Y(SiI3)2
+_chemical_formula_sum   'Y1 Si2 I6'
+_cell_volume   381.61452290
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  I  I0  1  0.36748022  0.59212828  0.01707033  1
+  I  I1  1  0.69211614  0.91695905  0.56003505  1
+  I  I2  1  0.68985319  0.23832959  0.03496359  1
+  I  I3  1  0.01081199  0.91139269  0.04019246  1
+  I  I4  1  0.37035203  0.27532887  0.53833222  1
+  Si  Si5  1  0.91008550  0.13320239  0.83686054  1
+  I  I6  1  0.04030254  0.59066826  0.54173809  1
+  Si  Si7  1  0.14588922  0.37397844  0.74231893  1
+  Y  Y8  1  0.70289439  0.57793504  0.78859431  1

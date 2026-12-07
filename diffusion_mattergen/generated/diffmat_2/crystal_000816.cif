@@ -1,0 +1,37 @@
+# generated using pymatgen
+data_Ga2AgAu2SCl5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.35750577
+_cell_length_b   6.82238295
+_cell_length_c   10.33937099
+_cell_angle_alpha   93.58401326
+_cell_angle_beta   98.36415838
+_cell_angle_gamma   84.65564322
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ga2AgAu2SCl5
+_chemical_formula_sum   'Ga2 Ag1 Au2 S1 Cl5'
+_cell_volume   302.40911247
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cl  Cl0  1  0.98171973  0.15863132  0.88398176  1
+  Cl  Cl1  1  0.75393188  0.03747880  0.22936399  1
+  Au  Au2  1  0.89608836  0.42251924  0.74055660  1
+  Ga  Ga3  1  0.56058526  0.61852109  0.43341953  1
+  Cl  Cl4  1  0.34647551  0.14457190  0.55952042  1
+  S  S5  1  0.81528676  0.70469260  0.62651312  1
+  Au  Au6  1  0.08809584  0.83638483  0.10609121  1
+  Ag  Ag7  1  0.58091879  0.32978770  0.09348218  1
+  Cl  Cl8  1  0.16240366  0.51138008  0.29766151  1
+  Ga  Ga9  1  0.44484016  0.91913903  0.71729994  1
+  Cl  Cl10  1  0.41786277  0.64205056  0.96929586  1

@@ -1,0 +1,31 @@
+# generated using pymatgen
+data_Sr4Ir
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.43845660
+_cell_length_b   6.90358785
+_cell_length_c   7.20562243
+_cell_angle_alpha   91.47747943
+_cell_angle_beta   90.11573016
+_cell_angle_gamma   90.14837731
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sr4Ir
+_chemical_formula_sum   'Sr4 Ir1'
+_cell_volume   220.71483339
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr  Sr0  1  0.36065978  0.67881572  0.76553661  1
+  Sr  Sr1  1  0.85828000  0.20043427  0.92939270  1
+  Sr  Sr2  1  0.86311519  0.66421467  0.25202948  1
+  Sr  Sr3  1  0.36115068  0.18783282  0.41620880  1
+  Ir  Ir4  1  0.36209297  0.43264374  0.09135865  1

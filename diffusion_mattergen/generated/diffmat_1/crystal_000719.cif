@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Ba2ZnOsO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.79747168
+_cell_length_b   5.80336358
+_cell_length_c   5.80011044
+_cell_angle_alpha   60.03763986
+_cell_angle_beta   60.00866395
+_cell_angle_gamma   59.96868205
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba2ZnOsO6
+_chemical_formula_sum   'Ba2 Zn1 Os1 O6'
+_cell_volume   138.00300576
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba0  1  0.19075406  0.34102723  0.20069675  1
+  Zn  Zn1  1  0.44062164  0.59030312  0.45154753  1
+  O  O2  1  0.70363325  0.32824934  0.71289897  1
+  O  O3  1  0.70275080  0.32839024  0.18750900  1
+  O  O4  1  0.70329958  0.85204685  0.18978716  1
+  Os  Os5  1  0.94172579  0.08995223  0.95143402  1
+  O  O6  1  0.17894648  0.85141778  0.71275091  1
+  Ba  Ba7  1  0.69055891  0.84113348  0.70081031  1
+  O  O8  1  0.17826714  0.85240877  0.18879327  1
+  O  O9  1  0.17956719  0.32826710  0.71213537  1

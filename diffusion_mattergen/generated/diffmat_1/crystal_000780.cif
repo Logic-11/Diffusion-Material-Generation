@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_BeGaCo2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.87054816
+_cell_length_b   3.87180310
+_cell_length_c   3.86820405
+_cell_angle_alpha   60.14734037
+_cell_angle_beta   60.15648586
+_cell_angle_gamma   60.12569048
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BeGaCo2
+_chemical_formula_sum   'Be1 Ga1 Co2'
+_cell_volume   41.12313778
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ga  Ga0  1  0.89238858  0.45504752  0.68816274  1
+  Be  Be1  1  0.39133599  0.95437044  0.18844061  1
+  Co  Co2  1  0.14167364  0.70457143  0.93834096  1
+  Co  Co3  1  0.64181542  0.20453334  0.43830171  1

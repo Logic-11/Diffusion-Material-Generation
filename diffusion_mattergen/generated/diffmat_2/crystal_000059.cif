@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_LaIn7Cu4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.53404468
+_cell_length_b   5.65709492
+_cell_length_c   10.41852086
+_cell_angle_alpha   83.75535460
+_cell_angle_beta   89.78647610
+_cell_angle_gamma   89.91883637
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LaIn7Cu4
+_chemical_formula_sum   'La1 In7 Cu4'
+_cell_volume   265.64248148
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  In  In0  1  0.75266248  0.68350321  0.44011387  1
+  La  La1  1  0.25460458  0.45341927  0.69156802  1
+  Cu  Cu2  1  0.75841027  0.70540947  0.93684334  1
+  Cu  Cu3  1  0.25245315  0.43214402  0.36139679  1
+  In  In4  1  0.75481319  0.18977520  0.93974185  1
+  In  In5  1  0.25302514  0.99412322  0.50462425  1
+  In  In6  1  0.75418246  0.94556814  0.69707960  1
+  In  In7  1  0.25405085  0.96176833  0.18641402  1
+  In  In8  1  0.75372005  0.44743311  0.20057246  1
+  Cu  Cu9  1  0.75254977  0.20816493  0.44248000  1
+  Cu  Cu10  1  0.25488546  0.93129766  0.86565137  1
+  In  In11  1  0.25543311  0.50306726  0.01530283  1

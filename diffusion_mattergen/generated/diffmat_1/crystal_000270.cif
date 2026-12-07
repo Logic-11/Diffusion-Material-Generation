@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_ReTeS
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.30677605
+_cell_length_b   6.84027300
+_cell_length_c   5.98320673
+_cell_angle_alpha   92.23551011
+_cell_angle_beta   89.66332291
+_cell_angle_gamma   89.75076610
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ReTeS
+_chemical_formula_sum   'Re2 Te2 S2'
+_cell_volume   135.22890041
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Te  Te0  1  0.16292554  0.30104664  0.74370402  1
+  Re  Re1  1  0.16347748  0.05832438  0.11329599  1
+  Te  Te2  1  0.16609830  0.75981921  0.38851506  1
+  S  S3  1  0.66552025  0.88527173  0.88263690  1
+  Re  Re4  1  0.66291612  0.05034099  0.50746757  1
+  S  S5  1  0.66308099  0.29053992  0.23013847  1

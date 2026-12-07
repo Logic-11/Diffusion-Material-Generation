@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_NaLa2F7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.03923813
+_cell_length_b   5.86521065
+_cell_length_c   7.04827333
+_cell_angle_alpha   114.89906050
+_cell_angle_beta   106.88577410
+_cell_angle_gamma   89.94943523
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NaLa2F7
+_chemical_formula_sum   'Na1 La2 F7'
+_cell_volume   143.50484530
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  La  La0  1  0.84015602  0.15821709  0.02919501  1
+  La  La1  1  0.53874654  0.85727882  0.42293322  1
+  Na  Na2  1  0.18897611  0.50625503  0.72540909  1
+  F  F3  1  0.68834227  0.73502856  0.72397798  1
+  F  F4  1  0.37202677  0.44196928  0.09211049  1
+  F  F5  1  0.00641680  0.07374115  0.36017302  1
+  F  F6  1  0.18974829  0.00937239  0.72694093  1
+  F  F7  1  0.37058282  0.93852645  0.08931264  1
+  F  F8  1  0.69014460  0.28197426  0.72767776  1
+  F  F9  1  0.00845052  0.57500619  0.36216664  1

@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Mg2B2Pt
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.54122752
+_cell_length_b   5.33489233
+_cell_length_c   7.70374738
+_cell_angle_alpha   103.15501713
+_cell_angle_beta   103.29489011
+_cell_angle_gamma   109.33695572
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Mg2B2Pt
+_chemical_formula_sum   'Mg4 B4 Pt2'
+_cell_volume   126.12671541
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mg  Mg0  1  0.70200324  0.84267861  0.81623930  1
+  Mg  Mg1  1  0.83080959  0.71473640  0.19894244  1
+  Pt  Pt2  1  0.48299673  0.10492681  0.11277582  1
+  Pt  Pt3  1  0.62775832  0.01567588  0.49660063  1
+  B  B4  1  0.06780016  0.33781481  0.05108931  1
+  Mg  Mg5  1  0.40953255  0.27954042  0.79482698  1
+  B  B6  1  0.15457544  0.61936176  0.94304585  1
+  B  B7  1  0.04576747  0.78714925  0.55952108  1
+  B  B8  1  0.95600975  0.50098592  0.66674495  1
+  Mg  Mg9  1  0.28078067  0.40557456  0.41036168  1

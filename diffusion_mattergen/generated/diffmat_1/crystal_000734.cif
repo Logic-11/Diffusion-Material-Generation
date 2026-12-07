@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_Al3SiNi2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.90945018
+_cell_length_b   3.91879773
+_cell_length_c   5.79428212
+_cell_angle_alpha   110.05571289
+_cell_angle_beta   89.97589759
+_cell_angle_gamma   90.00935898
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Al3SiNi2
+_chemical_formula_sum   'Al3 Si1 Ni2'
+_cell_volume   83.38731863
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Al  Al0  1  0.36150900  0.53658032  0.00330932  1
+  Al  Al1  1  0.36193025  0.24180610  0.41777372  1
+  Ni  Ni2  1  0.86248779  0.38651687  0.70629728  1
+  Al  Al3  1  0.86179894  0.03827808  0.00684659  1
+  Ni  Ni4  1  0.36173531  0.88848990  0.70785850  1
+  Si  Si5  1  0.86153865  0.75041544  0.43502057  1

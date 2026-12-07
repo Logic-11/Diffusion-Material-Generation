@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Cs2TbAuCl6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.62288186
+_cell_length_b   7.62603368
+_cell_length_c   7.61034716
+_cell_angle_alpha   60.17211341
+_cell_angle_beta   60.15136993
+_cell_angle_gamma   60.10432349
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs2TbAuCl6
+_chemical_formula_sum   'Cs2 Tb1 Au1 Cl6'
+_cell_volume   313.83954939
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.99133742  0.10089859  0.23176371  1
+  Cs  Cs1  1  0.48893529  0.60109514  0.73206514  1
+  Tb  Tb2  1  0.74052322  0.85076565  0.98219395  1
+  Cl  Cl3  1  0.49376473  0.09691425  0.22922647  1
+  Cl  Cl4  1  0.98511761  0.60536015  0.22810584  1
+  Cl  Cl5  1  0.49409604  0.09670799  0.73716259  1
+  Cl  Cl6  1  0.98570025  0.60515314  0.73765785  1
+  Au  Au7  1  0.23981668  0.35135075  0.48204470  1
+  Cl  Cl8  1  0.49495113  0.60640115  0.22839661  1
+  Cl  Cl9  1  0.98619598  0.09806108  0.73668361  1

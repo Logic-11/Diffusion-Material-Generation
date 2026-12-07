@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_ErMg3Tl
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.91928266
+_cell_length_b   6.47462904
+_cell_length_c   7.83163103
+_cell_angle_alpha   82.71331552
+_cell_angle_beta   90.22195758
+_cell_angle_gamma   90.14503607
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ErMg3Tl
+_chemical_formula_sum   'Er2 Mg6 Tl2'
+_cell_volume   247.42471826
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mg  Mg0  1  0.55462646  0.89411509  0.86083633  1
+  Mg  Mg1  1  0.05508410  0.78715390  0.55802858  1
+  Er  Er2  1  0.05504745  0.00702550  0.16323194  1
+  Mg  Mg3  1  0.55668044  0.31461006  0.05194886  1
+  Mg  Mg4  1  0.55449277  0.69220495  0.25635284  1
+  Mg  Mg5  1  0.55544794  0.51214635  0.65372473  1
+  Tl  Tl6  1  0.05501827  0.41461846  0.35989100  1
+  Mg  Mg7  1  0.55580437  0.10278697  0.45576316  1
+  Er  Er8  1  0.05522152  0.20065317  0.74963355  1
+  Tl  Tl9  1  0.05680848  0.60772848  0.94724894  1

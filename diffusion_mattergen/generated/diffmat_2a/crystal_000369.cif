@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Na4Al2Si3O11
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.11230018
+_cell_length_b   5.62582813
+_cell_length_c   7.94522219
+_cell_angle_alpha   82.88349333
+_cell_angle_beta   79.74003071
+_cell_angle_gamma   98.31237984
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na4Al2Si3O11
+_chemical_formula_sum   'Na4 Al2 Si3 O11'
+_cell_volume   262.85711046
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.38523316  0.60369253  0.69485390  1
+  Si  Si1  1  0.46119931  0.25270054  0.07668158  1
+  Si  Si2  1  0.18190528  0.10051787  0.80033726  1
+  O  O3  1  0.67693782  0.46837699  0.03984015  1
+  Na  Na4  1  0.89041638  0.29465064  0.22456759  1
+  O  O5  1  0.50154185  0.02413675  0.20620193  1
+  Si  Si6  1  0.90461445  0.70433927  0.49927214  1
+  O  O7  1  0.30539897  0.11737386  0.59621024  1
+  Na  Na8  1  0.70485663  0.14478372  0.63994426  1
+  Al  Al9  1  0.24662916  0.03977510  0.38673246  1
+  Na  Na10  1  0.51181376  0.64820951  0.27324411  1
+  O  O11  1  0.08465804  0.81563216  0.89390868  1
+  O  O12  1  0.75250119  0.50043947  0.43968418  1
+  O  O13  1  0.39889348  0.20247927  0.88993245  1
+  O  O14  1  0.00621091  0.30114394  0.82032990  1
+  O  O15  1  0.26657510  0.31140724  0.21607952  1
+  O  O16  1  0.93124849  0.98289877  0.40420321  1
+  Al  Al17  1  0.88700765  0.57617772  0.86118191  1
+  O  O18  1  0.76697659  0.71297330  0.70322841  1
+  O  O19  1  0.18763067  0.70214933  0.46583495  1

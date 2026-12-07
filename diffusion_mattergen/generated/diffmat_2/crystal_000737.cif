@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_Ta2Mn10VCo
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.80629138
+_cell_length_b   4.74768415
+_cell_length_c   7.43195324
+_cell_angle_alpha   93.16243828
+_cell_angle_beta   80.12546270
+_cell_angle_gamma   95.63062645
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ta2Mn10VCo
+_chemical_formula_sum   'Ta2 Mn10 V1 Co1'
+_cell_volume   166.14226106
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Co  Co0  1  0.92463744  0.74938798  0.92489737  1
+  Ta  Ta1  1  0.56106400  0.46686575  0.14333723  1
+  Mn  Mn2  1  0.20318395  0.17457409  0.35696256  1
+  Mn  Mn3  1  0.77500373  0.03343686  0.21398231  1
+  Mn  Mn4  1  0.41145453  0.74668175  0.43162999  1
+  Mn  Mn5  1  0.63054991  0.31901664  0.49982476  1
+  Mn  Mn6  1  0.99411583  0.60132766  0.28604123  1
+  Mn  Mn7  1  0.06603358  0.45429906  0.64232332  1
+  Mn  Mn8  1  0.69873840  0.17362034  0.85612965  1
+  Ta  Ta9  1  0.84679157  0.88729805  0.57002735  1
+  Mn  Mn10  1  0.28095695  0.03684402  0.71578437  1
+  Mn  Mn11  1  0.33638126  0.89556754  0.07001852  1
+  Mn  Mn12  1  0.48328781  0.59946299  0.78467602  1
+  V  V13  1  0.12727176  0.31199494  0.99087256  1

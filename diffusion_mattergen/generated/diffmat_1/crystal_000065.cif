@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_Li3As
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.41389556
+_cell_length_b   4.40437487
+_cell_length_c   7.89776319
+_cell_angle_alpha   89.68531300
+_cell_angle_beta   89.40773119
+_cell_angle_gamma   119.15754211
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li3As
+_chemical_formula_sum   'Li6 As2'
+_cell_volume   134.06359089
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.20698400  0.64951748  0.24822409  1
+  Li  Li1  1  0.20718616  0.64869845  0.91640717  1
+  Li  Li2  1  0.53850538  0.31570786  0.58184004  1
+  As  As3  1  0.20653886  0.64703637  0.58265913  1
+  Li  Li4  1  0.87280190  0.97995335  0.74410492  1
+  Li  Li5  1  0.54013419  0.31675494  0.08276038  1
+  As  As6  1  0.87364924  0.98413283  0.08134411  1
+  Li  Li7  1  0.87212455  0.98156118  0.41255313  1

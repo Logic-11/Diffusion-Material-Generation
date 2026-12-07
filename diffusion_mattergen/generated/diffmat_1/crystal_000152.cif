@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_LaGd3(BiO2)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.01028950
+_cell_length_b   4.02228688
+_cell_length_c   13.67063413
+_cell_angle_alpha   89.99049582
+_cell_angle_beta   89.91336626
+_cell_angle_gamma   90.05303122
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LaGd3(BiO2)2
+_chemical_formula_sum   'La1 Gd3 Bi2 O4'
+_cell_volume   220.51429053
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Gd  Gd0  1  0.37731320  0.16177228  0.98634553  1
+  O  O1  1  0.37786555  0.66080356  0.90026426  1
+  Gd  Gd2  1  0.87998223  0.66284418  0.81610727  1
+  Bi  Bi3  1  0.37891185  0.16098517  0.65089494  1
+  O  O4  1  0.37919158  0.66303927  0.40571910  1
+  O  O5  1  0.88042003  0.16128647  0.90089715  1
+  Gd  Gd6  1  0.88132524  0.66323197  0.48619872  1
+  O  O7  1  0.87951964  0.16126746  0.40735203  1
+  La  La8  1  0.38202441  0.16060978  0.31318632  1
+  Bi  Bi9  1  0.87996268  0.66468918  0.14740498  1

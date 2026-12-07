@@ -1,0 +1,45 @@
+# generated using pymatgen
+data_Ti8Co3Sn2GeSb5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.08540931
+_cell_length_b   6.93758050
+_cell_length_c   8.07872796
+_cell_angle_alpha   90.07635532
+_cell_angle_beta   120.35594983
+_cell_angle_gamma   106.94624515
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ti8Co3Sn2GeSb5
+_chemical_formula_sum   'Ti8 Co3 Sn2 Ge1 Sb5'
+_cell_volume   367.94064025
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ti  Ti0  1  0.55016762  0.62251920  0.10972309  1
+  Ti  Ti1  1  0.05928203  0.62214082  0.10778847  1
+  Ti  Ti2  1  0.05191615  0.12354191  0.37070575  1
+  Sn  Sn3  1  0.80684423  0.87095773  0.98192388  1
+  Ti  Ti4  1  0.54749471  0.11776165  0.87258011  1
+  Ti  Ti5  1  0.56834394  0.62537962  0.62079835  1
+  Co  Co6  1  0.43073359  0.24146265  0.54597139  1
+  Sb  Sb7  1  0.81811601  0.39497888  0.24626815  1
+  Ti  Ti8  1  0.07183416  0.12038939  0.86742312  1
+  Sb  Sb9  1  0.81449836  0.36579856  0.74680674  1
+  Sb  Sb10  1  0.30781510  0.85365218  0.49686852  1
+  Ti  Ti11  1  0.56641436  0.12862857  0.35880896  1
+  Sb  Sb12  1  0.30979243  0.37886655  0.74209428  1
+  Co  Co13  1  0.67884600  0.99603230  0.17538054  1
+  Sn  Sn14  1  0.81054300  0.86531144  0.50189549  1
+  Co  Co15  1  0.19565484  0.00321407  0.19032116  1
+  Ti  Ti16  1  0.06845757  0.62922132  0.63501555  1
+  Ge  Ge17  1  0.30779889  0.87323070  0.99305564  1
+  Sb  Sb18  1  0.30735281  0.38985181  0.23586254  1

@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Bi2RhSe
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.72470719
+_cell_length_b   6.58477225
+_cell_length_c   6.62979843
+_cell_angle_alpha   93.89489556
+_cell_angle_beta   90.63586866
+_cell_angle_gamma   93.80665600
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Bi2RhSe
+_chemical_formula_sum   'Bi6 Rh3 Se3'
+_cell_volume   292.21171896
+_cell_formula_units_Z   3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Bi  Bi0  1  0.15943335  0.60199970  0.81418306  1
+  Rh  Rh1  1  0.16118662  0.08571173  0.32570571  1
+  Bi  Bi2  1  0.29807386  0.45645165  0.24490327  1
+  Rh  Rh3  1  0.67739743  0.60394067  0.32537210  1
+  Bi  Bi4  1  0.00909853  0.01788206  0.95745718  1
+  Bi  Bi5  1  0.81101698  0.24376430  0.46358538  1
+  Se  Se6  1  0.03122007  0.74212438  0.40179574  1
+  Se  Se7  1  0.74429309  0.46523315  0.97165400  1
+  Se  Se8  1  0.58083701  0.73646039  0.67273039  1
+  Rh  Rh9  1  0.66336787  0.10046456  0.82240140  1
+  Bi  Bi10  1  0.31650388  0.17776203  0.68814945  1
+  Bi  Bi11  1  0.52259862  0.95676792  0.18297397  1

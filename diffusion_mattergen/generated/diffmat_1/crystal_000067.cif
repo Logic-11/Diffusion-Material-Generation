@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Sr3CrO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.92904156
+_cell_length_b   5.92502270
+_cell_length_c   5.93020664
+_cell_angle_alpha   60.08561996
+_cell_angle_beta   59.94579110
+_cell_angle_gamma   59.99560396
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sr3CrO6
+_chemical_formula_sum   'Sr3 Cr1 O6'
+_cell_volume   147.33864371
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr  Sr0  1  0.93468904  0.61827445  0.70641863  1
+  O  O1  1  0.21235631  0.34047043  0.98493367  1
+  Cr  Cr2  1  0.43449286  0.11834176  0.20671083  1
+  O  O3  1  0.65691704  0.89633602  0.42828795  1
+  Sr  Sr4  1  0.18454714  0.86833745  0.95650280  1
+  Sr  Sr5  1  0.68434328  0.36815411  0.45654497  1
+  O  O6  1  0.21318841  0.33946347  0.42780620  1
+  O  O7  1  0.65592974  0.33991644  0.98546499  1
+  O  O8  1  0.21258497  0.89627987  0.42887643  1
+  O  O9  1  0.65666687  0.89609325  0.98492980  1

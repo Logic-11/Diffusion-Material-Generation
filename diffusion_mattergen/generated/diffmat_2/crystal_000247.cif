@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Sr2Nd3Ta3O12
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.70248811
+_cell_length_b   6.14106470
+_cell_length_c   8.46096671
+_cell_angle_alpha   84.60509146
+_cell_angle_beta   89.97635855
+_cell_angle_gamma   90.17313886
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sr2Nd3Ta3O12
+_chemical_formula_sum   'Sr2 Nd3 Ta3 O12'
+_cell_volume   294.98361980
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr  Sr0  1  0.17401771  0.58785319  0.48145178  1
+  Nd  Nd1  1  0.67658198  0.58535385  0.71980935  1
+  O  O2  1  0.86305124  0.21742587  0.73264223  1
+  O  O3  1  0.38985920  0.30484805  0.64398903  1
+  Ta  Ta4  1  0.17206030  0.04474832  0.71233147  1
+  Ta  Ta5  1  0.68014258  0.53161252  0.21221907  1
+  O  O6  1  0.25932240  0.01788834  0.94067723  1
+  Nd  Nd7  1  0.17539279  0.61434895  0.00166607  1
+  O  O8  1  0.96275848  0.34629467  0.14534868  1
+  O  O9  1  0.47425795  0.89723533  0.59821361  1
+  Nd  Nd10  1  0.17741047  0.05321374  0.23618871  1
+  Ta  Ta11  1  0.67237526  0.15820561  0.51979172  1
+  O  O12  1  0.88346165  0.78880149  0.15748380  1
+  O  O13  1  0.53280818  0.21524587  0.29169422  1
+  O  O14  1  0.76268703  0.48520020  0.45235458  1
+  O  O15  1  0.04565107  0.72884250  0.75290179  1
+  O  O16  1  0.56384671  0.50739586  0.98246521  1
+  O  O17  1  0.99152470  0.02439755  0.48362032  1
+  Sr  Sr18  1  0.68148971  0.09436024  0.99036598  1
+  O  O19  1  0.39001411  0.70272642  0.23910046  1

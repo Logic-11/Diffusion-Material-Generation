@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_HoAl3Tl2O8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.09900015
+_cell_length_b   5.89700563
+_cell_length_c   6.82806230
+_cell_angle_alpha   90.83606139
+_cell_angle_beta   95.95547326
+_cell_angle_gamma   89.53863443
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   HoAl3Tl2O8
+_chemical_formula_sum   'Ho1 Al3 Tl2 O8'
+_cell_volume   204.17760636
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.30901670  0.89399683  0.43799549  1
+  O  O1  1  0.84945631  0.62486261  0.44495916  1
+  O  O2  1  0.71235019  0.36319891  0.75763589  1
+  Ho  Ho3  1  0.50962675  0.62806809  0.59737164  1
+  O  O4  1  0.20620431  0.13096343  0.74176526  1
+  Al  Al5  1  0.51077306  0.12752292  0.59951872  1
+  Al  Al6  1  0.01003859  0.88518834  0.59512961  1
+  Al  Al7  1  0.01029505  0.37103084  0.59845573  1
+  O  O8  1  0.17134804  0.63271838  0.75077581  1
+  Tl  Tl9  1  0.51036215  0.62883812  0.09641589  1
+  O  O10  1  0.30954498  0.35713288  0.43956733  1
+  O  O11  1  0.71053499  0.89789492  0.75755161  1
+  Tl  Tl12  1  0.01284133  0.12833709  0.09683625  1
+  O  O13  1  0.81583583  0.12354859  0.45460394  1

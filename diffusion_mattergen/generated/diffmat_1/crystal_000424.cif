@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Ba2NbCoO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.66457687
+_cell_length_b   5.66548594
+_cell_length_c   5.80059404
+_cell_angle_alpha   119.44046334
+_cell_angle_beta   119.34245740
+_cell_angle_gamma   89.93316230
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba2NbCoO6
+_chemical_formula_sum   'Ba2 Nb1 Co1 O6'
+_cell_volume   134.08944233
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Co  Co0  1  0.98173231  0.76323158  0.43253154  1
+  O  O1  1  0.73391986  0.51605374  0.43527529  1
+  Ba  Ba2  1  0.73198694  0.01254069  0.93387008  1
+  O  O3  1  0.24627313  0.02757236  0.96351457  1
+  Ba  Ba4  1  0.23067926  0.51274621  0.93312502  1
+  Nb  Nb5  1  0.48067945  0.26229525  0.43119961  1
+  O  O6  1  0.22897466  0.51598209  0.43522900  1
+  O  O7  1  0.22919068  0.01127698  0.43579429  1
+  O  O8  1  0.71796131  0.49978775  0.90908343  1
+  O  O9  1  0.73284894  0.01027507  0.43385899  1

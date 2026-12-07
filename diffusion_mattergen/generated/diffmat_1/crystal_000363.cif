@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_Ba3VSb3N2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.79041522
+_cell_length_b   7.54413536
+_cell_length_c   7.53446373
+_cell_angle_alpha   107.61411471
+_cell_angle_beta   90.16289310
+_cell_angle_gamma   90.22397958
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba3VSb3N2
+_chemical_formula_sum   'Ba3 V1 Sb3 N2'
+_cell_volume   259.52166156
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  V  V0  1  0.60055578  0.49308801  0.09577318  1
+  Sb  Sb1  1  0.09837320  0.41238376  0.25870460  1
+  N  N2  1  0.60036248  0.53129250  0.87639070  1
+  Sb  Sb3  1  0.60228664  0.09437863  0.96763283  1
+  Ba  Ba4  1  0.60075372  0.69134808  0.58145368  1
+  Sb  Sb5  1  0.60166335  0.07401121  0.38741830  1
+  N  N6  1  0.60143578  0.76683533  0.25293437  1
+  Ba  Ba7  1  0.10056643  0.81428283  0.08880724  1
+  Ba  Ba8  1  0.10129596  0.28744635  0.73501480  1

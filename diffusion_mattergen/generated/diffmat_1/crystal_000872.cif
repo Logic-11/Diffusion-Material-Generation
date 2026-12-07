@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_ZrGaCo
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.85376188
+_cell_length_b   6.57779391
+_cell_length_c   6.57480487
+_cell_angle_alpha   120.33291248
+_cell_angle_beta   90.06579170
+_cell_angle_gamma   90.01578158
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ZrGaCo
+_chemical_formula_sum   'Zr3 Ga3 Co3'
+_cell_volume   143.85052044
+_cell_formula_units_Z   3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Co  Co0  1  0.46081039  0.42720151  0.97424829  1
+  Co  Co1  1  0.46077964  0.91441160  0.21784046  1
+  Zr  Zr2  1  0.96074361  0.66902763  0.39512122  1
+  Ga  Ga3  1  0.46061355  0.00241125  0.63963592  1
+  Co  Co4  1  0.46001905  0.67239839  0.73133790  1
+  Ga  Ga5  1  0.46101156  0.33564278  0.30686063  1
+  Ga  Ga6  1  0.96081632  0.67211860  0.97516030  1
+  Zr  Zr7  1  0.96135622  0.09088875  0.97199726  1
+  Zr  Zr8  1  0.96161860  0.25003672  0.55374265  1

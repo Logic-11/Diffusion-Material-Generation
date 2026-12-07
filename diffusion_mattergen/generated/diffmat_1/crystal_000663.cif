@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_ZnIn2Cu2O5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.30536984
+_cell_length_b   3.29887266
+_cell_length_c   14.21249388
+_cell_angle_alpha   89.92036540
+_cell_angle_beta   89.93214708
+_cell_angle_gamma   119.81742477
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ZnIn2Cu2O5
+_chemical_formula_sum   'Zn1 In2 Cu2 O5'
+_cell_volume   134.45630018
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  In  In0  1  0.20595987  0.55258477  0.15372634  1
+  In  In1  1  0.20529790  0.55469429  0.73053712  1
+  O  O2  1  0.87060738  0.88967210  0.06722340  1
+  O  O3  1  0.87145346  0.88362253  0.23867723  1
+  Cu  Cu4  1  0.87400109  0.88500994  0.37494349  1
+  Cu  Cu5  1  0.86816365  0.88790572  0.94332433  1
+  O  O6  1  0.87100148  0.88902473  0.80830342  1
+  O  O7  1  0.53899735  0.22211520  0.65259850  1
+  Zn  Zn8  1  0.53909743  0.21922112  0.51123208  1
+  O  O9  1  0.20663504  0.55178571  0.44675979  1

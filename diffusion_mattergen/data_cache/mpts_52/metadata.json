@@ -1,0 +1,77 @@
+{
+  "format": "diffusion_mattergen.crystal_arrays",
+  "format_version": 1,
+  "created_utc": "2026-12-05T14:40:46.098562+00:00",
+  "source_root": "/public/home/cmter/work_dir/zqx/work/Diffusion-Material-Generation/diffusion_mattergen/data/mpts_52",
+  "standardization": {
+    "preprocess": "mattergen",
+    "primitive_tolerance_angstrom": null,
+    "primitive": true,
+    "niggli": true,
+    "symmetric_lattice": false,
+    "lattice_vectors": "rows",
+    "length_unit": "angstrom"
+  },
+  "split_policy": "preserve source CSV splits and row order; CIF directories use train",
+  "core_files": {
+    "frac_coords": "pos.npy",
+    "lattice": "cell.npy",
+    "atomic_numbers": "atomic_numbers.npy",
+    "num_atoms": "num_atoms.npy",
+    "structure_id": "structure_id.npy"
+  },
+  "skip_invalid": false,
+  "num_structures": 40476,
+  "num_atoms": 818288,
+  "num_skipped": 0,
+  "sources": [
+    {
+      "path": "train.csv",
+      "split": "train",
+      "sha256": "db33cfc86530bbd4b020405989c5cd12130f447ad7b9258d29b3ff9c8a26d764"
+    },
+    {
+      "path": "val.csv",
+      "split": "val",
+      "sha256": "b5d9f7a8ff72f3a1f24d6bb97e11ad201be40d10be7b27924234da06af04baba"
+    },
+    {
+      "path": "test.csv",
+      "split": "test",
+      "sha256": "4d6e76c4726fb12fb2a7e5bb23594f9b82dbd9bf67b7bfd4866e9c74a8f49038"
+    }
+  ],
+  "splits": {
+    "train": {
+      "num_structures": 27380,
+      "num_atoms": 497589,
+      "min_atoms": 1,
+      "max_atoms": 52,
+      "num_source_rows": 27380,
+      "num_skipped": 0,
+      "rows_with_parser_warnings": 1
+    },
+    "val": {
+      "num_structures": 5000,
+      "num_atoms": 120837,
+      "min_atoms": 1,
+      "max_atoms": 52,
+      "num_source_rows": 5000,
+      "num_skipped": 0,
+      "rows_with_parser_warnings": 1
+    },
+    "test": {
+      "num_structures": 8096,
+      "num_atoms": 199862,
+      "min_atoms": 1,
+      "max_atoms": 52,
+      "num_source_rows": 8096,
+      "num_skipped": 0,
+      "rows_with_parser_warnings": 0
+    }
+  },
+  "versions": {
+    "numpy": "2.5.5",
+    "pymatgen": "2026.10.24"
+  }
+}

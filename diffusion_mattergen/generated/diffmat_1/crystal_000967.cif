@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Cs2NaCoBr6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.62710522
+_cell_length_b   7.62129362
+_cell_length_c   7.62569667
+_cell_angle_alpha   60.69290376
+_cell_angle_beta   60.83944970
+_cell_angle_gamma   60.79406723
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs2NaCoBr6
+_chemical_formula_sum   'Cs2 Na1 Co1 Br6'
+_cell_volume   318.92111744
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Br  Br0  1  0.07712670  0.74203581  0.46129975  1
+  Br  Br1  1  0.61266506  0.20489989  0.99740010  1
+  Br  Br2  1  0.07670327  0.74186152  0.99833620  1
+  Br  Br3  1  0.07831075  0.20695795  0.99818844  1
+  Na  Na4  1  0.34489757  0.47380927  0.73006845  1
+  Co  Co5  1  0.84454787  0.97594142  0.22789149  1
+  Br  Br6  1  0.61186379  0.74314797  0.46109548  1
+  Cs  Cs7  1  0.09382176  0.22348267  0.48020995  1
+  Cs  Cs8  1  0.59503168  0.72351700  0.97988784  1
+  Br  Br9  1  0.61204684  0.20805852  0.46378890  1

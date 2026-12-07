@@ -1,0 +1,33 @@
+# generated using pymatgen
+data_Ti2CrS4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.43282339
+_cell_length_b   5.92066358
+_cell_length_c   5.86619955
+_cell_angle_alpha   91.73459289
+_cell_angle_beta   89.94654870
+_cell_angle_gamma   90.16751689
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ti2CrS4
+_chemical_formula_sum   'Ti2 Cr1 S4'
+_cell_volume   119.17292857
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  S  S0  1  0.93334478  0.85340655  0.76279998  1
+  S  S1  1  0.43326321  0.35269979  0.60889703  1
+  Ti  Ti2  1  0.93291527  0.11319374  0.43570614  1
+  Ti  Ti3  1  0.43368068  0.11192810  0.93426907  1
+  S  S4  1  0.93181926  0.37297970  0.10782492  1
+  Cr  Cr5  1  0.43296129  0.61294836  0.93578285  1
+  S  S6  1  0.43329248  0.87521392  0.26171812  1

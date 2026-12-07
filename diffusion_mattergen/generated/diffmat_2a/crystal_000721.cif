@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Li2Zn3Ge
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.38757635
+_cell_length_b   4.72685168
+_cell_length_c   8.26589784
+_cell_angle_alpha   90.47557468
+_cell_angle_beta   90.45179378
+_cell_angle_gamma   90.39109333
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li2Zn3Ge
+_chemical_formula_sum   'Li4 Zn6 Ge2'
+_cell_volume   171.41464339
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ge  Ge0  1  0.96540534  0.45840582  0.40913105  1
+  Zn  Zn1  1  0.96606773  0.93725508  0.91928715  1
+  Li  Li2  1  0.46635082  0.12789194  0.41440505  1
+  Li  Li3  1  0.46707672  0.61429119  0.24280143  1
+  Li  Li4  1  0.96490341  0.94893873  0.57928157  1
+  Zn  Zn5  1  0.96514219  0.44052941  0.74932909  1
+  Zn  Zn6  1  0.46716434  0.10932274  0.07956665  1
+  Zn  Zn7  1  0.46591815  0.60149032  0.91421658  1
+  Li  Li8  1  0.46429330  0.60259706  0.58412552  1
+  Ge  Ge9  1  0.46499148  0.09839883  0.75079632  1
+  Zn  Zn10  1  0.96707630  0.44980404  0.08509013  1
+  Zn  Zn11  1  0.96687186  0.95421058  0.24635407  1

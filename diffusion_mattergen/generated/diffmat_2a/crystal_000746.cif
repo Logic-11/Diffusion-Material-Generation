@@ -1,0 +1,33 @@
+# generated using pymatgen
+data_Ag2BiTe4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.34266379
+_cell_length_b   6.34761637
+_cell_length_c   7.78269502
+_cell_angle_alpha   113.69685473
+_cell_angle_beta   113.75478681
+_cell_angle_gamma   90.58660480
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ag2BiTe4
+_chemical_formula_sum   'Ag2 Bi1 Te4'
+_cell_volume   257.01166195
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Te  Te0  1  0.50184774  0.13726935  0.22376636  1
+  Te  Te1  1  0.27449363  0.45152208  0.76165867  1
+  Bi  Bi2  1  0.41076449  0.54607075  0.49305245  1
+  Ag  Ag3  1  0.65965343  0.29605871  0.99201065  1
+  Te  Te4  1  0.04913572  0.68469238  0.22234899  1
+  Ag  Ag5  1  0.91069162  0.04786323  0.49208364  1
+  Te  Te6  1  0.81712675  0.90832579  0.76154292  1

@@ -1,0 +1,31 @@
+# generated using pymatgen
+data_Sr2PdO2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.70911762
+_cell_length_b   3.71380097
+_cell_length_c   7.18167542
+_cell_angle_alpha   104.72774382
+_cell_angle_beta   104.57323105
+_cell_angle_gamma   90.07573696
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sr2PdO2
+_chemical_formula_sum   'Sr2 Pd1 O2'
+_cell_volume   92.37300755
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr  Sr0  1  0.48502859  0.60678893  0.94257140  1
+  Pd  Pd1  1  0.83673203  0.95871258  0.64465165  1
+  O  O2  1  0.68166679  0.80378497  0.33374700  1
+  O  O3  1  0.99324745  0.11432561  0.95649707  1
+  Sr  Sr4  1  0.18676873  0.30974510  0.34576014  1

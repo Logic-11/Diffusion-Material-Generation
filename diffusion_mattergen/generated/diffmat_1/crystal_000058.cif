@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_Na3Cd5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.24690415
+_cell_length_b   6.61447524
+_cell_length_c   6.56127976
+_cell_angle_alpha   120.29507359
+_cell_angle_beta   89.99609668
+_cell_angle_gamma   90.03113302
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na3Cd5
+_chemical_formula_sum   'Na3 Cd5'
+_cell_volume   196.61589712
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.94475371  0.25158447  0.87922317  1
+  Na  Na1  1  0.44524434  0.42463967  0.22738133  1
+  Na  Na2  1  0.94879961  0.75399882  0.88475657  1
+  Cd  Cd3  1  0.44647068  0.42079297  0.71740973  1
+  Cd  Cd4  1  0.44606432  0.92303753  0.22256435  1
+  Cd  Cd5  1  0.94567209  0.25297552  0.38898316  1
+  Cd  Cd6  1  0.94546026  0.76071537  0.38819090  1
+  Cd  Cd7  1  0.44602343  0.92136246  0.71711034  1

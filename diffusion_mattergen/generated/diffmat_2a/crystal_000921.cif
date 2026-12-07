@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Pt3I7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.32522767
+_cell_length_b   7.58635101
+_cell_length_c   11.63825986
+_cell_angle_alpha   58.25587021
+_cell_angle_beta   105.16949433
+_cell_angle_gamma   113.62244501
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Pt3I7
+_chemical_formula_sum   'Pt3 I7'
+_cell_volume   434.19980022
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  I  I0  1  0.82385600  0.55674374  0.93202800  1
+  I  I1  1  0.96068072  0.39046079  0.35638744  1
+  Pt  Pt2  1  0.12029262  0.47748399  0.14268243  1
+  Pt  Pt3  1  0.19148967  0.92271090  0.84729940  1
+  I  I4  1  0.68127388  0.70294392  0.49350104  1
+  Pt  Pt5  1  0.04573374  0.02097025  0.44285262  1
+  I  I6  1  0.36497980  0.97198439  0.64630193  1
+  I  I7  1  0.21111684  0.12735057  0.22013104  1
+  I  I8  1  0.09699047  0.24661674  0.79131681  1
+  I  I9  1  0.48501977  0.82903528  0.06596830  1

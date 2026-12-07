@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_Eu2ZnCuP2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.11146735
+_cell_length_b   4.11519380
+_cell_length_c   8.20365854
+_cell_angle_alpha   90.05320400
+_cell_angle_beta   90.00526235
+_cell_angle_gamma   120.19122393
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Eu2ZnCuP2
+_chemical_formula_sum   'Eu2 Zn1 Cu1 P2'
+_cell_volume   119.97340845
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Eu  Eu0  1  0.68092114  0.50778550  0.89027387  1
+  P  P1  1  0.34712017  0.84145081  0.64674693  1
+  Cu  Cu2  1  0.01473566  0.17401254  0.64698797  1
+  P  P3  1  0.01493147  0.17375709  0.14704312  1
+  Zn  Zn4  1  0.34743389  0.84179103  0.14475422  1
+  Eu  Eu5  1  0.68126816  0.50728410  0.40237874  1

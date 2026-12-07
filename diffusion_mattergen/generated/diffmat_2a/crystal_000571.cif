@@ -1,0 +1,37 @@
+# generated using pymatgen
+data_PrLu2(CdBi)4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.57492991
+_cell_length_b   7.65320478
+_cell_length_c   9.20276979
+_cell_angle_alpha   99.96907477
+_cell_angle_beta   90.01540942
+_cell_angle_gamma   89.90306688
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   PrLu2(CdBi)4
+_chemical_formula_sum   'Pr1 Lu2 Cd4 Bi4'
+_cell_volume   317.34995569
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Lu  Lu0  1  0.94240606  0.60120910  0.61387622  1
+  Cd  Cd1  1  0.44312742  0.24755223  0.44704354  1
+  Cd  Cd2  1  0.44245595  0.59788227  0.28812018  1
+  Bi  Bi3  1  0.44281897  0.87596142  0.54274338  1
+  Bi  Bi4  1  0.44165495  0.39576530  0.78348821  1
+  Bi  Bi5  1  0.94346607  0.91705692  0.92071652  1
+  Lu  Lu6  1  0.44419023  0.19033611  0.05504371  1
+  Cd  Cd7  1  0.44266996  0.70953453  0.99987018  1
+  Pr  Pr8  1  0.94409996  0.91395235  0.28141558  1
+  Bi  Bi9  1  0.94493973  0.36945993  0.26683888  1
+  Cd  Cd10  1  0.94213700  0.12908749  0.68169248  1

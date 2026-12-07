@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Ca5Ge2B2O11
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.27483693
+_cell_length_b   6.43527454
+_cell_length_c   7.78130256
+_cell_angle_alpha   108.55103020
+_cell_angle_beta   96.66061191
+_cell_angle_gamma   78.45938932
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ca5Ge2B2O11
+_chemical_formula_sum   'Ca5 Ge2 B2 O11'
+_cell_volume   291.39913130
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.43428370  0.07288012  0.75578785  1
+  B  B1  1  0.94764680  0.70581925  0.75541532  1
+  B  B2  1  0.02649683  0.42300448  0.14463626  1
+  Ca  Ca3  1  0.05090514  0.95533252  0.14101778  1
+  Ge  Ge4  1  0.52988881  0.96968931  0.94164824  1
+  Ca  Ca5  1  0.03896542  0.16128199  0.69251549  1
+  Ca  Ca6  1  0.36384714  0.46809649  0.95033264  1
+  O  O7  1  0.12085298  0.60974330  0.18685570  1
+  O  O8  1  0.54928207  0.54561669  0.47106087  1
+  O  O9  1  0.79959530  0.09868110  0.41454485  1
+  O  O10  1  0.80266678  0.80279303  0.90372860  1
+  Ca  Ca11  1  0.62808746  0.87854266  0.49980006  1
+  Ca  Ca12  1  0.20329146  0.56180727  0.47288284  1
+  O  O13  1  0.05716592  0.25258943  0.99657047  1
+  O  O14  1  0.09037983  0.51008844  0.72972655  1
+  O  O15  1  0.38032213  0.82404119  0.01133846  1
+  O  O16  1  0.94013393  0.38816234  0.29065943  1
+  O  O17  1  0.56072915  0.22619002  0.11573693  1
+  Ge  Ge18  1  0.69537646  0.31922927  0.33794510  1
+  O  O19  1  0.95734090  0.82829714  0.63955027  1

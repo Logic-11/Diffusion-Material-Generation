@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_K4Sb
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.12923298
+_cell_length_b   7.18743563
+_cell_length_c   9.48152483
+_cell_angle_alpha   77.76607666
+_cell_angle_beta   89.53027690
+_cell_angle_gamma   90.14562034
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   K4Sb
+_chemical_formula_sum   'K8 Sb2'
+_cell_volume   408.19083570
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K  K0  1  0.97900814  0.86424875  0.60895354  1
+  K  K1  1  0.48001498  0.56124097  0.70326883  1
+  K  K2  1  0.98163211  0.06023342  0.20852636  1
+  K  K3  1  0.47709045  0.17737652  0.51383877  1
+  K  K4  1  0.97774410  0.67834938  0.01563037  1
+  K  K5  1  0.48260891  0.36826205  0.10826162  1
+  K  K6  1  0.98135704  0.48286846  0.41877380  1
+  Sb  Sb7  1  0.97987264  0.27556565  0.81032264  1
+  Sb  Sb8  1  0.48037088  0.77187377  0.31320071  1
+  K  K9  1  0.47727168  0.98345721  0.91771913  1

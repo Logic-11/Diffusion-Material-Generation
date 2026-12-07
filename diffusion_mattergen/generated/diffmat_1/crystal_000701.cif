@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_CeGa2Pd3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.20999179
+_cell_length_b   6.77320201
+_cell_length_c   7.98890656
+_cell_angle_alpha   89.88111316
+_cell_angle_beta   105.37742683
+_cell_angle_gamma   89.90628965
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CeGa2Pd3
+_chemical_formula_sum   'Ce2 Ga4 Pd6'
+_cell_volume   219.64821268
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Pd  Pd0  1  0.01204760  0.77864224  0.04182898  1
+  Pd  Pd1  1  0.65693396  0.86432928  0.33363095  1
+  Ce  Ce2  1  0.45902067  0.07170633  0.93631190  1
+  Ga  Ga3  1  0.55127764  0.57207972  0.11968554  1
+  Ga  Ga4  1  0.83397710  0.82241184  0.68744391  1
+  Pd  Pd5  1  0.39158410  0.57142210  0.79956186  1
+  Ga  Ga6  1  0.83532286  0.32279173  0.68653870  1
+  Pd  Pd7  1  0.27717480  0.07284641  0.57321674  1
+  Ce  Ce8  1  0.20937321  0.57101017  0.43723068  1
+  Pd  Pd9  1  0.01150283  0.36507240  0.03715859  1
+  Pd  Pd10  1  0.65737569  0.27913174  0.33640105  1
+  Ga  Ga11  1  0.11722250  0.07274610  0.25295085  1

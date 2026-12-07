@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_CdHgO2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.61819219
+_cell_length_b   3.61990402
+_cell_length_c   6.64820725
+_cell_angle_alpha   74.22914129
+_cell_angle_beta   73.97020485
+_cell_angle_gamma   59.75455755
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CdHgO2
+_chemical_formula_sum   'Cd1 Hg1 O2'
+_cell_volume   71.36782881
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.66324389  0.87034738  0.97401351  1
+  Hg  Hg1  1  0.55999112  0.76190537  0.29303625  1
+  Cd  Cd2  1  0.05900141  0.26260290  0.79143369  1
+  O  O3  1  0.45491886  0.65417767  0.61213356  1

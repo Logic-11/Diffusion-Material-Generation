@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_HfGe2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.93467539
+_cell_length_b   3.90992265
+_cell_length_c   7.38503453
+_cell_angle_alpha   105.49124969
+_cell_angle_beta   89.97454035
+_cell_angle_gamma   90.01012866
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   HfGe2
+_chemical_formula_sum   'Hf2 Ge4'
+_cell_volume   109.48596882
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Hf  Hf0  1  0.42589295  0.50246006  0.81967008  1
+  Ge  Ge1  1  0.92553157  0.04638374  0.90767902  1
+  Ge  Ge2  1  0.92621231  0.35899180  0.53097349  1
+  Ge  Ge3  1  0.92762238  0.67313951  0.15899403  1
+  Ge  Ge4  1  0.42580122  0.85863262  0.53221184  1
+  Hf  Hf5  1  0.42712116  0.21453969  0.24309058  1

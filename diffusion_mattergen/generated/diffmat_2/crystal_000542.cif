@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_YTmGa2O5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.79082013
+_cell_length_b   3.85705667
+_cell_length_c   7.40653374
+_cell_angle_alpha   90.02094534
+_cell_angle_beta   89.79028609
+_cell_angle_gamma   89.49774489
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   YTmGa2O5
+_chemical_formula_sum   'Y1 Tm1 Ga2 O5'
+_cell_volume   108.28905734
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Y  Y0  1  0.13297437  0.27484331  0.98387021  1
+  Ga  Ga1  1  0.63233942  0.77467620  0.22674860  1
+  Tm  Tm2  1  0.13266370  0.27552572  0.48383808  1
+  O  O3  1  0.63446349  0.77554232  0.48384410  1
+  Ga  Ga4  1  0.63272089  0.77475858  0.74058598  1
+  O  O5  1  0.63354695  0.27476379  0.77937156  1
+  O  O6  1  0.13291010  0.77424347  0.18641222  1
+  O  O7  1  0.63276076  0.27459201  0.19003631  1
+  O  O8  1  0.13328660  0.77462047  0.77914459  1

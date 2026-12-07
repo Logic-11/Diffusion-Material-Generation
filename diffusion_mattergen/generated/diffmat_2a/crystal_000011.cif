@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_Eu2CuPb
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.45437772
+_cell_length_b   5.44932093
+_cell_length_c   5.45697442
+_cell_angle_alpha   60.27392552
+_cell_angle_beta   60.20770116
+_cell_angle_gamma   60.28449735
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Eu2CuPb
+_chemical_formula_sum   'Eu2 Cu1 Pb1'
+_cell_volume   115.35257933
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cu  Cu0  1  0.35280004  0.39334327  0.85243356  1
+  Pb  Pb1  1  0.85234034  0.89325631  0.35155913  1
+  Eu  Eu2  1  0.10280340  0.14302222  0.60105973  1
+  Eu  Eu3  1  0.60216242  0.64337343  0.10155270  1

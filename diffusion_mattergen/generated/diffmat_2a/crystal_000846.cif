@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_Ca2SnHg
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.42995552
+_cell_length_b   5.43041484
+_cell_length_c   5.43332148
+_cell_angle_alpha   60.36485286
+_cell_angle_beta   60.02135822
+_cell_angle_gamma   60.11719957
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ca2SnHg
+_chemical_formula_sum   'Ca2 Sn1 Hg1'
+_cell_volume   113.71527364
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca  Ca0  1  0.29394141  0.35829964  0.16119237  1
+  Ca  Ca1  1  0.79400539  0.85884565  0.66131669  1
+  Sn  Sn2  1  0.54416507  0.60855681  0.41117430  1
+  Hg  Hg3  1  0.04382845  0.10872079  0.91128427  1

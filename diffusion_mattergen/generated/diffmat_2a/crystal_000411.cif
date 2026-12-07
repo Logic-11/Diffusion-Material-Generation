@@ -1,0 +1,45 @@
+# generated using pymatgen
+data_LaTl3Cr3O12
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.26845508
+_cell_length_b   7.26286989
+_cell_length_c   7.46301621
+_cell_angle_alpha   112.76224017
+_cell_angle_beta   91.63871053
+_cell_angle_gamma   90.56406517
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LaTl3Cr3O12
+_chemical_formula_sum   'La1 Tl3 Cr3 O12'
+_cell_volume   363.04628493
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Tl  Tl0  1  0.27752742  0.28828108  0.97177452  1
+  O  O1  1  0.39552066  0.52591324  0.39419907  1
+  O  O2  1  0.04413357  0.84366280  0.24549036  1
+  O  O3  1  0.71717668  0.08348794  0.08616529  1
+  O  O4  1  0.26813227  0.05496763  0.14291222  1
+  Tl  Tl5  1  0.54288161  0.20465802  0.45599404  1
+  Cr  Cr6  1  0.51337677  0.72887921  0.52947760  1
+  La  La7  1  0.72918648  0.71007389  0.03427117  1
+  O  O8  1  0.04868350  0.72025150  0.88739997  1
+  Tl  Tl9  1  0.01974598  0.71845031  0.53167242  1
+  O  O10  1  0.65911853  0.79753137  0.39064214  1
+  Cr  Cr11  1  0.19163512  0.82627296  0.08107930  1
+  Cr  Cr12  1  0.79508162  0.23051305  0.97566634  1
+  O  O13  1  0.37112412  0.92012459  0.63009542  1
+  O  O14  1  0.63797796  0.33499554  0.88350248  1
+  O  O15  1  0.93128818  0.09673953  0.79952919  1
+  O  O16  1  0.63854820  0.67280012  0.69436383  1
+  O  O17  1  0.37624678  0.68469411  0.04946074  1
+  O  O18  1  0.90081286  0.43285063  0.12971611  1

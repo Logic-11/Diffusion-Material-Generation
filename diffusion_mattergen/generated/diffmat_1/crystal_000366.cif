@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_PbSeO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.15931284
+_cell_length_b   5.16966669
+_cell_length_c   7.63377285
+_cell_angle_alpha   89.96928112
+_cell_angle_beta   89.75490373
+_cell_angle_gamma   83.82185034
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   PbSeO4
+_chemical_formula_sum   'Pb2 Se2 O8'
+_cell_volume   202.42304931
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Pb  Pb0  1  0.21034995  0.98558342  0.43591449  1
+  O  O1  1  0.06628599  0.13189988  0.10660703  1
+  Se  Se2  1  0.21267483  0.98322409  0.93423980  1
+  Pb  Pb3  1  0.71339577  0.48562670  0.93521839  1
+  O  O4  1  0.53122807  0.01094792  0.93429703  1
+  O  O5  1  0.18162553  0.66766840  0.93325311  1
+  Se  Se6  1  0.71326005  0.48414436  0.43351099  1
+  O  O7  1  0.03046857  0.51239932  0.43502879  1
+  O  O8  1  0.56443834  0.63241363  0.60559112  1
+  O  O9  1  0.68133664  0.16743913  0.43409786  1
+  O  O10  1  0.06804828  0.12866352  0.76066619  1
+  O  O11  1  0.56710148  0.62965661  0.26133311  1

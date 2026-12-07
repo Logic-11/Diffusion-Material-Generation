@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_Sm4TlPd4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.91965636
+_cell_length_b   7.98260785
+_cell_length_c   7.83836404
+_cell_angle_alpha   118.37789524
+_cell_angle_beta   89.93444879
+_cell_angle_gamma   89.95569380
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sm4TlPd4
+_chemical_formula_sum   'Sm4 Tl1 Pd4'
+_cell_volume   215.78298771
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sm  Sm0  1  0.80340874  0.55401081  0.81652415  1
+  Sm  Sm1  1  0.30447453  0.99009842  0.99688119  1
+  Tl  Tl2  1  0.80378449  0.82127130  0.58550000  1
+  Sm  Sm3  1  0.30350411  0.53950948  0.19220254  1
+  Pd  Pd4  1  0.80470502  0.22770846  0.90476972  1
+  Pd  Pd5  1  0.30411208  0.54920012  0.56555223  1
+  Pd  Pd6  1  0.80311114  0.87237817  0.22917870  1
+  Pd  Pd7  1  0.80405062  0.28489587  0.31863645  1
+  Sm  Sm8  1  0.30340275  0.13459638  0.54879618  1

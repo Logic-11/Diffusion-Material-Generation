@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_Cr2Pb2Se5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.87799568
+_cell_length_b   6.70543584
+_cell_length_c   8.54216835
+_cell_angle_alpha   89.35519849
+_cell_angle_beta   90.01291192
+_cell_angle_gamma   89.74521053
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cr2Pb2Se5
+_chemical_formula_sum   'Cr2 Pb2 Se5'
+_cell_volume   222.11129596
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Pb  Pb0  1  0.99339205  0.54224086  0.12931901  1
+  Pb  Pb1  1  0.99289840  0.54231006  0.66263914  1
+  Se  Se2  1  0.49367306  0.59895223  0.39763874  1
+  Cr  Cr3  1  0.49269408  0.98192573  0.39657915  1
+  Se  Se4  1  0.49261242  0.29521754  0.89736372  1
+  Se  Se5  1  0.99310869  0.04685013  0.20712435  1
+  Se  Se6  1  0.49354768  0.79149491  0.89611572  1
+  Se  Se7  1  0.99306649  0.05633982  0.58486879  1
+  Cr  Cr8  1  0.99457186  0.04225165  0.89426506  1

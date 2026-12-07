@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_Tm2GaNi3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.98810436
+_cell_length_b   4.99217975
+_cell_length_c   4.99844213
+_cell_angle_alpha   63.97633888
+_cell_angle_beta   63.71263145
+_cell_angle_gamma   63.52609560
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Tm2GaNi3
+_chemical_formula_sum   'Tm2 Ga1 Ni3'
+_cell_volume   95.27188141
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ga  Ga0  1  0.82119060  0.99294990  0.07950556  1
+  Tm  Tm1  1  0.44666347  0.61868387  0.70674980  1
+  Ni  Ni2  1  0.32135931  0.99271667  0.07995861  1
+  Ni  Ni3  1  0.82108045  0.99290317  0.58036989  1
+  Tm  Tm4  1  0.19519202  0.36755052  0.45469174  1
+  Ni  Ni5  1  0.82093519  0.49256986  0.08014090  1

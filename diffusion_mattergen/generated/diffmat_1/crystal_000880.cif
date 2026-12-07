@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_K5Li2AsSe2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.22663801
+_cell_length_b   6.40494653
+_cell_length_c   8.43145355
+_cell_angle_alpha   105.76783266
+_cell_angle_beta   76.83196699
+_cell_angle_gamma   77.49572415
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   K5Li2AsSe2
+_chemical_formula_sum   'K5 Li2 As1 Se2'
+_cell_volume   300.86605836
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K  K0  1  0.36644912  0.19041869  0.35199049  1
+  Se  Se1  1  0.15622307  0.79315728  0.47766590  1
+  K  K2  1  0.00319350  0.57560170  0.78485161  1
+  K  K3  1  0.75458235  0.57190770  0.35896748  1
+  Li  Li4  1  0.87169689  0.08141546  0.75061327  1
+  As  As5  1  0.87743163  0.07227682  0.07311168  1
+  K  K6  1  0.38506779  0.94867176  0.79243696  1
+  K  K7  1  0.37664542  0.56718820  0.07161529  1
+  Li  Li8  1  0.88513541  0.06104016  0.38967040  1
+  Se  Se9  1  0.60238218  0.34839720  0.66451794  1

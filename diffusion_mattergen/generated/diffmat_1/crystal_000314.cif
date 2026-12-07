@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_LiTiCrCd(CuO2)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   2.99346455
+_cell_length_b   3.00734573
+_cell_length_c   12.68055982
+_cell_angle_alpha   89.86696283
+_cell_angle_beta   89.82044000
+_cell_angle_gamma   89.99978005
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiTiCrCd(CuO2)2
+_chemical_formula_sum   'Li1 Ti1 Cr1 Cd1 Cu2 O4'
+_cell_volume   114.15438585
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cd  Cd0  1  0.35087121  0.90017289  0.48018891  1
+  Cu  Cu1  1  0.34671789  0.89355952  0.12328700  1
+  Cr  Cr2  1  0.84493792  0.39625001  0.26106006  1
+  Li  Li3  1  0.35105786  0.89962149  0.87637281  1
+  Cu  Cu4  1  0.84860522  0.39774665  0.01089851  1
+  O  O5  1  0.34601071  0.89541477  0.29528990  1
+  O  O6  1  0.85117507  0.39970529  0.85187852  1
+  O  O7  1  0.35150596  0.90066540  0.69564259  1
+  Ti  Ti8  1  0.85224295  0.40028816  0.69769865  1
+  O  O9  1  0.85159540  0.40025109  0.53628206  1

@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_Te5Pb4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.53160199
+_cell_length_b   4.52259619
+_cell_length_c   15.85990373
+_cell_angle_alpha   89.94485907
+_cell_angle_beta   90.01670721
+_cell_angle_gamma   90.24645460
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Te5Pb4
+_chemical_formula_sum   'Te5 Pb4'
+_cell_volume   325.03930524
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Pb  Pb0  1  0.25300887  0.70808715  0.45685351  1
+  Te  Te1  1  0.25284329  0.71038812  0.84003502  1
+  Te  Te2  1  0.25181878  0.71053690  0.24677615  1
+  Pb  Pb3  1  0.75217199  0.20972678  0.24659769  1
+  Te  Te4  1  0.75176579  0.21091816  0.02707433  1
+  Pb  Pb5  1  0.25058150  0.71115375  0.03727208  1
+  Pb  Pb6  1  0.75410640  0.21227998  0.74934924  1
+  Te  Te7  1  0.75166172  0.20949668  0.46419072  1
+  Te  Te8  1  0.25122139  0.71119070  0.65311432  1

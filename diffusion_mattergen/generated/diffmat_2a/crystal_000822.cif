@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_MnAl4GeSb2Te
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.06310595
+_cell_length_b   6.08876757
+_cell_length_c   6.09136592
+_cell_angle_alpha   90.37067261
+_cell_angle_beta   90.25784677
+_cell_angle_gamma   90.29109180
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   MnAl4GeSb2Te
+_chemical_formula_sum   'Mn1 Al4 Ge1 Sb2 Te1'
+_cell_volume   224.86408041
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Al  Al0  1  0.21493940  0.56900239  0.71057886  1
+  Te  Te1  1  0.44071683  0.83672577  0.98222733  1
+  Mn  Mn2  1  0.69662195  0.10694046  0.24728435  1
+  Sb  Sb3  1  0.96099633  0.35405645  0.98187673  1
+  Al  Al4  1  0.20470352  0.10996057  0.25619185  1
+  Ge  Ge5  1  0.45172700  0.34383857  0.48750296  1
+  Al  Al6  1  0.69382918  0.11354694  0.72319657  1
+  Sb  Sb7  1  0.95866829  0.83959270  0.49810088  1
+  Al  Al8  1  0.69700354  0.58114141  0.25733384  1

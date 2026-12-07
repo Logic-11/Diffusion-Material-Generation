@@ -1,0 +1,31 @@
+# generated using pymatgen
+data_Tm2InC2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.59419770
+_cell_length_b   3.62242550
+_cell_length_c   7.72009437
+_cell_angle_alpha   104.39637365
+_cell_angle_beta   97.35527496
+_cell_angle_gamma   99.78394349
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Tm2InC2
+_chemical_formula_sum   'Tm2 In1 C2'
+_cell_volume   94.40233255
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Tm  Tm0  1  0.77330148  0.87504560  0.88522011  1
+  C  C1  1  0.54713905  0.22199117  0.68032295  1
+  C  C2  1  0.22580662  0.90448308  0.68660676  1
+  Tm  Tm3  1  0.99844360  0.25186712  0.48410070  1
+  In  In4  1  0.38602585  0.56319606  0.18320878  1

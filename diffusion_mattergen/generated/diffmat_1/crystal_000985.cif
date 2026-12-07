@@ -1,0 +1,33 @@
+# generated using pymatgen
+data_Al2FeO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   2.84267588
+_cell_length_b   5.26606296
+_cell_length_c   4.87619687
+_cell_angle_alpha   106.50575981
+_cell_angle_beta   90.03726433
+_cell_angle_gamma   90.10977927
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Al2FeO4
+_chemical_formula_sum   'Al2 Fe1 O4'
+_cell_volume   69.98702265
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Al  Al0  1  0.60218489  0.32706365  0.88571292  1
+  O  O1  1  0.10142498  0.13201301  0.66525084  1
+  Al  Al2  1  0.10224217  0.32806659  0.38653928  1
+  O  O3  1  0.60165137  0.12551400  0.15412240  1
+  O  O4  1  0.10310436  0.52263427  0.10675740  1
+  O  O5  1  0.60281825  0.53173447  0.61926728  1
+  Fe  Fe6  1  0.10241395  0.82778490  0.88835019  1

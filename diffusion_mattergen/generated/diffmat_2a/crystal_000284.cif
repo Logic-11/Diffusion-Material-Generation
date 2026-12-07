@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_TiV5Ge3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.08245141
+_cell_length_b   6.46862967
+_cell_length_c   6.56772598
+_cell_angle_alpha   94.13127830
+_cell_angle_beta   89.98653173
+_cell_angle_gamma   90.73928928
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   TiV5Ge3
+_chemical_formula_sum   'Ti1 V5 Ge3'
+_cell_volume   130.60426380
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  V  V0  1  0.33522096  0.26766229  0.68109810  1
+  Ge  Ge1  1  0.83156246  0.35768428  0.01117706  1
+  V  V2  1  0.33233604  0.89567918  0.49115580  1
+  Ge  Ge3  1  0.83387178  0.57376879  0.55026168  1
+  V  V4  1  0.83240575  0.19557652  0.36801410  1
+  Ti  Ti5  1  0.33241633  0.65446770  0.86920673  1
+  V  V6  1  0.83366901  0.98437327  0.80425322  1
+  V  V7  1  0.83271593  0.71468985  0.20296441  1
+  Ge  Ge8  1  0.33348930  0.99284965  0.11709280  1

@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Ba3Zn8AgAs8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.23394858
+_cell_length_b   7.80822147
+_cell_length_c   8.24436815
+_cell_angle_alpha   77.18717436
+_cell_angle_beta   74.62905215
+_cell_angle_gamma   71.49462172
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba3Zn8AgAs8
+_chemical_formula_sum   'Ba3 Zn8 Ag1 As8'
+_cell_volume   479.14231494
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba0  1  0.49895379  0.71296716  0.81531698  1
+  Ag  Ag1  1  0.98595417  0.48571143  0.87897307  1
+  Ba  Ba2  1  0.67020577  0.63832164  0.33991313  1
+  Zn  Zn3  1  0.37640759  0.30644363  0.01931181  1
+  Zn  Zn4  1  0.65690410  0.16457525  0.72037446  1
+  Zn  Zn5  1  0.79158348  0.10969992  0.15063263  1
+  Zn  Zn6  1  0.95300460  0.83604980  0.83689600  1
+  As  As7  1  0.28746212  0.94819319  0.48511222  1
+  Ba  Ba8  1  0.14687186  0.61813366  0.39587727  1
+  As  As9  1  0.61586964  0.96685928  0.01283318  1
+  Zn  Zn10  1  0.27279383  0.01928144  0.17128734  1
+  As  As11  1  0.53856522  0.40663344  0.17145938  1
+  Zn  Zn12  1  0.97823411  0.16481039  0.44953066  1
+  As  As13  1  0.35359505  0.37509337  0.70311624  1
+  As  As14  1  0.05487031  0.36237982  0.17490886  1
+  As  As15  1  0.10163304  0.92108876  0.01727860  1
+  As  As16  1  0.85125327  0.37170529  0.68116426  1
+  Zn  Zn17  1  0.47222197  0.17864162  0.44810811  1
+  As  As18  1  0.77641612  0.95810223  0.48227304  1
+  Zn  Zn19  1  0.15169805  0.15329324  0.73589778  1

@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_BaLiTi2HO5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.34685710
+_cell_length_b   5.30848211
+_cell_length_c   6.43968357
+_cell_angle_alpha   90.10236264
+_cell_angle_beta   114.09860488
+_cell_angle_gamma   119.62605686
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BaLiTi2HO5
+_chemical_formula_sum   'Ba1 Li1 Ti2 H1 O5'
+_cell_volume   140.18209036
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba0  1  0.35520321  0.32784334  0.51536393  1
+  Li  Li1  1  0.40859634  0.83653998  0.05967735  1
+  Ti  Ti2  1  0.95440608  0.11472990  0.88676405  1
+  O  O3  1  0.36919561  0.45069811  0.99408555  1
+  O  O4  1  0.01564807  0.82029438  0.01219472  1
+  H  H5  1  0.05973731  0.69723588  0.62119323  1
+  O  O6  1  0.72640949  0.01417429  0.58934367  1
+  O  O7  1  0.98056233  0.64938009  0.45494393  1
+  O  O8  1  0.77786893  0.19248843  0.05932945  1
+  Ti  Ti9  1  0.78464013  0.53139943  0.13559860  1

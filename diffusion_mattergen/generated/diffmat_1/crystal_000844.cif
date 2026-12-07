@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_Gd2ZnIn3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.86101703
+_cell_length_b   5.87235701
+_cell_length_c   5.88348806
+_cell_angle_alpha   62.03282581
+_cell_angle_beta   61.91212623
+_cell_angle_gamma   61.83877626
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Gd2ZnIn3
+_chemical_formula_sum   'Gd2 Zn1 In3'
+_cell_volume   149.36458951
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  In  In0  1  0.97988421  0.10524239  0.38956937  1
+  Gd  Gd1  1  0.10547798  0.72993356  0.01291808  1
+  In  In2  1  0.47966912  0.10479517  0.89075071  1
+  In  In3  1  0.48088697  0.60512239  0.38931665  1
+  Zn  Zn4  1  0.48022082  0.10493492  0.38870311  1
+  Gd  Gd5  1  0.85630232  0.47960377  0.76240903  1

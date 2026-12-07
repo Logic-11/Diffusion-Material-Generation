@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_Fe6O5F7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.65564621
+_cell_length_b   5.79842339
+_cell_length_c   6.58796113
+_cell_angle_alpha   103.70344656
+_cell_angle_beta   85.53731476
+_cell_angle_gamma   102.95984363
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Fe6O5F7
+_chemical_formula_sum   'Fe6 O5 F7'
+_cell_volume   240.63347809
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.64798051  0.03417107  0.37966576  1
+  F  F1  1  0.86008996  0.85479552  0.58945858  1
+  O  O2  1  0.93198133  0.73730922  0.06224969  1
+  O  O3  1  0.64605302  0.33535883  0.73367548  1
+  F  F4  1  0.62890512  0.46154281  0.19984157  1
+  Fe  Fe5  1  0.12315953  0.05990450  0.60817367  1
+  Fe  Fe6  1  0.85171491  0.38917226  0.95614100  1
+  Fe  Fe7  1  0.57128835  0.97648931  0.66206104  1
+  Fe  Fe8  1  0.18846770  0.97553134  0.07909966  1
+  F  F9  1  0.67767495  0.02335028  0.94725555  1
+  O  O10  1  0.28579050  0.99985194  0.79540962  1
+  F  F11  1  0.36185426  0.72391409  0.08129594  1
+  Fe  Fe12  1  0.66182709  0.80222160  0.13373497  1
+  O  O13  1  0.26823243  0.13368775  0.37200931  1
+  F  F14  1  0.03564374  0.24998713  0.10400403  1
+  Fe  Fe15  1  0.54750597  0.32680297  0.45839861  1
+  F  F16  1  0.05185425  0.35253304  0.72396034  1
+  F  F17  1  0.45492220  0.63108039  0.56287628  1

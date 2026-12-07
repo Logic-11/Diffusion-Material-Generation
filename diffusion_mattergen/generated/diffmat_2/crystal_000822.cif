@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_BaNdMn2O6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.90606381
+_cell_length_b   3.90491388
+_cell_length_c   7.82796263
+_cell_angle_alpha   90.25009096
+_cell_angle_beta   90.50626167
+_cell_angle_gamma   90.34839370
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BaNdMn2O6
+_chemical_formula_sum   'Ba1 Nd1 Mn2 O6'
+_cell_volume   119.39064922
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mn  Mn0  1  0.52130347  0.60144281  0.59130341  1
+  O  O1  1  0.52130324  0.10093214  0.61090159  1
+  O  O2  1  0.02134389  0.60088277  0.61032927  1
+  Mn  Mn3  1  0.52256435  0.60099620  0.08264552  1
+  O  O4  1  0.52186108  0.60043496  0.33866468  1
+  O  O5  1  0.52137625  0.60101354  0.83622450  1
+  Nd  Nd6  1  0.02203646  0.10083606  0.83693177  1
+  O  O7  1  0.02180431  0.60066533  0.06217001  1
+  O  O8  1  0.52163255  0.10107248  0.06294386  1
+  Ba  Ba9  1  0.02152709  0.10114256  0.33643374  1

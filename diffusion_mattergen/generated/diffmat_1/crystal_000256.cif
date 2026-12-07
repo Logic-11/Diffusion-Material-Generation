@@ -1,0 +1,33 @@
+# generated using pymatgen
+data_NaGa5Pt
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.46660145
+_cell_length_b   5.20113928
+_cell_length_c   5.69350261
+_cell_angle_alpha   63.05280956
+_cell_angle_beta   77.44738169
+_cell_angle_gamma   61.68278880
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NaGa5Pt
+_chemical_formula_sum   'Na1 Ga5 Pt1'
+_cell_volume   127.03575188
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ga  Ga0  1  0.17861395  0.11495434  0.46609935  1
+  Pt  Pt1  1  0.17749943  0.51195920  0.66792130  1
+  Na  Na2  1  0.17732516  0.80948812  0.06937522  1
+  Ga  Ga3  1  0.68076962  0.06467190  0.56004214  1
+  Ga  Ga4  1  0.54153365  0.13586105  0.05604911  1
+  Ga  Ga5  1  0.67742741  0.56981283  0.55292439  1
+  Ga  Ga6  1  0.81380671  0.49504337  0.05437876  1

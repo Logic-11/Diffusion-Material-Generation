@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_ZnCoNi6N
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.74962755
+_cell_length_b   3.76827721
+_cell_length_c   7.14508739
+_cell_angle_alpha   89.28551540
+_cell_angle_beta   88.75225568
+_cell_angle_gamma   88.43159209
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ZnCoNi6N
+_chemical_formula_sum   'Zn1 Co1 Ni6 N1'
+_cell_volume   100.88861042
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ni  Ni0  1  0.14221053  0.63405102  0.58847380  1
+  N  N1  1  0.64358640  0.63405156  0.08896405  1
+  Co  Co2  1  0.14362939  0.13481067  0.81040090  1
+  Ni  Ni3  1  0.64346153  0.63569897  0.81986660  1
+  Ni  Ni4  1  0.14231116  0.63570940  0.08300294  1
+  Ni  Ni5  1  0.64119178  0.13303168  0.08311164  1
+  Ni  Ni6  1  0.64209938  0.63477081  0.35220852  1
+  Ni  Ni7  1  0.64269078  0.13351187  0.58780867  1
+  Zn  Zn8  1  0.14221887  0.13366355  0.35338527  1

@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Ba3Tl4Bi5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.02611243
+_cell_length_b   5.03182215
+_cell_length_c   16.64563956
+_cell_angle_alpha   90.00691767
+_cell_angle_beta   89.96920164
+_cell_angle_gamma   90.08408645
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba3Tl4Bi5
+_chemical_formula_sum   'Ba3 Tl4 Bi5'
+_cell_volume   420.97609420
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba0  1  0.58059329  0.34332263  0.52596450  1
+  Tl  Tl1  1  0.08112609  0.84314352  0.52368897  1
+  Tl  Tl2  1  0.08196145  0.84325761  0.85582876  1
+  Tl  Tl3  1  0.08118549  0.84440392  0.20233074  1
+  Bi  Bi4  1  0.58041966  0.84322804  0.35635880  1
+  Bi  Bi5  1  0.08021658  0.34172130  0.68622416  1
+  Bi  Bi6  1  0.08130598  0.34468487  0.35939196  1
+  Bi  Bi7  1  0.08106602  0.34392560  0.02405959  1
+  Bi  Bi8  1  0.58033073  0.84328276  0.68699926  1
+  Ba  Ba9  1  0.58153635  0.84302169  0.04452185  1
+  Tl  Tl10  1  0.58047926  0.34334901  0.20531593  1
+  Ba  Ba11  1  0.58004177  0.34302571  0.84362411  1

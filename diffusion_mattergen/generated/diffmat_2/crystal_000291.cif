@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_Nd2Si2Os5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.15773789
+_cell_length_b   6.29435585
+_cell_length_c   6.31822127
+_cell_angle_alpha   86.10851778
+_cell_angle_beta   90.13614383
+_cell_angle_gamma   90.12051712
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Nd2Si2Os5
+_chemical_formula_sum   'Nd2 Si2 Os5'
+_cell_volume   164.96761924
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Si  Si0  1  0.36199671  0.19797556  0.48154438  1
+  Os  Os1  1  0.86169434  0.33565989  0.61950642  1
+  Nd  Nd2  1  0.86291462  0.30304453  0.10730881  1
+  Si  Si3  1  0.36191356  0.92592955  0.21014833  1
+  Os  Os4  1  0.36163720  0.56307381  0.34725714  1
+  Nd  Nd5  1  0.86187267  0.82371777  0.58530414  1
+  Os  Os6  1  0.86108595  0.79178745  0.07181050  1
+  Os  Os7  1  0.36137941  0.06375840  0.84674454  1
+  Os  Os8  1  0.36175081  0.56432915  0.84693819  1

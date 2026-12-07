@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Rb3Te2O7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.29322930
+_cell_length_b   6.21667410
+_cell_length_c   6.19297464
+_cell_angle_alpha   119.15647531
+_cell_angle_beta   68.05951645
+_cell_angle_gamma   112.12215845
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Rb3Te2O7
+_chemical_formula_sum   'Rb3 Te2 O7'
+_cell_volume   251.06596904
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.81799692  0.85446608  0.72931868  1
+  O  O1  1  0.12116896  0.42758653  0.12003364  1
+  Rb  Rb2  1  0.73841238  0.33514598  0.25016257  1
+  Rb  Rb3  1  0.51239055  0.93068385  0.65537274  1
+  O  O4  1  0.80526066  0.39384952  0.74286151  1
+  Te  Te5  1  0.89207494  0.72374207  0.85705668  1
+  O  O6  1  0.81200135  0.84346950  0.18846226  1
+  O  O7  1  0.41130617  0.87596279  0.16685180  1
+  Te  Te8  1  0.36930814  0.53995764  0.04828338  1
+  O  O9  1  0.42113200  0.42018625  0.70583594  1
+  O  O10  1  0.13221659  0.78739721  0.75892442  1
+  Rb  Rb11  1  0.11330655  0.13328607  0.46187520  1

@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_V7CrSi8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.94051282
+_cell_length_b   5.06827926
+_cell_length_c   10.11917188
+_cell_angle_alpha   79.23391016
+_cell_angle_beta   89.99390662
+_cell_angle_gamma   90.04386503
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   V7CrSi8
+_chemical_formula_sum   'V7 Cr1 Si8'
+_cell_volume   198.53888222
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Si  Si0  1  0.10700215  0.30065426  0.12840492  1
+  V  V1  1  0.10686764  0.85032719  0.36738613  1
+  V  V2  1  0.10633934  0.35573259  0.37250167  1
+  Si  Si3  1  0.10603294  0.29005802  0.62964070  1
+  Si  Si4  1  0.60648715  0.60664970  0.25769553  1
+  Cr  Cr5  1  0.60716462  0.09702252  0.24311057  1
+  V  V6  1  0.60599941  0.57711506  0.51905632  1
+  V  V7  1  0.10684580  0.27334896  0.88004047  1
+  V  V8  1  0.60665959  0.54467845  0.00294052  1
+  V  V9  1  0.10573807  0.80956984  0.12095980  1
+  Si  Si10  1  0.60646367  0.08410208  0.48074186  1
+  V  V11  1  0.60611951  0.01123590  0.73508716  1
+  Si  Si12  1  0.60700381  0.04547487  0.99549973  1
+  Si  Si13  1  0.10665146  0.78198802  0.87681705  1
+  Si  Si14  1  0.10589949  0.80102628  0.62069982  1
+  Si  Si15  1  0.60713214  0.50768822  0.76608312  1

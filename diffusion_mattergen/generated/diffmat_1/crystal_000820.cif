@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_Li6NCl2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.76856268
+_cell_length_b   5.60798529
+_cell_length_c   6.67384623
+_cell_angle_alpha   114.27568152
+_cell_angle_beta   106.32780458
+_cell_angle_gamma   89.97611915
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li6NCl2
+_chemical_formula_sum   'Li6 N1 Cl2'
+_cell_volume   122.31446070
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.88371128  0.00080859  0.75480169  1
+  Li  Li1  1  0.52116305  0.15695360  0.03130161  1
+  Li  Li2  1  0.88414830  0.43778408  0.75688666  1
+  Cl  Cl3  1  0.68874347  0.02264581  0.36801755  1
+  Li  Li4  1  0.51942623  0.55023360  0.02787745  1
+  N  N5  1  0.02088633  0.35332325  0.02964566  1
+  Cl  Cl6  1  0.35247466  0.68491155  0.69214630  1
+  Li  Li7  1  0.15529583  0.27332076  0.30080804  1
+  Li  Li8  1  0.15394858  0.70598596  0.30002367  1

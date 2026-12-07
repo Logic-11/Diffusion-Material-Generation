@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_Mg2ZnCd
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.77936207
+_cell_length_b   4.78150238
+_cell_length_c   4.79363275
+_cell_angle_alpha   60.36082745
+_cell_angle_beta   60.46112735
+_cell_angle_gamma   60.45955855
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Mg2ZnCd
+_chemical_formula_sum   'Mg2 Zn1 Cd1'
+_cell_volume   78.20918469
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cd  Cd0  1  0.43599468  0.08492235  0.92285573  1
+  Mg  Mg1  1  0.68667662  0.33583471  0.17232360  1
+  Mg  Mg2  1  0.18614861  0.83573425  0.67237216  1
+  Zn  Zn3  1  0.93630886  0.58590615  0.42245477  1

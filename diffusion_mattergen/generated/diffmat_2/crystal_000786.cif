@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_LiCO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.54134793
+_cell_length_b   4.64561022
+_cell_length_c   6.40965598
+_cell_angle_alpha   90.88457652
+_cell_angle_beta   90.85950236
+_cell_angle_gamma   88.67853905
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiCO3
+_chemical_formula_sum   'Li2 C2 O6'
+_cell_volume   135.16005958
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.94220239  0.97386509  0.07113910  1
+  O  O1  1  0.11229664  0.47947913  0.39320657  1
+  O  O2  1  0.59812415  0.31549120  0.07030413  1
+  C  C3  1  0.28398505  0.65450925  0.50165164  1
+  Li  Li4  1  0.27872968  0.14881335  0.23604758  1
+  O  O5  1  0.45444176  0.82638031  0.39733303  1
+  Li  Li6  1  0.77611381  0.65069681  0.23068818  1
+  O  O7  1  0.28391030  0.66174591  0.69618535  1
+  C  C8  1  0.77520126  0.15040076  0.96524411  1
+  O  O9  1  0.78704536  0.16480839  0.77318901  1

@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Gd5ZnAsO9
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.84596187
+_cell_length_b   3.84779701
+_cell_length_c   19.18425757
+_cell_angle_alpha   89.99728617
+_cell_angle_beta   89.97141795
+_cell_angle_gamma   59.89721843
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Gd5ZnAsO9
+_chemical_formula_sum   'Gd5 Zn1 As1 O9'
+_cell_volume   245.60769004
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Gd  Gd0  1  0.42046207  0.72974473  0.65930879  1
+  Gd  Gd1  1  0.42189220  0.72666895  0.36490434  1
+  As  As2  1  0.42280579  0.72696471  0.08595373  1
+  Gd  Gd3  1  0.08713934  0.39627141  0.82632983  1
+  O  O4  1  0.08760265  0.39619252  0.69956028  1
+  O  O5  1  0.08699221  0.39468300  0.95542157  1
+  O  O6  1  0.75310624  0.06279331  0.86869466  1
+  O  O7  1  0.75606585  0.05736169  0.21185127  1
+  Zn  Zn8  1  0.75473428  0.06066148  0.51283646  1
+  Gd  Gd9  1  0.08866926  0.39135715  0.19082554  1
+  O  O10  1  0.75532722  0.06011716  0.40826184  1
+  Gd  Gd11  1  0.75387323  0.06108751  0.98528683  1
+  O  O12  1  0.08968710  0.39237753  0.31237397  1
+  O  O13  1  0.42153290  0.72765565  0.51240772  1
+  O  O14  1  0.41957200  0.73015177  0.78425354  1
+  O  O15  1  0.75449818  0.06264511  0.61335063  1

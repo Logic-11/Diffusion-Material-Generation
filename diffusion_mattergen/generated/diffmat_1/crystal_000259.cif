@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_Ce5Ru4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.72165994
+_cell_length_b   7.67821416
+_cell_length_c   7.30855539
+_cell_angle_alpha   83.93324768
+_cell_angle_beta   104.55933761
+_cell_angle_gamma   90.06242903
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ce5Ru4
+_chemical_formula_sum   'Ce5 Ru4'
+_cell_volume   200.93802354
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ce  Ce0  1  0.72784775  0.50285316  0.37549150  1
+  Ce  Ce1  1  0.90379101  0.82059246  0.72839135  1
+  Ce  Ce2  1  0.60015440  0.97395307  0.12150147  1
+  Ce  Ce3  1  0.29707089  0.12599707  0.51640528  1
+  Ce  Ce4  1  0.47255960  0.44514051  0.86825609  1
+  Ru  Ru5  1  0.11848643  0.27875251  0.16213864  1
+  Ru  Ru6  1  0.08364877  0.66766733  0.08510300  1
+  Ru  Ru7  1  0.92229086  0.19321024  0.76799262  1
+  Ru  Ru8  1  0.27829635  0.75308156  0.47631139  1

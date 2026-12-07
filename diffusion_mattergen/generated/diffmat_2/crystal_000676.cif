@@ -1,0 +1,45 @@
+# generated using pymatgen
+data_Ba4Tl4HO10
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.14582909
+_cell_length_b   7.04378490
+_cell_length_c   7.47918216
+_cell_angle_alpha   94.00356278
+_cell_angle_beta   81.88050393
+_cell_angle_gamma   88.18855776
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba4Tl4HO10
+_chemical_formula_sum   'Ba4 Tl4 H1 O10'
+_cell_volume   371.44367153
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Tl  Tl0  1  0.28250182  0.56506729  0.12634052  1
+  O  O1  1  0.87009370  0.54648179  0.75307208  1
+  O  O2  1  0.28213435  0.87705207  0.06092199  1
+  Ba  Ba3  1  0.57285166  0.11804172  0.88528508  1
+  Tl  Tl4  1  0.09607098  0.30312479  0.71015763  1
+  O  O5  1  0.34979174  0.68798161  0.40974268  1
+  O  O6  1  0.97955543  0.49345392  0.22413878  1
+  Ba  Ba7  1  0.98353237  0.09289580  0.20445600  1
+  O  O8  1  0.66917700  0.07888477  0.51378006  1
+  O  O9  1  0.33119389  0.44027624  0.81884360  1
+  Tl  Tl10  1  0.78033811  0.58415431  0.04587118  1
+  O  O11  1  0.19716412  0.10799997  0.47843459  1
+  Ba  Ba12  1  0.61745119  0.47149968  0.50288361  1
+  O  O13  1  0.69891095  0.87928355  0.12129334  1
+  Tl  Tl14  1  0.44974217  0.96354032  0.32812318  1
+  O  O15  1  0.55392528  0.38348928  0.14149669  1
+  O  O16  1  0.94960636  0.10409727  0.86348242  1
+  Ba  Ba17  1  0.13856804  0.79776782  0.71182090  1
+  H  H18  1  0.75175089  0.94650382  0.53013986  1

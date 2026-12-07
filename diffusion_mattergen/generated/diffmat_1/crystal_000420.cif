@@ -1,0 +1,41 @@
+# generated using pymatgen
+data_Er4Ga(AgS4)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.91844140
+_cell_length_b   9.46756295
+_cell_length_c   10.55646106
+_cell_angle_alpha   116.24883210
+_cell_angle_beta   100.71820976
+_cell_angle_gamma   90.17772947
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Er4Ga(AgS4)2
+_chemical_formula_sum   'Er4 Ga1 Ag2 S8'
+_cell_volume   343.49041209
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ga  Ga0  1  0.17795928  0.72304940  0.67610228  1
+  Er  Er1  1  0.53097087  0.87873429  0.38526857  1
+  Er  Er2  1  0.86241925  0.02736307  0.05490448  1
+  S  S3  1  0.08505432  0.46948275  0.49548587  1
+  Ag  Ag4  1  0.94463730  0.14936294  0.78558344  1
+  S  S5  1  0.35079119  0.24743000  0.03942874  1
+  Er  Er6  1  0.32993716  0.53504789  0.99682450  1
+  Ag  Ag7  1  0.95312387  0.42829680  0.22662716  1
+  S  S8  1  0.93736446  0.69115251  0.20681538  1
+  S  S9  1  0.46331385  0.06915252  0.25243145  1
+  S  S10  1  0.73756081  0.41925728  0.81591111  1
+  S  S11  1  0.10668232  0.09165126  0.53567278  1
+  S  S12  1  0.66058207  0.84649450  0.64332473  1
+  S  S13  1  0.29480511  0.78851032  0.91888100  1
+  Er  Er14  1  0.60224140  0.29438284  0.52682334  1

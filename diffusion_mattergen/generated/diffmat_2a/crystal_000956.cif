@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Er2(InCu)5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.31243536
+_cell_length_b   6.77185697
+_cell_length_c   7.78114104
+_cell_angle_alpha   88.68971476
+_cell_angle_beta   89.95898796
+_cell_angle_gamma   90.11992493
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Er2(InCu)5
+_chemical_formula_sum   'Er2 In5 Cu5'
+_cell_volume   227.17420129
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  In  In0  1  0.32659933  0.98935765  0.62328595  1
+  In  In1  1  0.82783580  0.94969660  0.32510358  1
+  Er  Er2  1  0.82773888  0.15116419  0.89123821  1
+  Cu  Cu3  1  0.82783568  0.67314965  0.06744696  1
+  In  In4  1  0.82732797  0.63430429  0.71109426  1
+  Cu  Cu5  1  0.82769829  0.35131654  0.22091569  1
+  Cu  Cu6  1  0.82671261  0.28365350  0.52620864  1
+  In  In7  1  0.32828006  0.88706839  0.03456882  1
+  Cu  Cu8  1  0.32751814  0.36768681  0.68844897  1
+  In  In9  1  0.32784343  0.44379851  0.01167753  1
+  Cu  Cu10  1  0.32871830  0.17615446  0.29400060  1
+  Er  Er11  1  0.32748935  0.60245079  0.38746196  1

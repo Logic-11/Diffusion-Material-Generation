@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_SmAg3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.38073402
+_cell_length_b   6.21759217
+_cell_length_c   6.22050254
+_cell_angle_alpha   90.09630555
+_cell_angle_beta   89.91028521
+_cell_angle_gamma   89.72200199
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SmAg3
+_chemical_formula_sum   'Sm2 Ag6'
+_cell_volume   169.42922567
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sm  Sm0  1  0.29050791  0.22693385  0.34857082  1
+  Ag  Ag1  1  0.78870749  0.97762787  0.59635592  1
+  Ag  Ag2  1  0.78974503  0.47667500  0.59996223  1
+  Ag  Ag3  1  0.28990045  0.72757578  0.34820235  1
+  Sm  Sm4  1  0.29014301  0.72846681  0.84798396  1
+  Ag  Ag5  1  0.28643471  0.22631633  0.84873182  1
+  Ag  Ag6  1  0.78866339  0.47642264  0.09811871  1
+  Ag  Ag7  1  0.78998023  0.97670662  0.09932503  1

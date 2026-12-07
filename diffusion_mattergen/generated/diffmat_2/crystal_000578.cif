@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_SrSn2As4O5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.67430540
+_cell_length_b   8.02186686
+_cell_length_c   5.57233539
+_cell_angle_alpha   91.51497252
+_cell_angle_beta   65.20367376
+_cell_angle_gamma   91.98698327
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SrSn2As4O5
+_chemical_formula_sum   'Sr1 Sn2 As4 O5'
+_cell_volume   230.10132866
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sn  Sn0  1  0.75998473  0.44115385  0.00059171  1
+  O  O1  1  0.44734657  0.16980308  0.25386113  1
+  Sn  Sn2  1  0.08417148  0.68270558  0.29379940  1
+  O  O3  1  0.03765954  0.18058461  0.67288452  1
+  As  As4  1  0.51945883  0.44435307  0.67029059  1
+  As  As5  1  0.40136921  0.72337198  0.63065445  1
+  O  O6  1  0.04001074  0.69555694  0.69499737  1
+  Sr  Sr7  1  0.75482088  0.93483144  0.96476716  1
+  O  O8  1  0.02105738  0.94806802  0.26232541  1
+  As  As9  1  0.39455551  0.16088414  0.62595683  1
+  O  O10  1  0.47347024  0.70039934  0.25632459  1
+  As  As11  1  0.09196311  0.17089540  0.30871674  1

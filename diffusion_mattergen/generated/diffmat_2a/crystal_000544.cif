@@ -1,0 +1,37 @@
+# generated using pymatgen
+data_Rb6Co2P3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.31711491
+_cell_length_b   7.08469604
+_cell_length_c   7.26138026
+_cell_angle_alpha   90.27813018
+_cell_angle_beta   87.90999294
+_cell_angle_gamma   88.98294250
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Rb6Co2P3
+_chemical_formula_sum   'Rb6 Co2 P3'
+_cell_volume   376.11119966
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb  Rb0  1  0.19018236  0.09207152  0.94561118  1
+  P  P1  1  0.75598758  0.19410473  0.16424656  1
+  Rb  Rb2  1  0.52897203  0.75652975  0.26105282  1
+  Co  Co3  1  0.59861159  0.34732887  0.00739163  1
+  Rb  Rb4  1  0.01561660  0.61036438  0.08670035  1
+  P  P5  1  0.11427641  0.83459294  0.52443337  1
+  Rb  Rb6  1  0.67992789  0.93406481  0.74353164  1
+  Rb  Rb7  1  0.33840615  0.27359274  0.42785326  1
+  P  P8  1  0.43234569  0.51460212  0.84415245  1
+  Co  Co9  1  0.26908830  0.68090290  0.68115604  1
+  Rb  Rb10  1  0.85278028  0.41464496  0.60249841  1

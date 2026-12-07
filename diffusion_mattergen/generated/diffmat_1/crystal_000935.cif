@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Cd2Ge4CO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.45142706
+_cell_length_b   5.74885570
+_cell_length_c   5.78289790
+_cell_angle_alpha   118.42059007
+_cell_angle_beta   95.10248121
+_cell_angle_gamma   84.17668355
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cd2Ge4CO3
+_chemical_formula_sum   'Cd2 Ge4 C1 O3'
+_cell_volume   158.39656264
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  C  C0  1  0.85176885  0.98459387  0.77651930  1
+  Cd  Cd1  1  0.25855112  0.32448694  0.51855767  1
+  O  O2  1  0.83154827  0.34422234  0.50885749  1
+  Ge  Ge3  1  0.21953557  0.02675455  0.81983972  1
+  Cd  Cd4  1  0.74663138  0.95503545  0.13829550  1
+  Ge  Ge5  1  0.70997375  0.34395656  0.82236809  1
+  O  O6  1  0.32322577  0.95697212  0.12560906  1
+  Ge  Ge7  1  0.73826981  0.65909910  0.44694108  1
+  O  O8  1  0.35487407  0.68522948  0.48658946  1
+  Ge  Ge9  1  0.18911451  0.64528352  0.12122829  1

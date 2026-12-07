@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_ZrHBr
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.11610201
+_cell_length_b   6.59638171
+_cell_length_c   6.11636424
+_cell_angle_alpha   105.33114712
+_cell_angle_beta   89.16355041
+_cell_angle_gamma   96.47261801
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ZrHBr
+_chemical_formula_sum   'Zr4 H4 Br4'
+_cell_volume   236.43156486
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Zr  Zr0  1  0.96965820  0.47068235  0.00847555  1
+  Zr  Zr1  1  0.06503294  0.10922785  0.42018008  1
+  Zr  Zr2  1  0.01644448  0.68240404  0.57614499  1
+  Br  Br3  1  0.19699895  0.85044765  0.00914184  1
+  H  H4  1  0.81453639  0.93887252  0.54837781  1
+  Br  Br5  1  0.63501894  0.55884844  0.80391097  1
+  H  H6  1  0.29207727  0.91671056  0.51278764  1
+  Zr  Zr7  1  0.56409025  0.79675138  0.27516705  1
+  Br  Br8  1  0.74384856  0.12668882  0.10591301  1
+  H  H9  1  0.06520785  0.37793365  0.67775393  1
+  Br  Br10  1  0.30392990  0.42704123  0.26726866  1
+  H  H11  1  0.81434655  0.60686511  0.30049956  1

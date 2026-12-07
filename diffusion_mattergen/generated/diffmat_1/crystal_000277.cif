@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Ho3Cu5Te8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.42145286
+_cell_length_b   7.43933365
+_cell_length_c   8.62169975
+_cell_angle_alpha   74.23774957
+_cell_angle_beta   89.36290804
+_cell_angle_gamma   81.18424936
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ho3Cu5Te8
+_chemical_formula_sum   'Ho3 Cu5 Te8'
+_cell_volume   452.46541348
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ho  Ho0  1  0.90143740  0.00281405  0.67872787  1
+  Cu  Cu1  1  0.47926730  0.94242626  0.07290475  1
+  Ho  Ho2  1  0.88257718  0.01973297  0.17619953  1
+  Te  Te3  1  0.25220898  0.74656481  0.23683777  1
+  Te  Te4  1  0.75208825  0.75823414  0.48722580  1
+  Te  Te5  1  0.51869899  0.24993749  0.61739159  1
+  Cu  Cu6  1  0.93551028  0.59828418  0.28460276  1
+  Cu  Cu7  1  0.29019976  0.06010944  0.78055799  1
+  Te  Te8  1  0.76747030  0.74998653  0.99710071  1
+  Cu  Cu9  1  0.34288919  0.36821702  0.34020618  1
+  Cu  Cu10  1  0.42442769  0.63199574  0.50639087  1
+  Ho  Ho11  1  0.63719589  0.50173408  0.81202185  1
+  Te  Te12  1  0.02973787  0.24371338  0.37162873  1
+  Te  Te13  1  0.25704005  0.73509729  0.74917632  1
+  Te  Te14  1  0.50980163  0.25847077  0.11499511  1
+  Te  Te15  1  0.01552247  0.26137280  0.86500150  1

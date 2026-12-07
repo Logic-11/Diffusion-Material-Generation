@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_GaTe4P
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.22726304
+_cell_length_b   7.94767943
+_cell_length_c   7.51433687
+_cell_angle_alpha   89.82532580
+_cell_angle_beta   96.37631357
+_cell_angle_gamma   105.27831278
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   GaTe4P
+_chemical_formula_sum   'Ga2 Te8 P2'
+_cell_volume   413.63808649
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  P  P0  1  0.05615921  0.67078125  0.71541452  1
+  Te  Te1  1  0.41140181  0.75373381  0.76063770  1
+  Ga  Ga2  1  0.30996177  0.72713238  0.09094090  1
+  P  P3  1  0.31784800  0.22869417  0.10001490  1
+  Ga  Ga4  1  0.05905532  0.17172499  0.72284347  1
+  Te  Te5  1  0.44593060  0.02340306  0.28918374  1
+  Te  Te6  1  0.93204129  0.63783628  0.01383646  1
+  Te  Te7  1  0.96230102  0.14394780  0.05536490  1
+  Te  Te8  1  0.92526907  0.39715624  0.52700365  1
+  Te  Te9  1  0.43498644  0.26240632  0.80179244  1
+  Te  Te10  1  0.44472155  0.50212872  0.28760567  1
+  Te  Te11  1  0.92381561  0.87780631  0.52420378  1

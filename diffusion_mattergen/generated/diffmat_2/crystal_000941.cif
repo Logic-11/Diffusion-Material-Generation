@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_Ni5Pd
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.55708763
+_cell_length_b   4.35028024
+_cell_length_c   5.09958094
+_cell_angle_alpha   106.07799355
+_cell_angle_beta   90.20092325
+_cell_angle_gamma   113.69515196
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ni5Pd
+_chemical_formula_sum   'Ni5 Pd1'
+_cell_volume   68.84002926
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Pd  Pd0  1  0.04838171  0.24822308  0.26633981  1
+  Ni  Ni1  1  0.71946293  0.59119511  0.60983503  1
+  Ni  Ni2  1  0.38260224  0.91674757  0.44100004  1
+  Ni  Ni3  1  0.71358603  0.58027542  0.09215662  1
+  Ni  Ni4  1  0.37647936  0.90526497  0.92373478  1
+  Ni  Ni5  1  0.04826792  0.24832426  0.76650405  1

@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_LiLa5(SnPt)3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.21623884
+_cell_length_b   5.21433097
+_cell_length_c   13.98189812
+_cell_angle_alpha   90.04915318
+_cell_angle_beta   89.87432723
+_cell_angle_gamma   119.82419617
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiLa5(SnPt)3
+_chemical_formula_sum   'Li1 La5 Sn3 Pt3'
+_cell_volume   329.92741478
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  La  La0  1  0.97707689  0.76256597  0.72705531  1
+  La  La1  1  0.30945051  0.42876327  0.09706356  1
+  La  La2  1  0.31087029  0.42864072  0.54639763  1
+  Pt  Pt3  1  0.97643471  0.76195949  0.17437199  1
+  La  La4  1  0.64267087  0.09509420  0.90602314  1
+  Li  Li5  1  0.30882815  0.42932823  0.81684488  1
+  La  La6  1  0.97679812  0.76257706  0.38304758  1
+  Sn  Sn7  1  0.97607815  0.76055384  0.96828777  1
+  Sn  Sn8  1  0.64350325  0.09610836  0.23323548  1
+  Pt  Pt9  1  0.30980292  0.42979351  0.31828967  1
+  Pt  Pt10  1  0.64276779  0.09612741  0.44970769  1
+  Sn  Sn11  1  0.64274633  0.09650829  0.66148448  1

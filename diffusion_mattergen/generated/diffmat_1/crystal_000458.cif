@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_Ir2Pd5S7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.23462451
+_cell_length_b   6.25086815
+_cell_length_c   6.19319190
+_cell_angle_alpha   99.03501624
+_cell_angle_beta   99.62807470
+_cell_angle_gamma   97.44837755
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ir2Pd5S7
+_chemical_formula_sum   'Ir2 Pd5 S7'
+_cell_volume   231.97585189
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  S  S0  1  0.19217107  0.57656246  0.92436981  1
+  Ir  Ir1  1  0.42242026  0.50849783  0.25487623  1
+  Pd  Pd2  1  0.27608114  0.22252466  0.67712963  1
+  S  S3  1  0.34971893  0.84295493  0.45476282  1
+  Ir  Ir4  1  0.85172212  0.36653143  0.96798879  1
+  S  S5  1  0.51981413  0.18373816  0.04911471  1
+  Pd  Pd6  1  0.56562078  0.80086809  0.82457918  1
+  Pd  Pd7  1  0.13781293  0.93804777  0.11375359  1
+  S  S8  1  0.92462224  0.03059823  0.77190125  1
+  S  S9  1  0.08127761  0.30135572  0.29719552  1
+  S  S10  1  0.75429696  0.69032460  0.17525402  1
+  S  S11  1  0.63838094  0.43584782  0.61326867  1
+  Pd  Pd12  1  0.71096581  0.07230232  0.39844474  1
+  Pd  Pd13  1  0.99823236  0.65070933  0.54378569  1

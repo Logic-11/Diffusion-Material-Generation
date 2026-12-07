@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_SrCa(Ge2Au3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.45881185
+_cell_length_b   4.41589787
+_cell_length_c   12.95547386
+_cell_angle_alpha   99.34126004
+_cell_angle_beta   89.16868460
+_cell_angle_gamma   89.70919475
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SrCa(Ge2Au3)2
+_chemical_formula_sum   'Sr1 Ca1 Ge4 Au6'
+_cell_volume   251.67250337
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Au  Au0  1  0.93106210  0.06819800  0.11355270  1
+  Ca  Ca1  1  0.43109709  0.38686478  0.75112343  1
+  Sr  Sr2  1  0.93212140  0.67486978  0.32848901  1
+  Ge  Ge3  1  0.43262208  0.22750981  0.43525007  1
+  Au  Au4  1  0.43033633  0.98792017  0.95504069  1
+  Ge  Ge5  1  0.93233550  0.83804619  0.65347332  1
+  Au  Au6  1  0.93298274  0.28414726  0.54424208  1
+  Au  Au7  1  0.43183306  0.12929939  0.23897506  1
+  Au  Au8  1  0.43226841  0.78221107  0.54426765  1
+  Au  Au9  1  0.92996395  0.49042189  0.95838571  1
+  Ge  Ge10  1  0.43088397  0.56018299  0.09832327  1
+  Ge  Ge11  1  0.92922240  0.93603599  0.84964842  1

@@ -1,0 +1,33 @@
+# generated using pymatgen
+data_Ca3(HgPb)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.46489274
+_cell_length_b   5.44291035
+_cell_length_c   7.81272916
+_cell_angle_alpha   89.96760037
+_cell_angle_beta   89.92892899
+_cell_angle_gamma   89.90792751
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ca3(HgPb)2
+_chemical_formula_sum   'Ca3 Hg2 Pb2'
+_cell_volume   232.38849784
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Hg  Hg0  1  0.08611240  0.91772062  0.60362589  1
+  Ca  Ca1  1  0.58682090  0.92058408  0.37004265  1
+  Ca  Ca2  1  0.08521472  0.41492495  0.87088078  1
+  Pb  Pb3  1  0.58528376  0.42176268  0.59854215  1
+  Ca  Ca4  1  0.58349782  0.91820812  0.87071222  1
+  Hg  Hg5  1  0.58304489  0.41941658  0.13459662  1
+  Pb  Pb6  1  0.08472400  0.91304630  0.14163114  1

@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_InGe2B
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.54950929
+_cell_length_b   3.52828682
+_cell_length_c   6.25491334
+_cell_angle_alpha   89.58641655
+_cell_angle_beta   89.44514091
+_cell_angle_gamma   89.93925769
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   InGe2B
+_chemical_formula_sum   'In1 Ge2 B1'
+_cell_volume   78.32882358
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  In  In0  1  0.12783551  0.55147374  0.18796976  1
+  Ge  Ge1  1  0.62638944  0.55258751  0.87436223  1
+  Ge  Ge2  1  0.12586099  0.05179454  0.50512296  1
+  B  B3  1  0.62477911  0.05138970  0.68912286  1

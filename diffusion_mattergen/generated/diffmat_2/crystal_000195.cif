@@ -1,0 +1,33 @@
+# generated using pymatgen
+data_Cs2MnCl4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.84699841
+_cell_length_b   8.02227687
+_cell_length_c   8.43971540
+_cell_angle_alpha   92.71172138
+_cell_angle_beta   97.82494506
+_cell_angle_gamma   89.60047081
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs2MnCl4
+_chemical_formula_sum   'Cs2 Mn1 Cl4'
+_cell_volume   324.74978089
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mn  Mn0  1  0.24695635  0.27359831  0.47143751  1
+  Cl  Cl1  1  0.83199680  0.39036584  0.26369303  1
+  Cl  Cl2  1  0.65971351  0.15337011  0.67641383  1
+  Cl  Cl3  1  0.26768750  0.53877223  0.65298414  1
+  Cl  Cl4  1  0.22873957  0.00833097  0.29443008  1
+  Cs  Cs5  1  0.74769133  0.77250040  0.46753150  1
+  Cs  Cs6  1  0.24540906  0.26887479  0.97041577  1

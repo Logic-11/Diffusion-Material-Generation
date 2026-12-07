@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Rb2MnAg(Cl2F)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.18485458
+_cell_length_b   7.18771748
+_cell_length_c   7.09977067
+_cell_angle_alpha   60.07653892
+_cell_angle_beta   60.00723229
+_cell_angle_gamma   58.65427213
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Rb2MnAg(Cl2F)2
+_chemical_formula_sum   'Rb2 Mn1 Ag1 Cl4 F2'
+_cell_volume   256.68161621
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  F  F0  1  0.94740015  0.21786717  0.95499897  1
+  Rb  Rb1  1  0.46029949  0.20497771  0.94274497  1
+  Cl  Cl2  1  0.95192784  0.69614816  0.94884568  1
+  Cl  Cl3  1  0.46805134  0.69632536  0.43340948  1
+  Cl  Cl4  1  0.95261192  0.21265978  0.43262446  1
+  F  F5  1  0.47346583  0.69135255  0.95531392  1
+  Mn  Mn6  1  0.70989454  0.45484269  0.18182901  1
+  Rb  Rb7  1  0.96070081  0.70458925  0.44378632  1
+  Ag  Ag8  1  0.21120396  0.95538384  0.70281601  1
+  Cl  Cl9  1  0.46876916  0.21405897  0.43284678  1

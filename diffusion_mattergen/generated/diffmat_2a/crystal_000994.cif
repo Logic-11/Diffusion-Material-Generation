@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_DyCo5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.92592883
+_cell_length_b   4.86109157
+_cell_length_c   8.41061876
+_cell_angle_alpha   90.09350689
+_cell_angle_beta   90.05405363
+_cell_angle_gamma   90.06841264
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   DyCo5
+_chemical_formula_sum   'Dy2 Co10'
+_cell_volume   160.51036783
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Dy  Dy0  1  0.40129033  0.25506264  0.20701043  1
+  Co  Co1  1  0.90196788  0.75507236  0.20719434  1
+  Co  Co2  1  0.40188855  0.25407654  0.54156971  1
+  Co  Co3  1  0.90149510  0.25451347  0.70827627  1
+  Dy  Dy4  1  0.40158778  0.75357854  0.70830160  1
+  Co  Co5  1  0.40214133  0.75655538  0.37465978  1
+  Co  Co6  1  0.90164822  0.50608963  0.95768487  1
+  Co  Co7  1  0.40210238  0.75428361  0.04127409  1
+  Co  Co8  1  0.90177035  0.00393510  0.95757580  1
+  Co  Co9  1  0.40187773  0.25478140  0.87424374  1
+  Co  Co10  1  0.90176678  0.50547159  0.45889705  1
+  Co  Co11  1  0.90178496  0.00491670  0.45846069  1

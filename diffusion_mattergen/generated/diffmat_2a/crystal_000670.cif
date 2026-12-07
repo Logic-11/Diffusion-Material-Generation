@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_VCrBiTeO12
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.33672966
+_cell_length_b   5.53826134
+_cell_length_c   8.25433561
+_cell_angle_alpha   97.22558655
+_cell_angle_beta   93.41933594
+_cell_angle_gamma   89.27953891
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   VCrBiTeO12
+_chemical_formula_sum   'V1 Cr1 Bi1 Te1 O12'
+_cell_volume   286.86565253
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Te  Te0  1  0.40719691  0.99497014  0.67532033  1
+  O  O1  1  0.68603021  0.00257091  0.09238028  1
+  O  O2  1  0.92895424  0.54193646  0.91714191  1
+  O  O3  1  0.23628558  0.95123190  0.21579826  1
+  O  O4  1  0.52505225  0.49749777  0.03837577  1
+  O  O5  1  0.56517231  0.68925732  0.74235004  1
+  Cr  Cr6  1  0.37301612  0.52441633  0.46612173  1
+  Bi  Bi7  1  0.41942626  0.18061282  0.14522454  1
+  O  O8  1  0.52439487  0.85003293  0.47654551  1
+  O  O9  1  0.58655387  0.35574141  0.37414402  1
+  O  O10  1  0.65493912  0.19625545  0.76407170  1
+  O  O11  1  0.27924812  0.26990014  0.59071237  1
+  O  O12  1  0.27608168  0.06105129  0.88241631  1
+  O  O13  1  0.18554771  0.76131094  0.58894217  1
+  V  V14  1  0.67341650  0.49237308  0.87137413  1
+  O  O15  1  0.20712344  0.45738649  0.28479856  1

@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_NaSm2Cu2F11
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.01529295
+_cell_length_b   6.38402256
+_cell_length_c   6.50765933
+_cell_angle_alpha   85.54338079
+_cell_angle_beta   99.48543533
+_cell_angle_gamma   109.99766080
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NaSm2Cu2F11
+_chemical_formula_sum   'Na1 Sm2 Cu2 F11'
+_cell_volume   231.56569078
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sm  Sm0  1  0.26017648  0.11481853  0.36775836  1
+  Sm  Sm1  1  0.41853166  0.87752980  0.92135561  1
+  Cu  Cu2  1  0.97369266  0.28076509  0.66939563  1
+  F  F3  1  0.62493390  0.65752918  0.81314713  1
+  F  F4  1  0.10148073  0.38092899  0.40529943  1
+  Cu  Cu5  1  0.60506260  0.67739445  0.51509815  1
+  F  F6  1  0.90849721  0.93390703  0.47680956  1
+  F  F7  1  0.10434267  0.55973673  0.82129878  1
+  F  F8  1  0.26914129  0.14179082  0.73808271  1
+  F  F9  1  0.52781898  0.16306059  0.15040320  1
+  F  F10  1  0.12290781  0.84831190  0.12676547  1
+  F  F11  1  0.63272965  0.38120887  0.50118637  1
+  F  F12  1  0.41995549  0.87911713  0.55139291  1
+  Na  Na13  1  0.81647307  0.50721616  0.11409939  1
+  F  F14  1  0.53580391  0.67816925  0.20925121  1
+  F  F15  1  0.80080593  0.12674341  0.88211143  1

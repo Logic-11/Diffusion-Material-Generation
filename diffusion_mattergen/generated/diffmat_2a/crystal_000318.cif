@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_LiFeO2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.12060760
+_cell_length_b   5.98124254
+_cell_length_c   6.12936216
+_cell_angle_alpha   91.19615589
+_cell_angle_beta   90.75846226
+_cell_angle_gamma   91.05160387
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiFeO2
+_chemical_formula_sum   'Li4 Fe4 O8'
+_cell_volume   150.99404969
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.06684596  0.01589941  0.19283089  1
+  Li  Li1  1  0.56772614  0.76829916  0.40680093  1
+  O  O2  1  0.56683487  0.01755217  0.69082856  1
+  Fe  Fe3  1  0.06926849  0.51538390  0.65295166  1
+  O  O4  1  0.56837112  0.01817060  0.14977817  1
+  O  O5  1  0.06698120  0.26603150  0.90286785  1
+  Fe  Fe6  1  0.56701577  0.26350230  0.94165385  1
+  Li  Li7  1  0.06607971  0.51398480  0.19717292  1
+  Fe  Fe8  1  0.56639004  0.76276100  0.94590580  1
+  O  O9  1  0.56716555  0.51441813  0.70116758  1
+  O  O10  1  0.56536078  0.51417953  0.15982278  1
+  O  O11  1  0.06786540  0.77017736  0.90285701  1
+  Fe  Fe12  1  0.06496729  0.01625992  0.65564477  1
+  Li  Li13  1  0.56678694  0.26573163  0.40465316  1
+  O  O14  1  0.06588486  0.26495644  0.44332448  1
+  O  O15  1  0.06845078  0.76540762  0.44220161  1

@@ -1,0 +1,37 @@
+# generated using pymatgen
+data_Rb2CaLaCl7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.45843341
+_cell_length_b   8.43430243
+_cell_length_c   8.47197133
+_cell_angle_alpha   120.92601291
+_cell_angle_beta   97.54056222
+_cell_angle_gamma   97.22588054
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Rb2CaLaCl7
+_chemical_formula_sum   'Rb2 Ca1 La1 Cl7'
+_cell_volume   323.01431651
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cl  Cl0  1  0.09922164  0.48519194  0.38975745  1
+  Ca  Ca1  1  0.23894367  0.16847704  0.39047006  1
+  La  La2  1  0.24259287  0.77534491  0.78175598  1
+  Cl  Cl3  1  0.74039495  0.13485028  0.43318710  1
+  Rb  Rb4  1  0.87717783  0.27038684  0.87932932  1
+  Cl  Cl5  1  0.38516197  0.16372073  0.06994768  1
+  Cl  Cl6  1  0.73915213  0.80863649  0.73314011  1
+  Cl  Cl7  1  0.23983967  0.97135258  0.58455652  1
+  Cl  Cl8  1  0.09565256  0.78414780  0.09928965  1
+  Rb  Rb9  1  0.60353208  0.67921329  0.28256083  1
+  Cl  Cl10  1  0.38226750  0.45854199  0.77624857  1

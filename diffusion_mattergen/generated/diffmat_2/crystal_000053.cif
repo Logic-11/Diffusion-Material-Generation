@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_MgSi3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.84310994
+_cell_length_b   3.89301782
+_cell_length_c   5.59525499
+_cell_angle_alpha   109.88111226
+_cell_angle_beta   110.00214158
+_cell_angle_gamma   90.32457424
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   MgSi3
+_chemical_formula_sum   'Mg1 Si3'
+_cell_volume   73.26620922
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Si  Si0  1  0.12820822  0.20984384  0.31105968  1
+  Si  Si1  1  0.99404657  0.57602477  0.04134800  1
+  Si  Si2  1  0.35738018  0.43746522  0.76750445  1
+  Mg  Mg3  1  0.74208075  0.82403648  0.54063553  1

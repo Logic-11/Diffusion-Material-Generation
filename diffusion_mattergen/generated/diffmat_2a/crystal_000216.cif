@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Ho7Cu2Ge7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.20416189
+_cell_length_b   7.50079360
+_cell_length_c   10.45716757
+_cell_angle_alpha   92.46898850
+_cell_angle_beta   90.59987747
+_cell_angle_gamma   90.42232588
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ho7Cu2Ge7
+_chemical_formula_sum   'Ho7 Cu2 Ge7'
+_cell_volume   329.42780186
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ho  Ho0  1  0.15335089  0.33441910  0.56088215  1
+  Ge  Ge1  1  0.15053818  0.70214915  0.67668641  1
+  Ge  Ge2  1  0.15209462  0.41699561  0.26060215  1
+  Ho  Ho3  1  0.15120599  0.03674870  0.80996197  1
+  Ge  Ge4  1  0.15297309  0.90362912  0.04963090  1
+  Cu  Cu5  1  0.15114579  0.41103747  0.83488864  1
+  Ho  Ho6  1  0.65112484  0.67261285  0.86712015  1
+  Cu  Cu7  1  0.65141082  0.29755253  0.35730711  1
+  Ge  Ge8  1  0.15221874  0.72710961  0.41307208  1
+  Ho  Ho9  1  0.15108940  0.05394971  0.29409289  1
+  Ge  Ge10  1  0.65106356  0.26854515  0.75468755  1
+  Ho  Ho11  1  0.65207595  0.69600254  0.21735701  1
+  Ge  Ge12  1  0.65261793  0.56731927  0.52741838  1
+  Ho  Ho13  1  0.65022695  0.23724258  0.05250762  1
+  Ho  Ho14  1  0.65174007  0.95063680  0.55014366  1
+  Ge  Ge15  1  0.15119605  0.54167873  0.04015117  1

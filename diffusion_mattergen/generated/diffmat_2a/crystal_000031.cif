@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_Cs2AsAu3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.80572485
+_cell_length_b   4.79952277
+_cell_length_c   8.29903499
+_cell_angle_alpha   89.96584643
+_cell_angle_beta   89.74372547
+_cell_angle_gamma   89.86419619
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs2AsAu3
+_chemical_formula_sum   'Cs2 As1 Au3'
+_cell_volume   191.41629935
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Au  Au0  1  0.17807928  0.81339300  0.83919114  1
+  As  As1  1  0.67873216  0.31265447  0.49273917  1
+  Cs  Cs2  1  0.17883548  0.81161231  0.33869863  1
+  Au  Au3  1  0.17985052  0.31311288  0.64408177  1
+  Cs  Cs4  1  0.67932224  0.31522882  0.97153813  1
+  Au  Au5  1  0.67851985  0.81417102  0.64479709  1

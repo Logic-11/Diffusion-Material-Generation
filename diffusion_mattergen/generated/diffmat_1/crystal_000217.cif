@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_Au3O5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.16749122
+_cell_length_b   5.97171714
+_cell_length_c   6.74943073
+_cell_angle_alpha   93.92784244
+_cell_angle_beta   76.51380576
+_cell_angle_gamma   90.16062661
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Au3O5
+_chemical_formula_sum   'Au3 O5'
+_cell_volume   123.84460059
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Au  Au0  1  0.87786901  0.64030641  0.44972968  1
+  O  O1  1  0.02817137  0.50877768  0.15134996  1
+  Au  Au2  1  0.22441286  0.96465731  0.76038772  1
+  O  O3  1  0.07068172  0.06661981  0.06913063  1
+  O  O4  1  0.71967059  0.73778892  0.76688004  1
+  O  O5  1  0.74355346  0.16988236  0.72280145  1
+  O  O6  1  0.37994790  0.85571039  0.45298690  1
+  Au  Au7  1  0.54930520  0.29001859  0.11051272  1

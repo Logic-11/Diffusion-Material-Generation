@@ -1,0 +1,37 @@
+# generated using pymatgen
+data_ScTaMoO8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.41757117
+_cell_length_b   5.84913292
+_cell_length_c   7.04549862
+_cell_angle_alpha   101.62228073
+_cell_angle_beta   102.03286948
+_cell_angle_gamma   115.38431154
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ScTaMoO8
+_chemical_formula_sum   'Sc1 Ta1 Mo1 O8'
+_cell_volume   186.27989929
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.52689403  0.45996049  0.59192598  1
+  Sc  Sc1  1  0.79350930  0.30918634  0.67500836  1
+  O  O2  1  0.12574409  0.69452119  0.87064826  1
+  Mo  Mo3  1  0.26575243  0.04550160  0.91339463  1
+  O  O4  1  0.95342064  0.33318844  0.43526384  1
+  O  O5  1  0.39612982  0.98082560  0.48367563  1
+  Ta  Ta6  1  0.13915323  0.12490060  0.40832946  1
+  O  O7  1  0.23892233  0.18693012  0.15857556  1
+  O  O8  1  0.63595837  0.20773111  0.91746330  1
+  O  O9  1  0.82143193  0.80616510  0.26952899  1
+  O  O10  1  0.06024092  0.11277656  0.70861822  1

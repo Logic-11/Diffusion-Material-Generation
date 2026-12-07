@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_La2Al2(SiAu)3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.40187642
+_cell_length_b   4.41827727
+_cell_length_c   10.32792219
+_cell_angle_alpha   90.07272262
+_cell_angle_beta   89.93886288
+_cell_angle_gamma   89.88891946
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   La2Al2(SiAu)3
+_chemical_formula_sum   'La2 Al2 Si3 Au3'
+_cell_volume   200.86411469
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Al  Al0  1  0.08474343  0.37648064  0.36237404  1
+  Au  Au1  1  0.08476262  0.37651089  0.86588180  1
+  La  La2  1  0.58466893  0.37664959  0.11647269  1
+  Al  Al3  1  0.58416754  0.87698150  0.36282381  1
+  Si  Si4  1  0.08474836  0.87669694  0.99853867  1
+  Au  Au5  1  0.58536851  0.37646034  0.49286196  1
+  Si  Si6  1  0.08448184  0.87598956  0.22857197  1
+  La  La7  1  0.08433525  0.87670302  0.62221491  1
+  Si  Si8  1  0.58447075  0.37638220  0.73271990  1
+  Au  Au9  1  0.58461666  0.87725151  0.86771435  1

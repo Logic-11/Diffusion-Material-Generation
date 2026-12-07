@@ -1,0 +1,41 @@
+# generated using pymatgen
+data_Mn7Co5Ni2B
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.56451271
+_cell_length_b   5.42070151
+_cell_length_c   5.58289486
+_cell_angle_alpha   89.86694969
+_cell_angle_beta   89.41795551
+_cell_angle_gamma   89.86405097
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Mn7Co5Ni2B
+_chemical_formula_sum   'Mn7 Co5 Ni2 B1'
+_cell_volume   168.39038980
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mn  Mn0  1  0.81549585  0.70646334  0.52296424  1
+  Co  Co1  1  0.58614969  0.43541077  0.77246886  1
+  Mn  Mn2  1  0.33565670  0.70468122  0.52819651  1
+  Mn  Mn3  1  0.33883741  0.17786033  0.52522045  1
+  Mn  Mn4  1  0.58182973  0.94929665  0.25528631  1
+  Mn  Mn5  1  0.33443922  0.70192289  0.00556058  1
+  Mn  Mn6  1  0.81858230  0.70329809  0.00884696  1
+  Co  Co7  1  0.07715965  0.44575745  0.26509443  1
+  Co  Co8  1  0.06666632  0.95180345  0.77698869  1
+  B  B9  1  0.83056474  0.20166297  0.01677961  1
+  Ni  Ni10  1  0.81739455  0.18254596  0.52079266  1
+  Ni  Ni11  1  0.33863634  0.18488230  0.00912827  1
+  Mn  Mn12  1  0.07816619  0.94667971  0.26142099  1
+  Co  Co13  1  0.07111295  0.44222108  0.77151328  1
+  Co  Co14  1  0.58089542  0.44530368  0.26171038  1

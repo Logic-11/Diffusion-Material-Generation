@@ -1,0 +1,45 @@
+# generated using pymatgen
+data_Cs2Na2Al3F12
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.05307900
+_cell_length_b   7.21174040
+_cell_length_c   7.34032558
+_cell_angle_alpha   62.50282851
+_cell_angle_beta   61.32899645
+_cell_angle_gamma   61.30380055
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs2Na2Al3F12
+_chemical_formula_sum   'Cs2 Na2 Al3 F12'
+_cell_volume   274.06415393
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Al  Al0  1  0.08158325  0.64314353  0.95605695  1
+  Cs  Cs1  1  0.73122251  0.68875569  0.61447906  1
+  F  F2  1  0.16463459  0.76894236  0.66640663  1
+  Na  Na3  1  0.58318406  0.14636630  0.45132560  1
+  F  F4  1  0.69165540  0.21899390  0.65629554  1
+  F  F5  1  0.19888458  0.21646529  0.65622693  1
+  Cs  Cs6  1  0.43020883  0.59831899  0.29953694  1
+  Al  Al7  1  0.08176392  0.14190052  0.95627719  1
+  Al  Al8  1  0.58407015  0.14212564  0.95423734  1
+  F  F9  1  0.00623698  0.43814927  0.93398952  1
+  F  F10  1  0.47365525  0.06755607  0.25215358  1
+  F  F11  1  0.38249961  0.44164634  0.93421793  1
+  Na  Na12  1  0.08277898  0.14347059  0.45406899  1
+  F  F13  1  0.96845847  0.06616475  0.25388882  1
+  F  F14  1  0.99891847  0.51750606  0.24480429  1
+  F  F15  1  0.78102762  0.84441322  0.97500622  1
+  F  F16  1  0.36974671  0.06391010  0.95438302  1
+  F  F17  1  0.15863824  0.84608781  0.97706151  1
+  F  F18  1  0.79380113  0.22219707  0.95383322  1

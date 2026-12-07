@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_Ta3Mn3SiGe2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.59028988
+_cell_length_b   3.66278572
+_cell_length_c   10.18704485
+_cell_angle_alpha   90.24149041
+_cell_angle_beta   90.03094825
+_cell_angle_gamma   89.94126894
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ta3Mn3SiGe2
+_chemical_formula_sum   'Ta3 Mn3 Si1 Ge2'
+_cell_volume   133.96307185
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ge  Ge0  1  0.86531848  0.93889523  0.37231416  1
+  Ta  Ta1  1  0.36405116  0.93611324  0.12647994  1
+  Ta  Ta2  1  0.36521542  0.93726563  0.57697046  1
+  Mn  Mn3  1  0.36664209  0.93346244  0.79377925  1
+  Ta  Ta4  1  0.86287302  0.43635830  0.16267323  1
+  Mn  Mn5  1  0.36282501  0.43467695  0.94576663  1
+  Mn  Mn6  1  0.86387461  0.93699980  0.94427747  1
+  Si  Si7  1  0.86742097  0.43546462  0.74070132  1
+  Ge  Ge8  1  0.36410803  0.43998572  0.37076229  1

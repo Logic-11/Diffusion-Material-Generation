@@ -1,0 +1,37 @@
+# generated using pymatgen
+data_KNaLa2Cl7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.04698802
+_cell_length_b   6.81110775
+_cell_length_c   6.84042733
+_cell_angle_alpha   98.45284415
+_cell_angle_beta   98.90007115
+_cell_angle_gamma   98.18863331
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   KNaLa2Cl7
+_chemical_formula_sum   'K1 Na1 La2 Cl7'
+_cell_volume   316.23231757
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.32995036  0.21730836  0.67192644  1
+  La  La1  1  0.88850957  0.21916616  0.11086483  1
+  Cl  Cl2  1  0.62337834  0.32269081  0.38991416  1
+  Cl  Cl3  1  0.65673918  0.47881857  0.93031216  1
+  Cl  Cl4  1  0.12931314  0.46059218  0.91347444  1
+  Cl  Cl5  1  0.14651613  0.48435146  0.43281361  1
+  K  K6  1  0.43900332  0.77262878  0.22386873  1
+  Cl  Cl7  1  0.14397390  0.98029578  0.93770349  1
+  Cl  Cl8  1  0.61861348  0.93714386  0.77449137  1
+  Cl  Cl9  1  0.96380574  0.94146508  0.39281443  1
+  La  La10  1  0.88760155  0.65863061  0.67080158  1

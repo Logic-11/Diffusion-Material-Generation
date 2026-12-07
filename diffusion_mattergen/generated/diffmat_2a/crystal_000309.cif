@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_TiGa2HO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.19507687
+_cell_length_b   5.86469111
+_cell_length_c   5.00086038
+_cell_angle_alpha   93.44185618
+_cell_angle_beta   117.76622792
+_cell_angle_gamma   97.25331971
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   TiGa2HO6
+_chemical_formula_sum   'Ti1 Ga2 H1 O6'
+_cell_volume   132.50942937
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ga  Ga0  1  0.97163135  0.67371678  0.41828340  1
+  O  O1  1  0.68329006  0.16574734  0.56594712  1
+  O  O2  1  0.20946473  0.63451338  0.82220942  1
+  Ga  Ga3  1  0.08073593  0.30917171  0.67308855  1
+  O  O4  1  0.99738234  0.39185175  0.29859778  1
+  Ti  Ti5  1  0.39108822  0.90590346  0.16963653  1
+  O  O6  1  0.34515765  0.12045365  0.89401507  1
+  O  O7  1  0.07344193  0.89962924  0.23381189  1
+  O  O8  1  0.61899644  0.70892346  0.40057072  1
+  H  H9  1  0.63293988  0.15924025  0.73975742  1

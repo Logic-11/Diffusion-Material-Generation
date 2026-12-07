@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_SrRe5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.34160336
+_cell_length_b   5.51131913
+_cell_length_c   5.51472098
+_cell_angle_alpha   119.17132431
+_cell_angle_beta   89.44274576
+_cell_angle_gamma   89.90565866
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SrRe5
+_chemical_formula_sum   'Sr1 Re5'
+_cell_volume   115.21100634
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr  Sr0  1  0.61021793  0.29528105  0.61252081  1
+  Re  Re1  1  0.11270533  0.79421604  0.61196792  1
+  Re  Re2  1  0.11107986  0.79405105  0.11257432  1
+  Re  Re3  1  0.61063069  0.63076270  0.28118595  1
+  Re  Re4  1  0.61197013  0.96153957  0.94699508  1
+  Re  Re5  1  0.11009607  0.29579288  0.11285694  1

@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_NaCeBr3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.41500098
+_cell_length_b   6.63474658
+_cell_length_c   9.60981719
+_cell_angle_alpha   98.62302236
+_cell_angle_beta   106.78602314
+_cell_angle_gamma   90.39934471
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NaCeBr3
+_chemical_formula_sum   'Na2 Ce2 Br6'
+_cell_volume   326.34460477
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.72045350  0.00184462  0.48263285  1
+  Br  Br1  1  0.89041930  0.08442574  0.82354611  1
+  Br  Br2  1  0.05567654  0.42718738  0.15346541  1
+  Br  Br3  1  0.22307734  0.00529226  0.48714933  1
+  Ce  Ce4  1  0.46926481  0.24962518  0.98289526  1
+  Br  Br5  1  0.38181451  0.57313603  0.80891424  1
+  Ce  Ce6  1  0.22024646  0.49918294  0.48145139  1
+  Na  Na7  1  0.97086871  0.75494462  0.98263276  1
+  Br  Br8  1  0.71952069  0.50216311  0.48054987  1
+  Br  Br9  1  0.55122137  0.92773598  0.14609692  1

@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Ba2HoHfO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.05022979
+_cell_length_b   6.05545124
+_cell_length_c   6.05507368
+_cell_angle_alpha   119.92152588
+_cell_angle_beta   60.71016926
+_cell_angle_gamma   120.16382474
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba2HoHfO6
+_chemical_formula_sum   'Ba2 Ho1 Hf1 O6'
+_cell_volume   157.58407578
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba0  1  0.91645795  0.50279015  0.20179248  1
+  Ho  Ho1  1  0.16603319  0.25208127  0.45244882  1
+  O  O2  1  0.90616018  0.51220113  0.71323538  1
+  O  O3  1  0.42650464  0.51254123  0.71039104  1
+  O  O4  1  0.42568702  0.51267481  0.19314131  1
+  O  O5  1  0.90766770  0.99379492  0.19173372  1
+  O  O6  1  0.42644310  0.99287516  0.19308257  1
+  Ba  Ba7  1  0.41628376  0.00336416  0.70193362  1
+  Hf  Hf8  1  0.66769934  0.75403690  0.95067674  1
+  O  O9  1  0.90701658  0.99368280  0.71112865  1

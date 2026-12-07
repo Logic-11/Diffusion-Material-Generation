@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Na2Fe2SiAs5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.75837230
+_cell_length_b   6.51062399
+_cell_length_c   7.55470979
+_cell_angle_alpha   90.23489872
+_cell_angle_beta   89.97083883
+_cell_angle_gamma   89.99184217
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na2Fe2SiAs5
+_chemical_formula_sum   'Na2 Fe2 Si1 As5'
+_cell_volume   184.85725014
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  As  As0  1  0.72785139  0.90248787  0.04649442  1
+  As  As1  1  0.22685921  0.07677097  0.89756215  1
+  As  As2  1  0.72827536  0.57716334  0.59918851  1
+  Na  Na3  1  0.72862852  0.24674572  0.33164525  1
+  As  As4  1  0.22867855  0.08116565  0.58962607  1
+  Na  Na5  1  0.22780998  0.74309927  0.34259033  1
+  Si  Si6  1  0.72878629  0.57338154  0.89185297  1
+  As  As7  1  0.23083401  0.41828546  0.05008536  1
+  Fe  Fe8  1  0.72928709  0.91089946  0.72726220  1
+  Fe  Fe9  1  0.22861718  0.41564897  0.73263514  1

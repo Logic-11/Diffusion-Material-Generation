@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Na7Ta3O10
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.50951651
+_cell_length_b   5.81245289
+_cell_length_c   8.39930006
+_cell_angle_alpha   91.78544861
+_cell_angle_beta   97.89724215
+_cell_angle_gamma   82.81742735
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na7Ta3O10
+_chemical_formula_sum   'Na7 Ta3 O10'
+_cell_volume   264.30913836
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ta  Ta0  1  0.96969146  0.78506875  0.60631281  1
+  O  O1  1  0.94670510  0.55305666  0.76535237  1
+  Ta  Ta2  1  0.42666906  0.88828152  0.43602178  1
+  Na  Na3  1  0.35828504  0.07122335  0.07266876  1
+  Na  Na4  1  0.63485813  0.51132643  0.17991026  1
+  Na  Na5  1  0.76817924  0.16981743  0.89612943  1
+  Na  Na6  1  0.73199111  0.32594776  0.53066951  1
+  Na  Na7  1  0.90123910  0.00635024  0.25053304  1
+  O  O8  1  0.27128848  0.74031585  0.21439669  1
+  O  O9  1  0.75554764  0.67731190  0.42994013  1
+  O  O10  1  0.99388427  0.33575302  0.09767205  1
+  O  O11  1  0.10757539  0.04379986  0.50814718  1
+  O  O12  1  0.51849115  0.12936330  0.33025742  1
+  O  O13  1  0.30137813  0.63369000  0.56558520  1
+  O  O14  1  0.80770260  0.81057012  0.02560428  1
+  O  O15  1  0.65166414  0.98400372  0.64555234  1
+  Na  Na16  1  0.55193865  0.69629818  0.81266850  1
+  Na  Na17  1  0.27481407  0.28700411  0.69564164  1
+  Ta  Ta18  1  0.09226006  0.58982736  0.01641550  1
+  O  O19  1  0.39545459  0.42116126  0.95173091  1

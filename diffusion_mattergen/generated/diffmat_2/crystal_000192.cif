@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Cs4PdI5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.03699961
+_cell_length_b   7.56789064
+_cell_length_c   9.25854485
+_cell_angle_alpha   90.63033941
+_cell_angle_beta   87.43678984
+_cell_angle_gamma   104.13599503
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs4PdI5
+_chemical_formula_sum   'Cs4 Pd1 I5'
+_cell_volume   477.65703655
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Pd  Pd0  1  0.79073232  0.12573604  0.97967798  1
+  Cs  Cs1  1  0.10832766  0.76754194  0.87441337  1
+  I  I2  1  0.98113471  0.49072102  0.26396874  1
+  I  I3  1  0.50009388  0.99923939  0.17363279  1
+  I  I4  1  0.60447156  0.75542444  0.69374931  1
+  Cs  Cs5  1  0.47534272  0.47851267  0.08008103  1
+  I  I6  1  0.08174799  0.24721941  0.78423262  1
+  Cs  Cs7  1  0.97200274  0.97413540  0.37559679  1
+  I  I8  1  0.29228264  0.62083417  0.47772142  1
+  Cs  Cs9  1  0.60983551  0.27101704  0.58087045  1

@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_ErFeCo4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.79718935
+_cell_length_b   4.78722955
+_cell_length_c   4.79077674
+_cell_angle_alpha   61.80760702
+_cell_angle_beta   61.44993668
+_cell_angle_gamma   61.36809761
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ErFeCo4
+_chemical_formula_sum   'Er1 Fe1 Co4'
+_cell_volume   80.48614773
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Er  Er0  1  0.86272371  0.64959109  0.59170645  1
+  Co  Co1  1  0.11239738  0.89794612  0.84130937  1
+  Co  Co2  1  0.48362070  0.26991671  0.71624678  1
+  Fe  Fe3  1  0.48344231  0.26950949  0.21186775  1
+  Co  Co4  1  0.48346812  0.77407652  0.21253411  1
+  Co  Co5  1  0.98799467  0.26977643  0.21170937  1

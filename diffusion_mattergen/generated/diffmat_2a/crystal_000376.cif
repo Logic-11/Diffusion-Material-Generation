@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_DyNi2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.25591970
+_cell_length_b   4.04810267
+_cell_length_c   5.27933815
+_cell_angle_alpha   67.66058557
+_cell_angle_beta   78.64270396
+_cell_angle_gamma   67.65209037
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   DyNi2
+_chemical_formula_sum   'Dy2 Ni4'
+_cell_volume   95.91178206
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ni  Ni0  1  0.64327240  0.30152038  0.33764261  1
+  Dy  Dy1  1  0.81820303  0.92385757  0.91771948  1
+  Dy  Dy2  1  0.23374288  0.00990524  0.33236188  1
+  Ni  Ni3  1  0.41052023  0.63245475  0.90973192  1
+  Ni  Ni4  1  0.81328136  0.63183534  0.50894713  1
+  Ni  Ni5  1  0.23788497  0.30186978  0.74202275  1

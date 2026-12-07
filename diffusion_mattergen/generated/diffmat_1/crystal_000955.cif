@@ -1,0 +1,37 @@
+# generated using pymatgen
+data_Na2Cu2F7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.74358794
+_cell_length_b   6.07239189
+_cell_length_c   7.09796514
+_cell_angle_alpha   105.64714579
+_cell_angle_beta   94.20085974
+_cell_angle_gamma   87.15439069
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na2Cu2F7
+_chemical_formula_sum   'Na2 Cu2 F7'
+_cell_volume   154.88258188
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.85041034  0.76363587  0.08215288  1
+  Cu  Cu1  1  0.35276431  0.76350147  0.58169949  1
+  F  F2  1  0.85168326  0.76334256  0.58215684  1
+  F  F3  1  0.37023389  0.50939524  0.66987109  1
+  F  F4  1  0.74639904  0.19254278  0.23427188  1
+  F  F5  1  0.33526170  0.01877266  0.49466902  1
+  F  F6  1  0.38555124  0.57951915  0.19921975  1
+  F  F7  1  0.31675008  0.94707507  0.96613121  1
+  Cu  Cu8  1  0.35241348  0.26428622  0.08246654  1
+  F  F9  1  0.95710647  0.33487132  0.93054992  1
+  Na  Na10  1  0.85260850  0.26337197  0.58244902  1

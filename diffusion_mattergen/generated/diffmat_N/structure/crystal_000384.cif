@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Tb(BiO2)3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.07766659
+_cell_length_b   6.07743730
+_cell_length_c   6.09845226
+_cell_angle_alpha   60.74013281
+_cell_angle_beta   59.41557452
+_cell_angle_gamma   60.31177719
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Tb(BiO2)3
+_chemical_formula_sum   'Tb1 Bi3 O6'
+_cell_volume   159.79836901
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Tb  Tb0  1  0.79578322  0.53614420  0.04845352  1
+  Bi  Bi1  1  0.58119726  0.28673330  0.76707673  1
+  O  O2  1  0.41139910  0.78202575  0.93762922  1
+  O  O3  1  0.63907707  0.19643247  0.37607822  1
+  O  O4  1  0.63394678  0.70020425  0.38078597  1
+  Bi  Bi5  1  0.29702502  0.03567182  0.54832429  1
+  O  O6  1  0.96135879  0.37254113  0.71389508  1
+  Bi  Bi7  1  0.01051862  0.78669095  0.33090335  1
+  O  O8  1  0.18640798  0.28621051  0.15733509  1
+  O  O9  1  0.95512801  0.87410098  0.71947908  1

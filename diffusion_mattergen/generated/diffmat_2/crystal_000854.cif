@@ -1,0 +1,31 @@
+# generated using pymatgen
+data_EuMnGe3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.17843382
+_cell_length_b   4.20585882
+_cell_length_c   6.38681029
+_cell_angle_alpha   109.18594315
+_cell_angle_beta   108.92448154
+_cell_angle_gamma   90.17736032
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   EuMnGe3
+_chemical_formula_sum   'Eu1 Mn1 Ge3'
+_cell_volume   99.51844758
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mn  Mn0  1  0.09274224  0.29518658  0.95222968  1
+  Ge  Ge1  1  0.46148658  0.16353746  0.68896568  1
+  Eu  Eu2  1  0.84246343  0.54476440  0.45178005  1
+  Ge  Ge3  1  0.59329277  0.79317862  0.95095462  1
+  Ge  Ge4  1  0.22410573  0.92648023  0.21520711  1

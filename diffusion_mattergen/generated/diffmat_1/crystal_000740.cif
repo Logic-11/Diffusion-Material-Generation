@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Ta5NiO14
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.73233958
+_cell_length_b   5.66440283
+_cell_length_c   9.50185599
+_cell_angle_alpha   108.21588665
+_cell_angle_beta   104.84964668
+_cell_angle_gamma   89.63803818
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ta5NiO14
+_chemical_formula_sum   'Ta5 Ni1 O14'
+_cell_volume   233.10410350
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.36789483  0.86595172  0.00599192  1
+  O  O1  1  0.61064202  0.11734282  0.59687114  1
+  O  O2  1  0.47197795  0.26547736  0.29646209  1
+  Ta  Ta3  1  0.03418778  0.72550976  0.81485492  1
+  O  O4  1  0.73356873  0.63234770  0.59324819  1
+  O  O5  1  0.26964316  0.47123712  0.71525741  1
+  Ni  Ni6  1  0.36957991  0.36657941  0.50531578  1
+  O  O7  1  0.37278566  0.36385205  0.00446422  1
+  O  O8  1  0.76591796  0.98911047  0.86593395  1
+  O  O9  1  0.12850387  0.61530131  0.41357833  1
+  Ta  Ta10  1  0.22346537  0.50058496  0.19801863  1
+  Ta  Ta11  1  0.51686305  0.23220895  0.81082934  1
+  O  O12  1  0.96922249  0.74335134  0.14741479  1
+  O  O13  1  0.82863235  0.48685890  0.86313558  1
+  O  O14  1  0.00509546  0.09991013  0.41777450  1
+  O  O15  1  0.56558269  0.76668656  0.30351555  1
+  Ta  Ta16  1  0.70269573  0.00814411  0.19407316  1
+  Ta  Ta17  1  0.86950701  0.86629075  0.50453871  1
+  O  O18  1  0.17185891  0.96824145  0.70703685  1
+  O  O19  1  0.91372013  0.24409130  0.14929226  1

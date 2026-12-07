@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_LiMn4FeO8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.01972883
+_cell_length_b   6.02566434
+_cell_length_c   6.05546099
+_cell_angle_alpha   60.34196771
+_cell_angle_beta   60.41343716
+_cell_angle_gamma   60.19911666
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiMn4FeO8
+_chemical_formula_sum   'Li1 Mn4 Fe1 O8'
+_cell_volume   156.43226124
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mn  Mn0  1  0.08455176  0.96283257  0.42952719  1
+  O  O1  1  0.84661353  0.18226375  0.69024718  1
+  Mn  Mn2  1  0.46230289  0.33640063  0.30223107  1
+  Mn  Mn3  1  0.58993953  0.96284086  0.92482132  1
+  Li  Li4  1  0.70953828  0.59266287  0.55071354  1
+  Fe  Fe5  1  0.08422626  0.46753511  0.92512971  1
+  O  O6  1  0.32515314  0.74919087  0.16185302  1
+  Mn  Mn7  1  0.08483145  0.96270102  0.92551374  1
+  O  O8  1  0.85151619  0.72569662  0.68409848  1
+  O  O9  1  0.30226356  0.72290599  0.69125777  1
+  O  O10  1  0.32507190  0.20055825  0.71503305  1
+  O  O11  1  0.87321639  0.20349163  0.15992385  1
+  O  O12  1  0.32049707  0.20154507  0.16689201  1
+  O  O13  1  0.84505916  0.72561938  0.14127035  1

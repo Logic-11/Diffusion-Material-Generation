@@ -1,0 +1,37 @@
+# generated using pymatgen
+data_Lu3(CdTe3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.41183809
+_cell_length_b   7.12476659
+_cell_length_c   7.42289236
+_cell_angle_alpha   90.07701166
+_cell_angle_beta   60.03337951
+_cell_angle_gamma   89.85382722
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Lu3(CdTe3)2
+_chemical_formula_sum   'Lu3 Cd2 Te6'
+_cell_volume   339.58065403
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Lu  Lu0  1  0.06869993  0.20246080  0.77731234  1
+  Te  Te1  1  0.07445597  0.44744253  0.43746841  1
+  Cd  Cd2  1  0.06847962  0.70179588  0.77645868  1
+  Te  Te3  1  0.73062032  0.95574462  0.78169537  1
+  Cd  Cd4  1  0.73549861  0.70045066  0.44347379  1
+  Te  Te5  1  0.07460902  0.95672828  0.10881163  1
+  Lu  Lu6  1  0.73614752  0.20097975  0.44279918  1
+  Lu  Lu7  1  0.40212864  0.70168370  0.10956664  1
+  Te  Te8  1  0.40218580  0.44763979  0.78179955  1
+  Te  Te9  1  0.73054922  0.44718090  0.11028157  1
+  Te  Te10  1  0.40266639  0.95611161  0.43748915  1

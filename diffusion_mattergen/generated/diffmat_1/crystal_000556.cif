@@ -1,0 +1,33 @@
+# generated using pymatgen
+data_Cs2CaH3I
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.71481320
+_cell_length_b   4.72287985
+_cell_length_c   9.56123459
+_cell_angle_alpha   89.86584898
+_cell_angle_beta   89.71944703
+_cell_angle_gamma   90.04468132
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs2CaH3I
+_chemical_formula_sum   'Cs2 Ca1 H3 I1'
+_cell_volume   212.90155313
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  H  H0  1  0.36358449  0.18608440  0.26442367  1
+  H  H1  1  0.86208910  0.68641311  0.26628926  1
+  Ca  Ca2  1  0.36245316  0.68628347  0.25942984  1
+  I  I3  1  0.36177951  0.68517882  0.67088240  1
+  Cs  Cs4  1  0.86209083  0.18567272  0.48996443  1
+  Cs  Cs5  1  0.86459339  0.18621612  0.97826403  1
+  H  H6  1  0.36541855  0.68714988  0.04428979  1

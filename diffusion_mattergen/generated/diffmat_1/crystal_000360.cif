@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Y2Mn3Ge4N
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.07706140
+_cell_length_b   4.07683883
+_cell_length_c   9.98540255
+_cell_angle_alpha   89.90275689
+_cell_angle_beta   89.96184834
+_cell_angle_gamma   89.88233478
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Y2Mn3Ge4N
+_chemical_formula_sum   'Y2 Mn3 Ge4 N1'
+_cell_volume   165.97196489
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Y  Y0  1  0.35161373  0.07327117  0.41113827  1
+  Y  Y1  1  0.35265371  0.07303794  0.91967344  1
+  Mn  Mn2  1  0.35305640  0.57357079  0.66135812  1
+  Ge  Ge3  1  0.85141945  0.57366437  0.82485342  1
+  Ge  Ge4  1  0.85294122  0.57435089  0.49162978  1
+  Ge  Ge5  1  0.35267055  0.57448953  0.18087384  1
+  Mn  Mn6  1  0.85161227  0.57509297  0.06093464  1
+  N  N7  1  0.35298496  0.07365499  0.66584587  1
+  Ge  Ge8  1  0.85151309  0.07470655  0.17989519  1
+  Mn  Mn9  1  0.85247254  0.07455721  0.66110367  1

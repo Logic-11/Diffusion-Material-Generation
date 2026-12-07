@@ -1,0 +1,29 @@
+# generated using pymatgen
+data_C2S
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   2.52099306
+_cell_length_b   2.52301382
+_cell_length_c   24.04045870
+_cell_angle_alpha   90.02699837
+_cell_angle_beta   90.75612923
+_cell_angle_gamma   119.27843008
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   C2S
+_chemical_formula_sum   'C2 S1'
+_cell_volume   133.35988585
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  S  S0  1  0.50675583  0.13515995  0.43490669  1
+  C  C1  1  0.39384553  0.06248114  0.31215850  1
+  C  C2  1  0.72827107  0.73174745  0.30989057  1

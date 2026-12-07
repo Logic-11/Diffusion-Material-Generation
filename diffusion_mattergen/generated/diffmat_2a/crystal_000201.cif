@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Li5Mn(CoO4)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.82001372
+_cell_length_b   5.86959462
+_cell_length_c   5.78772784
+_cell_angle_alpha   60.59550400
+_cell_angle_beta   62.16613056
+_cell_angle_gamma   61.05362130
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li5Mn(CoO4)2
+_chemical_formula_sum   'Li5 Mn1 Co2 O8'
+_cell_volume   143.74790185
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.20337285  0.92833030  0.75821662  1
+  Mn  Mn1  1  0.42778310  0.71085989  0.50832909  1
+  O  O2  1  0.64165688  0.95261383  0.27325660  1
+  O  O3  1  0.22783977  0.46184188  0.21158798  1
+  Li  Li4  1  0.92814028  0.21205443  0.50723797  1
+  O  O5  1  0.17150369  0.95187682  0.28483853  1
+  Li  Li6  1  0.92640924  0.71137428  0.50893599  1
+  O  O7  1  0.68340212  0.46997607  0.73133123  1
+  Co  Co8  1  0.42724377  0.21090193  0.00808405  1
+  Li  Li9  1  0.92615926  0.21216024  0.00737129  1
+  O  O10  1  0.62542862  0.96022290  0.80602175  1
+  Co  Co11  1  0.42631164  0.71179771  0.00896931  1
+  O  O12  1  0.21209100  0.46956372  0.74410743  1
+  Li  Li13  1  0.92692059  0.71124083  0.00812848  1
+  O  O14  1  0.65073949  0.49470806  0.25709692  1
+  Li  Li15  1  0.42689157  0.21084104  0.50921863  1

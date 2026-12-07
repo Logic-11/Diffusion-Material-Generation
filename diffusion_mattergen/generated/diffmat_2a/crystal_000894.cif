@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_Mn2(NiAs)3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.82992547
+_cell_length_b   5.47222512
+_cell_length_c   5.57079567
+_cell_angle_alpha   109.01347117
+_cell_angle_beta   90.05255047
+_cell_angle_gamma   90.17157450
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Mn2(NiAs)3
+_chemical_formula_sum   'Mn2 Ni3 As3'
+_cell_volume   110.38335300
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ni  Ni0  1  0.30049804  0.98732328  0.85966027  1
+  As  As1  1  0.30122930  0.45021605  0.97440571  1
+  Ni  Ni2  1  0.80094606  0.28500503  0.14498080  1
+  Ni  Ni3  1  0.30202755  0.58378869  0.43102089  1
+  Mn  Mn4  1  0.80126649  0.28620586  0.64565647  1
+  As  As5  1  0.30101112  0.12078092  0.31758741  1
+  Mn  Mn6  1  0.80144888  0.78611130  0.14484617  1
+  As  As7  1  0.80181903  0.78494853  0.64517617  1

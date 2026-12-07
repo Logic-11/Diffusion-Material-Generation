@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_LiCd3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.87966044
+_cell_length_b   4.88222069
+_cell_length_c   4.88139904
+_cell_angle_alpha   59.83801741
+_cell_angle_beta   60.02246175
+_cell_angle_gamma   59.85985552
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiCd3
+_chemical_formula_sum   'Li1 Cd3'
+_cell_volume   82.05672948
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cd  Cd0  1  0.45122093  0.00213063  0.40337005  1
+  Cd  Cd1  1  0.95103526  0.50275379  0.90311342  1
+  Li  Li2  1  0.20081244  0.75256789  0.15329565  1
+  Cd  Cd3  1  0.70104676  0.25228369  0.65319860  1

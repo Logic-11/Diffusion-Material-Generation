@@ -1,0 +1,33 @@
+# generated using pymatgen
+data_Li3Mg2TlPb
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.63581490
+_cell_length_b   4.63886589
+_cell_length_c   7.78108267
+_cell_angle_alpha   90.62399871
+_cell_angle_beta   90.26812249
+_cell_angle_gamma   119.64334636
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li3Mg2TlPb
+_chemical_formula_sum   'Li3 Mg2 Tl1 Pb1'
+_cell_volume   145.41301683
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mg  Mg0  1  0.74681836  0.01996311  0.79026991  1
+  Li  Li1  1  0.74638516  0.01830144  0.28051594  1
+  Li  Li2  1  0.08170062  0.68853086  0.66446191  1
+  Tl  Tl3  1  0.41257676  0.35218599  0.52512193  1
+  Pb  Pb4  1  0.07678528  0.68391120  0.00671430  1
+  Li  Li5  1  0.07927644  0.68638170  0.36266881  1
+  Mg  Mg6  1  0.41178334  0.35038102  0.11718739  1

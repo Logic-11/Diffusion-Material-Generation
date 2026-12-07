@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_La5Zr2SO12
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.93796755
+_cell_length_b   7.32452937
+_cell_length_c   11.41537939
+_cell_angle_alpha   92.91028305
+_cell_angle_beta   99.94109528
+_cell_angle_gamma   105.69530136
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   La5Zr2SO12
+_chemical_formula_sum   'La5 Zr2 S1 O12'
+_cell_volume   310.57233821
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  La  La0  1  0.63349718  0.15366295  0.80464715  1
+  O  O1  1  0.11598358  0.55945247  0.36544457  1
+  La  La2  1  0.50537902  0.30649385  0.39451888  1
+  O  O3  1  0.63105029  0.96748763  0.98353189  1
+  O  O4  1  0.36609986  0.83630723  0.58324063  1
+  La  La5  1  0.23553146  0.04496547  0.11535560  1
+  O  O6  1  0.02786413  0.23429485  0.51439404  1
+  O  O7  1  0.83558530  0.38745445  0.98068100  1
+  La  La8  1  0.44040206  0.61113447  0.96021718  1
+  O  O9  1  0.02781512  0.97682667  0.77088469  1
+  Zr  Zr10  1  0.23987769  0.54423094  0.62898117  1
+  O  O11  1  0.06527956  0.72641796  0.09570519  1
+  Zr  Zr12  1  0.98758042  0.48745251  0.18135612  1
+  O  O13  1  0.30970028  0.97272700  0.33805987  1
+  O  O14  1  0.45605886  0.44086918  0.16575973  1
+  O  O15  1  0.86843032  0.19907181  0.22854905  1
+  O  O16  1  0.70253342  0.53698021  0.55920208  1
+  S  S17  1  0.91275322  0.72931033  0.78878021  1
+  O  O18  1  0.22966294  0.38153246  0.77288973  1
+  La  La19  1  0.82286221  0.87736422  0.45868209  1

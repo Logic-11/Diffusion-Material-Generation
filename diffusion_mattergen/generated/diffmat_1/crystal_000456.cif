@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_DyGe
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.07185434
+_cell_length_b   7.08384138
+_cell_length_c   7.08847173
+_cell_angle_alpha   89.96584072
+_cell_angle_beta   89.99551856
+_cell_angle_gamma   89.97127835
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   DyGe
+_chemical_formula_sum   'Dy8 Ge8'
+_cell_volume   355.10322296
+_cell_formula_units_Z   8
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Dy  Dy0  1  0.65581632  0.19520354  0.79302973  1
+  Dy  Dy1  1  0.15512274  0.69722241  0.79546672  1
+  Ge  Ge2  1  0.40908810  0.94799024  0.54389393  1
+  Dy  Dy3  1  0.65204406  0.19821240  0.29626927  1
+  Dy  Dy4  1  0.15196724  0.70263600  0.29191801  1
+  Dy  Dy5  1  0.65953988  0.69828331  0.79549623  1
+  Dy  Dy6  1  0.65023893  0.69929725  0.29719645  1
+  Ge  Ge7  1  0.90410769  0.44588611  0.04197456  1
+  Ge  Ge8  1  0.90349221  0.94989336  0.54524368  1
+  Ge  Ge9  1  0.40563294  0.44935653  0.54298675  1
+  Ge  Ge10  1  0.90709728  0.95235229  0.04258563  1
+  Dy  Dy11  1  0.15616986  0.19888957  0.79007572  1
+  Ge  Ge12  1  0.40801281  0.45616323  0.04555125  1
+  Ge  Ge13  1  0.90470368  0.44567066  0.54240596  1
+  Ge  Ge14  1  0.40549228  0.95076740  0.04094169  1
+  Dy  Dy15  1  0.15796448  0.19974789  0.29550090  1

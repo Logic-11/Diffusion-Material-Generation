@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_Er4ReC4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.94264955
+_cell_length_b   6.90262711
+_cell_length_c   7.66054204
+_cell_angle_alpha   103.44735533
+_cell_angle_beta   97.48561090
+_cell_angle_gamma   106.61168343
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Er4ReC4
+_chemical_formula_sum   'Er8 Re2 C8'
+_cell_volume   286.26335597
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Re  Re0  1  0.15455583  0.45507732  0.85824162  1
+  Er  Er1  1  0.95070773  0.00286928  0.46311527  1
+  Er  Er2  1  0.94328552  0.51210147  0.46197197  1
+  Er  Er3  1  0.32970026  0.78969562  0.26099983  1
+  Er  Er4  1  0.15260047  0.91212732  0.87109190  1
+  Re  Re5  1  0.73277670  0.09255315  0.07042717  1
+  Er  Er6  1  0.54111660  0.69793630  0.66417331  1
+  C  C7  1  0.23781011  0.36096197  0.60005641  1
+  C  C8  1  0.44451216  0.76315439  0.96742672  1
+  Er  Er9  1  0.32939905  0.30869013  0.25765714  1
+  C  C10  1  0.49038830  0.22954859  0.98869193  1
+  C  C11  1  0.24168967  0.85784256  0.55667502  1
+  Er  Er12  1  0.73734468  0.60403091  0.06667382  1
+  C  C13  1  0.00980031  0.96778333  0.16209307  1
+  C  C14  1  0.02540178  0.41479522  0.11975756  1
+  Er  Er15  1  0.53738666  0.20730756  0.67970079  1
+  C  C16  1  0.87160444  0.54402900  0.76938152  1
+  C  C17  1  0.63972825  0.65510416  0.37161881  1

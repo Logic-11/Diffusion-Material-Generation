@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_LiCdAg2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.74697364
+_cell_length_b   4.74597912
+_cell_length_c   4.74641096
+_cell_angle_alpha   60.18326662
+_cell_angle_beta   59.95350363
+_cell_angle_gamma   60.10254123
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiCdAg2
+_chemical_formula_sum   'Li1 Cd1 Ag2'
+_cell_volume   75.74845137
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.44905007  0.44092634  0.10119802  1
+  Cd  Cd1  1  0.94908381  0.94076145  0.60127044  1
+  Ag  Ag2  1  0.69877213  0.69140428  0.35132653  1
+  Ag  Ag3  1  0.19926345  0.19004534  0.85165358  1

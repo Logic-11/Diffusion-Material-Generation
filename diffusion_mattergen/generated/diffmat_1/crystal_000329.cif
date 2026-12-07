@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_LaCuGe2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.21898233
+_cell_length_b   4.21703131
+_cell_length_c   11.93293012
+_cell_angle_alpha   79.77547288
+_cell_angle_beta   79.82415528
+_cell_angle_gamma   59.85143602
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LaCuGe2
+_chemical_formula_sum   'La2 Cu2 Ge4'
+_cell_volume   179.71286878
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ge  Ge0  1  0.93358225  0.70263803  0.85169363  1
+  Cu  Cu1  1  0.86039549  0.63308632  0.06580425  1
+  Ge  Ge2  1  0.52178049  0.29481056  0.08177051  1
+  Ge  Ge3  1  0.37927434  0.14938718  0.51249290  1
+  La  La4  1  0.65047473  0.42021209  0.70157421  1
+  Cu  Cu5  1  0.23705207  0.00699949  0.93851727  1
+  La  La6  1  0.12918381  0.90063459  0.25872344  1
+  Ge  Ge7  1  0.74258691  0.51295096  0.42327505  1

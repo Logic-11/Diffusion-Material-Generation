@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_K2SmMnCl6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.50730005
+_cell_length_b   7.50396949
+_cell_length_c   7.50508846
+_cell_angle_alpha   59.92914188
+_cell_angle_beta   59.92068889
+_cell_angle_gamma   59.90812895
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   K2SmMnCl6
+_chemical_formula_sum   'K2 Sm1 Mn1 Cl6'
+_cell_volume   298.41460287
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cl  Cl0  1  0.34725338  0.53744006  0.51558107  1
+  Cl  Cl1  1  0.83415955  0.53692412  0.51542634  1
+  K  K2  1  0.84025609  0.03009591  0.52208489  1
+  Mn  Mn3  1  0.58971471  0.77965015  0.27257484  1
+  Cl  Cl4  1  0.34819943  0.02162138  0.02988022  1
+  Cl  Cl5  1  0.83330154  0.53635341  0.03079709  1
+  Sm  Sm6  1  0.09033849  0.27952024  0.77276623  1
+  Cl  Cl7  1  0.34800592  0.02188550  0.51593125  1
+  Cl  Cl8  1  0.83242738  0.02351947  0.03023403  1
+  K  K9  1  0.34002152  0.52852970  0.02363493  1

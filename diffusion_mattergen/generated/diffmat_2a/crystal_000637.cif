@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Bi4O5F3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.01693514
+_cell_length_b   7.10552248
+_cell_length_c   7.22091455
+_cell_angle_alpha   80.41067169
+_cell_angle_beta   90.10542843
+_cell_angle_gamma   106.50070152
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Bi4O5F3
+_chemical_formula_sum   'Bi4 O5 F3'
+_cell_volume   194.62754297
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Bi  Bi0  1  0.01344210  0.31880730  0.37906158  1
+  F  F1  1  0.58996588  0.47305608  0.16094807  1
+  F  F2  1  0.33080882  0.95733333  0.91984874  1
+  F  F3  1  0.96182251  0.21473432  0.03147120  1
+  O  O4  1  0.46714824  0.22920065  0.54148376  1
+  Bi  Bi5  1  0.77569181  0.83554918  0.13005844  1
+  O  O6  1  0.84460449  0.97366291  0.39407316  1
+  O  O7  1  0.21634637  0.72449011  0.28833276  1
+  O  O8  1  0.08092459  0.45817748  0.65842891  1
+  Bi  Bi9  1  0.25756368  0.81371546  0.59291106  1
+  Bi  Bi10  1  0.53481370  0.36366880  0.81843710  1
+  O  O11  1  0.70024741  0.69641769  0.76612586  1

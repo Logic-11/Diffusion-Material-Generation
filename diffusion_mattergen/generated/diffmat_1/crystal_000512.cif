@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_ScBiO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.25426320
+_cell_length_b   4.23765642
+_cell_length_c   8.51846333
+_cell_angle_alpha   91.37535384
+_cell_angle_beta   88.45461999
+_cell_angle_gamma   91.17261562
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ScBiO3
+_chemical_formula_sum   'Sc2 Bi2 O6'
+_cell_volume   153.44149515
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Bi  Bi0  1  0.96856219  0.75395137  0.83101773  1
+  Sc  Sc1  1  0.39519596  0.33122694  0.03515282  1
+  Bi  Bi2  1  0.97118264  0.76259071  0.32798326  1
+  O  O3  1  0.87676686  0.38318869  0.50703025  1
+  O  O4  1  0.34617603  0.85462505  0.50622171  1
+  Sc  Sc5  1  0.39328673  0.33966881  0.53446651  1
+  O  O6  1  0.34495246  0.38462672  0.77558589  1
+  O  O7  1  0.88105673  0.37421706  0.00889532  1
+  O  O8  1  0.34350398  0.38581896  0.27496845  1
+  O  O9  1  0.35046244  0.84516662  0.00793160  1

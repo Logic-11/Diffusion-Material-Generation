@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_CePPd
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.16884698
+_cell_length_b   4.17415340
+_cell_length_c   7.72975412
+_cell_angle_alpha   90.03112586
+_cell_angle_beta   89.98827454
+_cell_angle_gamma   120.02105924
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CePPd
+_chemical_formula_sum   'Ce2 P2 Pd2'
+_cell_volume   116.46311634
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Pd  Pd0  1  0.15949079  0.64194423  0.05919771  1
+  P  P1  1  0.49401173  0.30935627  0.05866689  1
+  Pd  Pd2  1  0.49310812  0.30887726  0.55884951  1
+  P  P3  1  0.15898092  0.64212143  0.55599552  1
+  Ce  Ce4  1  0.82656240  0.97590166  0.30713946  1
+  Ce  Ce5  1  0.82657886  0.97564423  0.80736244  1

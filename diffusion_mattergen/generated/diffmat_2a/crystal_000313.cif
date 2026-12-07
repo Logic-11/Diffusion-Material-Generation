@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_Cs3Zr2F13
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.30847735
+_cell_length_b   6.35518696
+_cell_length_c   8.27636150
+_cell_angle_alpha   111.03018529
+_cell_angle_beta   87.40888750
+_cell_angle_gamma   109.17215807
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs3Zr2F13
+_chemical_formula_sum   'Cs3 Zr2 F13'
+_cell_volume   383.96554928
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  F  F0  1  0.53220230  0.43725845  0.85784978  1
+  F  F1  1  0.21857755  0.74613416  0.03787824  1
+  F  F2  1  0.06925377  0.09598963  0.25835750  1
+  F  F3  1  0.73949206  0.24274424  0.60198694  1
+  Cs  Cs4  1  0.01026466  0.05843532  0.63753140  1
+  F  F5  1  0.22917801  0.13976485  0.94963384  1
+  Cs  Cs6  1  0.38221776  0.57160074  0.27385071  1
+  Zr  Zr7  1  0.98423827  0.75360924  0.10984693  1
+  F  F8  1  0.38604447  0.00839403  0.59473461  1
+  F  F9  1  0.66151756  0.64334339  0.58205342  1
+  Zr  Zr10  1  0.53357780  0.32343861  0.59349966  1
+  F  F11  1  0.02859000  0.67073661  0.31471261  1
+  F  F12  1  0.32960561  0.43146908  0.59809160  1
+  F  F13  1  0.51927960  0.18490274  0.32973704  1
+  F  F14  1  0.75186551  0.75792986  0.18305334  1
+  F  F15  1  0.92728031  0.81177545  0.89828080  1
+  F  F16  1  0.90364558  0.39526001  0.98660451  1
+  Cs  Cs17  1  0.57283777  0.98002094  0.93574637  1

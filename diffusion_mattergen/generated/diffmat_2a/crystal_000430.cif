@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Cs3Os2ClO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.87019753
+_cell_length_b   6.32375137
+_cell_length_c   8.44663964
+_cell_angle_alpha   113.34996496
+_cell_angle_beta   99.94752253
+_cell_angle_gamma   103.92419383
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs3Os2ClO6
+_chemical_formula_sum   'Cs3 Os2 Cl1 O6'
+_cell_volume   311.86006790
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Os  Os0  1  0.32086650  0.69780749  0.37538329  1
+  O  O1  1  0.12311871  0.42425191  0.17381802  1
+  Os  Os2  1  0.90752274  0.38289613  0.98430675  1
+  Cs  Cs3  1  0.44935149  0.39785251  0.71938705  1
+  O  O4  1  0.84192097  0.64413065  0.03517869  1
+  Cs  Cs5  1  0.22010028  0.95740801  0.94777232  1
+  O  O6  1  0.23142141  0.73506325  0.55696362  1
+  O  O7  1  0.00524201  0.32676134  0.80028671  1
+  O  O8  1  0.36005777  0.94654822  0.33137566  1
+  O  O9  1  0.69832301  0.14148197  0.95045739  1
+  Cs  Cs10  1  0.85550308  0.13008858  0.35434136  1
+  Cl  Cl11  1  0.61265516  0.61392075  0.41605800  1

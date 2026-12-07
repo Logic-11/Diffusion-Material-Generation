@@ -1,0 +1,31 @@
+# generated using pymatgen
+data_TlCuCl3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.85836544
+_cell_length_b   4.85389359
+_cell_length_c   4.85017976
+_cell_angle_alpha   90.08830430
+_cell_angle_beta   90.05481289
+_cell_angle_gamma   89.93498123
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   TlCuCl3
+_chemical_formula_sum   'Tl1 Cu1 Cl3'
+_cell_volume   114.37662359
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cl  Cl0  1  0.08597356  0.00924257  0.93086457  1
+  Cl  Cl1  1  0.58576816  0.50902468  0.92996228  1
+  Tl  Tl2  1  0.58728147  0.00990606  0.42938191  1
+  Cu  Cu3  1  0.08662917  0.50965476  0.93106341  1
+  Cl  Cl4  1  0.08589193  0.50918603  0.43056267  1

@@ -1,0 +1,41 @@
+# generated using pymatgen
+data_SmMnB13
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.63535378
+_cell_length_b   5.29602772
+_cell_length_c   5.22576793
+_cell_angle_alpha   67.99597554
+_cell_angle_beta   89.28710770
+_cell_angle_gamma   89.68408344
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SmMnB13
+_chemical_formula_sum   'Sm1 Mn1 B13'
+_cell_volume   118.93316819
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sm  Sm0  1  0.79555595  0.38318563  0.60406238  1
+  B  B1  1  0.59865642  0.20816427  0.16318169  1
+  B  B2  1  0.60278302  0.87690169  0.09784262  1
+  B  B3  1  0.29280156  0.16785477  0.95593357  1
+  B  B4  1  0.29697880  0.08619663  0.66110831  1
+  B  B5  1  0.59221834  0.83002955  0.73685080  1
+  B  B6  1  0.29287189  0.58127570  0.77715325  1
+  B  B7  1  0.98721856  0.20531893  0.16555436  1
+  Mn  Mn8  1  0.28809512  0.90180540  0.39672586  1
+  B  B9  1  0.78985167  0.93508232  0.39885053  1
+  B  B10  1  0.29638103  0.30226168  0.31793103  1
+  B  B11  1  0.49733230  0.55796915  0.06639113  1
+  B  B12  1  0.98109090  0.87686443  0.10369331  1
+  B  B13  1  0.99582016  0.83216977  0.74344075  1
+  B  B14  1  0.09222793  0.55730921  0.06963445  1

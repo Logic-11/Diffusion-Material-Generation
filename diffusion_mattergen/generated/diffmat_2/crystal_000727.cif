@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_ErB2Rh3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.08461314
+_cell_length_b   4.09166368
+_cell_length_c   5.86553069
+_cell_angle_alpha   108.96971266
+_cell_angle_beta   108.21263537
+_cell_angle_gamma   88.97071883
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ErB2Rh3
+_chemical_formula_sum   'Er1 B2 Rh3'
+_cell_volume   87.67910544
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  B  B0  1  0.67806590  0.01921777  0.55026573  1
+  B  B1  1  0.03852585  0.37258956  0.25394276  1
+  Er  Er2  1  0.35853162  0.69695807  0.90269560  1
+  Rh  Rh3  1  0.10774866  0.94657093  0.40192467  1
+  Rh  Rh4  1  0.85723358  0.19726452  0.90117943  1
+  Rh  Rh5  1  0.60855162  0.44553134  0.40184000  1

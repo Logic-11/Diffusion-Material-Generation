@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_SrLaCuPb6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.92448209
+_cell_length_b   4.90031470
+_cell_length_c   11.20842069
+_cell_angle_alpha   89.76049020
+_cell_angle_beta   89.71590199
+_cell_angle_gamma   89.76094064
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SrLaCuPb6
+_chemical_formula_sum   'Sr1 La1 Cu1 Pb6'
+_cell_volume   270.46811907
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Pb  Pb0  1  0.78478050  0.32599065  0.89838099  1
+  Pb  Pb1  1  0.28482750  0.32691580  0.08204149  1
+  Pb  Pb2  1  0.78510284  0.82499695  0.65337944  1
+  La  La3  1  0.78504670  0.82553047  0.16562398  1
+  Pb  Pb4  1  0.78630686  0.32506469  0.42022845  1
+  Pb  Pb5  1  0.28470108  0.82535893  0.89735532  1
+  Sr  Sr6  1  0.28493127  0.32465652  0.65888774  1
+  Pb  Pb7  1  0.28567547  0.82554656  0.42038885  1
+  Cu  Cu8  1  0.28635788  0.32554901  0.31353524  1

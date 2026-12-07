@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_Sc5ZnSe8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.72533542
+_cell_length_b   7.72874817
+_cell_length_c   7.89031688
+_cell_angle_alpha   60.48986401
+_cell_angle_beta   60.64932712
+_cell_angle_gamma   59.91270604
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sc5ZnSe8
+_chemical_formula_sum   'Sc5 Zn1 Se8'
+_cell_volume   335.73605142
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Se  Se0  1  0.33381453  0.33135480  0.89781785  1
+  Sc  Sc1  1  0.06667850  0.09112219  0.64393592  1
+  Sc  Sc2  1  0.07304906  0.57830620  0.66650361  1
+  Se  Se3  1  0.33269623  0.83561653  0.40178236  1
+  Zn  Zn4  1  0.22174843  0.72408122  0.22331823  1
+  Se  Se5  1  0.82113379  0.83699435  0.40248838  1
+  Se  Se6  1  0.82905042  0.33077848  0.89964318  1
+  Sc  Sc7  1  0.58768004  0.57021737  0.64647329  1
+  Sc  Sc8  1  0.58924335  0.09025297  0.64734691  1
+  Se  Se9  1  0.82736349  0.33166054  0.40579396  1
+  Se  Se10  1  0.82916671  0.83551222  0.89962798  1
+  Se  Se11  1  0.34178713  0.84425592  0.86532509  1
+  Se  Se12  1  0.33303246  0.32616565  0.40285027  1
+  Sc  Sc13  1  0.58284652  0.08499488  0.13929094  1

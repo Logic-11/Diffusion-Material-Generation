@@ -1,0 +1,31 @@
+# generated using pymatgen
+data_CsSeO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.73847934
+_cell_length_b   4.81470432
+_cell_length_c   4.79900342
+_cell_angle_alpha   89.78210641
+_cell_angle_beta   90.96691395
+_cell_angle_gamma   88.21464143
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CsSeO3
+_chemical_formula_sum   'Cs1 Se1 O3'
+_cell_volume   109.41651452
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.77957696  0.86424237  0.02945314  1
+  Se  Se1  1  0.74475485  0.21323746  0.07013102  1
+  O  O2  1  0.78744966  0.25509819  0.41895428  1
+  Cs  Cs3  1  0.26575124  0.73286611  0.54755163  1
+  O  O4  1  0.39112079  0.25404078  0.02128221  1

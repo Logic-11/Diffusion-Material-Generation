@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Tb3Ga6Co7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.06986554
+_cell_length_b   6.47770550
+_cell_length_c   10.03562314
+_cell_angle_alpha   89.69519681
+_cell_angle_beta   89.54319589
+_cell_angle_gamma   89.35103355
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Tb3Ga6Co7
+_chemical_formula_sum   'Tb3 Ga6 Co7'
+_cell_volume   264.54405346
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Co  Co0  1  0.13621768  0.65414381  0.30577686  1
+  Co  Co1  1  0.13670026  0.29353151  0.19019738  1
+  Co  Co2  1  0.13689654  0.29332396  0.68694913  1
+  Tb  Tb3  1  0.63707447  0.96507555  0.31200981  1
+  Ga  Ga4  1  0.13566531  0.92737061  0.07854497  1
+  Ga  Ga5  1  0.63624543  0.59728032  0.06426892  1
+  Ga  Ga6  1  0.13633065  0.28884211  0.94060820  1
+  Tb  Tb7  1  0.63533843  0.98712403  0.81872368  1
+  Co  Co8  1  0.63744283  0.18097226  0.06758567  1
+  Co  Co9  1  0.63668740  0.42012027  0.82028991  1
+  Co  Co10  1  0.63552082  0.17587210  0.56691211  1
+  Co  Co11  1  0.13427094  0.29571074  0.44155437  1
+  Ga  Ga12  1  0.13622352  0.64555359  0.80814749  1
+  Tb  Tb13  1  0.63371050  0.59766084  0.56558096  1
+  Ga  Ga14  1  0.13498692  0.94824672  0.56143558  1
+  Ga  Ga15  1  0.63756251  0.41753501  0.30915624  1

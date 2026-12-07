@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_CaEuSi4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.25552168
+_cell_length_b   4.35856906
+_cell_length_c   7.70851794
+_cell_angle_alpha   72.64145183
+_cell_angle_beta   104.99656067
+_cell_angle_gamma   87.76541210
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CaEuSi4
+_chemical_formula_sum   'Ca1 Eu1 Si4'
+_cell_volume   130.76688640
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Eu  Eu0  1  0.33553210  0.27459598  0.07950045  1
+  Si  Si1  1  0.99061412  0.12003867  0.38960078  1
+  Si  Si2  1  0.87056619  0.73908377  0.14653786  1
+  Ca  Ca3  1  0.64471674  0.96722609  0.69337821  1
+  Si  Si4  1  0.11137895  0.50120544  0.62711358  1
+  Si  Si5  1  0.49027607  0.61805612  0.38962066  1

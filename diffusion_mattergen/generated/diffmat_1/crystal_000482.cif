@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Ca3Al4O9
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.40342827
+_cell_length_b   5.66984527
+_cell_length_c   7.02925663
+_cell_angle_alpha   100.59658063
+_cell_angle_beta   94.49356751
+_cell_angle_gamma   110.08301046
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ca3Al4O9
+_chemical_formula_sum   'Ca3 Al4 O9'
+_cell_volume   196.46007126
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca  Ca0  1  0.93012816  0.30664068  0.89833075  1
+  Al  Al1  1  0.43255341  0.48789680  0.15183495  1
+  Al  Al2  1  0.92563581  0.48317698  0.44225830  1
+  Ca  Ca3  1  0.23506004  0.93243122  0.29358754  1
+  Al  Al4  1  0.77434921  0.95724303  0.51760143  1
+  Ca  Ca5  1  0.47064808  0.47988454  0.67526722  1
+  O  O6  1  0.67150551  0.17991661  0.41005832  1
+  O  O7  1  0.33299369  0.68900561  0.01081898  1
+  O  O8  1  0.97823989  0.61133760  0.70070565  1
+  O  O9  1  0.20313045  0.13611290  0.04128652  1
+  O  O10  1  0.52946889  0.29730773  0.96041489  1
+  Al  Al11  1  0.27370787  0.92129725  0.82933593  1
+  O  O12  1  0.12152912  0.09054925  0.63215822  1
+  O  O13  1  0.22943166  0.50275326  0.35180056  1
+  O  O14  1  0.57111520  0.91173786  0.70539165  1
+  O  O15  1  0.76729673  0.67628539  0.32564199  1

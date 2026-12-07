@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Zr2Ti5(FeSi2)3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.95683082
+_cell_length_b   6.74325625
+_cell_length_c   8.95907400
+_cell_angle_alpha   96.61053002
+_cell_angle_beta   89.63487614
+_cell_angle_gamma   89.95278745
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Zr2Ti5(FeSi2)3
+_chemical_formula_sum   'Zr2 Ti5 Fe3 Si6'
+_cell_volume   237.45095635
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Fe  Fe0  1  0.78110605  0.32725257  0.30155113  1
+  Ti  Ti1  1  0.78243077  0.89985943  0.74490184  1
+  Si  Si2  1  0.78095913  0.14198485  0.53602290  1
+  Zr  Zr3  1  0.28208083  0.78159976  0.00913321  1
+  Si  Si4  1  0.28341913  0.65592867  0.71060586  1
+  Fe  Fe5  1  0.27982417  0.59317023  0.29188681  1
+  Ti  Ti6  1  0.28112406  0.36411333  0.50348604  1
+  Ti  Ti7  1  0.78270578  0.12716030  0.03287552  1
+  Si  Si8  1  0.78060025  0.62072611  0.48823711  1
+  Zr  Zr9  1  0.78221953  0.41982257  0.80098301  1
+  Ti  Ti10  1  0.78069395  0.88307506  0.28588054  1
+  Fe  Fe11  1  0.28205702  0.35938701  0.05627185  1
+  Si  Si12  1  0.28259137  0.13038321  0.82963270  1
+  Si  Si13  1  0.78208655  0.53834027  0.10882787  1
+  Ti  Ti14  1  0.28125992  0.89227247  0.50473362  1
+  Si  Si15  1  0.28132093  0.12640765  0.23801862  1

@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_Ba2NaPb
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.23083585
+_cell_length_b   6.20501857
+_cell_length_c   6.22062891
+_cell_angle_alpha   59.84585321
+_cell_angle_beta   59.71515562
+_cell_angle_gamma   60.00759228
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba2NaPb
+_chemical_formula_sum   'Ba2 Na1 Pb1'
+_cell_volume   169.50537178
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba0  1  0.75808233  0.70347399  0.85581517  1
+  Na  Na1  1  0.50668758  0.45445043  0.60503131  1
+  Pb  Pb2  1  0.00640859  0.95474559  0.10473903  1
+  Ba  Ba3  1  0.25801650  0.20356825  0.35569081  1

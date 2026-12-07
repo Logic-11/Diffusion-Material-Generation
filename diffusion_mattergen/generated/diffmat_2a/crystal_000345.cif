@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_La2AgAu
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.82973074
+_cell_length_b   5.36717750
+_cell_length_c   5.37494306
+_cell_angle_alpha   89.86995139
+_cell_angle_beta   90.08875099
+_cell_angle_gamma   90.18144087
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   La2AgAu
+_chemical_formula_sum   'La2 Ag1 Au1'
+_cell_volume   110.48014975
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ag  Ag0  1  0.89011312  0.66911465  0.49099085  1
+  La  La1  1  0.39075032  0.16914135  0.49016219  1
+  La  La2  1  0.39119774  0.66866678  0.99085331  1
+  Au  Au3  1  0.89019316  0.16905393  0.99061626  1

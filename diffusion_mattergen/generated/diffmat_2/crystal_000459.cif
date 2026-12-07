@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_ErSiPd
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.12121891
+_cell_length_b   4.13499589
+_cell_length_c   6.63466016
+_cell_angle_alpha   90.21080076
+_cell_angle_beta   90.39582184
+_cell_angle_gamma   90.57619460
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ErSiPd
+_chemical_formula_sum   'Er2 Si2 Pd2'
+_cell_volume   113.05351563
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Si  Si0  1  0.10502324  0.10848349  0.29525697  1
+  Pd  Pd1  1  0.60633647  0.10907160  0.07224362  1
+  Si  Si2  1  0.60826182  0.60958797  0.84741449  1
+  Pd  Pd3  1  0.10761006  0.60890168  0.07208160  1
+  Er  Er4  1  0.10703946  0.10940554  0.74856704  1
+  Er  Er5  1  0.60688597  0.60854429  0.39530101  1

@@ -1,0 +1,37 @@
+# generated using pymatgen
+data_Ce(Mg2Ga3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.62293589
+_cell_length_b   5.77918437
+_cell_length_c   6.85613202
+_cell_angle_alpha   103.09210315
+_cell_angle_beta   95.34303830
+_cell_angle_gamma   105.48654998
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ce(Mg2Ga3)2
+_chemical_formula_sum   'Ce1 Mg4 Ga6'
+_cell_volume   206.30778624
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mg  Mg0  1  0.82432187  0.36098424  0.75953150  1
+  Ga  Ga1  1  0.84798813  0.52110034  0.39101923  1
+  Mg  Mg2  1  0.15861565  0.74647057  0.11041787  1
+  Ce  Ce3  1  0.37780255  0.69135725  0.59231061  1
+  Ga  Ga4  1  0.44962949  0.16045626  0.42117590  1
+  Ga  Ga5  1  0.29986739  0.23467571  0.77697724  1
+  Ga  Ga6  1  0.15438405  0.27650112  0.14710967  1
+  Mg  Mg7  1  0.61620182  0.10431961  0.05460860  1
+  Ga  Ga8  1  0.59844297  0.62065971  0.07204520  1
+  Mg  Mg9  1  0.92160362  0.02223494  0.42565203  1
+  Ga  Ga10  1  0.91151822  0.87028301  0.79483902  1

@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_SrNbCl7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.16606668
+_cell_length_b   7.14897426
+_cell_length_c   7.19342031
+_cell_angle_alpha   59.52854895
+_cell_angle_beta   59.52837183
+_cell_angle_gamma   59.75897702
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SrNbCl7
+_chemical_formula_sum   'Sr1 Nb1 Cl7'
+_cell_volume   258.24190607
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cl  Cl0  1  0.16530657  0.34863207  0.99438000  1
+  Cl  Cl1  1  0.16254321  0.86892575  0.99444026  1
+  Nb  Nb2  1  0.92596567  0.10869590  0.23055124  1
+  Cl  Cl3  1  0.68695384  0.87149352  0.46825299  1
+  Cl  Cl4  1  0.67480838  0.85821468  0.97910327  1
+  Cl  Cl5  1  0.68708390  0.34594202  0.99451363  1
+  Cl  Cl6  1  0.68656206  0.34759748  0.47037837  1
+  Cl  Cl7  1  0.16391996  0.86891323  0.47031143  1
+  Sr  Sr8  1  0.17549028  0.36000597  0.48531419  1

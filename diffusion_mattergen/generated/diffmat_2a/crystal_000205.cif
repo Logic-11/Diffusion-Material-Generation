@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Li3Co5CuNiO10
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.18139395
+_cell_length_b   5.92942015
+_cell_length_c   6.76833024
+_cell_angle_alpha   76.84696909
+_cell_angle_beta   74.51204144
+_cell_angle_gamma   73.24063494
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li3Co5CuNiO10
+_chemical_formula_sum   'Li3 Co5 Cu1 Ni1 O10'
+_cell_volume   189.30725429
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Co  Co0  1  0.37342033  0.91750062  0.72234559  1
+  Li  Li1  1  0.97880733  0.31681010  0.52082562  1
+  Li  Li2  1  0.17994782  0.61639684  0.12601241  1
+  O  O3  1  0.48860422  0.81192970  0.03313372  1
+  O  O4  1  0.08049832  0.71539044  0.82267475  1
+  O  O5  1  0.07843888  0.21701430  0.83275747  1
+  Co  Co6  1  0.78028429  0.51971745  0.92248368  1
+  Co  Co7  1  0.58413517  0.71460700  0.32754874  1
+  Li  Li8  1  0.97462934  0.81751251  0.52746248  1
+  Cu  Cu9  1  0.58099848  0.21608418  0.32730576  1
+  Ni  Ni10  1  0.77977258  0.01576177  0.92305976  1
+  Co  Co11  1  0.17826027  0.11596268  0.12847811  1
+  O  O12  1  0.47431707  0.32397008  0.99438286  1
+  Co  Co13  1  0.37856469  0.41856110  0.72276014  1
+  O  O14  1  0.66765964  0.62083966  0.62213594  1
+  O  O15  1  0.85505384  0.93378049  0.21703550  1
+  O  O16  1  0.30411875  0.02278586  0.41294697  1
+  O  O17  1  0.85758090  0.40932298  0.22578646  1
+  O  O18  1  0.31424734  0.49797201  0.43932086  1
+  O  O19  1  0.67133617  0.10832068  0.65608788  1

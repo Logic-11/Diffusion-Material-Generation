@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_MgTe
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.17597490
+_cell_length_b   4.16985395
+_cell_length_c   6.72576802
+_cell_angle_alpha   89.83332663
+_cell_angle_beta   89.88972293
+_cell_angle_gamma   59.74062377
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   MgTe
+_chemical_formula_sum   'Mg2 Te2'
+_cell_volume   101.15987955
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Te  Te0  1  0.45995176  0.32111245  0.28095621  1
+  Mg  Mg1  1  0.79298306  0.65471625  0.53012240  1
+  Mg  Mg2  1  0.79111785  0.65784621  0.03001945  1
+  Te  Te3  1  0.12570922  0.98748583  0.78109896  1

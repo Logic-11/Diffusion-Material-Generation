@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_LaCd5Pd3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.55238600
+_cell_length_b   6.11925281
+_cell_length_c   7.16914920
+_cell_angle_alpha   96.76637930
+_cell_angle_beta   90.16634659
+_cell_angle_gamma   90.79992798
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LaCd5Pd3
+_chemical_formula_sum   'La1 Cd5 Pd3'
+_cell_volume   198.29998655
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cd  Cd0  1  0.27474132  0.14621609  0.55027175  1
+  Pd  Pd1  1  0.27426615  0.60295391  0.60473245  1
+  Cd  Cd2  1  0.77444911  0.98633772  0.13793489  1
+  La  La3  1  0.77534318  0.43680775  0.89119565  1
+  Pd  Pd4  1  0.27419606  0.26987591  0.17470093  1
+  Cd  Cd5  1  0.77378929  0.88869286  0.64959252  1
+  Cd  Cd6  1  0.77360970  0.43929014  0.39041087  1
+  Pd  Pd7  1  0.27441984  0.93862498  0.89240527  1
+  Cd  Cd8  1  0.27501974  0.72645390  0.23015352  1

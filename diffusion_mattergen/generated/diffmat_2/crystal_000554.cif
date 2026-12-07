@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Ni(RuS4)3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.82646306
+_cell_length_b   5.85168223
+_cell_length_c   12.14015786
+_cell_angle_alpha   75.89444125
+_cell_angle_beta   103.76560148
+_cell_angle_gamma   119.55786132
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ni(RuS4)3
+_chemical_formula_sum   'Ni1 Ru3 S12'
+_cell_volume   345.77357679
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ru  Ru0  1  0.40401712  0.77405226  0.41934344  1
+  S  S1  1  0.43135020  0.05428540  0.53498566  1
+  S  S2  1  0.35666239  0.47522378  0.30340526  1
+  S  S3  1  0.77545053  0.74055457  0.53399348  1
+  S  S4  1  0.70006651  0.13476187  0.30381423  1
+  Ni  Ni5  1  0.90126824  0.26312661  0.92103118  1
+  S  S6  1  0.03968179  0.81340873  0.30167437  1
+  S  S7  1  0.92745781  0.54437375  0.02766359  1
+  S  S8  1  0.54840523  0.31368271  0.80888593  1
+  S  S9  1  0.11487446  0.39515024  0.53243434  1
+  Ru  Ru10  1  0.57032895  0.59674668  0.91981441  1
+  Ru  Ru11  1  0.07134289  0.09951068  0.41705337  1
+  S  S12  1  0.19458906  0.61924195  0.81078166  1
+  S  S13  1  0.26838315  0.23596342  0.03585616  1
+  S  S14  1  0.62534040  0.89483744  0.03324138  1
+  S  S15  1  0.85466653  0.97440016  0.80707228  1

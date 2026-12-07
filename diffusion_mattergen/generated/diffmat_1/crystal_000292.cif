@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_La2In2Rh5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.54659153
+_cell_length_b   4.52910993
+_cell_length_c   9.15073963
+_cell_angle_alpha   90.02003484
+_cell_angle_beta   89.75207614
+_cell_angle_gamma   89.95652530
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   La2In2Rh5
+_chemical_formula_sum   'La2 In2 Rh5'
+_cell_volume   188.43031814
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rh  Rh0  1  0.32163775  0.99428558  0.11798600  1
+  Rh  Rh1  1  0.81983215  0.49480721  0.69519144  1
+  Rh  Rh2  1  0.82228374  0.99485815  0.53952283  1
+  In  In3  1  0.82245612  0.99399000  0.26956898  1
+  In  In4  1  0.81895632  0.99457663  0.89005804  1
+  Rh  Rh5  1  0.31971696  0.99511260  0.69617897  1
+  Rh  Rh6  1  0.81896979  0.49441364  0.11555500  1
+  La  La7  1  0.32099441  0.49468204  0.42791477  1
+  La  La8  1  0.31842259  0.49422252  0.90817809  1

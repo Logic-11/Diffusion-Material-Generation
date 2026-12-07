@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_NbSi9Mo5W3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.34034681
+_cell_length_b   6.60183428
+_cell_length_c   6.61835774
+_cell_angle_alpha   90.92862496
+_cell_angle_beta   76.10892590
+_cell_angle_gamma   76.24488862
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NbSi9Mo5W3
+_chemical_formula_sum   'Nb1 Si9 Mo5 W3'
+_cell_volume   260.42569520
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Si  Si0  1  0.01479065  0.27113554  0.30394220  1
+  Nb  Nb1  1  0.35164106  0.56387544  0.63774419  1
+  Mo  Mo2  1  0.33539751  0.95091403  0.33875293  1
+  Si  Si3  1  0.52303326  0.58929753  0.97487563  1
+  Mo  Mo4  1  0.85407603  0.25162226  0.97751468  1
+  Si  Si5  1  0.52648270  0.26208901  0.30273455  1
+  Si  Si6  1  0.01022218  0.58930242  0.97630781  1
+  Si  Si7  1  0.17885166  0.61715382  0.29905415  1
+  Si  Si8  1  0.52890712  0.89680338  0.65283120  1
+  Mo  Mo9  1  0.34540239  0.27292261  0.99431729  1
+  Si  Si10  1  0.01398511  0.91114795  0.66611499  1
+  Mo  Mo11  1  0.84480107  0.95380449  0.33949763  1
+  Si  Si12  1  0.19131234  0.22876540  0.66673738  1
+  Si  Si13  1  0.68582505  0.24367391  0.65813047  1
+  W  W14  1  0.19404338  0.90252471  0.98452610  1
+  W  W15  1  0.68163282  0.90829158  0.98537081  1
+  W  W16  1  0.86747509  0.56177330  0.63396895  1
+  Mo  Mo17  1  0.68740183  0.60196215  0.29714614  1

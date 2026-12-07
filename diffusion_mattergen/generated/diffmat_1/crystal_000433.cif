@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_LiFe3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.06454076
+_cell_length_b   4.05161052
+_cell_length_c   4.05923228
+_cell_angle_alpha   59.80980016
+_cell_angle_beta   59.82738963
+_cell_angle_gamma   59.84424096
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiFe3
+_chemical_formula_sum   'Li1 Fe3'
+_cell_volume   47.08263607
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Fe  Fe0  1  0.11053354  0.06967164  0.39448351  1
+  Li  Li1  1  0.36192617  0.31763086  0.64460123  1
+  Fe  Fe2  1  0.61375880  0.56596202  0.89389706  1
+  Fe  Fe3  1  0.86471832  0.81691211  0.14618064  1

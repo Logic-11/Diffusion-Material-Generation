@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_La3Hf2(CuS4)3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.66721414
+_cell_length_b   6.86655715
+_cell_length_c   10.54763303
+_cell_angle_alpha   98.24129263
+_cell_angle_beta   97.43205474
+_cell_angle_gamma   107.10657625
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   La3Hf2(CuS4)3
+_chemical_formula_sum   'La3 Hf2 Cu3 S12'
+_cell_volume   449.17868198
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  S  S0  1  0.42898846  0.37661034  0.03186525  1
+  La  La1  1  0.05173375  0.05838222  0.84819335  1
+  Cu  Cu2  1  0.36683181  0.01894973  0.29182500  1
+  La  La3  1  0.44572535  0.67532742  0.52724290  1
+  Cu  Cu4  1  0.59732658  0.15469281  0.94265270  1
+  S  S5  1  0.72360349  0.89612699  0.00950957  1
+  La  La6  1  0.85344958  0.61715668  0.18352838  1
+  Hf  Hf7  1  0.34539703  0.64962280  0.91973239  1
+  S  S8  1  0.84865773  0.66854900  0.66317052  1
+  S  S9  1  0.13441691  0.93117779  0.42377394  1
+  S  S10  1  0.36467823  0.90366548  0.76592851  1
+  S  S11  1  0.34028533  0.39377543  0.70944476  1
+  S  S12  1  0.60702932  0.34340882  0.35911635  1
+  S  S13  1  0.77167052  0.10830624  0.61639458  1
+  S  S14  1  0.92465329  0.40922239  0.92987871  1
+  S  S15  1  0.20888053  0.87540853  0.07674564  1
+  S  S16  1  0.10359215  0.40400052  0.31758091  1
+  Cu  Cu17  1  0.70696479  0.39364257  0.73335361  1
+  S  S18  1  0.59535801  0.82219785  0.31191480  1
+  Hf  Hf19  1  0.87106639  0.15071736  0.40975398  1

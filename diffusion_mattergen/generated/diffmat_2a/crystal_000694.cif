@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_NdInNi
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.31518891
+_cell_length_b   4.22850161
+_cell_length_c   11.41580982
+_cell_angle_alpha   89.93007964
+_cell_angle_beta   100.72574514
+_cell_angle_gamma   89.95489389
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NdInNi
+_chemical_formula_sum   'Nd3 In3 Ni3'
+_cell_volume   204.66236158
+_cell_formula_units_Z   3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ni  Ni0  1  0.14916447  0.42709565  0.90273243  1
+  Ni  Ni1  1  0.39668834  0.92753434  0.39789847  1
+  Ni  Ni2  1  0.50343823  0.92721802  0.61167324  1
+  Nd  Nd3  1  0.67975897  0.92609376  0.96528971  1
+  Nd  Nd4  1  0.94992220  0.42705896  0.50487638  1
+  In  In5  1  0.07021205  0.92648554  0.74514031  1
+  In  In6  1  0.56923825  0.42683271  0.74479955  1
+  Nd  Nd7  1  0.28910649  0.42693892  0.18247072  1
+  In  In8  1  0.83262694  0.92655408  0.27038440  1

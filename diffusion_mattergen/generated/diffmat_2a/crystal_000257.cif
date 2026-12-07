@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_La2Mg
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.03457853
+_cell_length_b   5.05361354
+_cell_length_c   8.06791507
+_cell_angle_alpha   108.21435475
+_cell_angle_beta   90.00475558
+_cell_angle_gamma   90.03033769
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   La2Mg
+_chemical_formula_sum   'La4 Mg2'
+_cell_volume   194.98510114
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  La  La0  1  0.31320700  0.27334285  0.07152346  1
+  La  La1  1  0.31332788  0.60085672  0.72930384  1
+  Mg  Mg2  1  0.81298351  0.77011305  0.06732835  1
+  La  La3  1  0.31356007  0.93004847  0.38671830  1
+  Mg  Mg4  1  0.81360400  0.43328139  0.39108035  1
+  La  La5  1  0.81329477  0.10328878  0.72881323  1

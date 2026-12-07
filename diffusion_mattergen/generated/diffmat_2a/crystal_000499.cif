@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_K3Si2Te5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.34343638
+_cell_length_b   8.03498396
+_cell_length_c   7.53838882
+_cell_angle_alpha   116.91218176
+_cell_angle_beta   90.49581399
+_cell_angle_gamma   100.53418541
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   K3Si2Te5
+_chemical_formula_sum   'K3 Si2 Te5'
+_cell_volume   387.81704630
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K  K0  1  0.00884108  0.46479464  0.72836697  1
+  Si  Si1  1  0.58449042  0.77846760  0.89185143  1
+  Te  Te2  1  0.51639569  0.42977038  0.71949160  1
+  Te  Te3  1  0.06753921  0.44506976  0.21780324  1
+  Te  Te4  1  0.78992325  0.94300854  0.22670238  1
+  Si  Si5  1  0.99168426  0.09536418  0.04352080  1
+  K  K6  1  0.57304871  0.40857974  0.20884131  1
+  K  K7  1  0.28533569  0.93751335  0.46873239  1
+  Te  Te8  1  0.78569192  0.93516880  0.70991004  1
+  Te  Te9  1  0.28634205  0.93827897  0.96862352  1

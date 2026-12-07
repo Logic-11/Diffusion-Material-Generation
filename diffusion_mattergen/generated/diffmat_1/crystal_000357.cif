@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_BiF5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.34534003
+_cell_length_b   5.29522779
+_cell_length_c   5.29064540
+_cell_angle_alpha   79.78447115
+_cell_angle_beta   65.26629401
+_cell_angle_gamma   65.37358975
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BiF5
+_chemical_formula_sum   'Bi1 F5'
+_cell_volume   100.51026060
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Bi  Bi0  1  0.33539793  0.38269642  0.27608949  1
+  F  F1  1  0.83587784  0.38373253  0.27690214  1
+  F  F2  1  0.23968008  0.75659066  0.09066777  1
+  F  F3  1  0.43018490  0.00860789  0.46549240  1
+  F  F4  1  0.05432697  0.57080394  0.65122944  1
+  F  F5  1  0.61828691  0.19819322  0.90466046  1

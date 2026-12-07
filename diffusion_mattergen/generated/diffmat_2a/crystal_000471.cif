@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_BaLa7Bi8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.15751583
+_cell_length_b   9.10094610
+_cell_length_c   10.00494771
+_cell_angle_alpha   122.47042339
+_cell_angle_beta   114.29671951
+_cell_angle_gamma   90.12068228
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BaLa7Bi8
+_chemical_formula_sum   'Ba1 La7 Bi8'
+_cell_volume   546.60658492
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Bi  Bi0  1  0.26064017  0.70511281  0.44908988  1
+  Bi  Bi1  1  0.38967180  0.46568495  0.70743918  1
+  La  La2  1  0.82015562  0.58425683  0.07702149  1
+  Bi  Bi3  1  0.88013625  0.46457803  0.70223880  1
+  La  La4  1  0.94761282  0.33303913  0.32449999  1
+  La  La5  1  0.69200414  0.83426774  0.83044326  1
+  Bi  Bi6  1  0.51683277  0.20863345  0.95913351  1
+  La  La7  1  0.44723883  0.33226001  0.32947183  1
+  Bi  Bi8  1  0.62884307  0.95811313  0.20035355  1
+  Bi  Bi9  1  0.00815577  0.21524805  0.95817363  1
+  Bi  Bi10  1  0.13967565  0.95671630  0.19882536  1
+  La  La11  1  0.19326639  0.83289975  0.82601273  1
+  La  La12  1  0.32010430  0.58342981  0.07661088  1
+  Bi  Bi13  1  0.75360835  0.70325691  0.44902962  1
+  Ba  Ba14  1  0.07449894  0.08494015  0.57604134  1
+  La  La15  1  0.56938642  0.08320966  0.58097005  1

@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Na7Gd2S5Cl6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.05069161
+_cell_length_b   7.02918251
+_cell_length_c   10.81968273
+_cell_angle_alpha   71.67897626
+_cell_angle_beta   78.87311237
+_cell_angle_gamma   101.26351194
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na7Gd2S5Cl6
+_chemical_formula_sum   'Na7 Gd2 S5 Cl6'
+_cell_volume   480.24767246
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  S  S0  1  0.30973986  0.95323205  0.77810103  1
+  S  S1  1  0.82547051  0.98217934  0.27081570  1
+  Na  Na2  1  0.17698480  0.15480416  0.33143848  1
+  S  S3  1  0.53784162  0.35895380  0.36683050  1
+  Na  Na4  1  0.30870262  0.35516068  0.62723142  1
+  Na  Na5  1  0.08250362  0.95266140  0.03554405  1
+  S  S6  1  0.10487093  0.54561985  0.18738577  1
+  Na  Na7  1  0.86300188  0.56751055  0.42800766  1
+  Na  Na8  1  0.57455647  0.95298177  0.53337687  1
+  Na  Na9  1  0.37600371  0.57199579  0.92819536  1
+  Cl  Cl10  1  0.92867362  0.14414904  0.59434468  1
+  Cl  Cl11  1  0.44453162  0.17075776  0.07734367  1
+  Na  Na12  1  0.65283275  0.16326647  0.82435590  1
+  Gd  Gd13  1  0.97935605  0.76180243  0.72945172  1
+  Gd  Gd14  1  0.77729768  0.35059622  0.15052323  1
+  S  S15  1  0.64816183  0.56586999  0.68235594  1
+  Cl  Cl16  1  0.20801349  0.74646807  0.49871004  1
+  Cl  Cl17  1  0.46995226  0.74300385  0.24165991  1
+  Cl  Cl18  1  0.00852532  0.36704519  0.88625675  1
+  Cl  Cl19  1  0.73988295  0.74251044  0.97737151  1

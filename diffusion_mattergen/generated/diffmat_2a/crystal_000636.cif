@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_Cs2NdO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.77273484
+_cell_length_b   3.78897790
+_cell_length_c   10.24601137
+_cell_angle_alpha   90.56915269
+_cell_angle_beta   90.41048650
+_cell_angle_gamma   60.52505591
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs2NdO3
+_chemical_formula_sum   'Cs2 Nd1 O3'
+_cell_volume   127.50125195
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.59225208  0.92341739  0.64863127  1
+  O  O1  1  0.92476529  0.25507659  0.43419674  1
+  O  O2  1  0.59502804  0.92095900  0.20371377  1
+  Nd  Nd3  1  0.25965771  0.58770365  0.31682146  1
+  O  O4  1  0.26084149  0.58747762  0.81112164  1
+  Cs  Cs5  1  0.92932308  0.25273371  0.98530668  1

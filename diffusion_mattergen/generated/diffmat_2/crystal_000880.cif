@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_KLi2SbF8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.04772764
+_cell_length_b   6.53222417
+_cell_length_c   5.17986915
+_cell_angle_alpha   105.96238216
+_cell_angle_beta   97.56426556
+_cell_angle_gamma   83.61647733
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   KLi2SbF8
+_chemical_formula_sum   'K1 Li2 Sb1 F8'
+_cell_volume   162.27627233
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  F  F0  1  0.56453490  0.10883333  0.38138840  1
+  K  K1  1  0.98434782  0.25888464  0.12947619  1
+  F  F2  1  0.22178739  0.82765496  0.11446858  1
+  F  F3  1  0.33292335  0.60275793  0.52225137  1
+  Li  Li4  1  0.04254851  0.68612427  0.77223027  1
+  F  F5  1  0.41662487  0.36392334  0.93969131  1
+  F  F6  1  0.18787861  0.00996649  0.63481671  1
+  F  F7  1  0.89461285  0.43768415  0.67787439  1
+  F  F8  1  0.70836192  0.88649005  0.76322299  1
+  Sb  Sb9  1  0.46475282  0.84837359  0.44076341  1
+  F  F10  1  0.73370665  0.67453277  0.24984032  1
+  Li  Li11  1  0.55667615  0.38232604  0.64484805  1

@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_CaLuAu2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.06184923
+_cell_length_b   5.06743619
+_cell_length_c   5.07069309
+_cell_angle_alpha   60.09372711
+_cell_angle_beta   60.08182956
+_cell_angle_gamma   60.25661255
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CaLuAu2
+_chemical_formula_sum   'Ca1 Lu1 Au2'
+_cell_volume   92.27034871
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca  Ca0  1  0.52109772  0.38830152  0.20872486  1
+  Au  Au1  1  0.77120227  0.63864410  0.45922694  1
+  Au  Au2  1  0.27150017  0.13862003  0.95881718  1
+  Lu  Lu3  1  0.02148439  0.88823903  0.70861006  1

@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Ba2YCu9
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.68440175
+_cell_length_b   4.42318266
+_cell_length_c   12.45071793
+_cell_angle_alpha   88.98378169
+_cell_angle_beta   89.01218613
+_cell_angle_gamma   89.15489041
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba2YCu9
+_chemical_formula_sum   'Ba2 Y1 Cu9'
+_cell_volume   257.87260569
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba0  1  0.11103236  0.38894722  0.10304842  1
+  Cu  Cu1  1  0.11088234  0.88528055  0.30497620  1
+  Cu  Cu2  1  0.61269116  0.88413739  0.99870378  1
+  Cu  Cu3  1  0.61398035  0.38261098  0.89670569  1
+  Ba  Ba4  1  0.11132552  0.38272142  0.50569665  1
+  Cu  Cu5  1  0.60985589  0.88346148  0.80580682  1
+  Cu  Cu6  1  0.60903031  0.88036382  0.60988432  1
+  Cu  Cu7  1  0.60512841  0.38145804  0.70696515  1
+  Y  Y8  1  0.10924111  0.88271618  0.80817610  1
+  Cu  Cu9  1  0.60964280  0.88121003  0.40811354  1
+  Cu  Cu10  1  0.61132932  0.38516942  0.30433205  1
+  Cu  Cu11  1  0.61202294  0.88626909  0.20552674  1

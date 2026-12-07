@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_Hf2MnP3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.66231818
+_cell_length_b   3.66635170
+_cell_length_c   8.57983172
+_cell_angle_alpha   90.24645326
+_cell_angle_beta   89.83483285
+_cell_angle_gamma   119.83596053
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Hf2MnP3
+_chemical_formula_sum   'Hf2 Mn1 P3'
+_cell_volume   99.93346057
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Hf  Hf0  1  0.57431138  0.86531520  0.28144374  1
+  P  P1  1  0.90807527  0.53254628  0.46584898  1
+  Mn  Mn2  1  0.90719897  0.53100580  0.96767104  1
+  P  P3  1  0.57303524  0.86345488  0.82714123  1
+  Hf  Hf4  1  0.24045919  0.19809091  0.65063590  1
+  P  P5  1  0.23982674  0.19752653  0.10739581  1

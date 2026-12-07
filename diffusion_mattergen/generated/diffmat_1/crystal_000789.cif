@@ -1,0 +1,31 @@
+# generated using pymatgen
+data_Mg2Pb3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.51501830
+_cell_length_b   3.50807069
+_cell_length_c   11.30821202
+_cell_angle_alpha   99.11415674
+_cell_angle_beta   81.21288600
+_cell_angle_gamma   90.31942765
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Mg2Pb3
+_chemical_formula_sum   'Mg2 Pb3'
+_cell_volume   136.03955028
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mg  Mg0  1  0.03690845  0.79279292  0.76418900  1
+  Pb  Pb1  1  0.86117858  0.96655726  0.11238928  1
+  Mg  Mg2  1  0.45278788  0.37776500  0.93348104  1
+  Pb  Pb3  1  0.24832448  0.58125007  0.34171456  1
+  Pb  Pb4  1  0.63343191  0.20005187  0.57745713  1

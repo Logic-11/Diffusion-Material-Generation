@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_Er6Ni5Sb7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.38660579
+_cell_length_b   7.77538651
+_cell_length_c   7.94016520
+_cell_angle_alpha   108.07563937
+_cell_angle_beta   110.58112572
+_cell_angle_gamma   109.78644058
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Er6Ni5Sb7
+_chemical_formula_sum   'Er6 Ni5 Sb7'
+_cell_volume   398.28626206
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ni  Ni0  1  0.50805736  0.35899892  0.53505528  1
+  Er  Er1  1  0.11094669  0.99156421  0.07408223  1
+  Er  Er2  1  0.42903045  0.72001308  0.54838210  1
+  Er  Er3  1  0.83702177  0.40017846  0.44075724  1
+  Ni  Ni4  1  0.24397802  0.98177987  0.47394639  1
+  Ni  Ni5  1  0.85793877  0.14074928  0.11770993  1
+  Sb  Sb6  1  0.49424672  0.00103641  0.34902185  1
+  Er  Er7  1  0.57458705  0.26452544  0.88285398  1
+  Sb  Sb8  1  0.87671977  0.12732229  0.79774308  1
+  Sb  Sb9  1  0.19585857  0.85644752  0.73252332  1
+  Ni  Ni10  1  0.52642715  0.95160866  0.03147371  1
+  Er  Er11  1  0.24026592  0.55756283  0.93602836  1
+  Er  Er12  1  0.83084428  0.87431192  0.38265061  1
+  Sb  Sb13  1  0.01516857  0.59974194  0.20159683  1
+  Sb  Sb14  1  0.65844250  0.70302033  0.91764295  1
+  Sb  Sb15  1  0.16246514  0.27499530  0.49401140  1
+  Ni  Ni16  1  0.86467469  0.52289921  0.82180339  1
+  Sb  Sb17  1  0.47872657  0.43999001  0.22986083  1

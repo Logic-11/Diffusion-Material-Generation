@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Ta5Te10Pb
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   9.86601366
+_cell_length_b   6.68125261
+_cell_length_c   8.33825826
+_cell_angle_alpha   99.42585802
+_cell_angle_beta   99.26847699
+_cell_angle_gamma   109.78412779
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ta5Te10Pb
+_chemical_formula_sum   'Ta5 Te10 Pb1'
+_cell_volume   496.14037254
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ta  Ta0  1  0.62316608  0.86698997  0.31418681  1
+  Ta  Ta1  1  0.79888743  0.55117029  0.30846611  1
+  Ta  Ta2  1  0.44869003  0.38205305  0.31023416  1
+  Pb  Pb3  1  0.13300344  0.90598339  0.80811673  1
+  Te  Te4  1  0.39665714  0.93893474  0.10800492  1
+  Ta  Ta5  1  0.99325156  0.05488583  0.30975652  1
+  Te  Te6  1  0.98272347  0.68711370  0.09376600  1
+  Te  Te7  1  0.56907260  0.51626676  0.04541653  1
+  Te  Te8  1  0.66317290  0.29395953  0.51294786  1
+  Te  Te9  1  0.46922654  0.72437340  0.56079870  1
+  Te  Te10  1  0.27061719  0.12099999  0.50733763  1
+  Ta  Ta11  1  0.25010467  0.71946418  0.31467915  1
+  Te  Te12  1  0.85832727  0.91900891  0.55881965  1
+  Te  Te13  1  0.77544302  0.13052313  0.11087500  1
+  Te  Te14  1  0.05329447  0.48849815  0.49189851  1
+  Te  Te15  1  0.17645676  0.31242976  0.11020036  1

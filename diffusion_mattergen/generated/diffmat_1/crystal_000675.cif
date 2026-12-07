@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_ZrTiNi6B
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.59067730
+_cell_length_b   3.60234006
+_cell_length_c   8.35754587
+_cell_angle_alpha   90.08870230
+_cell_angle_beta   90.02405667
+_cell_angle_gamma   89.92193052
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ZrTiNi6B
+_chemical_formula_sum   'Zr1 Ti1 Ni6 B1'
+_cell_volume   108.10328504
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ni  Ni0  1  0.15352735  0.42347014  0.86471331  1
+  Zr  Zr1  1  0.15094285  0.42133862  0.35825282  1
+  Ni  Ni2  1  0.65288204  0.92208421  0.45613056  1
+  Ti  Ti3  1  0.65396166  0.92289549  0.86162561  1
+  Ni  Ni4  1  0.15306261  0.92310697  0.08799408  1
+  Ni  Ni5  1  0.15299706  0.92315578  0.64620119  1
+  Ni  Ni6  1  0.65294552  0.42385924  0.64469683  1
+  Ni  Ni7  1  0.65373802  0.42302796  0.08860956  1
+  B  B8  1  0.65377396  0.92232805  0.22134104  1

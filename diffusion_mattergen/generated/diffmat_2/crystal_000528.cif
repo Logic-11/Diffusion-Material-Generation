@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Nd4In3Ni7Sn6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.22388879
+_cell_length_b   8.72295330
+_cell_length_c   10.49974925
+_cell_angle_alpha   127.10886645
+_cell_angle_beta   89.94001059
+_cell_angle_gamma   111.07897856
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Nd4In3Ni7Sn6
+_chemical_formula_sum   'Nd4 In3 Ni7 Sn6'
+_cell_volume   405.92721701
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sn  Sn0  1  0.35251087  0.68776757  0.32834864  1
+  Nd  Nd1  1  0.85180646  0.71808410  0.45431918  1
+  In  In2  1  0.71643257  0.94990170  0.82346940  1
+  Ni  Ni3  1  0.47037494  0.45795381  0.07795833  1
+  Nd  Nd4  1  0.59577662  0.20088418  0.69736415  1
+  Ni  Ni5  1  0.72413224  0.96697783  0.33429080  1
+  Nd  Nd6  1  0.34848467  0.71639800  0.96011698  1
+  Sn  Sn7  1  0.47018492  0.45664454  0.57780463  1
+  Sn  Sn8  1  0.81847030  0.68900603  0.06043457  1
+  Ni  Ni9  1  0.59479141  0.20218144  0.32665542  1
+  Ni  Ni10  1  0.08861287  0.20258728  0.57377851  1
+  Sn  Sn11  1  0.96349877  0.44689453  0.57293648  1
+  Sn  Sn12  1  0.61082125  0.24136333  0.11229358  1
+  In  In13  1  0.22529842  0.96534532  0.33187443  1
+  Ni  Ni14  1  0.34207031  0.70557463  0.57676548  1
+  Ni  Ni15  1  0.84519988  0.70519674  0.82861435  1
+  Nd  Nd16  1  0.08449682  0.20046400  0.20625360  1
+  In  In17  1  0.21350135  0.94881654  0.82311052  1
+  Ni  Ni18  1  0.97114176  0.46408010  0.08244336  1
+  Sn  Sn19  1  0.11424535  0.24533768  0.83135265  1

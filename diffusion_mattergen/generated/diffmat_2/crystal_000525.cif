@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_NaMn5TeO11
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.46090221
+_cell_length_b   5.44931149
+_cell_length_c   8.39794200
+_cell_angle_alpha   89.85090745
+_cell_angle_beta   90.41886310
+_cell_angle_gamma   101.58345374
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NaMn5TeO11
+_chemical_formula_sum   'Na1 Mn5 Te1 O11'
+_cell_volume   244.81077946
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.31145397  0.79662073  0.07304793  1
+  O  O1  1  0.70063299  0.46301723  0.97657418  1
+  Mn  Mn2  1  0.09100281  0.99093211  0.32899001  1
+  Na  Na3  1  0.49533367  0.60490477  0.37582240  1
+  O  O4  1  0.35350236  0.94578606  0.48683599  1
+  Mn  Mn5  1  0.39727169  0.60164064  0.87419188  1
+  O  O6  1  0.57509589  0.02298458  0.82217431  1
+  Mn  Mn7  1  0.95150107  0.82674974  0.99263895  1
+  O  O8  1  0.82068723  0.01270507  0.17329745  1
+  O  O9  1  0.54167306  0.45581266  0.66729218  1
+  Mn  Mn10  1  0.52553260  0.13145953  0.07621723  1
+  O  O11  1  0.10222442  0.19083823  0.87131876  1
+  O  O12  1  0.33400720  0.25332454  0.22975099  1
+  Te  Te13  1  0.82659626  0.33135554  0.75966460  1
+  O  O14  1  0.94573361  0.66352987  0.36020201  1
+  O  O15  1  0.95513082  0.19410652  0.57723475  1
+  Mn  Mn16  1  0.25901237  0.06687771  0.67818487  1
+  O  O17  1  0.05292936  0.66171366  0.76921558  1

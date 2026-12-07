@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_KNaEuMoO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.22948383
+_cell_length_b   4.22809089
+_cell_length_c   8.44419733
+_cell_angle_alpha   89.93938224
+_cell_angle_beta   90.08570929
+_cell_angle_gamma   89.98703393
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   KNaEuMoO6
+_chemical_formula_sum   'K1 Na1 Eu1 Mo1 O6'
+_cell_volume   151.00430054
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.01704577  0.01128605  0.66740799  1
+  O  O1  1  0.51571739  0.51255804  0.69850296  1
+  O  O2  1  0.51552796  0.51359946  0.13437045  1
+  K  K3  1  0.01566001  0.01190479  0.16636084  1
+  Mo  Mo4  1  0.51547927  0.50367969  0.91627669  1
+  Eu  Eu5  1  0.51684701  0.51243347  0.42034304  1
+  O  O6  1  0.01631490  0.51337063  0.91417617  1
+  O  O7  1  0.51720554  0.01534928  0.91539174  1
+  O  O8  1  0.01694970  0.51303923  0.42261508  1
+  O  O9  1  0.51641464  0.01203155  0.41923040  1

@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_CoH3O4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.01336810
+_cell_length_b   4.70350444
+_cell_length_c   5.36607791
+_cell_angle_alpha   72.62268676
+_cell_angle_beta   90.01798142
+_cell_angle_gamma   89.26801840
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CoH3O4
+_chemical_formula_sum   'Co1 H3 O4'
+_cell_volume   72.57763796
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  H  H0  1  0.94970304  0.02934937  0.25336885  1
+  O  O1  1  0.95100844  0.79372215  0.12004495  1
+  O  O2  1  0.94754755  0.19844659  0.35067150  1
+  H  H3  1  0.45092893  0.45412728  0.74122912  1
+  O  O4  1  0.44901901  0.22770050  0.78792852  1
+  Co  Co5  1  0.94947755  0.98558152  0.73382324  1
+  O  O6  1  0.44829258  0.75115138  0.68761039  1
+  H  H7  1  0.95048690  0.55801648  0.21250425  1

@@ -1,0 +1,37 @@
+# generated using pymatgen
+data_SrCa2CeO7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.37333533
+_cell_length_b   3.36799522
+_cell_length_c   12.48286302
+_cell_angle_alpha   90.21606122
+_cell_angle_beta   90.19251343
+_cell_angle_gamma   91.15340177
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SrCa2CeO7
+_chemical_formula_sum   'Sr1 Ca2 Ce1 O7'
+_cell_volume   141.79193534
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.09703809  0.55475163  0.64964777  1
+  Sr  Sr1  1  0.09735109  0.55628747  0.90373874  1
+  Ca  Ca2  1  0.59916306  0.05569215  0.15229931  1
+  Ce  Ce3  1  0.09818605  0.55193603  0.41981107  1
+  O  O4  1  0.59688151  0.05730427  0.95992571  1
+  O  O5  1  0.09795440  0.55524617  0.11087693  1
+  Ca  Ca6  1  0.59772182  0.05470296  0.66059625  1
+  O  O7  1  0.59799773  0.05098548  0.48287356  1
+  O  O8  1  0.09827171  0.55232567  0.21644869  1
+  O  O9  1  0.59991878  0.05109143  0.34544429  1
+  O  O10  1  0.59706771  0.05745124  0.84067106  1

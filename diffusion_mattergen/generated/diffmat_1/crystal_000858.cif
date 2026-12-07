@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Tb2Dy5Al2Fe3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.46917155
+_cell_length_b   7.40401874
+_cell_length_c   8.77195373
+_cell_angle_alpha   89.72868648
+_cell_angle_beta   74.96434223
+_cell_angle_gamma   89.75051496
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Tb2Dy5Al2Fe3
+_chemical_formula_sum   'Tb2 Dy5 Al2 Fe3'
+_cell_volume   280.32058383
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Dy  Dy0  1  0.56212658  0.07750407  0.28742135  1
+  Tb  Tb1  1  0.23557268  0.98244441  0.93852830  1
+  Dy  Dy2  1  0.33718774  0.56609225  0.73448002  1
+  Tb  Tb3  1  0.96648788  0.38824272  0.47645211  1
+  Dy  Dy4  1  0.68798912  0.68302917  0.03454082  1
+  Al  Al5  1  0.07058168  0.73065680  0.26854315  1
+  Fe  Fe6  1  0.39013734  0.17684305  0.63083297  1
+  Al  Al7  1  0.15007482  0.37280786  0.11106475  1
+  Dy  Dy8  1  0.90423137  0.90739799  0.60015607  1
+  Dy  Dy9  1  0.77085143  0.26129031  0.86990994  1
+  Fe  Fe10  1  0.57241166  0.45466888  0.26671314  1
+  Fe  Fe11  1  0.49617982  0.70877582  0.41839516  1

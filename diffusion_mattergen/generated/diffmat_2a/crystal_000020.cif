@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_WO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.28499183
+_cell_length_b   5.29779871
+_cell_length_c   5.66509587
+_cell_angle_alpha   96.32884109
+_cell_angle_beta   96.63483242
+_cell_angle_gamma   118.80341366
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   WO3
+_chemical_formula_sum   'W2 O6'
+_cell_volume   135.52980027
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.47512341  0.95045894  0.35888150  1
+  O  O1  1  0.74712449  0.84155625  0.96567070  1
+  O  O2  1  0.36482316  0.22809556  0.96744370  1
+  W  W3  1  0.13653046  0.94957948  0.16193208  1
+  O  O4  1  0.24629004  0.33700830  0.36118278  1
+  O  O5  1  0.86013675  0.72018969  0.36024818  1
+  W  W6  1  0.47344616  0.61578298  0.16446519  1
+  O  O7  1  0.13500182  0.61223024  0.96933115  1

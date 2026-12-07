@@ -1,0 +1,31 @@
+# generated using pymatgen
+data_CsSr2HgO
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.22567805
+_cell_length_b   5.23183356
+_cell_length_c   5.81936134
+_cell_angle_alpha   90.01891616
+_cell_angle_beta   90.01704246
+_cell_angle_gamma   90.01068367
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CsSr2HgO
+_chemical_formula_sum   'Cs1 Sr2 Hg1 O1'
+_cell_volume   159.10060948
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.16212554  0.95540398  0.02026336  1
+  Hg  Hg1  1  0.66214430  0.45601058  0.02059123  1
+  Sr  Sr2  1  0.16213517  0.45532617  0.51907903  1
+  Sr  Sr3  1  0.66484356  0.95780790  0.52062589  1
+  O  O4  1  0.16309273  0.95667344  0.52069211  1

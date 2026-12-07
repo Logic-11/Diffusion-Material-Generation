@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Er(MnGe)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.06191359
+_cell_length_b   5.52053115
+_cell_length_c   5.52466890
+_cell_angle_alpha   90.50679664
+_cell_angle_beta   90.34110052
+_cell_angle_gamma   63.14505843
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Er(MnGe)2
+_chemical_formula_sum   'Er2 Mn4 Ge4'
+_cell_volume   164.93703934
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Er  Er0  1  0.09290283  0.52025110  0.45201883  1
+  Mn  Mn1  1  0.59292239  0.01859351  0.20085780  1
+  Ge  Ge2  1  0.85910881  0.13808337  0.45052138  1
+  Er  Er3  1  0.09437577  0.02101726  0.95234209  1
+  Mn  Mn4  1  0.59469926  0.02129948  0.69917607  1
+  Mn  Mn5  1  0.59369987  0.51874304  0.70087433  1
+  Ge  Ge6  1  0.32903090  0.90166378  0.45297211  1
+  Mn  Mn7  1  0.59346968  0.51861030  0.20281871  1
+  Ge  Ge8  1  0.32965991  0.40094274  0.94990820  1
+  Ge  Ge9  1  0.85876399  0.63848722  0.95062560  1

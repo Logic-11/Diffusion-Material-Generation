@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_Li3Fe2Cu(SbO5)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.38596517
+_cell_length_b   5.57635254
+_cell_length_c   8.10825748
+_cell_angle_alpha   111.87758708
+_cell_angle_beta   112.81438936
+_cell_angle_gamma   74.66400271
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li3Fe2Cu(SbO5)2
+_chemical_formula_sum   'Li3 Fe2 Cu1 Sb2 O10'
+_cell_volume   206.24603878
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.93826765  0.69141811  0.65945834  1
+  Fe  Fe1  1  0.32863635  0.46704432  0.19147925  1
+  Sb  Sb2  1  0.86454791  0.65410453  0.86349267  1
+  Li  Li3  1  0.30815756  0.48226896  0.68501210  1
+  Li  Li4  1  0.62905335  0.21406527  0.94027138  1
+  Fe  Fe5  1  0.10867451  0.03634039  0.77307683  1
+  O  O6  1  0.92126822  0.68728817  0.13595848  1
+  O  O7  1  0.23621698  0.39639467  0.90576369  1
+  O  O8  1  0.03100849  0.00929821  0.00700729  1
+  Li  Li9  1  0.84701419  0.65716338  0.38156521  1
+  O  O10  1  0.71999300  0.31150189  0.74462575  1
+  Sb  Sb11  1  0.08617247  0.03790079  0.28077504  1
+  Cu  Cu12  1  0.66302699  0.23311752  0.47094747  1
+  O  O13  1  0.48585317  0.85037416  0.81699771  1
+  O  O14  1  0.44445184  0.82975405  0.32285735  1
+  O  O15  1  0.02525274  0.03141838  0.50869185  1
+  O  O16  1  0.26466194  0.35738444  0.39506853  1
+  O  O17  1  0.72107857  0.27266812  0.24892898  1

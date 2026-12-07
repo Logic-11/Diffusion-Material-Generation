@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Zr2CuSbCl16
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.74388572
+_cell_length_b   9.00068835
+_cell_length_c   12.05271153
+_cell_angle_alpha   102.10222421
+_cell_angle_beta   100.47867581
+_cell_angle_gamma   78.72294914
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Zr2CuSbCl16
+_chemical_formula_sum   'Zr2 Cu1 Sb1 Cl16'
+_cell_volume   796.80796324
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cl  Cl0  1  0.78761649  0.17343430  0.88177311  1
+  Sb  Sb1  1  0.83826607  0.63841665  0.55543643  1
+  Cl  Cl2  1  0.31938788  0.14507905  0.85807759  1
+  Cl  Cl3  1  0.55763757  0.17619987  0.51799351  1
+  Cl  Cl4  1  0.43992445  0.48540589  0.77838010  1
+  Cl  Cl5  1  0.75799692  0.71251953  0.36045766  1
+  Zr  Zr6  1  0.51398301  0.31784114  0.90357906  1
+  Cl  Cl7  1  0.58503395  0.79830509  0.63798940  1
+  Cl  Cl8  1  0.74112409  0.81287318  0.04583279  1
+  Cu  Cu9  1  0.95730442  0.72654861  0.95511353  1
+  Zr  Zr10  1  0.26472318  0.19173387  0.37309405  1
+  Cl  Cl11  1  0.98084080  0.22494489  0.22702798  1
+  Cl  Cl12  1  0.27436393  0.47901282  0.39801988  1
+  Cl  Cl13  1  0.04050212  0.82699054  0.63635576  1
+  Cl  Cl14  1  0.93901116  0.53726345  0.81075537  1
+  Cl  Cl15  1  0.51952720  0.46154636  0.09162337  1
+  Cl  Cl16  1  0.45263728  0.13658793  0.22559573  1
+  Cl  Cl17  1  0.18716036  0.83041883  0.99916804  1
+  Cl  Cl18  1  0.23605211  0.91522092  0.35232767  1
+  Cl  Cl19  1  0.08565213  0.24604863  0.53147233  1

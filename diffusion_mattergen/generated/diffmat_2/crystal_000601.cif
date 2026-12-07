@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_LiMgCo6OF11
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.23942091
+_cell_length_b   5.63963374
+_cell_length_c   7.64063668
+_cell_angle_alpha   85.11300113
+_cell_angle_beta   90.53876252
+_cell_angle_gamma   91.76033280
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiMgCo6OF11
+_chemical_formula_sum   'Li1 Mg1 Co6 O1 F11'
+_cell_volume   224.83657553
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  F  F0  1  0.70335221  0.24527720  0.36775863  1
+  O  O1  1  0.23869471  0.00558490  0.55317199  1
+  Co  Co2  1  0.87627995  0.56729752  0.29232848  1
+  Li  Li3  1  0.86202186  0.00813832  0.02766113  1
+  Co  Co4  1  0.36484078  0.68813592  0.58832937  1
+  Co  Co5  1  0.87643915  0.56612313  0.79760146  1
+  F  F6  1  0.05309113  0.88487595  0.22089264  1
+  F  F7  1  0.57160807  0.74840850  0.37204576  1
+  F  F8  1  0.21237876  0.72460312  0.86861479  1
+  Co  Co9  1  0.37430698  0.06116481  0.78856874  1
+  F  F10  1  0.05224468  0.24534455  0.87355101  1
+  F  F11  1  0.71907264  0.60643601  0.04004965  1
+  F  F12  1  0.70951736  0.88886207  0.71971297  1
+  Mg  Mg13  1  0.90943724  0.12986004  0.56553680  1
+  Co  Co14  1  0.36917621  0.06488981  0.30542699  1
+  F  F15  1  0.53740978  0.40986857  0.73119777  1
+  F  F16  1  0.51582295  0.11099561  0.03999982  1
+  Co  Co17  1  0.37896684  0.44396347  0.99671268  1
+  F  F18  1  0.02268820  0.50995159  0.55101854  1
+  F  F19  1  0.18784070  0.38339335  0.21720542  1

@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_CaPPd
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.12019014
+_cell_length_b   4.09743883
+_cell_length_c   6.89502252
+_cell_angle_alpha   90.44745659
+_cell_angle_beta   90.53967886
+_cell_angle_gamma   90.26115227
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CaPPd
+_chemical_formula_sum   'Ca2 P2 Pd2'
+_cell_volume   116.39337415
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca  Ca0  1  0.21924104  0.34112528  0.37198156  1
+  Ca  Ca1  1  0.72117215  0.84333986  0.02884069  1
+  Pd  Pd2  1  0.71943766  0.34502265  0.70218426  1
+  P  P3  1  0.21879953  0.34250796  0.93166459  1
+  Pd  Pd4  1  0.21888296  0.84099889  0.70263457  1
+  P  P5  1  0.71896470  0.84410626  0.47239676  1

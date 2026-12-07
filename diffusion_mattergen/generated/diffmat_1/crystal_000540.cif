@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Sr3In5As2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.64388842
+_cell_length_b   4.62926868
+_cell_length_c   13.80929513
+_cell_angle_alpha   89.88036839
+_cell_angle_beta   89.89769943
+_cell_angle_gamma   90.02251242
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sr3In5As2
+_chemical_formula_sum   'Sr3 In5 As2'
+_cell_volume   296.86842043
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  In  In0  1  0.38172728  0.79074901  0.38195828  1
+  As  As1  1  0.38165537  0.29238793  0.91694027  1
+  Sr  Sr2  1  0.38154554  0.29086393  0.57544041  1
+  In  In3  1  0.88188457  0.79287297  0.22894681  1
+  Sr  Sr4  1  0.88296556  0.79188269  0.97426993  1
+  In  In5  1  0.88148624  0.28969097  0.77535230  1
+  Sr  Sr6  1  0.38229841  0.29249337  0.17295702  1
+  In  In7  1  0.38172776  0.78991371  0.78102607  1
+  In  In8  1  0.88251865  0.29207903  0.37877098  1
+  As  As9  1  0.88184685  0.78984219  0.64559662  1

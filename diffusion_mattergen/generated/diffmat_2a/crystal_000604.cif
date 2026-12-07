@@ -1,0 +1,37 @@
+# generated using pymatgen
+data_Rb2Ag2BiCl6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.63755438
+_cell_length_b   7.69167220
+_cell_length_c   7.72573277
+_cell_angle_alpha   60.73887695
+_cell_angle_beta   60.81103992
+_cell_angle_gamma   60.84440858
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Rb2Ag2BiCl6
+_chemical_formula_sum   'Rb2 Ag2 Bi1 Cl6'
+_cell_volume   326.69878530
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cl  Cl0  1  0.02195634  0.08290540  0.04294734  1
+  Rb  Rb1  1  0.97542316  0.62573004  0.58074480  1
+  Cl  Cl2  1  0.02886974  0.08560392  0.54177833  1
+  Cl  Cl3  1  0.52449167  0.08152287  0.54193002  1
+  Rb  Rb4  1  0.58212292  0.03772020  0.00471372  1
+  Ag  Ag5  1  0.27765378  0.83273405  0.79202145  1
+  Bi  Bi6  1  0.77592379  0.33205554  0.29217425  1
+  Cl  Cl7  1  0.02572445  0.58421296  0.04233617  1
+  Cl  Cl8  1  0.52671373  0.58403873  0.54007840  1
+  Cl  Cl9  1  0.52220255  0.58060026  0.04278897  1
+  Ag  Ag10  1  0.27339980  0.33598888  0.29117790  1

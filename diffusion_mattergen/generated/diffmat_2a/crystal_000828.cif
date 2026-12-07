@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Sr3VO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.80751081
+_cell_length_b   6.18322467
+_cell_length_c   7.27539220
+_cell_angle_alpha   99.17232952
+_cell_angle_beta   75.77908499
+_cell_angle_gamma   89.89544020
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sr3VO6
+_chemical_formula_sum   'Sr3 V1 O6'
+_cell_volume   163.76011477
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr  Sr0  1  0.12439823  0.63395935  0.09209644  1
+  Sr  Sr1  1  0.85734016  0.54106331  0.62135369  1
+  Sr  Sr2  1  0.23030569  0.11935589  0.89750695  1
+  V  V3  1  0.68864137  0.08970612  0.34763694  1
+  O  O4  1  0.27706203  0.74204820  0.77041912  1
+  O  O5  1  0.62046671  0.94873500  0.12099131  1
+  O  O6  1  0.40077204  0.23500748  0.56253707  1
+  O  O7  1  0.97466528  0.30322686  0.27285725  1
+  O  O8  1  0.88860112  0.86956638  0.41922012  1
+  O  O9  1  0.70183408  0.39318228  0.93002236  1

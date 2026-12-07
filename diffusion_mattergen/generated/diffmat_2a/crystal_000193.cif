@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_MgNb3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   2.93358596
+_cell_length_b   2.92548378
+_cell_length_c   9.53438171
+_cell_angle_alpha   89.81076333
+_cell_angle_beta   89.73025022
+_cell_angle_gamma   107.30522715
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   MgNb3
+_chemical_formula_sum   'Mg1 Nb3'
+_cell_volume   78.11981426
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Nb  Nb0  1  0.52659178  0.42265913  0.53087372  1
+  Nb  Nb1  1  0.52452075  0.42183027  0.04317644  1
+  Nb  Nb2  1  0.02555286  0.92061263  0.28775975  1
+  Mg  Mg3  1  0.02755414  0.92265487  0.78630441  1

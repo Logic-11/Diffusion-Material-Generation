@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_Be5Si
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.32504691
+_cell_length_b   3.32789853
+_cell_length_c   5.28845462
+_cell_angle_alpha   109.09673881
+_cell_angle_beta   90.29976576
+_cell_angle_gamma   90.65572746
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Be5Si
+_chemical_formula_sum   'Be5 Si1'
+_cell_volume   55.29240545
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Be  Be0  1  0.87691182  0.08424751  0.10440084  1
+  Be  Be1  1  0.37751183  0.92323428  0.78198290  1
+  Si  Si2  1  0.87772644  0.75310022  0.44142503  1
+  Be  Be3  1  0.37646544  0.58210617  0.10240754  1
+  Be  Be4  1  0.37725988  0.25351954  0.44144714  1
+  Be  Be5  1  0.87733567  0.42280394  0.78121483  1

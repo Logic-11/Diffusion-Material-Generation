@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Eu2In
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.67482522
+_cell_length_b   7.19984583
+_cell_length_c   9.82738721
+_cell_angle_alpha   90.04347531
+_cell_angle_beta   90.56794515
+_cell_angle_gamma   90.06034052
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Eu2In
+_chemical_formula_sum   'Eu8 In4'
+_cell_volume   401.50600888
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Eu  Eu0  1  0.06593589  0.92215884  0.65692073  1
+  Eu  Eu1  1  0.06385189  0.41792634  0.32554847  1
+  Eu  Eu2  1  0.06214792  0.66762763  0.99146438  1
+  Eu  Eu3  1  0.56548238  0.41794580  0.82589126  1
+  In  In4  1  0.56291747  0.91903847  0.82320362  1
+  Eu  Eu5  1  0.56095946  0.91778302  0.15592764  1
+  Eu  Eu6  1  0.06230176  0.16777879  0.99170947  1
+  Eu  Eu7  1  0.56314051  0.16965641  0.49075374  1
+  In  In8  1  0.06309571  0.91755301  0.32374603  1
+  In  In9  1  0.56469548  0.42052484  0.15963662  1
+  Eu  Eu10  1  0.56289268  0.67053145  0.49209756  1
+  In  In11  1  0.06534165  0.42065942  0.65853953  1

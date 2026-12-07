@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_Zr3SnTe4Ru
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.06183541
+_cell_length_b   4.06157304
+_cell_length_c   16.22719819
+_cell_angle_alpha   89.94445783
+_cell_angle_beta   89.94580271
+_cell_angle_gamma   59.82742030
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Zr3SnTe4Ru
+_chemical_formula_sum   'Zr3 Sn1 Te4 Ru1'
+_cell_volume   231.43690693
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ru  Ru0  1  0.48233441  0.11925666  0.14429188  1
+  Zr  Zr1  1  0.47573909  0.12541549  0.78236860  1
+  Zr  Zr2  1  0.14420116  0.79028976  0.57064605  1
+  Te  Te3  1  0.14165875  0.79047614  0.88761503  1
+  Te  Te4  1  0.81508589  0.45201346  0.06459641  1
+  Te  Te5  1  0.81294787  0.45085582  0.44947755  1
+  Sn  Sn6  1  0.14758126  0.78781682  0.22908986  1
+  Zr  Zr7  1  0.48086464  0.12033012  0.34160185  1
+  Te  Te8  1  0.80729347  0.45717540  0.68206418  1

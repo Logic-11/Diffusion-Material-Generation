@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_RbAsPd
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.29395753
+_cell_length_b   6.82888293
+_cell_length_c   6.82822528
+_cell_angle_alpha   66.62470067
+_cell_angle_beta   71.74924634
+_cell_angle_gamma   71.73317981
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   RbAsPd
+_chemical_formula_sum   'Rb2 As2 Pd2'
+_cell_volume   170.38482530
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb  Rb0  1  0.70986104  0.84642076  0.65364993  1
+  Rb  Rb1  1  0.20881772  0.34745055  0.15392815  1
+  Pd  Pd2  1  0.46081606  0.43147656  0.57182324  1
+  Pd  Pd3  1  0.95926571  0.92746156  0.07047048  1
+  As  As4  1  0.45730835  0.76441747  0.23865351  1
+  As  As5  1  0.96028429  0.26207009  0.73935980  1

@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Ba3Eu2(MoO4)3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.83134514
+_cell_length_b   7.40298926
+_cell_length_c   7.50303208
+_cell_angle_alpha   94.31224908
+_cell_angle_beta   89.33826892
+_cell_angle_gamma   89.22386559
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba3Eu2(MoO4)3
+_chemical_formula_sum   'Ba3 Eu2 Mo3 O12'
+_cell_volume   322.92905740
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.78496963  0.48825327  0.52516598  1
+  Ba  Ba1  1  0.52443480  0.27316496  0.24911588  1
+  Ba  Ba2  1  0.02320501  0.15370877  0.55047959  1
+  Eu  Eu3  1  0.52377588  0.52023304  0.79504871  1
+  O  O4  1  0.78542972  0.79876494  0.73727030  1
+  Mo  Mo5  1  0.02400196  0.66267067  0.57439625  1
+  O  O6  1  0.02845326  0.81318456  0.37901959  1
+  Ba  Ba7  1  0.52521509  0.75783294  0.33693889  1
+  Mo  Mo8  1  0.02364395  0.36767179  0.01256799  1
+  Mo  Mo9  1  0.52316427  0.01639598  0.79569900  1
+  O  O10  1  0.01950323  0.20818850  0.19172366  1
+  O  O11  1  0.77711773  0.23986146  0.85592318  1
+  O  O12  1  0.25330612  0.79727608  0.74285239  1
+  Eu  Eu13  1  0.02366318  0.85322273  0.03666219  1
+  O  O14  1  0.25935099  0.55339879  0.06611226  1
+  O  O15  1  0.52152574  0.94975621  0.05719449  1
+  O  O16  1  0.26504579  0.48865914  0.52498507  1
+  O  O17  1  0.78747886  0.55312693  0.06338043  1
+  O  O18  1  0.27141428  0.24251942  0.85860831  1
+  O  O19  1  0.52125263  0.07804939  0.53453457  1

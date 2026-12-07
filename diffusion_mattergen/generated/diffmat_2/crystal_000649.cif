@@ -1,0 +1,31 @@
+# generated using pymatgen
+data_Ca(AlSi)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.15499145
+_cell_length_b   4.15348798
+_cell_length_c   6.89473293
+_cell_angle_alpha   89.86025944
+_cell_angle_beta   90.07571081
+_cell_angle_gamma   119.88517975
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ca(AlSi)2
+_chemical_formula_sum   'Ca1 Al2 Si2'
+_cell_volume   103.16471842
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Al  Al0  1  0.06916734  0.08679268  0.03972740  1
+  Si  Si1  1  0.40292552  0.75377285  0.13312694  1
+  Si  Si2  1  0.06886598  0.08745404  0.67059481  1
+  Al  Al3  1  0.40278301  0.75326586  0.76373208  1
+  Ca  Ca4  1  0.73780918  0.41901851  0.40142974  1

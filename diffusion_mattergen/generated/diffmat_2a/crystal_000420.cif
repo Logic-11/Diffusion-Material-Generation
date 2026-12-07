@@ -1,0 +1,41 @@
+# generated using pymatgen
+data_Er4MgCrAgS8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.63606739
+_cell_length_b   7.92783189
+_cell_length_c   7.62182886
+_cell_angle_alpha   61.67860978
+_cell_angle_beta   59.92809692
+_cell_angle_gamma   61.88690162
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Er4MgCrAgS8
+_chemical_formula_sum   'Er4 Mg1 Cr1 Ag1 S8'
+_cell_volume   334.58666526
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cr  Cr0  1  0.03033549  0.52910042  0.41394773  1
+  Er  Er1  1  0.03011584  0.53113556  0.91281128  1
+  Er  Er2  1  0.53424621  0.51985663  0.91656733  1
+  Er  Er3  1  0.02823692  0.03153922  0.41355669  1
+  Ag  Ag4  1  0.67731816  0.08547700  0.05586518  1
+  Er  Er5  1  0.53067368  0.53258771  0.41187245  1
+  S  S6  1  0.26437283  0.76433182  0.17962503  1
+  S  S7  1  0.27976102  0.77764648  0.66375858  1
+  Mg  Mg8  1  0.38328791  0.96752298  0.77070189  1
+  S  S9  1  0.79625827  0.76455593  0.64767325  1
+  S  S10  1  0.81218100  0.73668373  0.19574805  1
+  S  S11  1  0.78190380  0.28941232  0.16381058  1
+  S  S12  1  0.79870993  0.30310160  0.63837540  1
+  S  S13  1  0.25666735  0.30226511  0.18101096  1
+  S  S14  1  0.25270563  0.32021439  0.63326436  1

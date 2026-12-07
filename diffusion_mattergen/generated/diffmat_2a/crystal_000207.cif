@@ -1,0 +1,39 @@
+# generated using pymatgen
+data_SmAl7Fe5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.85875490
+_cell_length_b   6.56240611
+_cell_length_c   6.66622281
+_cell_angle_alpha   82.53013469
+_cell_angle_beta   69.02139642
+_cell_angle_gamma   69.53095319
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SmAl7Fe5
+_chemical_formula_sum   'Sm1 Al7 Fe5'
+_cell_volume   185.93048458
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sm  Sm0  1  0.95577085  0.73697144  0.25783402  1
+  Al  Al1  1  0.67329985  0.51652861  0.01759824  1
+  Al  Al2  1  0.59104556  0.09845185  0.61774820  1
+  Fe  Fe3  1  0.95116049  0.74430341  0.75774777  1
+  Fe  Fe4  1  0.45785224  0.24320441  0.25671688  1
+  Al  Al5  1  0.95573974  0.25102296  0.25848591  1
+  Al  Al6  1  0.95217866  0.09660854  0.89928263  1
+  Al  Al7  1  0.43353131  0.51712692  0.49831724  1
+  Fe  Fe8  1  0.31097955  0.38779813  0.89951509  1
+  Al  Al9  1  0.46492502  0.96526092  0.02976500  1
+  Fe  Fe10  1  0.95227313  0.38753211  0.61842978  1
+  Al  Al11  1  0.23744507  0.96450555  0.48630935  1
+  Fe  Fe12  1  0.44969276  0.74419779  0.75912756  1

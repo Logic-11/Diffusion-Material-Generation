@@ -1,0 +1,37 @@
+# generated using pymatgen
+data_CaReBi2O7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.82747585
+_cell_length_b   3.81428449
+_cell_length_c   10.56264232
+_cell_angle_alpha   89.98038799
+_cell_angle_beta   89.96051310
+_cell_angle_gamma   89.98174436
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CaReBi2O7
+_chemical_formula_sum   'Ca1 Re1 Bi2 O7'
+_cell_volume   154.20482550
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.39464527  0.91277486  0.49790904  1
+  O  O1  1  0.39456344  0.41131228  0.29577535  1
+  Ca  Ca2  1  0.89339757  0.91182226  0.66324985  1
+  O  O3  1  0.89409190  0.41210297  0.49852315  1
+  O  O4  1  0.89415622  0.41122690  0.07664777  1
+  Re  Re5  1  0.39416367  0.41092420  0.48056310  1
+  O  O6  1  0.39420420  0.91112131  0.07810731  1
+  O  O7  1  0.39457610  0.41213572  0.68070966  1
+  Bi  Bi8  1  0.89480430  0.91112208  0.18989907  1
+  Bi  Bi9  1  0.39302376  0.41218945  0.93951321  1
+  O  O10  1  0.89364427  0.91234845  0.87083554  1

@@ -1,0 +1,41 @@
+# generated using pymatgen
+data_Zr9(Si2N)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.59196382
+_cell_length_b   7.47340910
+_cell_length_c   7.92118128
+_cell_angle_alpha   93.77069991
+_cell_angle_beta   90.04895531
+_cell_angle_gamma   72.24370769
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Zr9(Si2N)2
+_chemical_formula_sum   'Zr9 Si4 N2'
+_cell_volume   258.27331001
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Zr  Zr0  1  0.33488810  0.74834257  0.58457971  1
+  Zr  Zr1  1  0.83122665  0.75559527  0.28488860  1
+  Zr  Zr2  1  0.68609375  0.04425243  0.59872460  1
+  Zr  Zr3  1  0.01012309  0.40277520  0.51139343  1
+  Zr  Zr4  1  0.10143155  0.21105874  0.83746910  1
+  Zr  Zr5  1  0.44429696  0.53283083  0.10627594  1
+  N  N6  1  0.17437640  0.06909586  0.57606089  1
+  Zr  Zr7  1  0.66552806  0.08003866  0.02354911  1
+  Si  Si8  1  0.50151253  0.41445649  0.75965190  1
+  Zr  Zr9  1  0.87495869  0.66761339  0.84234720  1
+  N  N10  1  0.84990537  0.72148526  0.56914413  1
+  Si  Si11  1  0.01867426  0.37907243  0.14500324  1
+  Zr  Zr12  1  0.19218482  0.03447251  0.29011911  1
+  Si  Si13  1  0.57786751  0.26359299  0.33912927  1
+  Si  Si14  1  0.27946949  0.85884762  0.97265255  1

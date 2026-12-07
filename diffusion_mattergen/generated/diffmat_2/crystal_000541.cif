@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_Sb7S9Br2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.86632451
+_cell_length_b   8.58328849
+_cell_length_c   14.79690716
+_cell_angle_alpha   83.49900601
+_cell_angle_beta   89.06189929
+_cell_angle_gamma   89.86365580
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sb7S9Br2
+_chemical_formula_sum   'Sb7 S9 Br2'
+_cell_volume   487.82393934
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sb  Sb0  1  0.66031599  0.28634661  0.02367421  1
+  Br  Br1  1  0.65809846  0.76298124  0.81865019  1
+  Sb  Sb2  1  0.16166776  0.63346744  0.30602545  1
+  Sb  Sb3  1  0.66513956  0.83014458  0.49920279  1
+  Sb  Sb4  1  0.16648072  0.38316527  0.56839788  1
+  S  S5  1  0.16215241  0.07545114  0.41396618  1
+  Sb  Sb6  1  0.16111249  0.85594344  0.03265411  1
+  S  S7  1  0.65956354  0.70090449  0.11317050  1
+  Sb  Sb8  1  0.66163677  0.21187936  0.30501917  1
+  S  S9  1  0.16228071  0.68241829  0.58950943  1
+  S  S10  1  0.65994924  0.45496354  0.40514296  1
+  S  S11  1  0.65926951  0.08127952  0.92759234  1
+  S  S12  1  0.66076183  0.03757628  0.60827541  1
+  Sb  Sb13  1  0.15930438  0.00213519  0.74404871  1
+  Br  Br14  1  0.65753353  0.36715475  0.71431494  1
+  S  S15  1  0.16066727  0.40464395  0.21717271  1
+  S  S16  1  0.15847416  0.05793808  0.13688612  1
+  S  S17  1  0.15799616  0.43847710  0.94786203  1

@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_LiEu2Si3O10
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.70050127
+_cell_length_b   5.37086032
+_cell_length_c   6.34152524
+_cell_angle_alpha   104.23866673
+_cell_angle_beta   90.28977643
+_cell_angle_gamma   99.64779703
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiEu2Si3O10
+_chemical_formula_sum   'Li1 Eu2 Si3 O10'
+_cell_volume   217.82000416
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.69228125  0.92046559  0.23743176  1
+  Si  Si1  1  0.17121872  0.62847197  0.43348405  1
+  O  O2  1  0.79493004  0.07282718  0.74677616  1
+  Li  Li3  1  0.69518781  0.76151299  0.54865980  1
+  O  O4  1  0.27619839  0.52202886  0.21064448  1
+  O  O5  1  0.47433516  0.21942207  0.94336838  1
+  Si  Si6  1  0.65984845  0.30718440  0.80952394  1
+  O  O7  1  0.94305724  0.66962546  0.36949241  1
+  Si  Si8  1  0.88617909  0.78915513  0.16375880  1
+  O  O9  1  0.08247757  0.96531826  0.10245166  1
+  O  O10  1  0.60266823  0.42216960  0.60790837  1
+  Eu  Eu11  1  0.41439348  0.15437393  0.30344716  1
+  O  O12  1  0.83438385  0.52684903  0.96749479  1
+  O  O13  1  0.28121892  0.90927792  0.55675954  1
+  Eu  Eu14  1  0.13427642  0.22130989  0.84637630  1
+  O  O15  1  0.16339268  0.41273305  0.57084197  1

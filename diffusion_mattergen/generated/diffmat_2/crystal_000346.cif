@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_Al2Mo
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.69816659
+_cell_length_b   4.90583312
+_cell_length_c   5.64176826
+_cell_angle_alpha   107.99811822
+_cell_angle_beta   89.89735472
+_cell_angle_gamma   112.02498769
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Al2Mo
+_chemical_formula_sum   'Al4 Mo2'
+_cell_volume   89.48459625
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Al  Al0  1  0.32363880  0.20223050  0.49569964  1
+  Al  Al1  1  0.65293157  0.86236620  0.66982198  1
+  Al  Al2  1  0.65417075  0.86283588  0.16979930  1
+  Al  Al3  1  0.98416841  0.52239931  0.84390652  1
+  Mo  Mo4  1  0.30671957  0.17006940  0.98144794  1
+  Mo  Mo5  1  0.99978071  0.55504882  0.35802484  1

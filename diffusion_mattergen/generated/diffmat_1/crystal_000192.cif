@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_K2Li3ClOF2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.75916770
+_cell_length_b   7.00409795
+_cell_length_c   6.17522543
+_cell_angle_alpha   91.03603530
+_cell_angle_beta   107.97353487
+_cell_angle_gamma   74.29397047
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   K2Li3ClOF2
+_chemical_formula_sum   'K2 Li3 Cl1 O1 F2'
+_cell_volume   148.50131872
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K  K0  1  0.57337499  0.29834560  0.09306867  1
+  Li  Li1  1  0.35887912  0.18739492  0.55719399  1
+  F  F2  1  0.91799992  0.18656364  0.67187631  1
+  K  K3  1  0.15840830  0.80141008  0.76770252  1
+  Cl  Cl4  1  0.37493789  0.90690702  0.30703887  1
+  Li  Li5  1  0.94665867  0.67932463  0.22199383  1
+  F  F6  1  0.17424795  0.46779019  0.46611288  1
+  O  O7  1  0.85991478  0.56913668  0.93813139  1
+  Li  Li8  1  0.76616800  0.46002492  0.64303172  1

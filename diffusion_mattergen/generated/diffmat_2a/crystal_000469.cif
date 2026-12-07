@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_LiCaPrO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.14932795
+_cell_length_b   6.00105686
+_cell_length_c   7.86765116
+_cell_angle_alpha   81.49523108
+_cell_angle_beta   102.07100803
+_cell_angle_gamma   99.03854807
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiCaPrO3
+_chemical_formula_sum   'Li3 Ca3 Pr3 O9'
+_cell_volume   278.39436880
+_cell_formula_units_Z   3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Pr  Pr0  1  0.50407261  0.27950358  0.77343154  1
+  O  O1  1  0.24490583  0.85493296  0.15240328  1
+  O  O2  1  0.04181007  0.29802644  0.26371956  1
+  Ca  Ca3  1  0.17826073  0.95128375  0.43281105  1
+  Li  Li4  1  0.79382086  0.83830327  0.70336258  1
+  O  O5  1  0.45788145  0.39820513  0.03798947  1
+  Li  Li6  1  0.35191375  0.74713945  0.90408635  1
+  Ca  Ca7  1  0.05963727  0.16444908  0.98669732  1
+  Pr  Pr8  1  0.41239402  0.52895397  0.30340824  1
+  Ca  Ca9  1  0.85793179  0.63270640  0.08506510  1
+  O  O10  1  0.11413920  0.07393919  0.69850421  1
+  Li  Li11  1  0.56630361  0.06053615  0.15817006  1
+  O  O12  1  0.33179000  0.60697114  0.57905221  1
+  O  O13  1  0.87544012  0.49995133  0.81193858  1
+  O  O14  1  0.55128348  0.19917043  0.48905849  1
+  Pr  Pr15  1  0.94744653  0.39090371  0.54007238  1
+  O  O16  1  0.81184012  0.71047622  0.36245954  1
+  O  O17  1  0.68311107  0.95191115  0.92736334  1

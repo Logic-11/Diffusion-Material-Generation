@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Er2MgS3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.82599718
+_cell_length_b   6.62261427
+_cell_length_c   10.02460541
+_cell_angle_alpha   109.62156602
+_cell_angle_beta   101.27547105
+_cell_angle_gamma   90.18126243
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Er2MgS3
+_chemical_formula_sum   'Er4 Mg2 S6'
+_cell_volume   233.98463597
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Er  Er0  1  0.24624561  0.78934145  0.68481022  1
+  Mg  Mg1  1  0.58794421  0.79381490  0.35935351  1
+  Er  Er2  1  0.92553931  0.79945982  0.03926692  1
+  Mg  Mg3  1  0.08730378  0.29394296  0.36144260  1
+  Er  Er4  1  0.75131637  0.29064944  0.69034261  1
+  S  S5  1  0.66584229  0.54225111  0.51912791  1
+  S  S6  1  0.50928730  0.05078020  0.20446801  1
+  Er  Er7  1  0.42305183  0.29752794  0.03370202  1
+  S  S8  1  0.83511937  0.04273184  0.85860646  1
+  S  S9  1  0.00945857  0.54690826  0.20404191  1
+  S  S10  1  0.16605105  0.04130673  0.52029014  1
+  S  S11  1  0.33669502  0.54534525  0.86249417  1

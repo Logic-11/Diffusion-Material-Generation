@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_DyTe3Mo2Se
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.10262572
+_cell_length_b   7.07786649
+_cell_length_c   7.99603164
+_cell_angle_alpha   89.93494628
+_cell_angle_beta   90.47008189
+_cell_angle_gamma   92.02374081
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   DyTe3Mo2Se
+_chemical_formula_sum   'Dy2 Te6 Mo4 Se2'
+_cell_volume   401.70761564
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Se  Se0  1  0.93778944  0.38262710  0.36628804  1
+  Dy  Dy1  1  0.09064312  0.63298404  0.62771821  1
+  Te  Te2  1  0.75942522  0.86650676  0.10122942  1
+  Te  Te3  1  0.41610640  0.37216353  0.62471747  1
+  Mo  Mo4  1  0.51198775  0.66242099  0.37563211  1
+  Mo  Mo5  1  0.56117696  0.63676459  0.85804021  1
+  Te  Te6  1  0.39397973  0.38695201  0.10718506  1
+  Te  Te7  1  0.89553446  0.39350420  0.87466925  1
+  Se  Se8  1  0.26074627  0.85467380  0.88102275  1
+  Te  Te9  1  0.74303055  0.86772496  0.62006998  1
+  Dy  Dy10  1  0.59225971  0.13839722  0.36136773  1
+  Te  Te11  1  0.23000120  0.89627767  0.36005470  1
+  Mo  Mo12  1  0.74399734  0.51177067  0.14224356  1
+  Mo  Mo13  1  0.09934013  0.63573712  0.11330792  1

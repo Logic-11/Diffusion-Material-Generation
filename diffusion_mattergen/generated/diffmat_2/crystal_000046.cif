@@ -1,0 +1,43 @@
+# generated using pymatgen
+data_K8As8H
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.48963464
+_cell_length_b   9.70564151
+_cell_length_c   8.55103858
+_cell_angle_alpha   88.73882436
+_cell_angle_beta   92.35939643
+_cell_angle_gamma   103.79603068
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   K8As8H
+_chemical_formula_sum   'K8 As8 H1'
+_cell_volume   522.57354041
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  As  As0  1  0.34090286  0.00892432  0.31307331  1
+  K  K1  1  0.38412449  0.65028632  0.31885538  1
+  K  K2  1  0.38656378  0.66923356  0.81996304  1
+  K  K3  1  0.89783216  0.16221964  0.31894681  1
+  As  As4  1  0.01354830  0.44718671  0.07370782  1
+  K  K5  1  0.46898404  0.28549832  0.57706755  1
+  K  K6  1  0.86836654  0.15520860  0.82930791  1
+  As  As7  1  0.55069864  0.93288374  0.52634215  1
+  As  As8  1  0.01631707  0.44231603  0.57479846  1
+  As  As9  1  0.51242578  0.94550782  0.08606142  1
+  As  As10  1  0.30510417  0.02995748  0.87359822  1
+  H  H11  1  0.42774135  0.97835183  0.69973475  1
+  As  As12  1  0.84209692  0.50819230  0.32798839  1
+  K  K13  1  0.47035825  0.31162798  0.08053767  1
+  As  As14  1  0.83824652  0.51616150  0.82320219  1
+  K  K15  1  0.98783714  0.80486482  0.57536441  1
+  K  K16  1  0.95762157  0.79571921  0.07888028  1

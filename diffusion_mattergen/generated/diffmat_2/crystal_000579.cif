@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_Na5Hg3Br10
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.52727871
+_cell_length_b   7.52429331
+_cell_length_c   11.36123216
+_cell_angle_alpha   111.95337909
+_cell_angle_beta   91.78532782
+_cell_angle_gamma   111.45757512
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na5Hg3Br10
+_chemical_formula_sum   'Na5 Hg3 Br10'
+_cell_volume   544.83590321
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Br  Br0  1  0.15133452  0.40963507  0.34506726  1
+  Br  Br1  1  0.31139854  0.33898640  0.96038383  1
+  Na  Na2  1  0.99738753  0.94392812  0.24706729  1
+  Br  Br3  1  0.62995541  0.89172089  0.34302434  1
+  Br  Br4  1  0.80033797  0.84645832  0.95756567  1
+  Na  Na5  1  0.49657840  0.44082984  0.74520683  1
+  Br  Br6  1  0.84049445  0.47667804  0.14647225  1
+  Na  Na7  1  0.93056250  0.30244899  0.53891474  1
+  Na  Na8  1  0.99727231  0.94153261  0.74450505  1
+  Br  Br9  1  0.35903567  0.99371070  0.14689282  1
+  Na  Na10  1  0.06212275  0.58383268  0.95296150  1
+  Br  Br11  1  0.74241662  0.18918410  0.74603778  1
+  Hg  Hg12  1  0.49695313  0.44805411  0.24739663  1
+  Br  Br13  1  0.19135644  0.04045844  0.53543580  1
+  Br  Br14  1  0.24888046  0.69373500  0.74448961  1
+  Br  Br15  1  0.68524647  0.54190487  0.52991056  1
+  Hg  Hg16  1  0.43231565  0.80484712  0.54363996  1
+  Hg  Hg17  1  0.56104004  0.07770493  0.94656920  1

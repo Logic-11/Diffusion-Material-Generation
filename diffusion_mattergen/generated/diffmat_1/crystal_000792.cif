@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Rb2NaGaCl6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.37846356
+_cell_length_b   7.37019792
+_cell_length_c   7.37518488
+_cell_angle_alpha   60.01130390
+_cell_angle_beta   60.03252949
+_cell_angle_gamma   59.98151366
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Rb2NaGaCl6
+_chemical_formula_sum   'Rb2 Na1 Ga1 Cl6'
+_cell_volume   283.65210365
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ga  Ga0  1  0.40507603  0.59549463  0.62269264  1
+  Rb  Rb1  1  0.65420604  0.84686428  0.87382454  1
+  Cl  Cl2  1  0.17339078  0.36489159  0.85200447  1
+  Cl  Cl3  1  0.63648897  0.82613391  0.39277083  1
+  Cl  Cl4  1  0.17582883  0.82560754  0.85360217  1
+  Cl  Cl5  1  0.17455298  0.82693285  0.39134651  1
+  Na  Na6  1  0.90368104  0.09339458  0.12228440  1
+  Cl  Cl7  1  0.63657427  0.36405715  0.39045915  1
+  Rb  Rb8  1  0.15556599  0.34582639  0.37263742  1
+  Cl  Cl9  1  0.63591081  0.36483076  0.85284126  1

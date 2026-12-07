@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_GaAg2F7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.87365876
+_cell_length_b   5.65637824
+_cell_length_c   5.87536333
+_cell_angle_alpha   71.07562561
+_cell_angle_beta   74.84452875
+_cell_angle_gamma   70.78385195
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   GaAg2F7
+_chemical_formula_sum   'Ga1 Ag2 F7'
+_cell_volume   171.72713395
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  F  F0  1  0.72073185  0.41213548  0.88528001  1
+  Ag  Ag1  1  0.88472241  0.61919093  0.05298494  1
+  Ag  Ag2  1  0.25511533  0.89869714  0.42158553  1
+  F  F3  1  0.07067682  0.75914103  0.23612025  1
+  F  F4  1  0.62938964  0.49701840  0.43593240  1
+  F  F5  1  0.42057693  0.10425028  0.58813250  1
+  Ga  Ga6  1  0.57045084  0.25774208  0.73753411  1
+  F  F7  1  0.87174535  0.01652250  0.67786032  1
+  F  F8  1  0.51164752  0.01903313  0.03848301  1
+  F  F9  1  0.26926872  0.49903581  0.79727280  1

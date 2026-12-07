@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_MgCdAs2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.35742862
+_cell_length_b   4.36384893
+_cell_length_c   5.37119633
+_cell_angle_alpha   89.88433056
+_cell_angle_beta   90.05155288
+_cell_angle_gamma   105.25997150
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   MgCdAs2
+_chemical_formula_sum   'Mg1 Cd1 As2'
+_cell_volume   98.53285691
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mg  Mg0  1  0.15446573  0.88748175  0.49461743  1
+  As  As1  1  0.54397255  0.49786967  0.49655959  1
+  Cd  Cd2  1  0.66298163  0.38159889  0.99608052  1
+  As  As3  1  0.06178612  0.98347950  0.99326092  1

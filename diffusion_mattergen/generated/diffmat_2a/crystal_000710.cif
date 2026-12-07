@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Bi4Sb2TeSe4O
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.31066993
+_cell_length_b   4.13887486
+_cell_length_c   10.42590965
+_cell_angle_alpha   90.14639095
+_cell_angle_beta   90.17592251
+_cell_angle_gamma   89.98163909
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Bi4Sb2TeSe4O
+_chemical_formula_sum   'Bi4 Sb2 Te1 Se4 O1'
+_cell_volume   315.46409987
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Se  Se0  1  0.12138894  0.15672210  0.35100237  1
+  Se  Se1  1  0.62166047  0.65584022  0.35129899  1
+  Sb  Sb2  1  0.24493493  0.65546882  0.52990901  1
+  Bi  Bi3  1  0.65839976  0.65577799  0.81415170  1
+  Bi  Bi4  1  0.45773035  0.15712626  0.18349388  1
+  Se  Se5  1  0.44622687  0.15615660  0.66992122  1
+  Se  Se6  1  0.78373867  0.15636499  0.00779080  1
+  Bi  Bi7  1  0.81415737  0.15516993  0.53473282  1
+  Sb  Sb8  1  0.08240694  0.15651046  0.78812474  1
+  Bi  Bi9  1  0.94682187  0.65633768  0.17953643  1
+  O  O10  1  0.95704639  0.65555316  0.66499019  1
+  Te  Te11  1  0.28601030  0.65693259  0.99491173  1

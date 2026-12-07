@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Ba3BiPbO7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.83567754
+_cell_length_b   6.70915272
+_cell_length_c   9.65349732
+_cell_angle_alpha   98.97775478
+_cell_angle_beta   89.97281322
+_cell_angle_gamma   89.09617205
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba3BiPbO7
+_chemical_formula_sum   'Ba3 Bi1 Pb1 O7'
+_cell_volume   245.34945084
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba0  1  0.45797071  0.53472626  0.20460404  1
+  Pb  Pb1  1  0.95542598  0.29503796  0.87272269  1
+  Ba  Ba2  1  0.45910925  0.09584415  0.51412278  1
+  Ba  Ba3  1  0.45504659  0.79735565  0.86038619  1
+  O  O4  1  0.95603138  0.01676413  0.73050213  1
+  O  O5  1  0.45865744  0.71026844  0.56976789  1
+  O  O6  1  0.45796680  0.19740875  0.99444914  1
+  O  O7  1  0.95880997  0.80458581  0.35371581  1
+  O  O8  1  0.95522773  0.59133530  0.00502156  1
+  Bi  Bi9  1  0.96017778  0.61817986  0.51943052  1
+  O  O10  1  0.96512908  0.33355284  0.38212118  1
+  O  O11  1  0.45354739  0.38187116  0.76274121  1

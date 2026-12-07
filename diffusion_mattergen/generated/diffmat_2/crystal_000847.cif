@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_KCe3Cu5S7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.12169762
+_cell_length_b   6.74291525
+_cell_length_c   12.16282918
+_cell_angle_alpha   99.16534617
+_cell_angle_beta   88.29255966
+_cell_angle_gamma   93.67951465
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   KCe3Cu5S7
+_chemical_formula_sum   'K1 Ce3 Cu5 S7'
+_cell_volume   332.96309935
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ce  Ce0  1  0.73237765  0.90679002  0.03979700  1
+  S  S1  1  0.72493964  0.81282085  0.63627362  1
+  Ce  Ce2  1  0.73219502  0.48873803  0.74437052  1
+  S  S3  1  0.22718188  0.29663450  0.60326302  1
+  S  S4  1  0.24091399  0.73397416  0.39313668  1
+  K  K5  1  0.72896999  0.34313196  0.36134112  1
+  Cu  Cu6  1  0.96106362  0.48274726  0.98778230  1
+  Cu  Cu7  1  0.29681087  0.62287891  0.55842406  1
+  S  S8  1  0.73504269  0.19985394  0.89378148  1
+  Cu  Cu9  1  0.21967885  0.75280583  0.21122184  1
+  S  S10  1  0.71081120  0.59141058  0.15550770  1
+  S  S11  1  0.23168010  0.08615630  0.17368060  1
+  Cu  Cu12  1  0.46426427  0.30307904  0.06788318  1
+  S  S13  1  0.23315737  0.70071077  0.88927025  1
+  Ce  Ce14  1  0.23103780  0.00750554  0.76050395  1
+  Cu  Cu15  1  0.04486387  0.97819263  0.51567835  1

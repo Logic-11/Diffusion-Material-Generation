@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_ZnGeSb3As
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.33859034
+_cell_length_b   4.35391418
+_cell_length_c   10.50707052
+_cell_angle_alpha   89.93993458
+_cell_angle_beta   89.91024135
+_cell_angle_gamma   119.74995247
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ZnGeSb3As
+_chemical_formula_sum   'Zn1 Ge1 Sb3 As1'
+_cell_volume   172.31697346
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sb  Sb0  1  0.64594966  0.89403552  0.84606332  1
+  Sb  Sb1  1  0.31554857  0.22688760  0.51935220  1
+  Zn  Zn2  1  0.98247421  0.55943692  0.91973501  1
+  As  As3  1  0.31335765  0.22654301  0.26802325  1
+  Sb  Sb4  1  0.98127770  0.55990791  0.17192864  1
+  Ge  Ge5  1  0.64963287  0.89362866  0.60131896  1

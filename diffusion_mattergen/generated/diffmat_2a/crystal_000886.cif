@@ -1,0 +1,37 @@
+# generated using pymatgen
+data_In4O7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.50893407
+_cell_length_b   5.55821991
+_cell_length_c   5.52204965
+_cell_angle_alpha   98.66816238
+_cell_angle_beta   98.81382755
+_cell_angle_gamma   98.59171762
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   In4O7
+_chemical_formula_sum   'In4 O7'
+_cell_volume   162.58419423
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  In  In0  1  0.09582651  0.44380361  0.66393620  1
+  In  In1  1  0.99449712  0.10176177  0.10570154  1
+  In  In2  1  0.57098901  0.58084446  0.24844489  1
+  In  In3  1  0.43658116  0.00432539  0.76545268  1
+  O  O4  1  0.44637614  0.64793807  0.57773072  1
+  O  O5  1  0.20738265  0.11609840  0.45927203  1
+  O  O6  1  0.64041102  0.90698206  0.11273762  1
+  O  O7  1  0.79727709  0.21607147  0.78120887  1
+  O  O8  1  0.89806032  0.44632882  0.31019309  1
+  O  O9  1  0.10261714  0.80218476  0.86805344  1
+  O  O10  1  0.31486806  0.32197237  0.98340416  1

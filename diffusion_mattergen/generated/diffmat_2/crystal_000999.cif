@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_LiTiRh2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.25053197
+_cell_length_b   4.25085562
+_cell_length_c   4.25753347
+_cell_angle_alpha   60.08502924
+_cell_angle_beta   60.03390301
+_cell_angle_gamma   60.07391596
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiTiRh2
+_chemical_formula_sum   'Li1 Ti1 Rh2'
+_cell_volume   54.47469018
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ti  Ti0  1  0.61366040  0.01223946  0.28205949  1
+  Li  Li1  1  0.11627750  0.51136070  0.78324515  1
+  Rh  Rh2  1  0.36588010  0.76190919  0.03344281  1
+  Rh  Rh3  1  0.86566174  0.26124021  0.53333724  1

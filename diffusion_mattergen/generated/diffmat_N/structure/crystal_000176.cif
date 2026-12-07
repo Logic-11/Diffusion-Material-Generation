@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_KRb2Mg2H2C3O10
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.00887946
+_cell_length_b   6.33753258
+_cell_length_c   7.05928832
+_cell_angle_alpha   77.34816270
+_cell_angle_beta   77.11275216
+_cell_angle_gamma   84.95381377
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   KRb2Mg2H2C3O10
+_chemical_formula_sum   'K1 Rb2 Mg2 H2 C3 O10'
+_cell_volume   297.99392087
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  C  C0  1  0.65128016  0.19521713  0.99901408  1
+  C  C1  1  0.94763279  0.69880414  0.37769428  1
+  Mg  Mg2  1  0.27297854  0.97295225  0.07501462  1
+  Rb  Rb3  1  0.89810711  0.63027120  0.94713587  1
+  H  H4  1  0.21722755  0.92847872  0.52806592  1
+  O  O5  1  0.38317636  0.70221668  0.28754243  1
+  C  C6  1  0.26305529  0.02210876  0.62833697  1
+  O  O7  1  0.01911638  0.50786573  0.35190850  1
+  K  K8  1  0.44492480  0.53621715  0.71298051  1
+  Rb  Rb9  1  0.77186143  0.15119685  0.47442088  1
+  O  O10  1  0.59861988  0.32093018  0.13739274  1
+  O  O11  1  0.32948890  0.19976017  0.53380948  1
+  O  O12  1  0.75447804  0.27030537  0.83199590  1
+  O  O13  1  0.22685020  0.28590211  0.06559186  1
+  O  O14  1  0.58500922  0.00039828  0.01906084  1
+  O  O15  1  0.81708914  0.70995820  0.53876442  1
+  Mg  Mg16  1  0.30890667  0.40419006  0.26372540  1
+  O  O17  1  0.00224942  0.87292725  0.23942438  1
+  H  H18  1  0.51413149  0.74926692  0.29433900  1
+  O  O19  1  0.24692377  0.92571467  0.80489796  1

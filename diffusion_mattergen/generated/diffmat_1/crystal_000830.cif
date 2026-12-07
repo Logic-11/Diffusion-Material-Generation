@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_RbCa2As
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.41290214
+_cell_length_b   5.41624038
+_cell_length_c   5.41640417
+_cell_angle_alpha   60.01262701
+_cell_angle_beta   60.02514468
+_cell_angle_gamma   59.99738370
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   RbCa2As
+_chemical_formula_sum   'Rb1 Ca2 As1'
+_cell_volume   112.31544547
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca  Ca0  1  0.71029079  0.26849246  0.64308560  1
+  Rb  Rb1  1  0.95864588  0.51879269  0.89323688  1
+  Ca  Ca2  1  0.20934547  0.76900983  0.14399198  1
+  As  As3  1  0.46018314  0.01770785  0.39314827  1

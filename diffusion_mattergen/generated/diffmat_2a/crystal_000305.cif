@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_TlCd2Ag
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.07733756
+_cell_length_b   5.07856598
+_cell_length_c   5.07900089
+_cell_angle_alpha   60.04421710
+_cell_angle_beta   60.09271992
+_cell_angle_gamma   60.08889469
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   TlCd2Ag
+_chemical_formula_sum   'Tl1 Cd2 Ag1'
+_cell_volume   92.76421471
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ag  Ag0  1  0.19954669  0.67999876  0.36562207  1
+  Cd  Cd1  1  0.94886756  0.42919919  0.11569092  1
+  Cd  Cd2  1  0.44880828  0.92888880  0.61623132  1
+  Tl  Tl3  1  0.69953793  0.17901784  0.86617821  1

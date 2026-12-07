@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Ba2EuWO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.11278938
+_cell_length_b   6.10848250
+_cell_length_c   6.12804164
+_cell_angle_alpha   60.17018617
+_cell_angle_beta   60.26640965
+_cell_angle_gamma   60.11691983
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba2EuWO6
+_chemical_formula_sum   'Ba2 Eu1 W1 O6'
+_cell_volume   162.47584258
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.73485017  0.08087838  0.60061991  1
+  O  O1  1  0.19127651  0.62442935  0.60093468  1
+  Eu  Eu2  1  0.46307835  0.35312009  0.32875532  1
+  O  O3  1  0.73426896  0.08118405  0.05696402  1
+  Ba  Ba4  1  0.71240902  0.60302413  0.57904506  1
+  W  W5  1  0.96283889  0.85317361  0.82896775  1
+  Ba  Ba6  1  0.21297865  0.10288526  0.07838353  1
+  O  O7  1  0.73477453  0.62403607  0.05689627  1
+  O  O8  1  0.19094807  0.08134755  0.60054231  1
+  O  O9  1  0.19111913  0.62432390  0.05675087  1

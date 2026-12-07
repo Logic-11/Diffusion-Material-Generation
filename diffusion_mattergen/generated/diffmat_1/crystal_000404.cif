@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_TlBiCl3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.44758709
+_cell_length_b   7.55539489
+_cell_length_c   7.54171850
+_cell_angle_alpha   90.32211330
+_cell_angle_beta   90.05797674
+_cell_angle_gamma   90.08416496
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   TlBiCl3
+_chemical_formula_sum   'Tl2 Bi2 Cl6'
+_cell_volume   310.40171337
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Bi  Bi0  1  0.66099173  0.91240561  0.16811061  1
+  Bi  Bi1  1  0.66135466  0.41378614  0.66867250  1
+  Cl  Cl2  1  0.66083002  0.71491712  0.86667502  1
+  Cl  Cl3  1  0.16128875  0.41418114  0.66749603  1
+  Tl  Tl4  1  0.16165824  0.91397536  0.66975427  1
+  Tl  Tl5  1  0.16030182  0.41608199  0.17019191  1
+  Cl  Cl6  1  0.66269827  0.11162839  0.46991006  1
+  Cl  Cl7  1  0.16150512  0.90981489  0.16797090  1
+  Cl  Cl8  1  0.66028249  0.21363208  0.96877366  1
+  Cl  Cl9  1  0.66220224  0.61260849  0.36768031  1

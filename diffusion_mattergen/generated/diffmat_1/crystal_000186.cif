@@ -1,0 +1,37 @@
+# generated using pymatgen
+data_Fe7P4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.36335609
+_cell_length_b   5.46391229
+_cell_length_c   6.08740069
+_cell_angle_alpha   109.14658511
+_cell_angle_beta   112.32247898
+_cell_angle_gamma   84.99547400
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Fe7P4
+_chemical_formula_sum   'Fe7 P4'
+_cell_volume   126.71137083
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  P  P0  1  0.78982061  0.52116799  0.47844249  1
+  Fe  Fe1  1  0.20125552  0.81068122  0.77598989  1
+  Fe  Fe2  1  0.65106159  0.10738488  0.18269145  1
+  Fe  Fe3  1  0.36273167  0.55477589  0.10518575  1
+  Fe  Fe4  1  0.50966227  0.90088868  0.52267665  1
+  Fe  Fe5  1  0.99183589  0.22164257  0.67019856  1
+  Fe  Fe6  1  0.76918387  0.68187928  0.88978446  1
+  P  P7  1  0.96341115  0.80207753  0.33434561  1
+  P  P8  1  0.07019876  0.13521954  0.04392542  1
+  P  P9  1  0.56270391  0.28107971  0.82662290  1
+  Fe  Fe10  1  0.30291441  0.38334882  0.45196778  1

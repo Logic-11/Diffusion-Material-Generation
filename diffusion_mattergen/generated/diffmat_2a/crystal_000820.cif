@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_LiDyEr(CuS2)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.89996632
+_cell_length_b   5.44778966
+_cell_length_c   7.99787589
+_cell_angle_alpha   92.62876296
+_cell_angle_beta   89.72356096
+_cell_angle_gamma   89.79091489
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiDyEr(CuS2)2
+_chemical_formula_sum   'Li1 Dy1 Er1 Cu2 S4'
+_cell_volume   169.74237412
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  S  S0  1  0.81150937  0.66681486  0.57789642  1
+  S  S1  1  0.31069717  0.17476828  0.31057039  1
+  Er  Er2  1  0.80899405  0.18258400  0.05643694  1
+  Li  Li3  1  0.30905059  0.67596096  0.81134278  1
+  Dy  Dy4  1  0.80995721  0.17011261  0.56434804  1
+  S  S5  1  0.31060907  0.17554311  0.81281418  1
+  S  S6  1  0.80881685  0.68460089  0.04645713  1
+  Cu  Cu7  1  0.30877656  0.78440350  0.16476871  1
+  Cu  Cu8  1  0.31179973  0.56782115  0.45565939  1

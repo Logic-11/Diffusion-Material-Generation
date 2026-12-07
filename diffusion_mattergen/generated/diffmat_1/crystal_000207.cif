@@ -1,0 +1,39 @@
+# generated using pymatgen
+data_Sb4(Te2Ir)3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.28829890
+_cell_length_b   7.66221144
+_cell_length_c   10.45277636
+_cell_angle_alpha   89.65138286
+_cell_angle_beta   90.02995819
+_cell_angle_gamma   90.00102889
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sb4(Te2Ir)3
+_chemical_formula_sum   'Sb4 Te6 Ir3'
+_cell_volume   343.44938332
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Te  Te0  1  0.52278239  0.17027090  0.12374187  1
+  Te  Te1  1  0.52198756  0.43892559  0.40456492  1
+  Te  Te2  1  0.01957011  0.56878126  0.10587976  1
+  Sb  Sb3  1  0.52107656  0.49318418  0.90366811  1
+  Te  Te4  1  0.02215713  0.93721151  0.88692307  1
+  Sb  Sb5  1  0.52193999  0.80498540  0.23316166  1
+  Te  Te6  1  0.02279003  0.70040148  0.64634961  1
+  Sb  Sb7  1  0.02154695  0.99128735  0.39367649  1
+  Ir  Ir8  1  0.52315539  0.15384868  0.85966033  1
+  Sb  Sb9  1  0.02232134  0.32162905  0.73628300  1
+  Ir  Ir10  1  0.02231880  0.29889202  0.26512116  1
+  Te  Te11  1  0.52307612  0.09416160  0.60358256  1
+  Ir  Ir12  1  0.52425355  0.77784550  0.49128380  1

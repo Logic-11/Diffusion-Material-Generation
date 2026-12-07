@@ -1,0 +1,31 @@
+# generated using pymatgen
+data_Gd(InRh)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.95591052
+_cell_length_b   4.15712809
+_cell_length_c   6.84508107
+_cell_angle_alpha   107.59705290
+_cell_angle_beta   106.71007739
+_cell_angle_gamma   90.00036072
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Gd(InRh)2
+_chemical_formula_sum   'Gd1 In2 Rh2'
+_cell_volume   102.30328516
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  In  In0  1  0.98976570  0.25725621  0.30842736  1
+  In  In1  1  0.14769498  0.91312253  0.62069875  1
+  Rh  Rh2  1  0.64213359  0.41025415  0.61485559  1
+  Gd  Gd3  1  0.35633788  0.62198353  0.04031353  1
+  Rh  Rh4  1  0.78972608  0.05596270  0.90532619  1

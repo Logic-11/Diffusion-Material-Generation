@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Cs2KPrF6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.00537918
+_cell_length_b   7.01728803
+_cell_length_c   7.01740681
+_cell_angle_alpha   119.37668495
+_cell_angle_beta   90.86626475
+_cell_angle_gamma   118.80130034
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs2KPrF6
+_chemical_formula_sum   'Cs2 K1 Pr1 F6'
+_cell_volume   248.73082598
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  F  F0  1  0.85405946  0.90375197  0.72741693  1
+  Cs  Cs1  1  0.95531303  0.48785603  0.24692062  1
+  F  F2  1  0.41961521  0.97955471  0.68231028  1
+  Pr  Pr3  1  0.69776785  0.98051095  0.49616632  1
+  Cs  Cs4  1  0.43764338  0.47247171  0.74325424  1
+  F  F5  1  0.43139896  0.52014482  0.21975198  1
+  K  K6  1  0.19780849  0.98049265  0.99523598  1
+  F  F7  1  0.97547907  0.97909611  0.30734381  1
+  F  F8  1  0.54152024  0.05781475  0.26356739  1
+  F  F9  1  0.96733820  0.44206613  0.76996779  1

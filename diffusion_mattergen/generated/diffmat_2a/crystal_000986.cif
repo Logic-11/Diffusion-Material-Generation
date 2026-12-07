@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Cu4BiBr6N
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.61130165
+_cell_length_b   6.75927009
+_cell_length_c   8.75555019
+_cell_angle_alpha   98.31422587
+_cell_angle_beta   90.58481637
+_cell_angle_gamma   114.55682815
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cu4BiBr6N
+_chemical_formula_sum   'Cu4 Bi1 Br6 N1'
+_cell_volume   297.95830635
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cu  Cu0  1  0.19512549  0.17077096  0.71599489  1
+  Cu  Cu1  1  0.66312402  0.16970146  0.70230353  1
+  Cu  Cu2  1  0.35916141  0.36556014  0.04339046  1
+  Cu  Cu3  1  0.55620551  0.04785633  0.98011386  1
+  Bi  Bi4  1  0.12549728  0.58662558  0.33662382  1
+  N  N5  1  0.47616747  0.24949206  0.87693089  1
+  Br  Br6  1  0.93477327  0.14866172  0.16555476  1
+  Br  Br7  1  0.62039089  0.56363428  0.30309981  1
+  Br  Br8  1  0.21636182  0.69367808  0.03148866  1
+  Br  Br9  1  0.77367395  0.87263787  0.75196481  1
+  Br  Br10  1  0.06900963  0.44921777  0.63111579  1
+  Br  Br11  1  0.35259569  0.02912955  0.47367954  1

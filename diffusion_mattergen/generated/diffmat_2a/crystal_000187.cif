@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_ZrTi4Nb(CuSi2)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.71702602
+_cell_length_b   5.11860381
+_cell_length_c   10.01249378
+_cell_angle_alpha   97.14781081
+_cell_angle_beta   89.95647874
+_cell_angle_gamma   89.97490935
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ZrTi4Nb(CuSi2)2
+_chemical_formula_sum   'Zr1 Ti4 Nb1 Cu2 Si4'
+_cell_volume   189.01699942
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ti  Ti0  1  0.37788376  0.01450712  0.95637560  1
+  Cu  Cu1  1  0.87884557  0.72730249  0.81922776  1
+  Si  Si2  1  0.37826192  0.32582393  0.20377180  1
+  Ti  Ti3  1  0.37762728  0.67701823  0.62930840  1
+  Ti  Ti4  1  0.87909532  0.53039795  0.05710492  1
+  Nb  Nb5  1  0.87955064  0.20013835  0.72872972  1
+  Zr  Zr6  1  0.37836331  0.83699453  0.29648963  1
+  Cu  Cu7  1  0.87800992  0.05352654  0.14004101  1
+  Si  Si8  1  0.37831736  0.48539114  0.87424791  1
+  Si  Si9  1  0.37882453  0.17393437  0.54098719  1
+  Ti  Ti10  1  0.87855864  0.35836983  0.39512765  1
+  Si  Si11  1  0.87865341  0.86480850  0.49154711  1

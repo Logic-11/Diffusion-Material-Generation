@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_SiH5O4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.80043391
+_cell_length_b   4.60418307
+_cell_length_c   4.58704831
+_cell_angle_alpha   100.42790782
+_cell_angle_beta   76.84698484
+_cell_angle_gamma   78.12229123
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SiH5O4
+_chemical_formula_sum   'Si1 H5 O4'
+_cell_volume   93.80786936
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.37782478  0.50414544  0.90548331  1
+  H  H1  1  0.56903434  0.95316392  0.31344885  1
+  H  H2  1  0.28364736  0.47475564  0.72263306  1
+  H  H3  1  0.52541900  0.31140620  0.91349787  1
+  O  O4  1  0.93120927  0.02928932  0.13453875  1
+  O  O5  1  0.37306839  0.93517703  0.40238461  1
+  H  H6  1  0.80580032  0.68176079  0.64903563  1
+  H  H7  1  0.93807977  0.23934075  0.22405638  1
+  O  O8  1  0.98805946  0.60079235  0.47037566  1
+  Si  Si9  1  0.16866463  0.78287888  0.23853798  1

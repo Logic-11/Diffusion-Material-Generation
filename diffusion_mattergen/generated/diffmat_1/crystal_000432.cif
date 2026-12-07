@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_TlCr2HgSe6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.37841304
+_cell_length_b   6.36664767
+_cell_length_c   7.52989483
+_cell_angle_alpha   76.71709816
+_cell_angle_beta   84.76010220
+_cell_angle_gamma   61.20751907
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   TlCr2HgSe6
+_chemical_formula_sum   'Tl1 Cr2 Hg1 Se6'
+_cell_volume   260.74229717
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cr  Cr0  1  0.10315307  0.51627201  0.42730629  1
+  Se  Se1  1  0.43722865  0.53023797  0.23165204  1
+  Tl  Tl2  1  0.17625324  0.98038667  0.93129396  1
+  Se  Se3  1  0.05583042  0.29102081  0.22385463  1
+  Se  Se4  1  0.06939991  0.78481978  0.62896031  1
+  Hg  Hg5  1  0.43218017  0.85194796  0.42973453  1
+  Se  Se6  1  0.44774491  0.16221039  0.62704062  1
+  Cr  Cr7  1  0.77620614  0.18077530  0.42793068  1
+  Se  Se8  1  0.79560930  0.90813309  0.22632073  1
+  Se  Se9  1  0.81105459  0.42306507  0.63208991  1

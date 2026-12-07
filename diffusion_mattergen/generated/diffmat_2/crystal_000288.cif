@@ -1,0 +1,33 @@
+# generated using pymatgen
+data_Zr2SO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.09129686
+_cell_length_b   3.63493944
+_cell_length_c   7.06096292
+_cell_angle_alpha   90.31135085
+_cell_angle_beta   90.56888266
+_cell_angle_gamma   90.05243985
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Zr2SO4
+_chemical_formula_sum   'Zr2 S1 O4'
+_cell_volume   105.00115603
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.05746309  0.24966894  0.80420321  1
+  O  O1  1  0.56170416  0.75205123  0.94141740  1
+  O  O2  1  0.06315742  0.75319624  0.62843513  1
+  Zr  Zr3  1  0.06215966  0.75310642  0.95421779  1
+  S  S4  1  0.55800492  0.75882149  0.38601440  1
+  O  O5  1  0.06173888  0.25454500  0.15627253  1
+  Zr  Zr6  1  0.06086251  0.25517482  0.46537778  1

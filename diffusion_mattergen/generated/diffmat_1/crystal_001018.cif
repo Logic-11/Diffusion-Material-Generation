@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_SnPt2Rh
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.04218802
+_cell_length_b   4.01699155
+_cell_length_c   4.01597568
+_cell_angle_alpha   89.92513373
+_cell_angle_beta   89.95612625
+_cell_angle_gamma   89.98549326
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SnPt2Rh
+_chemical_formula_sum   'Sn1 Pt2 Rh1'
+_cell_volume   65.20906758
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sn  Sn0  1  0.03171495  0.42249086  0.40930697  1
+  Rh  Rh1  1  0.03216867  0.92272192  0.90951359  1
+  Pt  Pt2  1  0.53214383  0.42228884  0.90939784  1
+  Pt  Pt3  1  0.53295535  0.92191905  0.40985918  1

@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_TbMn4O7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.53369136
+_cell_length_b   3.53576268
+_cell_length_c   14.22484477
+_cell_angle_alpha   89.87306414
+_cell_angle_beta   89.89140658
+_cell_angle_gamma   120.11325359
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   TbMn4O7
+_chemical_formula_sum   'Tb1 Mn4 O7'
+_cell_volume   153.74090849
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Tb  Tb0  1  0.10207181  0.46001548  0.54189312  1
+  Mn  Mn1  1  0.76948375  0.79045171  0.75505406  1
+  O  O2  1  0.43479732  0.12494043  0.20913318  1
+  O  O3  1  0.10247581  0.45936409  0.34996808  1
+  Mn  Mn4  1  0.43571049  0.12554878  0.34050453  1
+  Mn  Mn5  1  0.76810497  0.79055047  0.13188073  1
+  O  O6  1  0.43583551  0.12553534  0.47622991  1
+  Mn  Mn7  1  0.10193936  0.45803073  0.92449129  1
+  O  O8  1  0.10143525  0.45798260  0.78779268  1
+  O  O9  1  0.76786309  0.78922421  0.91176575  1
+  O  O10  1  0.76864439  0.79223758  0.61327118  1
+  O  O11  1  0.10116474  0.45695680  0.05529048  1

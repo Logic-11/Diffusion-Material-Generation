@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_K3Ta2Cu5Te3S7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.99934949
+_cell_length_b   7.64325924
+_cell_length_c   16.81042951
+_cell_angle_alpha   75.70219856
+_cell_angle_beta   89.62293382
+_cell_angle_gamma   89.56885696
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   K3Ta2Cu5Te3S7
+_chemical_formula_sum   'K3 Ta2 Cu5 Te3 S7'
+_cell_volume   497.92551233
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  S  S0  1  0.29939708  0.46877378  0.39789912  1
+  Ta  Ta1  1  0.30121970  0.84899533  0.04397804  1
+  Cu  Cu2  1  0.80676478  0.09204242  0.91899765  1
+  Ta  Ta3  1  0.30160391  0.18300585  0.37552768  1
+  K  K4  1  0.80281621  0.79911590  0.28771955  1
+  K  K5  1  0.29772723  0.68977624  0.53358060  1
+  S  S6  1  0.79953563  0.03484937  0.44592550  1
+  S  S7  1  0.30203569  0.67336774  0.17136657  1
+  Cu  Cu8  1  0.80114132  0.33372495  0.46866685  1
+  Te  Te9  1  0.30027664  0.58583343  0.96415865  1
+  Cu  Cu10  1  0.29753393  0.26337302  0.67608839  1
+  Cu  Cu11  1  0.80173498  0.44439286  0.74370110  1
+  S  S12  1  0.80155486  0.02523570  0.05271966  1
+  Te  Te13  1  0.29898068  0.92772144  0.67972952  1
+  S  S14  1  0.80181378  0.74327362  0.76099139  1
+  Cu  Cu15  1  0.79831547  0.74217415  0.89973348  1
+  S  S16  1  0.79732388  0.37727198  0.61060214  1
+  K  K17  1  0.80247796  0.37992525  0.13670647  1
+  S  S18  1  0.30283636  0.13428737  0.25136584  1
+  Te  Te19  1  0.30497506  0.25091019  0.83491927  1

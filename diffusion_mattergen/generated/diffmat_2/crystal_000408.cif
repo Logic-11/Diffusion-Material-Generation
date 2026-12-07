@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_NaLi2Tl
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.95853900
+_cell_length_b   4.96359921
+_cell_length_c   4.95847627
+_cell_angle_alpha   60.07047735
+_cell_angle_beta   59.99574600
+_cell_angle_gamma   60.07119187
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NaLi2Tl
+_chemical_formula_sum   'Na1 Li2 Tl1'
+_cell_volume   86.38410607
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.91747290  0.00264561  0.20471801  1
+  Na  Na1  1  0.66804636  0.75160366  0.95443982  1
+  Li  Li2  1  0.16757120  0.25339776  0.45474091  1
+  Tl  Tl3  1  0.41765264  0.50257868  0.70505071  1

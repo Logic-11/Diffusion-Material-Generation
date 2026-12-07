@@ -1,0 +1,31 @@
+# generated using pymatgen
+data_SiRh3C
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.41462867
+_cell_length_b   3.44183660
+_cell_length_c   6.88808003
+_cell_angle_alpha   89.96879096
+_cell_angle_beta   89.95827410
+_cell_angle_gamma   119.94659731
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SiRh3C
+_chemical_formula_sum   'Si1 Rh3 C1'
+_cell_volume   70.14482630
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rh  Rh0  1  0.82771027  0.99624455  0.51060015  1
+  Rh  Rh1  1  0.82756710  0.99704862  0.10557459  1
+  C  C2  1  0.82615852  0.99545521  0.80805951  1
+  Si  Si3  1  0.16092730  0.66644466  0.30896696  1
+  Rh  Rh4  1  0.16083471  0.66432911  0.80835986  1

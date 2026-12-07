@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_Ta(CrSi3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.68300507
+_cell_length_b   4.69368516
+_cell_length_c   7.06531964
+_cell_angle_alpha   80.09488079
+_cell_angle_beta   70.76767927
+_cell_angle_gamma   59.18054410
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ta(CrSi3)2
+_chemical_formula_sum   'Ta1 Cr2 Si6'
+_cell_volume   125.92488488
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cr  Cr0  1  0.08998050  0.95547009  0.85766715  1
+  Si  Si1  1  0.08125756  0.80025220  0.53016669  1
+  Si  Si2  1  0.09198523  0.12098212  0.19481969  1
+  Ta  Ta3  1  0.41941527  0.45754373  0.19591855  1
+  Cr  Cr4  1  0.75891382  0.45643213  0.51889735  1
+  Si  Si5  1  0.42490005  0.11250719  0.53081936  1
+  Si  Si6  1  0.42836717  0.28719038  0.84773165  1
+  Si  Si7  1  0.76251471  0.62403691  0.84782761  1
+  Si  Si8  1  0.75108182  0.79266661  0.19085941  1

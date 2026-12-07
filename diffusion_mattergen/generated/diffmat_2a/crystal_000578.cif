@@ -1,0 +1,37 @@
+# generated using pymatgen
+data_Sr4MnSnAs5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.17338977
+_cell_length_b   7.75027247
+_cell_length_c   10.05894394
+_cell_angle_alpha   80.46911747
+_cell_angle_beta   90.07514360
+_cell_angle_gamma   106.07369448
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sr4MnSnAs5
+_chemical_formula_sum   'Sr4 Mn1 Sn1 As5'
+_cell_volume   307.98017446
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sn  Sn0  1  0.30334646  0.94797671  0.99497038  1
+  Sr  Sr1  1  0.92378402  0.19496645  0.67598724  1
+  As  As2  1  0.24899617  0.84643173  0.72959143  1
+  As  As3  1  0.94243121  0.22859615  0.00188911  1
+  As  As4  1  0.68149298  0.70104265  0.12770836  1
+  As  As5  1  0.83855081  0.02324876  0.40611541  1
+  Sr  Sr6  1  0.19050163  0.72422922  0.35680601  1
+  Sr  Sr7  1  0.46896935  0.28155500  0.26217440  1
+  Mn  Mn8  1  0.72387570  0.79397327  0.60218722  1
+  Sr  Sr9  1  0.59155190  0.53012103  0.87728238  1
+  As  As10  1  0.56852126  0.48336956  0.54965997  1

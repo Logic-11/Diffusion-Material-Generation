@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Nb7Si2Ni3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.95047272
+_cell_length_b   6.91419331
+_cell_length_c   6.94488682
+_cell_angle_alpha   96.74850649
+_cell_angle_beta   89.53830792
+_cell_angle_gamma   89.73435830
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Nb7Si2Ni3
+_chemical_formula_sum   'Nb7 Si2 Ni3'
+_cell_volume   188.37155350
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Nb  Nb0  1  0.76077205  0.38454333  0.57153082  1
+  Nb  Nb1  1  0.26041469  0.35637376  0.91718668  1
+  Si  Si2  1  0.76093531  0.77550501  0.58995563  1
+  Nb  Nb3  1  0.76095188  0.67033958  0.96696723  1
+  Nb  Nb4  1  0.26054618  0.94408256  0.00872043  1
+  Nb  Nb5  1  0.76028305  0.98945445  0.28837344  1
+  Ni  Ni6  1  0.75924367  0.09854713  0.85444552  1
+  Si  Si7  1  0.76117241  0.36984342  0.17969236  1
+  Ni  Ni8  1  0.26039603  0.25218445  0.30225134  1
+  Nb  Nb9  1  0.26067376  0.03653694  0.59609848  1
+  Ni  Ni10  1  0.26116195  0.65089655  0.70394647  1
+  Nb  Nb11  1  0.26151347  0.64252728  0.31903097  1

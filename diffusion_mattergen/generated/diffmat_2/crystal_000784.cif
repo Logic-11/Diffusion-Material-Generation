@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_SmCO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.65752138
+_cell_length_b   6.89446355
+_cell_length_c   7.31241423
+_cell_angle_alpha   95.44883200
+_cell_angle_beta   88.82208082
+_cell_angle_gamma   75.35103131
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SmCO3
+_chemical_formula_sum   'Sm4 C4 O12'
+_cell_volume   225.90805743
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  C  C0  1  0.88180822  0.81210470  0.16230446  1
+  O  O1  1  0.10866236  0.79420751  0.05159471  1
+  Sm  Sm2  1  0.78233123  0.35927859  0.34285519  1
+  C  C3  1  0.28619334  0.30012837  0.66006368  1
+  Sm  Sm4  1  0.96479338  0.08832396  0.83925217  1
+  O  O5  1  0.80987787  0.97294253  0.29888478  1
+  Sm  Sm6  1  0.34734434  0.88738161  0.35580251  1
+  O  O7  1  0.13201901  0.79093683  0.64385802  1
+  O  O8  1  0.17656939  0.18170144  0.54987687  1
+  O  O9  1  0.74431121  0.66683227  0.54734343  1
+  Sm  Sm10  1  0.53126758  0.61238617  0.85104334  1
+  C  C11  1  0.02548821  0.66961658  0.53321856  1
+  O  O12  1  0.58687347  0.30487445  0.04118663  1
+  O  O13  1  0.20822579  0.56328160  0.39157611  1
+  O  O14  1  0.09715590  0.40987527  0.80397451  1
+  C  C15  1  0.43585190  0.16319406  0.03561475  1
+  O  O16  1  0.21198148  0.17436403  0.14784707  1
+  O  O17  1  0.72310716  0.67313272  0.15151598  1
+  O  O18  1  0.56476730  0.30826911  0.64729321  1
+  O  O19  1  0.50475878  0.99990183  0.89415824  1

@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_LiCo7S8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.93552664
+_cell_length_b   6.94507169
+_cell_length_c   6.87999089
+_cell_angle_alpha   60.79519811
+_cell_angle_beta   59.72521792
+_cell_angle_gamma   60.44856248
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiCo7S8
+_chemical_formula_sum   'Li1 Co7 S8'
+_cell_volume   236.00081140
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  S  S0  1  0.89040422  0.26511922  0.46171033  1
+  Co  Co1  1  0.52234507  0.87266284  0.59946555  1
+  S  S2  1  0.90030605  0.70806915  0.02201095  1
+  S  S3  1  0.40284234  0.25359187  0.97878456  1
+  Co  Co4  1  0.14802483  0.47994080  0.23025095  1
+  Li  Li5  1  0.03571247  0.84550601  0.62221646  1
+  Co  Co6  1  0.66187024  0.48197964  0.22821851  1
+  Co  Co7  1  0.66965514  0.44740301  0.73488253  1
+  S  S8  1  0.89125013  0.24896370  0.97447294  1
+  Co  Co9  1  0.53364593  0.88220733  0.10139107  1
+  S  S10  1  0.43655086  0.70984721  0.47858322  1
+  S  S11  1  0.89969659  0.70320892  0.47769853  1
+  Co  Co12  1  0.78281188  0.08799395  0.34510979  1
+  S  S13  1  0.40948716  0.71178186  0.99170947  1
+  S  S14  1  0.39530963  0.25361863  0.46105650  1
+  Co  Co15  1  0.27362546  0.11578377  0.85681796  1

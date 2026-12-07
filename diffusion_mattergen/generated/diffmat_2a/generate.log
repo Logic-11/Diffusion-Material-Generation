@@ -1,0 +1,18 @@
+[2026-12-03 17:59:32,119][__main__][INFO] - Starting generation | mode=joint | zero_shot=False | composition=None | checkpoint=/public/home/cmter/work_dir/zqx/work/Diffusion-Material-Generation/diffusion_mattergen/output/2026-12-02/02-03-21-063715/latest.pt | statistic=/public/home/cmter/work_dir/zqx/work/Diffusion-Material-Generation/diffusion_mattergen/output/2026-12-02/02-03-21-063715/statistic.json | output=/public/home/cmter/work_dir/zqx/work/Diffusion-Material-Generation/diffusion_mattergen/generated/diffmat_2a | num_samples=1024 | batch_size=64 | device=cuda | devices=1 | seed=42
+[2026-12-03 18:06:29,273][__main__][INFO] - Saved 64/1024 crystals to generated/diffmat_2a
+[2026-12-03 18:12:16,138][__main__][INFO] - Saved 128/1024 crystals to generated/diffmat_2a
+[2026-12-03 18:18:21,674][__main__][INFO] - Saved 192/1024 crystals to generated/diffmat_2a
+[2026-12-03 18:24:17,563][__main__][INFO] - Saved 256/1024 crystals to generated/diffmat_2a
+[2026-12-03 18:29:52,070][__main__][INFO] - Saved 320/1024 crystals to generated/diffmat_2a
+[2026-12-03 18:35:13,421][__main__][INFO] - Saved 384/1024 crystals to generated/diffmat_2a
+[2026-12-03 18:40:45,849][__main__][INFO] - Saved 448/1024 crystals to generated/diffmat_2a
+[2026-12-03 18:46:25,912][__main__][INFO] - Saved 512/1024 crystals to generated/diffmat_2a
+[2026-12-03 18:52:39,607][__main__][INFO] - Saved 576/1024 crystals to generated/diffmat_2a
+[2026-12-03 18:58:58,938][__main__][INFO] - Saved 640/1024 crystals to generated/diffmat_2a
+[2026-12-03 19:04:37,261][__main__][INFO] - Saved 704/1024 crystals to generated/diffmat_2a
+[2026-12-03 19:10:28,485][__main__][INFO] - Saved 768/1024 crystals to generated/diffmat_2a
+[2026-12-03 19:16:21,089][__main__][INFO] - Saved 832/1024 crystals to generated/diffmat_2a
+[2026-12-03 19:22:30,800][__main__][INFO] - Saved 896/1024 crystals to generated/diffmat_2a
+[2026-12-03 19:28:08,892][__main__][INFO] - Saved 960/1024 crystals to generated/diffmat_2a
+[2026-12-03 19:34:01,850][__main__][INFO] - Saved 1024/1024 crystals to generated/diffmat_2a
+[2026-12-03 19:34:01,854][__main__][INFO] - Generation completed in 5669.74 s

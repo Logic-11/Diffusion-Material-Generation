@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Li5SnSbH5I3O5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.81052487
+_cell_length_b   6.61634093
+_cell_length_c   10.13796285
+_cell_angle_alpha   95.04042277
+_cell_angle_beta   97.62727557
+_cell_angle_gamma   106.21062420
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li5SnSbH5I3O5
+_chemical_formula_sum   'Li5 Sn1 Sb1 H5 I3 O5'
+_cell_volume   367.73253064
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  H  H0  1  0.84359795  0.05221855  0.07492468  1
+  Li  Li1  1  0.49178854  0.04095156  0.30471373  1
+  I  I2  1  0.01226842  0.27924603  0.75451952  1
+  Li  Li3  1  0.89380902  0.86820775  0.83516258  1
+  I  I4  1  0.48689756  0.37612164  0.15688469  1
+  Sn  Sn5  1  0.48674500  0.09652693  0.88720369  1
+  O  O6  1  0.38149741  0.11773697  0.48185825  1
+  Li  Li7  1  0.02381582  0.80810320  0.08411287  1
+  O  O8  1  0.84664953  0.05384789  0.37053257  1
+  H  H9  1  0.36161855  0.25041094  0.51983398  1
+  H  H10  1  0.15106826  0.67118615  0.85541171  1
+  H  H11  1  0.95028561  0.18243466  0.33895636  1
+  H  H12  1  0.23155078  0.66435766  0.25963092  1
+  O  O13  1  0.19861498  0.79942548  0.92439169  1
+  O  O14  1  0.19119915  0.80087924  0.26031789  1
+  I  I15  1  0.56769603  0.66888756  0.60610455  1
+  Sb  Sb16  1  0.07557361  0.85587418  0.44633719  1
+  Li  Li17  1  0.69664466  0.09121105  0.53874534  1
+  Li  Li18  1  0.47764295  0.70684266  0.01073581  1
+  O  O19  1  0.75834417  0.93146026  0.00368864  1

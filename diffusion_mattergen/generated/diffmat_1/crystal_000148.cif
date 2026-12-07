@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_Tb6FeSn2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.03677969
+_cell_length_b   8.45269580
+_cell_length_c   8.50223694
+_cell_angle_alpha   120.14833555
+_cell_angle_beta   89.99393469
+_cell_angle_gamma   90.03106017
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Tb6FeSn2
+_chemical_formula_sum   'Tb6 Fe1 Sn2'
+_cell_volume   250.86666503
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sn  Sn0  1  0.95427030  0.59640372  0.44283038  1
+  Tb  Tb1  1  0.95357782  0.02615930  0.54114217  1
+  Tb  Tb2  1  0.95500886  0.26268870  0.01357132  1
+  Tb  Tb3  1  0.45446426  0.66045839  0.17482775  1
+  Sn  Sn4  1  0.95433414  0.92918885  0.10971209  1
+  Tb  Tb5  1  0.45483151  0.26289478  0.37911963  1
+  Tb  Tb6  1  0.95481229  0.49906185  0.77643478  1
+  Tb  Tb7  1  0.45478997  0.86511195  0.77658343  1
+  Fe  Fe8  1  0.45454210  0.26070812  0.77767408  1

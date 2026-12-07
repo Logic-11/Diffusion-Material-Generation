@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Li3B2Pt7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.68366252
+_cell_length_b   5.15566005
+_cell_length_c   7.29313177
+_cell_angle_alpha   89.66186637
+_cell_angle_beta   79.65682968
+_cell_angle_gamma   89.77503093
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li3B2Pt7
+_chemical_formula_sum   'Li3 B2 Pt7'
+_cell_volume   173.24443094
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  B  B0  1  0.37031031  0.41299766  0.80431235  1
+  Li  Li1  1  0.20913693  0.91264123  0.66844320  1
+  B  B2  1  0.83187133  0.90885431  0.21608315  1
+  Li  Li3  1  0.98960942  0.41090694  0.34577435  1
+  Pt  Pt4  1  0.34189737  0.91244346  0.28866392  1
+  Li  Li5  1  0.62550378  0.91387868  0.90149212  1
+  Pt  Pt6  1  0.76937515  0.91081792  0.50847334  1
+  Pt  Pt7  1  0.43334001  0.41138247  0.50863820  1
+  Pt  Pt8  1  0.56616175  0.41410631  0.11301301  1
+  Pt  Pt9  1  0.86109453  0.41303760  0.72886795  1
+  Pt  Pt10  1  0.10009074  0.66662657  0.00789039  1
+  Pt  Pt11  1  0.09791572  0.15808362  0.00865297  1

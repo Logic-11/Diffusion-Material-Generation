@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_BaGeC2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.96202456
+_cell_length_b   4.65031686
+_cell_length_c   4.60940366
+_cell_angle_alpha   89.88353766
+_cell_angle_beta   114.45263883
+_cell_angle_gamma   90.05363484
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BaGeC2
+_chemical_formula_sum   'Ba1 Ge1 C2'
+_cell_volume   77.30896933
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  C  C0  1  0.54288673  0.37384224  0.77280825  1
+  Ba  Ba1  1  0.01208068  0.87615609  0.71115994  1
+  Ge  Ge2  1  0.32750848  0.38057104  0.32432994  1
+  C  C3  1  0.70030338  0.37088302  0.09183323  1

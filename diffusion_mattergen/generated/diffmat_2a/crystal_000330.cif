@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_Ta4TeC3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.35087682
+_cell_length_b   3.33951363
+_cell_length_c   12.44619219
+_cell_angle_alpha   89.86116987
+_cell_angle_beta   89.72530238
+_cell_angle_gamma   119.75221915
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ta4TeC3
+_chemical_formula_sum   'Ta4 Te1 C3'
+_cell_volume   120.91387115
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  C  C0  1  0.67399806  0.24180022  0.75954515  1
+  Ta  Ta1  1  0.00985353  0.90882134  0.64583522  1
+  Te  Te2  1  0.00748844  0.90729266  0.01752282  1
+  C  C3  1  0.67601907  0.23989575  0.35165498  1
+  Ta  Ta4  1  0.34195858  0.57494432  0.84110790  1
+  Ta  Ta5  1  0.67439151  0.23940766  0.19160338  1
+  C  C6  1  0.34273648  0.57688630  0.56173086  1
+  Ta  Ta7  1  0.34067437  0.57433504  0.38966247  1

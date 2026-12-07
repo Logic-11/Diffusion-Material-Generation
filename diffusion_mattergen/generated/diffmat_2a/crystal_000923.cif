@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_InRh3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.43504147
+_cell_length_b   4.43269984
+_cell_length_c   4.43039560
+_cell_angle_alpha   60.02216549
+_cell_angle_beta   60.05514932
+_cell_angle_gamma   60.15057754
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   InRh3
+_chemical_formula_sum   'In1 Rh3'
+_cell_volume   61.69348812
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  In  In0  1  0.21692443  0.19648553  0.22848299  1
+  Rh  Rh1  1  0.71630824  0.69763589  0.72882938  1
+  Rh  Rh2  1  0.46699342  0.44725591  0.47833964  1
+  Rh  Rh3  1  0.96673024  0.94667780  0.98004860  1

@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_MnCrO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.15341607
+_cell_length_b   5.87847286
+_cell_length_c   5.96611256
+_cell_angle_alpha   95.26823418
+_cell_angle_beta   79.69635272
+_cell_angle_gamma   80.33833271
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   MnCrO3
+_chemical_formula_sum   'Mn2 Cr2 O6'
+_cell_volume   106.41886958
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mn  Mn0  1  0.95467997  0.62167841  0.17872405  1
+  O  O1  1  0.77494913  0.68051386  0.51753652  1
+  O  O2  1  0.13583504  0.56214970  0.83945519  1
+  Cr  Cr3  1  0.70406187  0.37129176  0.67969429  1
+  O  O4  1  0.27751979  0.18077356  0.51607984  1
+  O  O5  1  0.21805637  0.86632240  0.17959276  1
+  Mn  Mn6  1  0.45537549  0.12161527  0.17736146  1
+  O  O7  1  0.63307196  0.06201316  0.83859414  1
+  O  O8  1  0.70056164  0.37398735  0.17915635  1
+  Cr  Cr9  1  0.20512837  0.87082100  0.67778629  1

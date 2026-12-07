@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Cu4Sn(OF4)3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.35346737
+_cell_length_b   5.64603046
+_cell_length_c   9.11888968
+_cell_angle_alpha   81.20408940
+_cell_angle_beta   82.73928251
+_cell_angle_gamma   73.43557845
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cu4Sn(OF4)3
+_chemical_formula_sum   'Cu4 Sn1 O3 F12'
+_cell_volume   260.08140757
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cu  Cu0  1  0.40473607  0.44631183  0.03226836  1
+  F  F1  1  0.77644104  0.89155000  0.93016821  1
+  Cu  Cu2  1  0.28719050  0.81350780  0.61650854  1
+  F  F3  1  0.53797674  0.08608545  0.17996629  1
+  F  F4  1  0.29282022  0.79966867  0.83302736  1
+  F  F5  1  0.05156453  0.98869205  0.10850003  1
+  Cu  Cu6  1  0.02624292  0.10715756  0.89521790  1
+  F  F7  1  0.73252672  0.38556501  0.92635792  1
+  O  O8  1  0.80609316  0.73323101  0.37571409  1
+  F  F9  1  0.24499190  0.34284353  0.43776521  1
+  Sn  Sn10  1  0.79021668  0.76610196  0.15902282  1
+  Cu  Cu11  1  0.90597987  0.45441216  0.50970203  1
+  F  F12  1  0.98692679  0.64239550  0.64138472  1
+  O  O13  1  0.52157611  0.59820205  0.16618039  1
+  F  F14  1  0.28479534  0.28998673  0.88917285  1
+  F  F15  1  0.25719672  0.88000488  0.41774625  1
+  F  F16  1  0.80857378  0.24538030  0.40825862  1
+  F  F17  1  0.56382120  0.50983274  0.61543667  1
+  F  F18  1  0.01766851  0.13815875  0.67009586  1
+  O  O19  1  0.08814605  0.49759677  0.12744044  1

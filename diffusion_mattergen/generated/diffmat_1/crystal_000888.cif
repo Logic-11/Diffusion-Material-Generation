@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_ErCuS2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.62260167
+_cell_length_b   6.77607930
+_cell_length_c   7.43738170
+_cell_angle_alpha   58.78251333
+_cell_angle_beta   71.73487865
+_cell_angle_gamma   58.08711755
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ErCuS2
+_chemical_formula_sum   'Er3 Cu3 S6'
+_cell_volume   241.92945926
+_cell_formula_units_Z   3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Er  Er0  1  0.70267582  0.31406936  0.49986729  1
+  Er  Er1  1  0.36964369  0.97894549  0.98869103  1
+  Er  Er2  1  0.04384933  0.65204227  0.99645108  1
+  Cu  Cu3  1  0.35169318  0.10450915  0.42604756  1
+  Cu  Cu4  1  0.96322775  0.80432904  0.38711029  1
+  S  S5  1  0.43652466  0.40643531  0.81176430  1
+  S  S6  1  0.98317897  0.21585417  0.18646890  1
+  S  S7  1  0.66182834  0.80369252  0.27566451  1
+  S  S8  1  0.74482125  0.82265735  0.71633989  1
+  Cu  Cu9  1  0.77906466  0.39112955  0.87882817  1
+  S  S10  1  0.32191461  0.52749294  0.27190739  1
+  S  S11  1  0.08480690  0.09825394  0.72083527  1

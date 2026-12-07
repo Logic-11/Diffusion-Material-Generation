@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_Tm2Ga3Au4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.89169930
+_cell_length_b   4.26680880
+_cell_length_c   10.79191026
+_cell_angle_alpha   89.98255627
+_cell_angle_beta   89.84118119
+_cell_angle_gamma   89.67672510
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Tm2Ga3Au4
+_chemical_formula_sum   'Tm2 Ga3 Au4'
+_cell_volume   179.19759804
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Tm  Tm0  1  0.97591758  0.23235948  0.93232441  1
+  Au  Au1  1  0.47503418  0.73242521  0.92866266  1
+  Au  Au2  1  0.47774893  0.23601665  0.15039624  1
+  Ga  Ga3  1  0.47406125  0.23044065  0.71198255  1
+  Tm  Tm4  1  0.97428417  0.23280779  0.43514833  1
+  Ga  Ga5  1  0.97521734  0.73418182  0.14739606  1
+  Ga  Ga6  1  0.97489494  0.73246074  0.72208202  1
+  Au  Au7  1  0.47465152  0.73167568  0.56272751  1
+  Au  Au8  1  0.47451350  0.73323351  0.31938556  1

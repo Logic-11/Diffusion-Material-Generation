@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_MgNb8Al6B
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.55478880
+_cell_length_b   6.41057483
+_cell_length_c   9.04625865
+_cell_angle_alpha   90.21401563
+_cell_angle_beta   89.66995002
+_cell_angle_gamma   125.32409257
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   MgNb8Al6B
+_chemical_formula_sum   'Mg1 Nb8 Al6 B1'
+_cell_volume   262.82113686
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Nb  Nb0  1  0.90022260  0.54566211  0.45252180  1
+  Al  Al1  1  0.89628083  0.79277557  0.70353240  1
+  Nb  Nb2  1  0.40207377  0.80349344  0.19586620  1
+  Nb  Nb3  1  0.39951512  0.80445063  0.71441144  1
+  Al  Al4  1  0.40506858  0.04859600  0.45374608  1
+  Nb  Nb5  1  0.39766350  0.28486839  0.71651447  1
+  Al  Al6  1  0.90071279  0.79365349  0.20331143  1
+  Nb  Nb7  1  0.39971924  0.28816733  0.19296150  1
+  Nb  Nb8  1  0.90091527  0.54800570  0.95416069  1
+  Nb  Nb9  1  0.89993119  0.04385888  0.95402282  1
+  Al  Al10  1  0.89996976  0.29693606  0.70609748  1
+  Al  Al11  1  0.39527345  0.54269499  0.45425478  1
+  B  B12  1  0.41146922  0.04952278  0.95579970  1
+  Nb  Nb13  1  0.90029889  0.29845127  0.20093243  1
+  Mg  Mg14  1  0.90029871  0.04374829  0.45536634  1
+  Al  Al15  1  0.39472792  0.54450870  0.95483786  1

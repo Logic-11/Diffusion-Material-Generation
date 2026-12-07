@@ -1,0 +1,39 @@
+# generated using pymatgen
+data_Nd2Co10B
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.85691661
+_cell_length_b   5.27548777
+_cell_length_c   7.79070548
+_cell_angle_alpha   90.93399529
+_cell_angle_beta   90.35479045
+_cell_angle_gamma   117.82094476
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Nd2Co10B
+_chemical_formula_sum   'Nd2 Co10 B1'
+_cell_volume   176.49943253
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Co  Co0  1  0.87023413  0.77728266  0.57231039  1
+  Co  Co1  1  0.55241126  0.65064090  0.32798824  1
+  Co  Co2  1  0.23779492  0.50987566  0.07980167  1
+  Co  Co3  1  0.05992444  0.65034252  0.32749808  1
+  Nd  Nd4  1  0.56033045  0.15840571  0.58509028  1
+  Nd  Nd5  1  0.55822492  0.15244789  0.07229671  1
+  Co  Co6  1  0.98713487  0.00731587  0.83173323  1
+  Co  Co7  1  0.87252647  0.78399295  0.08757430  1
+  B  B8  1  0.16044199  0.35699970  0.82472718  1
+  Co  Co9  1  0.05594648  0.66216695  0.82994872  1
+  Co  Co10  1  0.05734062  0.15200467  0.32950145  1
+  Co  Co11  1  0.24728042  0.53314674  0.57640135  1
+  Co  Co12  1  0.56855679  0.66271675  0.82991666  1

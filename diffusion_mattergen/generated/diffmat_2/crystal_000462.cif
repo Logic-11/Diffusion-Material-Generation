@@ -1,0 +1,37 @@
+# generated using pymatgen
+data_Eu2C2O7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.45845450
+_cell_length_b   4.88762313
+_cell_length_c   6.32818943
+_cell_angle_alpha   93.34208584
+_cell_angle_beta   98.10820523
+_cell_angle_gamma   88.15223094
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Eu2C2O7
+_chemical_formula_sum   'Eu2 C2 O7'
+_cell_volume   136.24816742
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.17528467  0.27050358  0.54339004  1
+  O  O1  1  0.91944128  0.53279096  0.78070027  1
+  Eu  Eu2  1  0.38381997  0.77753115  0.65640944  1
+  O  O3  1  0.44960576  0.55396080  0.05008262  1
+  C  C4  1  0.90393984  0.31241038  0.62843311  1
+  Eu  Eu5  1  0.93144709  0.28596216  0.13214797  1
+  O  O6  1  0.13631205  0.78921121  0.25534666  1
+  O  O7  1  0.84460598  0.07679851  0.73045039  1
+  O  O8  1  0.42418587  0.00535326  0.04539337  1
+  O  O9  1  0.69158316  0.38617975  0.46236613  1
+  C  C10  1  0.34247416  0.78250772  0.12346856  1

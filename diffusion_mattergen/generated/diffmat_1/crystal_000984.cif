@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Li4MnCo3O8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.79423101
+_cell_length_b   5.85173468
+_cell_length_c   5.77830978
+_cell_angle_alpha   119.28898502
+_cell_angle_beta   90.78905770
+_cell_angle_gamma   119.65186829
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li4MnCo3O8
+_chemical_formula_sum   'Li4 Mn1 Co3 O8'
+_cell_volume   139.78619790
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.85181898  0.08334094  0.60571086  1
+  Mn  Mn1  1  0.62973088  0.08217050  0.85551381  1
+  Co  Co2  1  0.13003853  0.58121002  0.35694200  1
+  O  O3  1  0.87288213  0.08092608  0.08745864  1
+  Li  Li4  1  0.13018368  0.58277696  0.85632718  1
+  Li  Li5  1  0.62929761  0.58304048  0.35600710  1
+  O  O6  1  0.40846658  0.08165460  0.10425583  1
+  Li  Li7  1  0.13047391  0.08352757  0.85590607  1
+  Co  Co8  1  0.63117898  0.58130515  0.85541666  1
+  O  O9  1  0.38709700  0.08259511  0.62220472  1
+  O  O10  1  0.86783648  0.54316121  0.57835054  1
+  Co  Co11  1  0.63015962  0.08088890  0.35491681  1
+  Li  Li12  1  0.13102932  0.08161326  0.35564235  1
+  O  O13  1  0.39150408  0.62014329  0.13064760  1
+  O  O14  1  0.38621172  0.61590761  0.61208904  1
+  O  O15  1  0.87317318  0.54817438  0.09848832  1

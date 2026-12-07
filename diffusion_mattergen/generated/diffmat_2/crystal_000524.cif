@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Tb2Lu2FeO7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.75125230
+_cell_length_b   5.85386909
+_cell_length_c   5.71859396
+_cell_angle_alpha   105.24598316
+_cell_angle_beta   82.03761903
+_cell_angle_gamma   104.18685201
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Tb2Lu2FeO7
+_chemical_formula_sum   'Tb2 Lu2 Fe1 O7'
+_cell_volume   179.52172838
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Tb  Tb0  1  0.61712039  0.90175444  0.06302304  1
+  O  O1  1  0.85663635  0.79112363  0.28228521  1
+  Lu  Lu2  1  0.04275493  0.56154090  0.95686668  1
+  O  O3  1  0.84440970  0.68556070  0.74940240  1
+  O  O4  1  0.32417217  0.61351967  0.23921841  1
+  Fe  Fe5  1  0.17049141  0.24511719  0.13567664  1
+  O  O6  1  0.35967451  0.12865001  0.30401984  1
+  Lu  Lu7  1  0.15030806  0.89074928  0.54211003  1
+  Tb  Tb8  1  0.58477527  0.51239640  0.46264103  1
+  O  O9  1  0.83689034  0.28579724  0.17642945  1
+  O  O10  1  0.36085117  0.76058275  0.75898319  1
+  O  O11  1  0.19090502  0.23717691  0.79362720  1

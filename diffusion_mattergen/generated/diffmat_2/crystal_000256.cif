@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_LiMg5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.18271246
+_cell_length_b   6.06070048
+_cell_length_c   7.46691929
+_cell_angle_alpha   104.21220098
+_cell_angle_beta   89.74785344
+_cell_angle_gamma   105.26080597
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiMg5
+_chemical_formula_sum   'Li1 Mg5'
+_cell_volume   134.42144713
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mg  Mg0  1  0.79017586  0.67221498  0.45298707  1
+  Mg  Mg1  1  0.45844534  0.00745245  0.78442621  1
+  Mg  Mg2  1  0.12461805  0.33920631  0.11882571  1
+  Mg  Mg3  1  0.73431528  0.56048900  0.83939588  1
+  Li  Li4  1  0.06819012  0.23032063  0.50899732  1
+  Mg  Mg5  1  0.40246862  0.89630646  0.17669626  1

@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Ge3SbTe5Pb
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.35249503
+_cell_length_b   4.35083159
+_cell_length_c   18.20534393
+_cell_angle_alpha   90.14333015
+_cell_angle_beta   90.16386362
+_cell_angle_gamma   60.06306353
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ge3SbTe5Pb
+_chemical_formula_sum   'Ge3 Sb1 Te5 Pb1'
+_cell_volume   298.75390923
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Te  Te0  1  0.56419784  0.87529957  0.59103835  1
+  Ge  Ge1  1  0.56688386  0.87437820  0.87694448  1
+  Te  Te2  1  0.89811444  0.20736821  0.78752947  1
+  Ge  Ge3  1  0.23216081  0.54072434  0.25721973  1
+  Sb  Sb4  1  0.23120242  0.54095328  0.68228453  1
+  Te  Te5  1  0.23332907  0.54289967  0.96775979  1
+  Pb  Pb6  1  0.90072626  0.20865721  0.07460594  1
+  Te  Te7  1  0.22980455  0.54034126  0.40413800  1
+  Ge  Ge8  1  0.89709437  0.20726992  0.47025657  1
+  Te  Te9  1  0.56542748  0.87428880  0.19510044  1

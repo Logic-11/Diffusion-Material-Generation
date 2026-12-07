@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_LiCaTbHf3N6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.27279886
+_cell_length_b   5.72984004
+_cell_length_c   7.93121028
+_cell_angle_alpha   92.95467305
+_cell_angle_beta   90.28447195
+_cell_angle_gamma   90.23090330
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiCaTbHf3N6
+_chemical_formula_sum   'Li1 Ca1 Tb1 Hf3 N6'
+_cell_volume   148.53000700
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  N  N0  1  0.24851544  0.25134361  0.75632513  1
+  Tb  Tb1  1  0.75123119  0.72880638  0.29310942  1
+  Hf  Hf2  1  0.24879964  0.56264251  0.94110751  1
+  Hf  Hf3  1  0.74965078  0.38444617  0.60688239  1
+  N  N4  1  0.24823754  0.88391334  0.11261574  1
+  N  N5  1  0.74980068  0.09788360  0.42234921  1
+  N  N6  1  0.74433464  0.39655209  0.10485565  1
+  N  N7  1  0.25014642  0.53386307  0.45017681  1
+  Ca  Ca8  1  0.74573612  0.05026488  0.92225254  1
+  Hf  Hf9  1  0.25129601  0.21663694  0.26937762  1
+  N  N10  1  0.74614972  0.67858690  0.78733706  1
+  Li  Li11  1  0.25092176  0.88973284  0.61223614  1

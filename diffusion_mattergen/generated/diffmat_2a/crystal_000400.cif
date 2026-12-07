@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_ScZnCuPd3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.03399417
+_cell_length_b   5.22946904
+_cell_length_c   5.21672514
+_cell_angle_alpha   59.97047053
+_cell_angle_beta   58.82259868
+_cell_angle_gamma   58.59578777
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ScZnCuPd3
+_chemical_formula_sum   'Sc1 Zn1 Cu1 Pd3'
+_cell_volume   95.14852140
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sc  Sc0  1  0.95794648  0.57600039  0.91620857  1
+  Cu  Cu1  1  0.22160436  0.82126290  0.16172151  1
+  Zn  Zn2  1  0.09699186  0.19574443  0.53617787  1
+  Pd  Pd3  1  0.59273833  0.19789222  0.53817809  1
+  Pd  Pd4  1  0.59258145  0.69832873  0.53777349  1
+  Pd  Pd5  1  0.59212542  0.19767131  0.03818252  1

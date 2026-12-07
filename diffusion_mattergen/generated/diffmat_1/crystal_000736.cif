@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_La(SiNi)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.08112477
+_cell_length_b   4.08738878
+_cell_length_c   9.48235969
+_cell_angle_alpha   90.26326173
+_cell_angle_beta   90.27327107
+_cell_angle_gamma   90.27799192
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   La(SiNi)2
+_chemical_formula_sum   'La2 Si4 Ni4'
+_cell_volume   158.17125609
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  La  La0  1  0.45198819  0.19609256  0.34423107  1
+  Ni  Ni1  1  0.45266885  0.19463678  0.71686989  1
+  Ni  Ni2  1  0.95264244  0.19641235  0.09782314  1
+  Si  Si3  1  0.45155662  0.19539775  0.97354299  1
+  Si  Si4  1  0.95236385  0.19526042  0.59815258  1
+  La  La5  1  0.95149821  0.69538409  0.85163176  1
+  Si  Si6  1  0.95216954  0.69583195  0.22237478  1
+  Si  Si7  1  0.45135021  0.69526184  0.59797573  1
+  Ni  Ni8  1  0.95160240  0.69580734  0.47709599  1
+  Ni  Ni9  1  0.45245621  0.69577682  0.09767215  1

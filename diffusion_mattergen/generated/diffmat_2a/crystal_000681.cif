@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_Zr7Pb
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.25252730
+_cell_length_b   6.48988929
+_cell_length_c   5.68850481
+_cell_angle_alpha   89.86204892
+_cell_angle_beta   89.85796422
+_cell_angle_gamma   89.84693996
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Zr7Pb
+_chemical_formula_sum   'Zr7 Pb1'
+_cell_volume   193.90972938
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Zr  Zr0  1  0.04585550  0.51488310  0.94625235  1
+  Zr  Zr1  1  0.54498374  0.26883212  0.76840097  1
+  Zr  Zr2  1  0.04677154  0.02077699  0.95120496  1
+  Zr  Zr3  1  0.04597110  0.77042878  0.45026428  1
+  Zr  Zr4  1  0.54573071  0.02231528  0.27895179  1
+  Zr  Zr5  1  0.04659858  0.26808894  0.44446552  1
+  Zr  Zr6  1  0.54591364  0.51532018  0.28085825  1
+  Pb  Pb7  1  0.54609209  0.77090508  0.77977443  1

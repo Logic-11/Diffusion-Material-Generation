@@ -1,0 +1,31 @@
+# generated using pymatgen
+data_HoBiO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.78783456
+_cell_length_b   3.77712360
+_cell_length_c   5.97085725
+_cell_angle_alpha   90.20709574
+_cell_angle_beta   89.80953255
+_cell_angle_gamma   120.03489740
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   HoBiO3
+_chemical_formula_sum   'Ho1 Bi1 O3'
+_cell_volume   73.95425902
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.55144334  0.84235859  0.54832596  1
+  O  O1  1  0.21804391  0.17520691  0.82710046  1
+  Bi  Bi2  1  0.55100197  0.84267271  0.94345915  1
+  Ho  Ho3  1  0.21822765  0.17509864  0.44387046  1
+  O  O4  1  0.88489860  0.50809324  0.21145491  1

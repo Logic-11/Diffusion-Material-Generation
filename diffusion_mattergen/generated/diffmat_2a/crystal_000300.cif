@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_KMo3O8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.33678054
+_cell_length_b   5.50387793
+_cell_length_c   6.15036740
+_cell_angle_alpha   90.14465942
+_cell_angle_beta   76.14809521
+_cell_angle_gamma   100.02244047
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   KMo3O8
+_chemical_formula_sum   'K1 Mo3 O8'
+_cell_volume   237.25481759
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.57249421  0.77956855  0.80134183  1
+  O  O1  1  0.62962151  0.98364556  0.34903771  1
+  O  O2  1  0.17431824  0.47997355  0.65554756  1
+  O  O3  1  0.78020656  0.52335942  0.40653503  1
+  Mo  Mo4  1  0.03022304  0.21558906  0.77690989  1
+  O  O5  1  0.95584595  0.00650022  0.56256396  1
+  K  K6  1  0.24839126  0.72658092  0.20293479  1
+  O  O7  1  0.43980259  0.34112868  0.21273339  1
+  O  O8  1  0.81539011  0.32124922  0.94663543  1
+  Mo  Mo9  1  0.72434932  0.81288135  0.54499775  1
+  O  O10  1  0.12224249  0.05245747  0.95381492  1
+  Mo  Mo11  1  0.65885741  0.29654637  0.22958517  1

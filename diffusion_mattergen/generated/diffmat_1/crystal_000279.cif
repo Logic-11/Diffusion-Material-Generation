@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_AsHClO2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.46684405
+_cell_length_b   5.59215680
+_cell_length_c   6.24102320
+_cell_angle_alpha   115.62054738
+_cell_angle_beta   89.85223077
+_cell_angle_gamma   90.53255927
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   AsHClO2
+_chemical_formula_sum   'As2 H2 Cl2 O4'
+_cell_volume   172.02982483
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cl  Cl0  1  0.18820058  0.92660397  0.83919346  1
+  O  O1  1  0.19008766  0.66112548  0.21640860  1
+  H  H2  1  0.03277094  0.63620228  0.30120441  1
+  O  O3  1  0.44023207  0.19120334  0.33308524  1
+  Cl  Cl4  1  0.69007862  0.41928878  0.82494301  1
+  O  O5  1  0.68759668  0.79774612  0.43698040  1
+  As  As6  1  0.68984950  0.10875924  0.47255749  1
+  H  H7  1  0.34998491  0.64161497  0.30122262  1
+  As  As8  1  0.18992849  0.98623854  0.19056977  1
+  O  O9  1  0.94301498  0.19391085  0.33602461  1

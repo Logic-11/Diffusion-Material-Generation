@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_RbGaTe5Ir
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.95422324
+_cell_length_b   5.95374096
+_cell_length_c   7.93504857
+_cell_angle_alpha   69.07982447
+_cell_angle_beta   90.17321658
+_cell_angle_gamma   90.18261139
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   RbGaTe5Ir
+_chemical_formula_sum   'Rb1 Ga1 Te5 Ir1'
+_cell_volume   262.75141391
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb  Rb0  1  0.39883819  0.24920794  0.88584721  1
+  Te  Te1  1  0.39471731  0.90594947  0.58608037  1
+  Te  Te2  1  0.89776510  0.75090063  0.88600093  1
+  Ir  Ir3  1  0.14661115  0.74760425  0.38599145  1
+  Te  Te4  1  0.90359956  0.11896721  0.20860845  1
+  Ga  Ga5  1  0.65321463  0.74992830  0.38730374  1
+  Te  Te6  1  0.39608496  0.59136301  0.18622281  1
+  Te  Te7  1  0.90194422  0.38043922  0.56463665  1

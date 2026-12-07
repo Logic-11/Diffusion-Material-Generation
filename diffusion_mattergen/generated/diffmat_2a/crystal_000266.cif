@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_CrFeRh2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.21238056
+_cell_length_b   4.22387133
+_cell_length_c   4.21151496
+_cell_angle_alpha   59.89838997
+_cell_angle_beta   60.10939733
+_cell_angle_gamma   60.03000496
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CrFeRh2
+_chemical_formula_sum   'Cr1 Fe1 Rh2'
+_cell_volume   53.00082634
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rh  Rh0  1  0.69007403  0.37325612  0.55485785  1
+  Fe  Fe1  1  0.93988091  0.62185961  0.80524880  1
+  Rh  Rh2  1  0.18894677  0.87220049  0.05526839  1
+  Cr  Cr3  1  0.43972450  0.12225658  0.30514616  1

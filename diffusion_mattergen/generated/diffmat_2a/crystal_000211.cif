@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Na3Ge7Pt2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.71647400
+_cell_length_b   5.93695903
+_cell_length_c   8.15709247
+_cell_angle_alpha   114.24384622
+_cell_angle_beta   96.89437033
+_cell_angle_gamma   89.14384929
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na3Ge7Pt2
+_chemical_formula_sum   'Na3 Ge7 Pt2'
+_cell_volume   250.41801776
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ge  Ge0  1  0.83315390  0.44629601  0.27167007  1
+  Na  Na1  1  0.62781888  0.96757001  0.33192796  1
+  Ge  Ge2  1  0.14474465  0.25926769  0.45377198  1
+  Na  Na3  1  0.30209312  0.33388385  0.08529200  1
+  Ge  Ge4  1  0.40912941  0.72012752  0.89889413  1
+  Ge  Ge5  1  0.46856835  0.03597310  0.71974492  1
+  Ge  Ge6  1  0.49304068  0.55607939  0.48912844  1
+  Na  Na7  1  0.85545552  0.41060069  0.78306437  1
+  Pt  Pt8  1  0.14991269  0.82323635  0.43097469  1
+  Ge  Ge9  1  0.10070011  0.85697639  0.13078476  1
+  Ge  Ge10  1  0.03479104  0.87468272  0.73440194  1
+  Pt  Pt11  1  0.77346742  0.03169151  0.98290712  1

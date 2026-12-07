@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_Nb2As3Au
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.63998277
+_cell_length_b   3.64357732
+_cell_length_c   8.08727267
+_cell_angle_alpha   89.68113204
+_cell_angle_beta   89.67217207
+_cell_angle_gamma   89.92168621
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Nb2As3Au
+_chemical_formula_sum   'Nb2 As3 Au1'
+_cell_volume   107.25441595
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Nb  Nb0  1  0.83005387  0.64790708  0.47922716  1
+  As  As1  1  0.83030975  0.64729166  0.13750030  1
+  As  As2  1  0.33168232  0.64700127  0.75828499  1
+  Nb  Nb3  1  0.33022785  0.14797933  0.03323617  1
+  As  As4  1  0.33104205  0.14995405  0.37258726  1
+  Au  Au5  1  0.83387107  0.14571410  0.75562125  1

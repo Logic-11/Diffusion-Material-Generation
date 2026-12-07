@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_Tb3Co8Ge7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.51486085
+_cell_length_b   6.49400965
+_cell_length_c   7.74171747
+_cell_angle_alpha   73.64654102
+_cell_angle_beta   84.62164343
+_cell_angle_gamma   82.47728170
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Tb3Co8Ge7
+_chemical_formula_sum   'Tb3 Co8 Ge7'
+_cell_volume   263.27986212
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Co  Co0  1  0.42254674  0.57230151  0.75831997  1
+  Co  Co1  1  0.91634953  0.01025125  0.90754807  1
+  Ge  Ge2  1  0.36238524  0.86709309  0.44599944  1
+  Ge  Ge3  1  0.86027384  0.06794187  0.19167940  1
+  Co  Co4  1  0.16808060  0.76400506  0.22113527  1
+  Co  Co5  1  0.55549800  0.15212089  0.41487324  1
+  Ge  Ge6  1  0.49805841  0.47554943  0.19383778  1
+  Ge  Ge7  1  0.12960866  0.31943893  0.72045869  1
+  Co  Co8  1  0.31196362  0.96958977  0.71592081  1
+  Co  Co9  1  0.42613208  0.50458431  0.48026305  1
+  Co  Co10  1  0.81727076  0.40663776  0.94969517  1
+  Tb  Tb11  1  0.00146563  0.35534281  0.36142552  1
+  Tb  Tb12  1  0.87440962  0.76488483  0.58876157  1
+  Tb  Tb13  1  0.36936307  0.14941216  0.04014617  1
+  Ge  Ge14  1  0.61294079  0.77412683  0.92087030  1
+  Ge  Ge15  1  0.10514659  0.65480167  0.96145320  1
+  Ge  Ge16  1  0.64801562  0.23407774  0.68840009  1
+  Co  Co17  1  0.67680693  0.76940715  0.22931835  1

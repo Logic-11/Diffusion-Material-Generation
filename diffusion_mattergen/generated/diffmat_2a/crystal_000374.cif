@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_NdAl3Fe2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.27443909
+_cell_length_b   5.25764862
+_cell_length_c   8.21046285
+_cell_angle_alpha   89.88010228
+_cell_angle_beta   90.05812025
+_cell_angle_gamma   62.05650353
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NdAl3Fe2
+_chemical_formula_sum   'Nd2 Al6 Fe4'
+_cell_volume   201.13877591
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Al  Al0  1  0.36117399  0.17118672  0.75004894  1
+  Al  Al1  1  0.01962515  0.33087745  0.48478353  1
+  Al  Al2  1  0.36475390  0.16816193  0.22116707  1
+  Al  Al3  1  0.67820597  0.48866960  0.75095320  1
+  Nd  Nd4  1  0.02046896  0.82911545  0.74140960  1
+  Al  Al5  1  0.52136940  0.82865697  0.48589259  1
+  Al  Al6  1  0.67819399  0.48897699  0.21992204  1
+  Fe  Fe7  1  0.52210671  0.32810697  0.48591661  1
+  Fe  Fe8  1  0.52051890  0.32909176  0.98511529  1
+  Nd  Nd9  1  0.02079540  0.82919306  0.22932082  1
+  Fe  Fe10  1  0.02232102  0.32873356  0.98572946  1
+  Fe  Fe11  1  0.52072644  0.83055407  0.98488468  1

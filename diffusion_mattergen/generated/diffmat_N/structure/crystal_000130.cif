@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Ca(SiP)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.55513934
+_cell_length_b   5.87615997
+_cell_length_c   5.90602847
+_cell_angle_alpha   78.99589734
+_cell_angle_beta   111.63581989
+_cell_angle_gamma   111.43754488
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ca(SiP)2
+_chemical_formula_sum   'Ca2 Si4 P4'
+_cell_volume   196.42221163
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Si  Si0  1  0.36426494  0.18054593  0.18455175  1
+  P  P1  1  0.80318242  0.79169518  0.73804855  1
+  Ca  Ca2  1  0.78566045  0.27764058  0.80224448  1
+  Ca  Ca3  1  0.27999049  0.61071855  0.46695435  1
+  P  P4  1  0.26433635  0.09626455  0.53311867  1
+  Si  Si5  1  0.20195173  0.89907616  0.89729941  1
+  Si  Si6  1  0.86618841  0.99138695  0.37597367  1
+  P  P7  1  0.76182199  0.33950290  0.28190562  1
+  Si  Si8  1  0.70258814  0.70784003  0.08564693  1
+  P  P9  1  0.30555761  0.55021405  0.98865080  1

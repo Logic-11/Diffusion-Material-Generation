@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_EuHg
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.52039732
+_cell_length_b   5.52242345
+_cell_length_c   5.51918653
+_cell_angle_alpha   60.21083533
+_cell_angle_beta   60.17497500
+_cell_angle_gamma   60.20127890
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   EuHg
+_chemical_formula_sum   'Eu2 Hg2'
+_cell_volume   119.50341459
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Eu  Eu0  1  0.48442599  0.40140131  0.84093070  1
+  Hg  Hg1  1  0.73444933  0.65108442  0.09079144  1
+  Eu  Eu2  1  0.98450667  0.90078431  0.34096694  1
+  Hg  Hg3  1  0.23399422  0.15098082  0.59089667  1

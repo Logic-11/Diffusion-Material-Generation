@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Ba2CeMnClO5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.02856350
+_cell_length_b   4.02989555
+_cell_length_c   10.24380056
+_cell_angle_alpha   89.90206320
+_cell_angle_beta   89.96392983
+_cell_angle_gamma   89.94022261
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba2CeMnClO5
+_chemical_formula_sum   'Ba2 Ce1 Mn1 Cl1 O5'
+_cell_volume   166.30456166
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ce  Ce0  1  0.68390107  0.28076985  0.74759197  1
+  Ba  Ba1  1  0.68481702  0.27948603  0.39459246  1
+  O  O2  1  0.68390560  0.77987832  0.84995097  1
+  Ba  Ba3  1  0.18331791  0.77986586  0.00429680  1
+  O  O4  1  0.18486725  0.28037938  0.59465140  1
+  O  O5  1  0.68465972  0.78208846  0.59211373  1
+  Cl  Cl6  1  0.68371862  0.27984819  0.11379496  1
+  O  O7  1  0.18417834  0.77990341  0.36319000  1
+  O  O8  1  0.18325086  0.28003746  0.85061264  1
+  Mn  Mn9  1  0.18378575  0.77956372  0.55568218  1

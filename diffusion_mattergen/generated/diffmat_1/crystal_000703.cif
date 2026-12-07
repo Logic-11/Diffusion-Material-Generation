@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_MgNb4In2Pb
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.16354904
+_cell_length_b   3.16760913
+_cell_length_c   19.40078229
+_cell_angle_alpha   90.05384853
+_cell_angle_beta   90.08749661
+_cell_angle_gamma   119.91675435
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   MgNb4In2Pb
+_chemical_formula_sum   'Mg1 Nb4 In2 Pb1'
+_cell_volume   168.50716837
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Pb  Pb0  1  0.33491111  0.33458459  0.69284433  1
+  Nb  Nb1  1  0.67177904  0.00749733  0.30621728  1
+  Nb  Nb2  1  0.66566360  0.99809837  0.81773216  1
+  In  In3  1  0.00436247  0.67219287  0.42899606  1
+  Nb  Nb4  1  0.67042172  0.00461838  0.05693612  1
+  In  In5  1  0.33854836  0.33920166  0.18341331  1
+  Nb  Nb6  1  0.33701900  0.33659226  0.93717378  1
+  Mg  Mg7  1  0.66867870  0.00326019  0.55669373  1

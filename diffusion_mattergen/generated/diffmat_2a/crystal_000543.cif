@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_YbSbO
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.22965654
+_cell_length_b   4.04413289
+_cell_length_c   8.06931032
+_cell_angle_alpha   89.80748399
+_cell_angle_beta   99.17263540
+_cell_angle_gamma   89.85043190
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   YbSbO
+_chemical_formula_sum   'Yb2 Sb2 O2'
+_cell_volume   136.26142669
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.68216193  0.77799529  0.23583639  1
+  Yb  Yb1  1  0.63746029  0.27626610  0.10175720  1
+  Sb  Sb2  1  0.80978358  0.27565643  0.60245609  1
+  Sb  Sb3  1  0.04607952  0.77436668  0.85828698  1
+  O  O4  1  0.17914729  0.27754477  0.21712576  1
+  Yb  Yb5  1  0.22694956  0.77622503  0.36013588  1

@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Ca2Zn5Sn3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.54199291
+_cell_length_b   4.58353708
+_cell_length_c   12.09897082
+_cell_angle_alpha   90.54412365
+_cell_angle_beta   90.02661690
+_cell_angle_gamma   120.14270678
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ca2Zn5Sn3
+_chemical_formula_sum   'Ca2 Zn5 Sn3'
+_cell_volume   217.80728796
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca  Ca0  1  0.53640848  0.69845903  0.29718488  1
+  Ca  Ca1  1  0.53645307  0.69877833  0.67965281  1
+  Zn  Zn2  1  0.20073384  0.03270603  0.17196099  1
+  Zn  Zn3  1  0.86987644  0.36579132  0.87443036  1
+  Zn  Zn4  1  0.53721845  0.69995368  0.98653615  1
+  Zn  Zn5  1  0.20241459  0.03010969  0.59100050  1
+  Sn  Sn6  1  0.86898136  0.36470062  0.49098191  1
+  Sn  Sn7  1  0.20164865  0.03231260  0.82664156  1
+  Zn  Zn8  1  0.19998008  0.03125635  0.39547887  1
+  Sn  Sn9  1  0.87020683  0.36543292  0.11258162  1

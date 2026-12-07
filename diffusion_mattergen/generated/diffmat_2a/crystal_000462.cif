@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_In2O3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.53959916
+_cell_length_b   5.86359638
+_cell_length_c   5.55397952
+_cell_angle_alpha   62.33598823
+_cell_angle_beta   60.40416135
+_cell_angle_gamma   62.11393232
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   In2O3
+_chemical_formula_sum   'In4 O6'
+_cell_volume   132.10961957
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.78461438  0.19130087  0.05757596  1
+  In  In1  1  0.39400598  0.36684704  0.36985993  1
+  In  In2  1  0.17826718  0.01797284  0.15201679  1
+  O  O3  1  0.28284922  0.68911654  0.96931088  1
+  O  O4  1  0.99127132  0.69160998  0.55775458  1
+  O  O5  1  0.08136046  0.19184923  0.46663460  1
+  In  In6  1  0.89443398  0.86705011  0.87008858  1
+  O  O7  1  0.49119005  0.18928464  0.76071948  1
+  In  In8  1  0.67620701  0.51806837  0.65441853  1
+  O  O9  1  0.58135611  0.69246185  0.26040447  1

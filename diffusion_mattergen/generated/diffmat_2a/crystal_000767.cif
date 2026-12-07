@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Cs2LaHgCl6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.12307284
+_cell_length_b   8.12474718
+_cell_length_c   8.12299457
+_cell_angle_alpha   59.79482445
+_cell_angle_beta   59.74462175
+_cell_angle_gamma   59.83196090
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs2LaHgCl6
+_chemical_formula_sum   'Cs2 La1 Hg1 Cl6'
+_cell_volume   377.27677414
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cl  Cl0  1  0.12406927  0.59993678  0.11958072  1
+  Cs  Cs1  1  0.11839049  0.59522432  0.62823552  1
+  Cl  Cl2  1  0.61355704  0.08956642  0.63214749  1
+  Cl  Cl3  1  0.12437627  0.08902773  0.63337600  1
+  Hg  Hg4  1  0.86885536  0.34428853  0.37827095  1
+  Cs  Cs5  1  0.61853969  0.09504799  0.12734933  1
+  Cl  Cl6  1  0.12521836  0.08944597  0.12170818  1
+  Cl  Cl7  1  0.61437267  0.60025167  0.12245354  1
+  La  La8  1  0.36898860  0.84423363  0.87810272  1
+  Cl  Cl9  1  0.61345351  0.59970599  0.63298774  1

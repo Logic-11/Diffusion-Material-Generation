@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_VPd3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   2.81362471
+_cell_length_b   2.81387045
+_cell_length_c   7.49564840
+_cell_angle_alpha   89.83061236
+_cell_angle_beta   89.87214596
+_cell_angle_gamma   89.75989531
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   VPd3
+_chemical_formula_sum   'V1 Pd3'
+_cell_volume   59.34343685
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  V  V0  1  0.70405787  0.04613319  0.02061467  1
+  Pd  Pd1  1  0.70328736  0.04768699  0.52083331  1
+  Pd  Pd2  1  0.20325460  0.54745263  0.24914606  1
+  Pd  Pd3  1  0.20367426  0.54719061  0.79279417  1

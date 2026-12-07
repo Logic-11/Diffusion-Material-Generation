@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Zr5Co5Ni2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.34621596
+_cell_length_b   5.33944382
+_cell_length_c   6.92798261
+_cell_angle_alpha   77.52547386
+_cell_angle_beta   77.30262038
+_cell_angle_gamma   74.79016406
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Zr5Co5Ni2
+_chemical_formula_sum   'Zr5 Co5 Ni2'
+_cell_volume   183.51810623
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Zr  Zr0  1  0.40096241  0.76828402  0.42259511  1
+  Co  Co1  1  0.04767868  0.00065831  0.76558286  1
+  Co  Co2  1  0.62949300  0.41849348  0.76796424  1
+  Zr  Zr3  1  0.96550602  0.33661664  0.43099877  1
+  Zr  Zr4  1  0.11181492  0.48475522  0.81109065  1
+  Zr  Zr5  1  0.75901037  0.12431514  0.11592884  1
+  Zr  Zr6  1  0.54437345  0.91044128  0.80807441  1
+  Co  Co7  1  0.88231164  0.83175009  0.46700323  1
+  Ni  Ni8  1  0.25858712  0.62220478  0.11827958  1
+  Co  Co9  1  0.75981677  0.62223369  0.11716020  1
+  Ni  Ni10  1  0.46683648  0.24518509  0.47170946  1
+  Co  Co11  1  0.25598314  0.12685718  0.11765240  1

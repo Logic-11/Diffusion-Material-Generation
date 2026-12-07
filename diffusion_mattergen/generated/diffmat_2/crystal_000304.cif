@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_Y2In
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.51714980
+_cell_length_b   8.33250622
+_cell_length_c   8.36205355
+_cell_angle_alpha   119.35418105
+_cell_angle_beta   90.05467687
+_cell_angle_gamma   89.87519601
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Y2In
+_chemical_formula_sum   'Y6 In3'
+_cell_volume   274.32937406
+_cell_formula_units_Z   3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Y  Y0  1  0.13945921  0.63428855  0.39111042  1
+  In  In1  1  0.63925982  0.63458419  0.13464470  1
+  Y  Y2  1  0.13970967  0.89218110  0.13394020  1
+  Y  Y3  1  0.13958947  0.37884507  0.87784934  1
+  Y  Y4  1  0.63906723  0.63725924  0.72584492  1
+  In  In5  1  0.13843928  0.30166188  0.46853289  1
+  Y  Y6  1  0.63912612  0.04599488  0.54451901  1
+  Y  Y7  1  0.63910812  0.22610618  0.13564135  1
+  In  In8  1  0.13971771  0.96945113  0.80074811  1

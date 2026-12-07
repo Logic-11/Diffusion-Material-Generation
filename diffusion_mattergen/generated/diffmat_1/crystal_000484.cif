@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_SmSiNi
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.12673310
+_cell_length_b   4.12458398
+_cell_length_c   6.80773465
+_cell_angle_alpha   89.97742751
+_cell_angle_beta   90.02426178
+_cell_angle_gamma   89.93763897
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SmSiNi
+_chemical_formula_sum   'Sm2 Si2 Ni2'
+_cell_volume   115.87475320
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Si  Si0  1  0.04865291  0.15400143  0.14332409  1
+  Sm  Sm1  1  0.04772452  0.15479754  0.63984001  1
+  Ni  Ni2  1  0.04771108  0.65371835  0.95895827  1
+  Ni  Ni3  1  0.54908490  0.15336701  0.95929521  1
+  Sm  Sm4  1  0.54832643  0.65370923  0.27956218  1
+  Si  Si5  1  0.54803777  0.65419489  0.77625525  1

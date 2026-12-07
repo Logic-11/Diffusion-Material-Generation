@@ -1,0 +1,31 @@
+# generated using pymatgen
+data_Tb(SiNi)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.93965923
+_cell_length_b   3.94843708
+_cell_length_c   5.54192425
+_cell_angle_alpha   109.33688450
+_cell_angle_beta   110.27160829
+_cell_angle_gamma   89.99306215
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Tb(SiNi)2
+_chemical_formula_sum   'Tb1 Si2 Ni2'
+_cell_volume   75.66356790
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Si  Si0  1  0.05113769  0.93784553  0.81170326  1
+  Ni  Ni1  1  0.42742234  0.81627828  0.56257421  1
+  Ni  Ni2  1  0.92611080  0.31725380  0.56245047  1
+  Si  Si3  1  0.30158740  0.19306460  0.31586137  1
+  Tb  Tb4  1  0.67615283  0.56630069  0.06346942  1

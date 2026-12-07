@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_NaCl2O7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.00770103
+_cell_length_b   6.34034464
+_cell_length_c   7.63534211
+_cell_angle_alpha   103.08611118
+_cell_angle_beta   93.59797036
+_cell_angle_gamma   89.06102368
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NaCl2O7
+_chemical_formula_sum   'Na1 Cl2 O7'
+_cell_volume   188.60424237
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cl  Cl0  1  0.90152752  0.49642929  0.68424052  1
+  O  O1  1  0.84312493  0.96644253  0.36617655  1
+  Na  Na2  1  0.34113917  0.79997170  0.47100189  1
+  O  O3  1  0.85599166  0.63815778  0.56739402  1
+  O  O4  1  0.47829965  0.58366740  0.06720699  1
+  O  O5  1  0.63429046  0.08418637  0.84206724  1
+  Cl  Cl6  1  0.85753244  0.11104369  0.24221791  1
+  O  O7  1  0.32314077  0.50312704  0.18525946  1
+  O  O8  1  0.38390663  0.10835399  0.74681413  1
+  O  O9  1  0.32813358  0.72722787  0.98900777  1

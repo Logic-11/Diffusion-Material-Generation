@@ -1,0 +1,31 @@
+# generated using pymatgen
+data_NaBWN2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.01034443
+_cell_length_b   3.01722185
+_cell_length_c   6.87592765
+_cell_angle_alpha   90.24507641
+_cell_angle_beta   90.32557545
+_cell_angle_gamma   119.39149407
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NaBWN2
+_chemical_formula_sum   'Na1 B1 W1 N2'
+_cell_volume   54.41197756
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  W  W0  1  0.55124092  0.57616013  0.41985947  1
+  Na  Na1  1  0.20543692  0.90391040  0.87160248  1
+  N  N2  1  0.21732715  0.91228157  0.53601396  1
+  B  B3  1  0.87934190  0.23943718  0.16575791  1
+  N  N4  1  0.54450130  0.57129925  0.13687013  1

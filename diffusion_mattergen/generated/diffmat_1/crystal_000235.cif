@@ -1,0 +1,41 @@
+# generated using pymatgen
+data_Sr3PrMn2O8F
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.88968104
+_cell_length_b   3.89419228
+_cell_length_c   13.64192163
+_cell_angle_alpha   89.99405644
+_cell_angle_beta   90.07521172
+_cell_angle_gamma   89.84877805
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sr3PrMn2O8F
+_chemical_formula_sum   'Sr3 Pr1 Mn2 O8 F1'
+_cell_volume   206.63555073
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.28624061  0.07881704  0.12221609  1
+  Pr  Pr1  1  0.28638700  0.58071905  0.24014047  1
+  Sr  Sr2  1  0.78727120  0.08218689  0.70920581  1
+  Mn  Mn3  1  0.28598300  0.58215535  0.56043482  1
+  O  O4  1  0.78851777  0.58130288  0.58413434  1
+  Mn  Mn5  1  0.78775114  0.07909719  0.10131640  1
+  O  O6  1  0.78622049  0.08197460  0.97089916  1
+  O  O7  1  0.78533977  0.58133715  0.12557080  1
+  Sr  Sr8  1  0.78902638  0.08382061  0.43870318  1
+  Sr  Sr9  1  0.28916025  0.58110422  0.92068619  1
+  O  O10  1  0.28878078  0.08330708  0.80909705  1
+  O  O11  1  0.28763428  0.58028847  0.40453154  1
+  O  O12  1  0.28854626  0.08424133  0.57761598  1
+  F  F13  1  0.79045892  0.58194476  0.81269699  1
+  O  O14  1  0.78645241  0.07961674  0.26110947  1

@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Er10Mn3Bi7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.88021839
+_cell_length_b   8.35920904
+_cell_length_c   8.81065150
+_cell_angle_alpha   110.42401495
+_cell_angle_beta   110.53918965
+_cell_angle_gamma   87.94475275
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Er10Mn3Bi7
+_chemical_formula_sum   'Er10 Mn3 Bi7'
+_cell_volume   571.15279674
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mn  Mn0  1  0.92183483  0.95270813  0.07803190  1
+  Er  Er1  1  0.90778130  0.33930090  0.31850678  1
+  Er  Er2  1  0.62556010  0.26053798  0.53185689  1
+  Bi  Bi3  1  0.09525871  0.62702036  0.29950750  1
+  Er  Er4  1  0.35148489  0.29383045  0.76921302  1
+  Er  Er5  1  0.83069539  0.77967757  0.71202469  1
+  Er  Er6  1  0.77331913  0.57829332  0.02629318  1
+  Er  Er7  1  0.24093650  0.72820359  0.05052537  1
+  Er  Er8  1  0.09734177  0.24004240  0.01532089  1
+  Bi  Bi9  1  0.51320863  0.40236530  0.18473583  1
+  Mn  Mn10  1  0.33224171  0.45431626  0.41033885  1
+  Er  Er11  1  0.58194774  0.00015944  0.04822535  1
+  Er  Er12  1  0.96899450  0.99568820  0.45104885  1
+  Bi  Bi13  1  0.50245851  0.61865705  0.74957734  1
+  Bi  Bi14  1  0.99046969  0.41990185  0.72548783  1
+  Mn  Mn15  1  0.71378297  0.15549624  0.85846174  1
+  Bi  Bi16  1  0.23832713  0.12230306  0.34881505  1
+  Bi  Bi17  1  0.19998512  0.93521672  0.78582925  1
+  Er  Er18  1  0.41454810  0.87892711  0.55384004  1
+  Bi  Bi19  1  0.62771088  0.83970261  0.33577749  1

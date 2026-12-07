@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Cs2Co5F13
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.48167313
+_cell_length_b   6.55184156
+_cell_length_c   9.69859181
+_cell_angle_alpha   77.93171968
+_cell_angle_beta   78.32115858
+_cell_angle_gamma   79.52382399
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs2Co5F13
+_chemical_formula_sum   'Cs2 Co5 F13'
+_cell_volume   330.01706194
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Co  Co0  1  0.28710130  0.08957981  0.00885836  1
+  F  F1  1  0.65328050  0.10862734  0.89015454  1
+  F  F2  1  0.94092071  0.06638227  0.10924342  1
+  Cs  Cs3  1  0.81122941  0.61566728  0.97391546  1
+  F  F4  1  0.37419868  0.30388168  0.12497510  1
+  F  F5  1  0.52204108  0.13178246  0.61610013  1
+  Cs  Cs6  1  0.21277218  0.55460030  0.38641950  1
+  Co  Co7  1  0.59776831  0.09161212  0.24455774  1
+  F  F8  1  0.24220043  0.32863772  0.84252840  1
+  F  F9  1  0.26712820  0.05793839  0.42240390  1
+  F  F10  1  0.99871397  0.82598513  0.64088911  1
+  Co  Co11  1  0.30447984  0.91365540  0.66006178  1
+  F  F12  1  0.27476618  0.87426043  0.87736821  1
+  F  F13  1  0.76208645  0.87911963  0.38687354  1
+  F  F14  1  0.74637860  0.30552211  0.32550552  1
+  F  F15  1  0.91887110  0.27342474  0.62131947  1
+  Co  Co16  1  0.58610773  0.32311547  0.73696804  1
+  F  F17  1  0.51228911  0.62447619  0.65945596  1
+  Co  Co18  1  0.87805986  0.07602581  0.48529056  1
+  F  F19  1  0.45312852  0.88437462  0.15928888  1

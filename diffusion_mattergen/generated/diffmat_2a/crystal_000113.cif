@@ -1,0 +1,29 @@
+# generated using pymatgen
+data_TmNiGe
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.31275486
+_cell_length_b   4.30630979
+_cell_length_c   4.29737614
+_cell_angle_alpha   59.72561538
+_cell_angle_beta   59.59062922
+_cell_angle_gamma   59.95192857
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   TmNiGe
+_chemical_formula_sum   'Tm1 Ni1 Ge1'
+_cell_volume   56.12123070
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ni  Ni0  1  0.75296938  0.72797471  0.33096597  1
+  Ge  Ge1  1  0.00334360  0.97789448  0.57994354  1
+  Tm  Tm2  1  0.50311828  0.47696817  0.07984012  1

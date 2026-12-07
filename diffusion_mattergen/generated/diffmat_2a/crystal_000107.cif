@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_Dy2Cd
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.19869593
+_cell_length_b   6.25721907
+_cell_length_c   8.06516989
+_cell_angle_alpha   102.63231161
+_cell_angle_beta   90.14588779
+_cell_angle_gamma   90.19960749
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Dy2Cd
+_chemical_formula_sum   'Dy6 Cd3'
+_cell_volume   256.00127317
+_cell_formula_units_Z   3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cd  Cd0  1  0.58535147  0.92570025  0.92975926  1
+  Dy  Dy1  1  0.58849102  0.23637149  0.27632940  1
+  Dy  Dy2  1  0.58718252  0.35619470  0.73192346  1
+  Cd  Cd3  1  0.08899877  0.11782797  0.57055831  1
+  Dy  Dy4  1  0.08737060  0.26837009  0.98919797  1
+  Dy  Dy5  1  0.58761865  0.79601747  0.49681598  1
+  Dy  Dy6  1  0.08855247  0.83732975  0.19941297  1
+  Dy  Dy7  1  0.08627577  0.72366011  0.76851553  1
+  Cd  Cd8  1  0.08820514  0.46565926  0.40243378  1

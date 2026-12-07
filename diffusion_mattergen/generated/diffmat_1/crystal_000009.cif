@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_Sm3Al
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.87033435
+_cell_length_b   4.87444929
+_cell_length_c   4.86927118
+_cell_angle_alpha   90.09104681
+_cell_angle_beta   89.91881289
+_cell_angle_gamma   89.91437431
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sm3Al
+_chemical_formula_sum   'Sm3 Al1'
+_cell_volume   115.59706955
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sm  Sm0  1  0.13299277  0.33700183  0.37394711  1
+  Al  Al1  1  0.63282704  0.83660632  0.37404880  1
+  Sm  Sm2  1  0.13290346  0.83789659  0.87403715  1
+  Sm  Sm3  1  0.63310415  0.33684999  0.87417525  1

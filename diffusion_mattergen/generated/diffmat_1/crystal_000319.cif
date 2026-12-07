@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_Er7Lu
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.55225414
+_cell_length_b   7.11815710
+_cell_length_c   7.11647779
+_cell_angle_alpha   119.67435359
+_cell_angle_beta   89.83333256
+_cell_angle_gamma   89.92689741
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Er7Lu
+_chemical_formula_sum   'Er7 Lu1'
+_cell_volume   244.36806515
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Er  Er0  1  0.07642186  0.09045403  0.79906631  1
+  Er  Er1  1  0.57820213  0.75815171  0.13439058  1
+  Lu  Lu2  1  0.07809457  0.59085476  0.30183190  1
+  Er  Er3  1  0.57900012  0.25764662  0.63252926  1
+  Er  Er4  1  0.57843918  0.25585216  0.13178599  1
+  Er  Er5  1  0.07367678  0.58825159  0.80157655  1
+  Er  Er6  1  0.57591408  0.75472844  0.63212204  1
+  Er  Er7  1  0.07661002  0.09162096  0.29981259  1

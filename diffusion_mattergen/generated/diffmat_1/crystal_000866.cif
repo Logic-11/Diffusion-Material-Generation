@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_LiZrPt2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.56309676
+_cell_length_b   4.56205031
+_cell_length_c   4.55568824
+_cell_angle_alpha   59.94095963
+_cell_angle_beta   60.11997873
+_cell_angle_gamma   59.92372600
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiZrPt2
+_chemical_formula_sum   'Li1 Zr1 Pt2'
+_cell_volume   67.05100311
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Zr  Zr0  1  0.74869788  0.07127099  0.81030124  1
+  Li  Li1  1  0.24883071  0.57175910  0.31022212  1
+  Pt  Pt2  1  0.99880296  0.32203591  0.06085446  1
+  Pt  Pt3  1  0.49884817  0.82168818  0.55957204  1

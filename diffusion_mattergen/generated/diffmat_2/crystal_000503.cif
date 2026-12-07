@@ -1,0 +1,45 @@
+# generated using pymatgen
+data_Cs6Fe4AgAs6IN
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   9.28188893
+_cell_length_b   7.67972945
+_cell_length_c   9.03708355
+_cell_angle_alpha   101.10937780
+_cell_angle_beta   96.57674635
+_cell_angle_gamma   87.94654818
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs6Fe4AgAs6IN
+_chemical_formula_sum   'Cs6 Fe4 Ag1 As6 I1 N1'
+_cell_volume   627.89135205
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  As  As0  1  0.20920213  0.18021025  0.71955496  1
+  Cs  Cs1  1  0.50115639  0.37179279  0.03899019  1
+  Cs  Cs2  1  0.88196748  0.21615578  0.48991492  1
+  Cs  Cs3  1  0.11161388  0.63047540  0.92524379  1
+  Cs  Cs4  1  0.34332019  0.94077432  0.34701124  1
+  I  I5  1  0.17118277  0.44685906  0.27819088  1
+  Fe  Fe6  1  0.79934245  0.75014073  0.13856873  1
+  Fe  Fe7  1  0.36129698  0.96032584  0.76055110  1
+  Cs  Cs8  1  0.45088771  0.49374336  0.59449953  1
+  As  As9  1  0.74422824  0.61708027  0.34209237  1
+  Cs  Cs10  1  0.94774699  0.14766222  0.98759198  1
+  As  As11  1  0.41051114  0.88065898  0.98537636  1
+  Fe  Fe12  1  0.61497074  0.84549743  0.88950211  1
+  As  As13  1  0.12246116  0.85918438  0.61891842  1
+  As  As14  1  0.76212460  0.59583807  0.87524813  1
+  As  As15  1  0.60169733  0.02850379  0.70876086  1
+  Fe  Fe16  1  0.99179560  0.71594030  0.35946691  1
+  N  N17  1  0.96451300  0.87288803  0.21397476  1
+  Ag  Ag18  1  0.81172830  0.78104126  0.63939267  1

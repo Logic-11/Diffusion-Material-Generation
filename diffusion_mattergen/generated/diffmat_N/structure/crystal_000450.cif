@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_LiMn3O6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.98766497
+_cell_length_b   5.39796329
+_cell_length_c   5.35613568
+_cell_angle_alpha   71.15554944
+_cell_angle_beta   78.82120462
+_cell_angle_gamma   71.68377590
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiMn3O6
+_chemical_formula_sum   'Li1 Mn3 O6'
+_cell_volume   128.87421093
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.19455591  0.84421980  0.99290770  1
+  Mn  Mn1  1  0.81239539  0.51406991  0.62951565  1
+  O  O2  1  0.10603528  0.24598439  0.84419566  1
+  Mn  Mn3  1  0.81526500  0.48372060  0.13617019  1
+  O  O4  1  0.09009746  0.55342191  0.34696642  1
+  O  O5  1  0.66483063  0.28020838  0.51424241  1
+  O  O6  1  0.52144873  0.51017958  0.89808959  1
+  Mn  Mn7  1  0.31506008  0.50014794  0.62810785  1
+  O  O8  1  0.52346814  0.74820280  0.40642795  1
+  O  O9  1  0.97267395  0.72227567  0.76462126  1

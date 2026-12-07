@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_YbReSi
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.12420694
+_cell_length_b   4.12791858
+_cell_length_c   8.27252835
+_cell_angle_alpha   89.87513880
+_cell_angle_beta   90.11604320
+_cell_angle_gamma   119.83318305
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   YbReSi
+_chemical_formula_sum   'Yb2 Re2 Si2'
+_cell_volume   122.17061494
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Yb  Yb0  1  0.26069874  0.78707200  0.46901765  1
+  Si  Si1  1  0.93095362  0.12083308  0.71964568  1
+  Re  Re2  1  0.92837554  0.12264665  0.21956703  1
+  Si  Si3  1  0.59687245  0.45682961  0.22282074  1
+  Yb  Yb4  1  0.26117995  0.78829938  0.96879625  1
+  Re  Re5  1  0.59793860  0.45278266  0.71925670  1

@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Ga9Co2Mo3Os2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.43958023
+_cell_length_b   6.28802078
+_cell_length_c   7.19371442
+_cell_angle_alpha   90.10799683
+_cell_angle_beta   81.97814263
+_cell_angle_gamma   77.50823305
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ga9Co2Mo3Os2
+_chemical_formula_sum   'Ga9 Co2 Mo3 Os2'
+_cell_volume   237.74876854
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mo  Mo0  1  0.24700472  0.65932894  0.21163738  1
+  Mo  Mo1  1  0.23272267  0.17908290  0.72500265  1
+  Ga  Ga2  1  0.98360097  0.40932778  0.46309420  1
+  Ga  Ga3  1  0.99085754  0.93469310  0.97836465  1
+  Ga  Ga4  1  0.47867981  0.42061907  0.48556465  1
+  Mo  Mo5  1  0.60509533  0.78528255  0.59298956  1
+  Ga  Ga6  1  0.47993910  0.91661030  0.95867306  1
+  Ga  Ga7  1  0.10249159  0.80661786  0.59572065  1
+  Co  Co8  1  0.09771863  0.30970675  0.09747863  1
+  Ga  Ga9  1  0.87514734  0.53148794  0.83863568  1
+  Ga  Ga10  1  0.59191948  0.30422279  0.08792305  1
+  Ga  Ga11  1  0.74311256  0.67447382  0.22303064  1
+  Ga  Ga12  1  0.35271722  0.04141536  0.33674559  1
+  Co  Co13  1  0.35427558  0.55427134  0.85025793  1
+  Os  Os14  1  0.85054690  0.04954631  0.33803216  1
+  Os  Os15  1  0.73293656  0.16934811  0.72575819  1

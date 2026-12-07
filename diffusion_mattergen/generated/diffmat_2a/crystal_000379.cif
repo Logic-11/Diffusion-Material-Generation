@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_YbEuAu2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.24720081
+_cell_length_b   5.23967098
+_cell_length_c   5.24511150
+_cell_angle_alpha   60.15112560
+_cell_angle_beta   59.96965882
+_cell_angle_gamma   60.01723485
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   YbEuAu2
+_chemical_formula_sum   'Yb1 Eu1 Au2'
+_cell_volume   102.07554896
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Yb  Yb0  1  0.92905754  0.71926159  0.57947582  1
+  Au  Au1  1  0.17901538  0.96965033  0.82973748  1
+  Eu  Eu2  1  0.42866847  0.21985273  0.07960757  1
+  Au  Au3  1  0.67881721  0.46924943  0.32952151  1

@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_Ca2In2N3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.76921095
+_cell_length_b   3.77317472
+_cell_length_c   20.58229707
+_cell_angle_alpha   89.91497367
+_cell_angle_beta   90.05039671
+_cell_angle_gamma   119.71926237
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ca2In2N3
+_chemical_formula_sum   'Ca4 In4 N6'
+_cell_volume   254.21606195
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  In  In0  1  0.40725362  0.01252365  0.48189291  1
+  Ca  Ca1  1  0.07508792  0.34586179  0.63041019  1
+  Ca  Ca2  1  0.07612186  0.33588532  0.12342172  1
+  Ca  Ca3  1  0.07460388  0.33973828  0.87833583  1
+  N  N4  1  0.07432946  0.34739009  0.43659121  1
+  N  N5  1  0.07630230  0.34105378  0.28397736  1
+  In  In6  1  0.74416053  0.67153394  0.01836403  1
+  Ca  Ca7  1  0.74370337  0.67775702  0.36771917  1
+  In  In8  1  0.41074294  0.01034323  0.24786678  1
+  N  N9  1  0.74082220  0.67836010  0.61326528  1
+  N  N10  1  0.41136312  0.00443151  0.06704640  1
+  N  N11  1  0.73950547  0.67147326  0.91371322  1
+  In  In12  1  0.74189752  0.67719549  0.74869889  1
+  N  N13  1  0.07818622  0.34192529  0.75724941  1

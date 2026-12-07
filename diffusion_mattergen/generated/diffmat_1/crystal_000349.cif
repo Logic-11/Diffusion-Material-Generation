@@ -1,0 +1,31 @@
+# generated using pymatgen
+data_SrAsPPd2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.34186916
+_cell_length_b   4.34259900
+_cell_length_c   5.80824930
+_cell_angle_alpha   111.96684380
+_cell_angle_beta   111.92200178
+_cell_angle_gamma   89.97226273
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SrAsPPd2
+_chemical_formula_sum   'Sr1 As1 P1 Pd2'
+_cell_volume   92.97910906
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  As  As0  1  0.23199941  0.58831483  0.78646028  1
+  Pd  Pd1  1  0.09785887  0.95507944  0.51781839  1
+  Sr  Sr2  1  0.85146433  0.20872961  0.02494555  1
+  P  P3  1  0.47637153  0.83332455  0.27360636  1
+  Pd  Pd4  1  0.59855717  0.45487329  0.51786780  1

@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Nb5CoTe6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.57607152
+_cell_length_b   7.90658272
+_cell_length_c   10.84762783
+_cell_angle_alpha   110.81397371
+_cell_angle_beta   90.80743451
+_cell_angle_gamma   90.19120818
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Nb5CoTe6
+_chemical_formula_sum   'Nb5 Co1 Te6'
+_cell_volume   286.65514333
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Nb  Nb0  1  0.34014928  0.42039827  0.10532529  1
+  Nb  Nb1  1  0.34614727  0.37803504  0.48160896  1
+  Nb  Nb2  1  0.34325427  0.09160156  0.17304054  1
+  Te  Te3  1  0.84193861  0.12732354  0.97258794  1
+  Nb  Nb4  1  0.84174055  0.73441625  0.20323096  1
+  Nb  Nb5  1  0.84173310  0.43133864  0.87991983  1
+  Co  Co6  1  0.84371996  0.39465883  0.28798690  1
+  Te  Te7  1  0.34157509  0.65893620  0.38200805  1
+  Te  Te8  1  0.34335047  0.19861932  0.68816286  1
+  Te  Te9  1  0.33964881  0.72148722  0.99362880  1
+  Te  Te10  1  0.84583515  0.09469188  0.37763593  1
+  Te  Te11  1  0.84287626  0.61046690  0.67470264  1

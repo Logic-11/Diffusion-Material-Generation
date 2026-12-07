@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_Ni5F13
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.43569928
+_cell_length_b   5.27128297
+_cell_length_c   8.33189861
+_cell_angle_alpha   93.83401740
+_cell_angle_beta   89.88898624
+_cell_angle_gamma   72.71856331
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ni5F13
+_chemical_formula_sum   'Ni5 F13'
+_cell_volume   227.38787741
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ni  Ni0  1  0.57552826  0.07698302  0.94054806  1
+  Ni  Ni1  1  0.13861857  0.72596461  0.14731351  1
+  Ni  Ni2  1  0.95811009  0.49935234  0.74621111  1
+  Ni  Ni3  1  0.33715174  0.92634302  0.55123162  1
+  Ni  Ni4  1  0.77499294  0.27757445  0.34277761  1
+  F  F5  1  0.95480037  0.50153065  0.24608946  1
+  F  F6  1  0.14121106  0.71616566  0.65283298  1
+  F  F7  1  0.63261139  0.78253263  0.71651477  1
+  F  F8  1  0.10688411  0.95370179  0.35318503  1
+  F  F9  1  0.77458614  0.28464007  0.83976418  1
+  F  F10  1  0.50045449  0.60042149  0.39142993  1
+  F  F11  1  0.28166312  0.21682175  0.77378148  1
+  F  F12  1  0.96237594  0.30842441  0.55184621  1
+  F  F13  1  0.41305131  0.40282333  0.10012318  1
+  F  F14  1  0.55570292  0.10765619  0.44762766  1
+  F  F15  1  0.80789071  0.04876740  0.13940381  1
+  F  F16  1  0.35849828  0.89413846  0.04587167  1
+  F  F17  1  0.95395190  0.69185954  0.93976408  1

@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Lu6ReSi3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.26640864
+_cell_length_b   8.63272856
+_cell_length_c   12.49756231
+_cell_angle_alpha   105.59705251
+_cell_angle_beta   89.99149903
+_cell_angle_gamma   89.97793818
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Lu6ReSi3
+_chemical_formula_sum   'Lu12 Re2 Si6'
+_cell_volume   443.34481380
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Lu  Lu0  1  0.81705528  0.93433249  0.47218487  1
+  Lu  Lu1  1  0.81493992  0.28162977  0.96806121  1
+  Lu  Lu2  1  0.81672853  0.59673154  0.22261274  1
+  Lu  Lu3  1  0.31415853  0.61178815  0.98878103  1
+  Si  Si4  1  0.31607220  0.21075325  0.80847645  1
+  Lu  Lu5  1  0.81507361  0.82455510  0.82817352  1
+  Lu  Lu6  1  0.31530705  0.37064058  0.33616626  1
+  Lu  Lu7  1  0.81759399  0.43050039  0.76354307  1
+  Re  Re8  1  0.81513011  0.09558777  0.71603471  1
+  Lu  Lu9  1  0.31672353  0.23500746  0.57069445  1
+  Si  Si10  1  0.31662530  0.59975767  0.71023166  1
+  Lu  Lu11  1  0.31508544  0.02169896  0.01552159  1
+  Lu  Lu12  1  0.31534377  0.96142930  0.26548371  1
+  Lu  Lu13  1  0.31630328  0.88603038  0.65066463  1
+  Lu  Lu14  1  0.81819093  0.57048708  0.53379166  1
+  Si  Si15  1  0.81582981  0.85306871  0.08755562  1
+  Si  Si16  1  0.81627166  0.20510678  0.39131454  1
+  Re  Re17  1  0.81498796  0.18784991  0.18030339  1
+  Si  Si18  1  0.31564844  0.35650790  0.12479043  1
+  Si  Si19  1  0.31580311  0.71485275  0.40447655  1

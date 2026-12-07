@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_As3Se2I
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.83763487
+_cell_length_b   8.05993093
+_cell_length_c   10.18714766
+_cell_angle_alpha   110.49400759
+_cell_angle_beta   97.03192900
+_cell_angle_gamma   94.41742211
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   As3Se2I
+_chemical_formula_sum   'As6 Se4 I2'
+_cell_volume   366.18556931
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Se  Se0  1  0.00918349  0.78309184  0.61706865  1
+  As  As1  1  0.67112166  0.40997532  0.19176948  1
+  As  As2  1  0.49986267  0.69698960  0.87461334  1
+  Se  Se3  1  0.41988567  0.55957621  0.39305821  1
+  As  As4  1  0.92504811  0.66674626  0.16234878  1
+  Se  Se5  1  0.56651431  0.85291022  0.13269162  1
+  As  As6  1  0.77265871  0.48841321  0.55606014  1
+  As  As7  1  0.02348404  0.32820934  0.34991956  1
+  Se  Se8  1  0.85906178  0.51745397  0.90422302  1
+  I  I9  1  0.48785141  0.11726048  0.51135540  1
+  I  I10  1  0.11315940  0.10928439  0.96958089  1
+  As  As11  1  0.69907171  0.92401004  0.78182328  1

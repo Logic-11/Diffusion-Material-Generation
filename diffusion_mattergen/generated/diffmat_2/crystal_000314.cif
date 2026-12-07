@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Cs2NaYbCl6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.69472676
+_cell_length_b   6.64384762
+_cell_length_c   7.73460132
+_cell_angle_alpha   89.50379548
+_cell_angle_beta   59.86450002
+_cell_angle_gamma   89.64169514
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs2NaYbCl6
+_chemical_formula_sum   'Cs2 Na1 Yb1 Cl6'
+_cell_volume   341.95541685
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cl  Cl0  1  0.95048493  0.13943322  0.09171950  1
+  Cs  Cs1  1  0.11712636  0.64118636  0.75913471  1
+  Cl  Cl2  1  0.95026523  0.13954557  0.59115601  1
+  Na  Na3  1  0.78486741  0.88573289  0.42383680  1
+  Cl  Cl4  1  0.61809731  0.62979025  0.25899687  1
+  Cs  Cs5  1  0.45001739  0.12920406  0.09142149  1
+  Cl  Cl6  1  0.61789548  0.63180608  0.75665265  1
+  Cl  Cl7  1  0.11669270  0.63108200  0.25898498  1
+  Yb  Yb8  1  0.78498381  0.38490623  0.42429948  1
+  Cl  Cl9  1  0.45093557  0.13898191  0.59082371  1

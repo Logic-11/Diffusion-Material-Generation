@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_GeAu5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.13014439
+_cell_length_b   4.13294010
+_cell_length_c   6.64003601
+_cell_angle_alpha   108.34105387
+_cell_angle_beta   89.74474987
+_cell_angle_gamma   89.90391713
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   GeAu5
+_chemical_formula_sum   'Ge1 Au5'
+_cell_volume   107.58358935
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Au  Au0  1  0.41616112  0.96002418  0.75020683  1
+  Au  Au1  1  0.91704941  0.45928836  0.74953413  1
+  Au  Au2  1  0.41650102  0.28793627  0.40559232  1
+  Ge  Ge3  1  0.41682568  0.62358165  0.07746479  1
+  Au  Au4  1  0.91710997  0.78840637  0.40660995  1
+  Au  Au5  1  0.91579998  0.12388169  0.07815316  1

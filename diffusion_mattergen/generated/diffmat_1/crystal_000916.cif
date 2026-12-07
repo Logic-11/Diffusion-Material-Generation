@@ -1,0 +1,31 @@
+# generated using pymatgen
+data_NdSi3Ni
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.06556021
+_cell_length_b   4.06131234
+_cell_length_c   5.78399433
+_cell_angle_alpha   110.62111644
+_cell_angle_beta   110.62574595
+_cell_angle_gamma   89.91419599
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NdSi3Ni
+_chemical_formula_sum   'Nd1 Si3 Ni1'
+_cell_volume   82.83128005
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ni  Ni0  1  0.24242710  0.18791202  0.30267143  1
+  Si  Si1  1  0.11626033  0.56209749  0.05032051  1
+  Si  Si2  1  0.86658335  0.31290007  0.55429149  1
+  Nd  Nd3  1  0.48992646  0.93721259  0.80247349  1
+  Si  Si4  1  0.74146700  0.68790007  0.30235988  1

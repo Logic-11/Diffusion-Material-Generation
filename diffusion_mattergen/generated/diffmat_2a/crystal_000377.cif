@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_SrCuP
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.16218708
+_cell_length_b   4.16463628
+_cell_length_c   8.61354261
+_cell_angle_alpha   90.01531185
+_cell_angle_beta   89.98448906
+_cell_angle_gamma   119.87540976
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SrCuP
+_chemical_formula_sum   'Sr2 Cu2 P2'
+_cell_volume   129.46577060
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr  Sr0  1  0.37510082  0.47889778  0.44307616  1
+  Cu  Cu1  1  0.04277788  0.81229854  0.19240272  1
+  P  P2  1  0.70927346  0.14632559  0.19297324  1
+  Cu  Cu3  1  0.70762771  0.14478955  0.69207186  1
+  P  P4  1  0.04215012  0.80998158  0.69260669  1
+  Sr  Sr5  1  0.37502381  0.47861987  0.94278514  1

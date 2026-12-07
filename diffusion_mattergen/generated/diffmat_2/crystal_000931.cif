@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_GaCuSe2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.64577973
+_cell_length_b   5.66007874
+_cell_length_c   6.90362295
+_cell_angle_alpha   114.03273965
+_cell_angle_beta   113.90691854
+_cell_angle_gamma   89.89488875
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   GaCuSe2
+_chemical_formula_sum   'Ga2 Cu2 Se4'
+_cell_volume   180.64552881
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ga  Ga0  1  0.99595004  0.97219342  0.52585953  1
+  Ga  Ga1  1  0.74523258  0.22232056  0.02751275  1
+  Se  Se2  1  0.87110031  0.84175128  0.77725804  1
+  Cu  Cu3  1  0.49614939  0.47150150  0.52802521  1
+  Se  Se4  1  0.37163034  0.35291210  0.77816784  1
+  Cu  Cu5  1  0.24609272  0.72267860  0.02761539  1
+  Se  Se6  1  0.12700726  0.59634799  0.27745345  1
+  Se  Se7  1  0.61568046  0.09715359  0.27724051  1

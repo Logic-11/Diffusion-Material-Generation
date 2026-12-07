@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Cu7SnO8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.90091306
+_cell_length_b   6.18638539
+_cell_length_c   5.92074875
+_cell_angle_alpha   89.06254581
+_cell_angle_beta   89.13647994
+_cell_angle_gamma   89.08062792
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cu7SnO8
+_chemical_formula_sum   'Cu7 Sn1 O8'
+_cell_volume   216.05838560
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cu  Cu0  1  0.54822320  0.84744287  0.11515045  1
+  Cu  Cu1  1  0.05792480  0.05861515  0.25510469  1
+  Cu  Cu2  1  0.76867890  0.51662594  0.74709839  1
+  Cu  Cu3  1  0.75482136  0.98839176  0.60810602  1
+  O  O4  1  0.08371380  0.53369981  0.76032525  1
+  O  O5  1  0.72564006  0.06183973  0.28551280  1
+  Sn  Sn6  1  0.28391662  0.24656364  0.77709043  1
+  Cu  Cu7  1  0.27003711  0.74982506  0.59478140  1
+  O  O8  1  0.06809238  0.04729275  0.62677878  1
+  Cu  Cu9  1  0.05297084  0.56959444  0.12863383  1
+  O  O10  1  0.49221593  0.95789945  0.78834391  1
+  O  O11  1  0.24442515  0.78652990  0.25880346  1
+  Cu  Cu12  1  0.56994832  0.35363716  0.27041033  1
+  O  O13  1  0.24868050  0.28331283  0.11548111  1
+  O  O14  1  0.50271696  0.44011953  0.59299463  1
+  O  O15  1  0.72222215  0.56584489  0.08268321  1

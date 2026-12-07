@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_Pr2MgAl
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.41551937
+_cell_length_b   5.41924873
+_cell_length_c   5.42807168
+_cell_angle_alpha   59.85959998
+_cell_angle_beta   59.92959761
+_cell_angle_gamma   59.93375608
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Pr2MgAl
+_chemical_formula_sum   'Pr2 Mg1 Al1'
+_cell_volume   112.40833528
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Al  Al0  1  0.15673143  0.68691134  0.12316949  1
+  Pr  Pr1  1  0.90667504  0.43698034  0.87402433  1
+  Pr  Pr2  1  0.40647486  0.93633842  0.37347767  1
+  Mg  Mg3  1  0.65658557  0.18661259  0.62380713  1

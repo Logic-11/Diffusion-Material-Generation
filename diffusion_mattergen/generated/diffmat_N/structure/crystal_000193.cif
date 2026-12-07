@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_NdGdMgSi2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.33331999
+_cell_length_b   7.29451936
+_cell_length_c   7.27973178
+_cell_angle_alpha   89.00857370
+_cell_angle_beta   90.17839123
+_cell_angle_gamma   89.81337797
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NdGdMgSi2
+_chemical_formula_sum   'Nd2 Gd2 Mg2 Si4'
+_cell_volume   230.07175877
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Si  Si0  1  0.17235436  0.22280546  0.62290651  1
+  Nd  Nd1  1  0.67296445  0.16214418  0.32541335  1
+  Si  Si2  1  0.17313811  0.95689553  0.11977573  1
+  Nd  Nd3  1  0.67339700  0.52120596  0.68523127  1
+  Mg  Mg4  1  0.17357966  0.34130916  0.00493966  1
+  Si  Si5  1  0.17296581  0.72571009  0.89063567  1
+  Gd  Gd6  1  0.67278427  0.66422838  0.18241329  1
+  Gd  Gd7  1  0.67194474  0.01880051  0.82719576  1
+  Si  Si8  1  0.17303638  0.46050963  0.38558906  1
+  Mg  Mg9  1  0.17265812  0.84097296  0.50529188  1

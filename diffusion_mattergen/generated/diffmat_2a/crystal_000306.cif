@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Ni2Sb3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.80699299
+_cell_length_b   6.61380579
+_cell_length_c   8.25824474
+_cell_angle_alpha   105.17088691
+_cell_angle_beta   89.95365594
+_cell_angle_gamma   90.55991825
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ni2Sb3
+_chemical_formula_sum   'Ni4 Sb6'
+_cell_volume   200.67554237
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ni  Ni0  1  0.79945636  0.73957384  0.80767000  1
+  Sb  Sb1  1  0.80199528  0.35031992  0.64235294  1
+  Sb  Sb2  1  0.80273736  0.90929866  0.30667061  1
+  Sb  Sb3  1  0.30020046  0.62566864  0.97408545  1
+  Ni  Ni4  1  0.30091813  0.23641680  0.81084460  1
+  Sb  Sb5  1  0.30218953  0.85151684  0.64137870  1
+  Ni  Ni6  1  0.30314529  0.12542264  0.46723515  1
+  Sb  Sb7  1  0.79949754  0.12813154  0.98271644  1
+  Sb  Sb8  1  0.30202666  0.40979418  0.30960473  1
+  Ni  Ni9  1  0.80405563  0.62767172  0.46770096  1

@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_Y5Sc7Si6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.07300906
+_cell_length_b   8.62021781
+_cell_length_c   11.80633053
+_cell_angle_alpha   96.46092635
+_cell_angle_beta   89.89528348
+_cell_angle_gamma   90.13255113
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Y5Sc7Si6
+_chemical_formula_sum   'Y5 Sc7 Si6'
+_cell_volume   411.88860188
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Si  Si0  1  0.87032068  0.73921204  0.81128335  1
+  Sc  Sc1  1  0.87246966  0.83930176  0.21600997  1
+  Si  Si2  1  0.86966330  0.10943168  0.09158036  1
+  Sc  Sc3  1  0.36896911  0.10570467  0.26349711  1
+  Y  Y4  1  0.36910245  0.88255513  0.98659956  1
+  Y  Y5  1  0.87213820  0.39405254  0.71267307  1
+  Sc  Sc6  1  0.87205976  0.57662147  0.99665779  1
+  Si  Si7  1  0.36966822  0.12022009  0.66638297  1
+  Y  Y8  1  0.37157398  0.29508457  0.98739660  1
+  Sc  Sc9  1  0.37012875  0.77386892  0.65758979  1
+  Sc  Sc10  1  0.87032473  0.04647420  0.80528241  1
+  Si  Si11  1  0.87246943  0.62659323  0.50305635  1
+  Si  Si12  1  0.37204331  0.56690669  0.83933234  1
+  Y  Y13  1  0.37139940  0.35475111  0.48418164  1
+  Y  Y14  1  0.87226576  0.42355269  0.24798210  1
+  Sc  Sc15  1  0.37123755  0.72755289  0.38681281  1
+  Si  Si16  1  0.37043953  0.62323743  0.15121654  1
+  Sc  Sc17  1  0.87159985  0.01500966  0.50336283  1

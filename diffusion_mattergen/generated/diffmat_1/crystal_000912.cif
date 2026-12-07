@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_KSmEuMn2Nb2O13
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.48012265
+_cell_length_b   6.05764518
+_cell_length_c   8.71797758
+_cell_angle_alpha   100.27712088
+_cell_angle_beta   87.54221162
+_cell_angle_gamma   90.56177310
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   KSmEuMn2Nb2O13
+_chemical_formula_sum   'K1 Sm1 Eu1 Mn2 Nb2 O13'
+_cell_volume   284.50175799
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Eu  Eu0  1  0.47191420  0.01121355  0.97861618  1
+  Mn  Mn1  1  0.96908802  0.49755946  0.05857239  1
+  K  K2  1  0.93310940  0.59660631  0.58418274  1
+  O  O3  1  0.29185936  0.62474746  0.01645356  1
+  O  O4  1  0.64771235  0.23346469  0.47195160  1
+  O  O5  1  0.12700520  0.48903108  0.26748893  1
+  O  O6  1  0.66422617  0.36609709  0.15246564  1
+  O  O7  1  0.11805636  0.13525319  0.54205775  1
+  Mn  Mn8  1  0.04500406  0.15460213  0.77539086  1
+  O  O9  1  0.52892715  0.75341427  0.44968966  1
+  Nb  Nb10  1  0.46486500  0.05951573  0.58771610  1
+  O  O11  1  0.05987469  0.17165682  0.00501673  1
+  Sm  Sm12  1  0.95027047  0.11875602  0.27248397  1
+  O  O13  1  0.73726124  0.99668270  0.74069160  1
+  O  O14  1  0.88967294  0.43918070  0.84629232  1
+  O  O15  1  0.33195037  0.96456730  0.23526160  1
+  Nb  Nb16  1  0.44694367  0.64865410  0.22883962  1
+  O  O17  1  0.37003395  0.28410822  0.77987415  1
+  O  O18  1  0.24636902  0.89489812  0.74368906  1
+  O  O19  1  0.77310717  0.78498781  0.12918229  1

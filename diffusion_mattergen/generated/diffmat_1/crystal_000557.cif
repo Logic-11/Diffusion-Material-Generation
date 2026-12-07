@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_CaMg3Ni4Ge
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.12831574
+_cell_length_b   4.15002267
+_cell_length_c   8.96226672
+_cell_angle_alpha   89.66286329
+_cell_angle_beta   89.43320557
+_cell_angle_gamma   89.20133894
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CaMg3Ni4Ge
+_chemical_formula_sum   'Ca1 Mg3 Ni4 Ge1'
+_cell_volume   153.52200120
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mg  Mg0  1  0.45775601  0.38981977  0.29091525  1
+  Ni  Ni1  1  0.95837301  0.39038941  0.07777712  1
+  Mg  Mg2  1  0.45990807  0.89107573  0.05025112  1
+  Ni  Ni3  1  0.95756555  0.88918459  0.88287067  1
+  Ca  Ca4  1  0.45844492  0.88955522  0.60891765  1
+  Ni  Ni5  1  0.95860350  0.39028454  0.47273004  1
+  Ni  Ni6  1  0.45779955  0.38971761  0.88543189  1
+  Ge  Ge7  1  0.95802438  0.39071205  0.74051720  1
+  Mg  Mg8  1  0.95777184  0.88977677  0.29268178  1

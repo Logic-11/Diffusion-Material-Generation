@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_SrAg2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.96025667
+_cell_length_b   6.25156417
+_cell_length_c   6.27247068
+_cell_angle_alpha   77.98541887
+_cell_angle_beta   66.69311637
+_cell_angle_gamma   66.66038605
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SrAg2
+_chemical_formula_sum   'Sr2 Ag4'
+_cell_volume   163.71126904
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ag  Ag0  1  0.32033342  0.92169559  0.53886622  1
+  Sr  Sr1  1  0.61232489  0.32767197  0.55065572  1
+  Sr  Sr2  1  0.69751918  0.74213541  0.96407080  1
+  Ag  Ag3  1  0.99041647  0.14668629  0.97381967  1
+  Ag  Ag4  1  0.98948264  0.75272542  0.36771268  1
+  Ag  Ag5  1  0.31973413  0.31473294  0.14599440  1

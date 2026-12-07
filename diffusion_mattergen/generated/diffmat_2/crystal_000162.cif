@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_AgHg9SbS9
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.89014163
+_cell_length_b   7.40035810
+_cell_length_c   9.99497996
+_cell_angle_alpha   91.97599269
+_cell_angle_beta   97.08633637
+_cell_angle_gamma   80.84438989
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   AgHg9SbS9
+_chemical_formula_sum   'Ag1 Hg9 Sb1 S9'
+_cell_volume   499.24558692
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ag  Ag0  1  0.41024068  0.93696076  0.75756133  1
+  Hg  Hg1  1  0.95441985  0.89191735  0.95560378  1
+  Hg  Hg2  1  0.28545439  0.17913805  0.40843427  1
+  S  S3  1  0.87805915  0.64139253  0.10354587  1
+  Hg  Hg4  1  0.10079835  0.68756086  0.32151833  1
+  Hg  Hg5  1  0.86021888  0.04941260  0.59001172  1
+  S  S6  1  0.71171612  0.99289703  0.36784726  1
+  S  S7  1  0.97032660  0.16178411  0.81188548  1
+  Sb  Sb8  1  0.52027249  0.77676022  0.13427240  1
+  S  S9  1  0.81373715  0.66388416  0.68745679  1
+  Hg  Hg10  1  0.13163224  0.49240324  0.66550875  1
+  S  S11  1  0.55165005  0.02335848  0.98752075  1
+  S  S12  1  0.42323148  0.28984538  0.61623496  1
+  S  S13  1  0.11373346  0.12450590  0.19601828  1
+  Hg  Hg14  1  0.24977244  0.33666292  0.06997280  1
+  Hg  Hg15  1  0.76057929  0.27819622  0.25069019  1
+  Hg  Hg16  1  0.62223899  0.56948364  0.47296891  1
+  S  S17  1  0.37376836  0.56638879  0.93513483  1
+  S  S18  1  0.29567346  0.78776109  0.52537715  1
+  Hg  Hg19  1  0.68786377  0.39616808  0.86483765  1

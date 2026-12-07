@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Zr3Al2Co6Mo
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.98523903
+_cell_length_b   4.98721946
+_cell_length_c   7.82446761
+_cell_angle_alpha   89.93171913
+_cell_angle_beta   89.84411771
+_cell_angle_gamma   60.03228564
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Zr3Al2Co6Mo
+_chemical_formula_sum   'Zr3 Al2 Co6 Mo1'
+_cell_volume   168.52699504
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Co  Co0  1  0.83335620  0.01236618  0.38611042  1
+  Al  Al1  1  0.48934978  0.18435985  0.63820273  1
+  Co  Co2  1  0.31705320  0.01244284  0.38624260  1
+  Zr  Zr3  1  0.82200229  0.51871228  0.19164778  1
+  Zr  Zr4  1  0.15487508  0.85051310  0.71564436  1
+  Co  Co5  1  0.66074038  0.35609734  0.89137954  1
+  Co  Co6  1  0.65993840  0.84200782  0.89102316  1
+  Co  Co7  1  0.31774935  0.52791536  0.38600218  1
+  Co  Co8  1  0.14797226  0.35424703  0.89154553  1
+  Zr  Zr9  1  0.82244986  0.51647270  0.57708079  1
+  Al  Al10  1  0.48983899  0.18306868  0.13825214  1
+  Mo  Mo11  1  0.15534100  0.85092133  0.08184601  1

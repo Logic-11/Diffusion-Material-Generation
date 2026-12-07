@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_ErScIr2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.69664436
+_cell_length_b   4.69323794
+_cell_length_c   4.69651038
+_cell_angle_alpha   60.16658361
+_cell_angle_beta   60.13082097
+_cell_angle_gamma   60.14503840
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ErScIr2
+_chemical_formula_sum   'Er1 Sc1 Ir2'
+_cell_volume   73.44611953
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ir  Ir0  1  0.96700001  0.58377093  0.71314955  1
+  Sc  Sc1  1  0.21611685  0.83393127  0.96358794  1
+  Ir  Ir2  1  0.46509707  0.08410322  0.21348177  1
+  Er  Er3  1  0.71589828  0.33352327  0.46311215  1

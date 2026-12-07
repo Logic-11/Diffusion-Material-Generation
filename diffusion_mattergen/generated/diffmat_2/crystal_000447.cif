@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_BaZn2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.98297822
+_cell_length_b   5.98142276
+_cell_length_c   5.98053198
+_cell_angle_alpha   60.11090691
+_cell_angle_beta   60.13226747
+_cell_angle_gamma   60.11094324
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BaZn2
+_chemical_formula_sum   'Ba2 Zn4'
+_cell_volume   151.74226405
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Zn  Zn0  1  0.02607515  0.46046773  0.63825130  1
+  Ba  Ba1  1  0.65064943  0.58539867  0.26314095  1
+  Zn  Zn2  1  0.52647150  0.96037793  0.63810802  1
+  Ba  Ba3  1  0.40106317  0.33448625  0.01400674  1
+  Zn  Zn4  1  0.02615345  0.96004832  0.13853687  1
+  Zn  Zn5  1  0.02647362  0.96055382  0.63900059  1

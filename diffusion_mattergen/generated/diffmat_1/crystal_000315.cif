@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_GaCu2Sn
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.49407178
+_cell_length_b   4.49304131
+_cell_length_c   4.49188145
+_cell_angle_alpha   60.04075592
+_cell_angle_beta   59.97542130
+_cell_angle_gamma   60.05117925
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   GaCu2Sn
+_chemical_formula_sum   'Ga1 Cu2 Sn1'
+_cell_volume   64.16737116
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cu  Cu0  1  0.30926526  0.97096896  0.72939539  1
+  Cu  Cu1  1  0.80951166  0.46910939  0.23005554  1
+  Sn  Sn2  1  0.05883918  0.71983421  0.48003212  1
+  Ga  Ga3  1  0.56037128  0.22037363  0.97929192  1

@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_BaNd3(CoO3)4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.95617741
+_cell_length_b   5.50339000
+_cell_length_c   12.65481755
+_cell_angle_alpha   80.72549004
+_cell_angle_beta   90.22381320
+_cell_angle_gamma   90.50575263
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BaNd3(CoO3)4
+_chemical_formula_sum   'Ba1 Nd3 Co4 O12'
+_cell_volume   271.91232831
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Co  Co0  1  0.15444885  0.81113786  0.88280183  1
+  Co  Co1  1  0.15600535  0.98143977  0.45762950  1
+  Nd  Nd2  1  0.65475398  0.56162208  0.40027705  1
+  Ba  Ba3  1  0.15484262  0.21677372  0.18792576  1
+  Nd  Nd4  1  0.65334857  0.32873705  0.89456892  1
+  O  O5  1  0.15132266  0.60452110  0.02033472  1
+  O  O6  1  0.65272743  0.08156702  0.07154400  1
+  Co  Co7  1  0.15396570  0.37117136  0.67257154  1
+  O  O8  1  0.65493792  0.54008216  0.20905587  1
+  Nd  Nd9  1  0.65532464  0.86147964  0.66459566  1
+  O  O10  1  0.15549946  0.30181810  0.39051622  1
+  O  O11  1  0.15347783  0.63578928  0.76405156  1
+  O  O12  1  0.65570217  0.95134544  0.47107133  1
+  O  O13  1  0.65352374  0.34720710  0.69347179  1
+  O  O14  1  0.15553452  0.08428500  0.60670662  1
+  Co  Co15  1  0.65792143  0.73578209  0.06970811  1
+  O  O16  1  0.15170924  0.65184540  0.54327655  1
+  O  O17  1  0.65268409  0.78655630  0.88138235  1
+  O  O18  1  0.15334275  0.14613166  0.84780079  1
+  O  O19  1  0.15497236  0.82837099  0.33696064  1

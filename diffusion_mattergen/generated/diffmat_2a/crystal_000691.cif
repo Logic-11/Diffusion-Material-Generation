@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Cs2AlH3(CO4)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.00751598
+_cell_length_b   6.13364808
+_cell_length_c   9.76688778
+_cell_angle_alpha   79.49400931
+_cell_angle_beta   73.57343461
+_cell_angle_gamma   88.56662895
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs2AlH3(CO4)2
+_chemical_formula_sum   'Cs2 Al1 H3 C2 O8'
+_cell_volume   282.80326328
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  H  H0  1  0.55287087  0.34931269  0.48645344  1
+  H  H1  1  0.52097487  0.71674627  0.47272635  1
+  O  O2  1  0.69347018  0.76554281  0.13100661  1
+  Al  Al3  1  0.37624308  0.00616884  0.62916392  1
+  Cs  Cs4  1  0.85218120  0.51881099  0.80057883  1
+  Cs  Cs5  1  0.10921512  0.03204795  0.27026412  1
+  O  O6  1  0.03055940  0.05547006  0.64568120  1
+  C  C7  1  0.31720647  0.02465360  0.88107425  1
+  O  O8  1  0.57708204  0.26113778  0.58130491  1
+  H  H9  1  0.89366180  0.11101003  0.61649334  1
+  O  O10  1  0.50897235  0.53508312  0.34439749  1
+  O  O11  1  0.67486185  0.38242069  0.14975983  1
+  O  O12  1  0.36154130  0.87463319  0.82261515  1
+  C  C13  1  0.63160908  0.56359607  0.20516929  1
+  O  O14  1  0.30165422  0.18217133  0.93733644  1
+  O  O15  1  0.52240497  0.81959486  0.53142703  1

@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_InAg3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.11969316
+_cell_length_b   3.10023152
+_cell_length_c   9.44240636
+_cell_angle_alpha   89.68429872
+_cell_angle_beta   90.27738980
+_cell_angle_gamma   119.59221057
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   InAg3
+_chemical_formula_sum   'In1 Ag3'
+_cell_volume   79.41113456
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ag  Ag0  1  0.37200585  0.19514208  0.87275505  1
+  In  In1  1  0.04045008  0.52764517  0.12390719  1
+  Ag  Ag2  1  0.37279841  0.19658053  0.37959656  1
+  Ag  Ag3  1  0.04162474  0.52923983  0.62421215  1

@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_LiVZnO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.05946888
+_cell_length_b   3.06438298
+_cell_length_c   7.35399835
+_cell_angle_alpha   89.74927259
+_cell_angle_beta   89.93208380
+_cell_angle_gamma   120.10117068
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiVZnO3
+_chemical_formula_sum   'Li1 V1 Zn1 O3'
+_cell_volume   59.64748225
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  V  V0  1  0.38085657  0.33158469  0.38780057  1
+  Zn  Zn1  1  0.04666692  0.66480303  0.02541356  1
+  Li  Li2  1  0.71233040  0.99797583  0.72268057  1
+  O  O3  1  0.04690770  0.66589826  0.52878845  1
+  O  O4  1  0.38012579  0.33072901  0.88944894  1
+  O  O5  1  0.71274769  0.99682009  0.22422227  1

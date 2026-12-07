@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_BaTbYMnO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.16489110
+_cell_length_b   4.17462063
+_cell_length_c   8.19540518
+_cell_angle_alpha   89.99795206
+_cell_angle_beta   89.96528739
+_cell_angle_gamma   89.99726407
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BaTbYMnO6
+_chemical_formula_sum   'Ba1 Tb1 Y1 Mn1 O6'
+_cell_volume   142.49217482
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.76286954  0.19627872  0.32807392  1
+  Mn  Mn1  1  0.76174504  0.19605400  0.08878115  1
+  O  O2  1  0.76173890  0.19657917  0.86980247  1
+  Y  Y3  1  0.26112822  0.69528824  0.85707200  1
+  Ba  Ba4  1  0.25916696  0.69467944  0.32535696  1
+  O  O5  1  0.76196343  0.69532830  0.06558454  1
+  O  O6  1  0.76182085  0.69656688  0.63654339  1
+  O  O7  1  0.26129904  0.19549873  0.64075315  1
+  Tb  Tb8  1  0.76220751  0.19599509  0.60499668  1
+  O  O9  1  0.26244602  0.19623739  0.06774811  1

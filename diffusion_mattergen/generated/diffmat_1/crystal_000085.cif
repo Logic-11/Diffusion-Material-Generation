@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Mg4Ti3O9
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.03515951
+_cell_length_b   6.63317612
+_cell_length_c   9.06556462
+_cell_angle_alpha   103.57401611
+_cell_angle_beta   89.97570808
+_cell_angle_gamma   103.16913661
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Mg4Ti3O9
+_chemical_formula_sum   'Mg4 Ti3 O9'
+_cell_volume   172.47936827
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ti  Ti0  1  0.59855199  0.83442295  0.56956583  1
+  Mg  Mg1  1  0.60498285  0.86325991  0.22318371  1
+  Ti  Ti2  1  0.93020982  0.51464874  0.32096305  1
+  Mg  Mg3  1  0.26865214  0.18560134  0.77532852  1
+  Mg  Mg4  1  0.27463156  0.19893602  0.45877507  1
+  O  O5  1  0.43325490  0.51697487  0.85492992  1
+  O  O6  1  0.43659741  0.52291280  0.16174462  1
+  Ti  Ti7  1  0.94630694  0.54521704  0.97997999  1
+  O  O8  1  0.10185616  0.85214072  0.69228804  1
+  O  O9  1  0.78247809  0.21809249  0.94443768  1
+  Mg  Mg10  1  0.25701347  0.16637339  0.08688536  1
+  O  O11  1  0.09455867  0.84440941  0.38975725  1
+  O  O12  1  0.43447649  0.52192706  0.46970737  1
+  O  O13  1  0.77044529  0.19474594  0.27490839  1
+  O  O14  1  0.09613667  0.84344125  0.07158200  1
+  O  O15  1  0.75242960  0.15484278  0.60182339  1

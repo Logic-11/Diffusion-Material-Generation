@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_TmAl3Fe2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.06174163
+_cell_length_b   6.67136697
+_cell_length_c   6.75166372
+_cell_angle_alpha   81.30944683
+_cell_angle_beta   67.93164174
+_cell_angle_gamma   68.05742430
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   TmAl3Fe2
+_chemical_formula_sum   'Tm2 Al6 Fe4'
+_cell_volume   195.96998740
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Fe  Fe0  1  0.04363839  0.89229125  0.50322330  1
+  Al  Al1  1  0.54942167  0.67007428  0.23030004  1
+  Tm  Tm2  1  0.04516178  0.90360713  0.98125893  1
+  Al  Al3  1  0.71511996  0.22521263  0.35366932  1
+  Fe  Fe4  1  0.54610282  0.89409000  0.50361717  1
+  Al  Al5  1  0.53944623  0.39637247  0.99881727  1
+  Fe  Fe6  1  0.53944236  0.12964541  0.76389802  1
+  Fe  Fe7  1  0.04129032  0.39573807  0.01479067  1
+  Al  Al8  1  0.33940336  0.09094691  0.19269916  1
+  Al  Al9  1  0.03355084  0.58459288  0.33021027  1
+  Tm  Tm10  1  0.05473156  0.26510188  0.62936503  1
+  Al  Al11  1  0.37429315  0.55394375  0.65196615  1

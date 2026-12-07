@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_BaSrTiFeO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.72283093
+_cell_length_b   4.05431505
+_cell_length_c   5.72917853
+_cell_angle_alpha   90.17901198
+_cell_angle_beta   89.73459322
+_cell_angle_gamma   90.18847862
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BaSrTiFeO6
+_chemical_formula_sum   'Ba1 Sr1 Ti1 Fe1 O6'
+_cell_volume   132.92652655
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.23023055  0.42906025  0.52225077  1
+  Ti  Ti1  1  0.72813785  0.93128538  0.02010560  1
+  O  O2  1  0.96543932  0.92776525  0.27093604  1
+  Sr  Sr3  1  0.72774333  0.42984465  0.52151453  1
+  O  O4  1  0.96521074  0.93008977  0.77074468  1
+  Fe  Fe5  1  0.22862722  0.92883265  0.52176392  1
+  O  O6  1  0.49067649  0.92916614  0.27117711  1
+  Ba  Ba7  1  0.22821397  0.43040314  0.02119834  1
+  O  O8  1  0.49088269  0.92766380  0.77176106  1
+  O  O9  1  0.72676736  0.42772129  0.02021951  1

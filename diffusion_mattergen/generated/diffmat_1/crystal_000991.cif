@@ -1,0 +1,31 @@
+# generated using pymatgen
+data_Sn2Pt3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.12689101
+_cell_length_b   5.26344965
+_cell_length_c   5.16953798
+_cell_angle_alpha   82.12574554
+_cell_angle_beta   113.43972566
+_cell_angle_gamma   113.25155932
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sn2Pt3
+_chemical_formula_sum   'Sn2 Pt3'
+_cell_volume   94.63034700
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Pt  Pt0  1  0.73490280  0.95064008  0.54480010  1
+  Pt  Pt1  1  0.14396666  0.16327833  0.14910813  1
+  Sn  Sn2  1  0.95690769  0.60072672  0.33721328  1
+  Sn  Sn3  1  0.51374394  0.30250958  0.75324184  1
+  Pt  Pt4  1  0.32688650  0.73952180  0.94166535  1

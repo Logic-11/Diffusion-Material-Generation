@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_Yb2Tl7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.06748472
+_cell_length_b   7.14087496
+_cell_length_c   7.90391342
+_cell_angle_alpha   98.58660825
+_cell_angle_beta   90.27827670
+_cell_angle_gamma   90.59731587
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Yb2Tl7
+_chemical_formula_sum   'Yb2 Tl7'
+_cell_volume   282.78603105
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Yb  Yb0  1  0.75223505  0.18299231  0.53105146  1
+  Tl  Tl1  1  0.25250235  0.87690359  0.48079881  1
+  Tl  Tl2  1  0.25357980  0.45498255  0.65233469  1
+  Tl  Tl3  1  0.75425762  0.35080856  0.93702662  1
+  Tl  Tl4  1  0.75437206  0.96546692  0.14079186  1
+  Tl  Tl5  1  0.75418264  0.78866553  0.74919081  1
+  Tl  Tl6  1  0.25318098  0.25949907  0.22831316  1
+  Tl  Tl7  1  0.75261092  0.58181769  0.34136248  1
+  Yb  Yb8  1  0.25399345  0.67360246  0.04128304  1

@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Cs5HgTe4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.26310060
+_cell_length_b   7.30074544
+_cell_length_c   9.68714912
+_cell_angle_alpha   83.93178796
+_cell_angle_beta   95.94987142
+_cell_angle_gamma   116.20449581
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs5HgTe4
+_chemical_formula_sum   'Cs5 Hg1 Te4'
+_cell_volume   457.36007942
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.17918533  0.60174739  0.03807552  1
+  Te  Te1  1  0.11360328  0.03577914  0.20353289  1
+  Cs  Cs2  1  0.67020881  0.11048533  0.34445885  1
+  Cs  Cs3  1  0.99922645  0.78617424  0.58867645  1
+  Cs  Cs4  1  0.33798182  0.44552431  0.46902514  1
+  Hg  Hg5  1  0.83320171  0.94743431  0.96653897  1
+  Te  Te6  1  0.92585438  0.23000529  0.72903740  1
+  Cs  Cs7  1  0.48769730  0.29284400  0.89646429  1
+  Te  Te8  1  0.55445534  0.85839868  0.72947860  1
+  Te  Te9  1  0.74187773  0.66453719  0.20498721  1

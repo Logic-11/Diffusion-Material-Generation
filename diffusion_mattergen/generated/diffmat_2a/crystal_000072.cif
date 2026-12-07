@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_PrZr2CoO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.50975742
+_cell_length_b   6.80364351
+_cell_length_c   7.31381784
+_cell_angle_alpha   98.45317827
+_cell_angle_beta   89.83925253
+_cell_angle_gamma   89.04733359
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   PrZr2CoO6
+_chemical_formula_sum   'Pr2 Zr4 Co2 O12'
+_cell_volume   271.14909756
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.98749077  0.72509038  0.21244432  1
+  O  O1  1  0.48644531  0.06605669  0.43046263  1
+  Zr  Zr2  1  0.27133346  0.79481965  0.42584091  1
+  Pr  Pr3  1  0.18922268  0.67434257  0.89761239  1
+  Zr  Zr4  1  0.77380407  0.00067977  0.21617250  1
+  Co  Co5  1  0.69828808  0.59560508  0.65357697  1
+  Zr  Zr6  1  0.71837109  0.48863047  0.16139862  1
+  O  O7  1  0.30587432  0.32065991  0.76416510  1
+  Co  Co8  1  0.20596151  0.19566624  0.99335521  1
+  O  O9  1  0.96005511  0.97103417  0.94254744  1
+  O  O10  1  0.49517632  0.75543785  0.15583968  1
+  O  O11  1  0.45731637  0.82158375  0.69941777  1
+  O  O12  1  0.00047115  0.28922418  0.22648877  1
+  O  O13  1  0.49724802  0.50839609  0.41388991  1
+  O  O14  1  0.04522361  0.59838331  0.56799251  1
+  Zr  Zr15  1  0.21855374  0.30743811  0.48051676  1
+  O  O16  1  0.80399835  0.47198799  0.87854701  1
+  O  O17  1  0.55172992  0.19422422  0.07573484  1
+  Pr  Pr18  1  0.69042987  0.11785763  0.74275428  1
+  O  O19  1  0.99174297  0.04111473  0.48178977  1

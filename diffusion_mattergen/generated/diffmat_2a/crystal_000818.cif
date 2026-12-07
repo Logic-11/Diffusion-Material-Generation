@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_ScZnNi2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.23198755
+_cell_length_b   4.22974531
+_cell_length_c   4.22618239
+_cell_angle_alpha   60.17202982
+_cell_angle_beta   60.16547451
+_cell_angle_gamma   60.15071153
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ScZnNi2
+_chemical_formula_sum   'Sc1 Zn1 Ni2'
+_cell_volume   53.68953263
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sc  Sc0  1  0.37265971  0.74241018  0.00591150  1
+  Zn  Zn1  1  0.87274885  0.24230528  0.50600284  1
+  Ni  Ni2  1  0.62166888  0.99325365  0.25679398  1
+  Ni  Ni3  1  0.12194698  0.49301082  0.75624269  1

@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_TbCrB8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.22404677
+_cell_length_b   4.42922870
+_cell_length_c   6.26686870
+_cell_angle_alpha   107.36250990
+_cell_angle_beta   89.68877776
+_cell_angle_gamma   89.83575485
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   TbCrB8
+_chemical_formula_sum   'Tb1 Cr1 B8'
+_cell_volume   85.41134174
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  B  B0  1  0.71687669  0.35690790  0.45051369  1
+  B  B1  1  0.71709716  0.28229743  0.14357834  1
+  Cr  Cr2  1  0.21842910  0.00195999  0.23327164  1
+  B  B3  1  0.71711767  0.96158564  0.46968901  1
+  Tb  Tb4  1  0.21748404  0.32215485  0.80158174  1
+  B  B5  1  0.71735638  0.75052065  0.66192770  1
+  B  B6  1  0.71739256  0.65737802  0.14099349  1
+  B  B7  1  0.71688765  0.88567972  0.95899874  1
+  B  B8  1  0.21832144  0.49705532  0.23591858  1
+  B  B9  1  0.21766190  0.71886045  0.51405698  1

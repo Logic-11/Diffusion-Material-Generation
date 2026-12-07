@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_CeB9
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.14051017
+_cell_length_b   5.96170965
+_cell_length_c   6.35451852
+_cell_angle_alpha   84.75539753
+_cell_angle_beta   78.04578693
+_cell_angle_gamma   82.57654546
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CeB9
+_chemical_formula_sum   'Ce2 B18'
+_cell_volume   188.50195386
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ce  Ce0  1  0.23472582  0.20345284  0.77580017  1
+  B  B1  1  0.90939128  0.87006003  0.02602335  1
+  B  B2  1  0.13664994  0.71270853  0.84783214  1
+  Ce  Ce3  1  0.26729912  0.67255670  0.31639040  1
+  B  B4  1  0.61856443  0.27657405  0.07199299  1
+  B  B5  1  0.59209758  0.00433290  0.06816132  1
+  B  B6  1  0.70336431  0.53399980  0.62387079  1
+  B  B7  1  0.63957793  0.80181646  0.90794873  1
+  B  B8  1  0.59162760  0.24731684  0.35399309  1
+  B  B9  1  0.86590618  0.07311468  0.18046778  1
+  B  B10  1  0.07346076  0.18889858  0.31312644  1
+  B  B11  1  0.68783689  0.82278723  0.61197793  1
+  B  B12  1  0.88357085  0.59714627  0.02056511  1
+  B  B13  1  0.91416925  0.62644643  0.73916757  1
+  B  B14  1  0.85616940  0.37651116  0.19178614  1
+  B  B15  1  0.42915061  0.68409133  0.77884513  1
+  B  B16  1  0.36631349  0.16455473  0.24563166  1
+  B  B17  1  0.79941261  0.34443092  0.46816191  1
+  B  B18  1  0.81496185  0.05363178  0.48360893  1
+  B  B19  1  0.64968610  0.49493763  0.89822352  1

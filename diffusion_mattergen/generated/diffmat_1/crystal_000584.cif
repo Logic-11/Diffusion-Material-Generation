@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_Mg5Ga
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.46314842
+_cell_length_b   5.44759462
+_cell_length_c   6.00425417
+_cell_angle_alpha   62.34942082
+_cell_angle_beta   62.18160270
+_cell_angle_gamma   59.06936445
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Mg5Ga
+_chemical_formula_sum   'Mg5 Ga1'
+_cell_volume   129.51088336
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mg  Mg0  1  0.32293808  0.94791543  0.85334373  1
+  Mg  Mg1  1  0.48916632  0.78021610  0.35431296  1
+  Mg  Mg2  1  0.15497912  0.44533822  0.35481435  1
+  Mg  Mg3  1  0.98578471  0.61196917  0.85487181  1
+  Ga  Ga4  1  0.82361245  0.11040176  0.35429293  1
+  Mg  Mg5  1  0.65998703  0.27580613  0.85401034  1

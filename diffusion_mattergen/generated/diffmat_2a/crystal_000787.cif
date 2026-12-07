@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_HoHfTa(TiC2)3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.20064123
+_cell_length_b   3.20184400
+_cell_length_c   15.84834341
+_cell_angle_alpha   90.00980171
+_cell_angle_beta   89.91363495
+_cell_angle_gamma   120.02358699
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   HoHfTa(TiC2)3
+_chemical_formula_sum   'Ho1 Hf1 Ta1 Ti3 C6'
+_cell_volume   140.62023047
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ho  Ho0  1  0.39460570  0.99724853  0.91064781  1
+  Ti  Ti1  1  0.06026279  0.33048984  0.73551714  1
+  Hf  Hf2  1  0.06158506  0.32755670  0.25631121  1
+  C  C3  1  0.39470857  0.99560636  0.65528953  1
+  C  C4  1  0.06048564  0.32741982  0.49799922  1
+  Ta  Ta5  1  0.72969174  0.66218740  0.08855236  1
+  C  C6  1  0.06379896  0.32934570  0.01246679  1
+  Ti  Ti7  1  0.39348784  0.99415368  0.42106140  1
+  Ti  Ti8  1  0.72729057  0.66259468  0.57719094  1
+  C  C9  1  0.39518136  0.99543762  0.16752031  1
+  C  C10  1  0.72728515  0.66241544  0.34275463  1
+  C  C11  1  0.72867376  0.66389692  0.81033385  1

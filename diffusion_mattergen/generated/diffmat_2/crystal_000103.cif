@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_CuSb2TePb5SeS6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.32086147
+_cell_length_b   7.36054930
+_cell_length_c   14.68966558
+_cell_angle_alpha   106.01499135
+_cell_angle_beta   89.68395422
+_cell_angle_gamma   89.60217543
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CuSb2TePb5SeS6
+_chemical_formula_sum   'Cu1 Sb2 Te1 Pb5 Se1 S6'
+_cell_volume   449.03279852
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Pb  Pb0  1  0.64844108  0.67329729  0.05720333  1
+  Pb  Pb1  1  0.14836349  0.17727339  0.05427394  1
+  S  S2  1  0.64865470  0.39990604  0.15595652  1
+  Cu  Cu3  1  0.65182120  0.92252594  0.66006190  1
+  Sb  Sb4  1  0.64896739  0.20278145  0.80793786  1
+  Sb  Sb5  1  0.64974916  0.67346734  0.51254910  1
+  Pb  Pb6  1  0.14952929  0.68345743  0.79481280  1
+  Pb  Pb7  1  0.65032411  0.14096110  0.26801160  1
+  S  S8  1  0.64940077  0.92369533  0.42558828  1
+  S  S9  1  0.15060347  0.93178213  0.67066598  1
+  S  S10  1  0.64906132  0.92853236  0.91234839  1
+  Pb  Pb11  1  0.15305275  0.16377701  0.53810382  1
+  S  S12  1  0.14906015  0.89347851  0.16484971  1
+  Se  Se13  1  0.64967573  0.42319405  0.67630911  1
+  Te  Te14  1  0.15043348  0.44105619  0.40361589  1
+  S  S15  1  0.15008369  0.40482110  0.90751588  1

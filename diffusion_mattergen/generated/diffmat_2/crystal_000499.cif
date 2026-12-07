@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Pr2Sm2AlIn5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.61486381
+_cell_length_b   6.72246067
+_cell_length_c   9.22694276
+_cell_angle_alpha   89.19414473
+_cell_angle_beta   89.86984447
+_cell_angle_gamma   89.82988314
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Pr2Sm2AlIn5
+_chemical_formula_sum   'Pr2 Sm2 Al1 In5'
+_cell_volume   286.21937823
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Pr  Pr0  1  0.65992868  0.56303680  0.55664229  1
+  In  In1  1  0.66045356  0.07707608  0.76473629  1
+  In  In2  1  0.65930641  0.27702901  0.26661202  1
+  In  In3  1  0.15940621  0.56571674  0.26308474  1
+  Al  Al4  1  0.15923120  0.35763338  0.76515478  1
+  Pr  Pr5  1  0.15897803  0.06997027  0.04532507  1
+  In  In6  1  0.66004288  0.85688335  0.26498130  1
+  Sm  Sm7  1  0.15906292  0.07129524  0.48482624  1
+  In  In8  1  0.15976937  0.77148652  0.76589167  1
+  Sm  Sm9  1  0.65950108  0.56237453  0.97313571  1

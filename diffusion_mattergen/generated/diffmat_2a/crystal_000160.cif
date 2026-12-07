@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_As3Se5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.24154921
+_cell_length_b   6.43258816
+_cell_length_c   6.12818968
+_cell_angle_alpha   86.23906683
+_cell_angle_beta   100.68350183
+_cell_angle_gamma   96.26108915
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   As3Se5
+_chemical_formula_sum   'As3 Se5'
+_cell_volume   240.07617761
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  As  As0  1  0.40513501  0.07005488  0.79872686  1
+  As  As1  1  0.44890133  0.70644045  0.26220635  1
+  Se  Se2  1  0.79179358  0.14354457  0.77749896  1
+  Se  Se3  1  0.77708977  0.21741363  0.37256861  1
+  As  As4  1  0.83639276  0.76263601  0.80092537  1
+  Se  Se5  1  0.40944281  0.08448913  0.21134061  1
+  Se  Se6  1  0.82437307  0.71591723  0.40336776  1
+  Se  Se7  1  0.45171663  0.69375706  0.84707904  1

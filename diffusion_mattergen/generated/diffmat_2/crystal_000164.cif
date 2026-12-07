@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_MnB3W2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.12170526
+_cell_length_b   3.12555224
+_cell_length_c   7.33117504
+_cell_angle_alpha   90.20123605
+_cell_angle_beta   90.21081403
+_cell_angle_gamma   120.56310043
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   MnB3W2
+_chemical_formula_sum   'Mn1 B3 W2'
+_cell_volume   61.59126408
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  W  W0  1  0.72342265  0.25877857  0.87103730  1
+  Mn  Mn1  1  0.39216486  0.59261781  0.19223510  1
+  B  B2  1  0.05878714  0.92603409  0.04338311  1
+  W  W3  1  0.05837650  0.92989546  0.51245165  1
+  B  B4  1  0.38986698  0.59373093  0.69251919  1
+  B  B5  1  0.72488159  0.26210108  0.34025118  1

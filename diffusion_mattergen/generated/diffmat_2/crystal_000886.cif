@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Fe3Te3IrS5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.79650978
+_cell_length_b   7.61473269
+_cell_length_c   6.68004789
+_cell_angle_alpha   90.46132135
+_cell_angle_beta   89.93176153
+_cell_angle_gamma   120.18164533
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Fe3Te3IrS5
+_chemical_formula_sum   'Fe3 Te3 Ir1 S5'
+_cell_volume   254.86908301
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Te  Te0  1  0.99457306  0.31921691  0.22880159  1
+  S  S1  1  0.94941980  0.25485680  0.72387487  1
+  Fe  Fe2  1  0.99526632  0.07081245  0.47677898  1
+  S  S3  1  0.01886906  0.88061339  0.22016537  1
+  Fe  Fe4  1  0.51073623  0.06933930  0.71631420  1
+  Ir  Ir5  1  0.47931778  0.06292285  0.22893773  1
+  S  S6  1  0.44488427  0.25733960  0.48597050  1
+  Te  Te7  1  0.00857055  0.82763004  0.72332758  1
+  Fe  Fe8  1  0.98094875  0.06774876  0.97171825  1
+  S  S9  1  0.53752625  0.88104564  0.96769261  1
+  S  S10  1  0.54297584  0.87927961  0.47483760  1
+  Te  Te11  1  0.48148710  0.31251094  0.96598119  1

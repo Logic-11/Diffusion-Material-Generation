@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Ba2MgIrO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.78005770
+_cell_length_b   5.78183481
+_cell_length_c   5.77842338
+_cell_angle_alpha   60.05008330
+_cell_angle_beta   60.02861949
+_cell_angle_gamma   59.97610034
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba2MgIrO6
+_chemical_formula_sum   'Ba2 Mg1 Ir1 O6'
+_cell_volume   136.60658893
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mg  Mg0  1  0.92806739  0.91974103  0.23275086  1
+  Ba  Ba1  1  0.17783976  0.16845594  0.48358944  1
+  O  O2  1  0.66747564  0.17910585  0.49370790  1
+  Ir  Ir3  1  0.42822054  0.41828665  0.73310596  1
+  O  O4  1  0.18688923  0.65934962  0.97426820  1
+  Ba  Ba5  1  0.67851990  0.66862667  0.98294300  1
+  O  O6  1  0.18787669  0.65887809  0.49378714  1
+  O  O7  1  0.66749036  0.65930390  0.49402872  1
+  O  O8  1  0.66765809  0.17913790  0.97414231  1
+  O  O9  1  0.18737508  0.17900705  0.97412169  1

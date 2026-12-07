@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_LiV4Cr3O12
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.13832238
+_cell_length_b   7.21686063
+_cell_length_c   10.09891276
+_cell_angle_alpha   81.97560020
+_cell_angle_beta   89.96936832
+_cell_angle_gamma   90.02860357
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiV4Cr3O12
+_chemical_formula_sum   'Li1 V4 Cr3 O12'
+_cell_volume   226.48899247
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  V  V0  1  0.65423489  0.19064189  0.27771899  1
+  O  O1  1  0.15540396  0.21571890  0.14176141  1
+  O  O2  1  0.65642989  0.12182452  0.63797498  1
+  O  O3  1  0.65605831  0.04637455  0.93507123  1
+  Cr  Cr4  1  0.65400112  0.68478042  0.33776671  1
+  V  V5  1  0.15493263  0.48167333  0.06764829  1
+  V  V6  1  0.65670997  0.77213800  0.85703051  1
+  O  O7  1  0.15584978  0.74690318  0.99652112  1
+  O  O8  1  0.15462151  0.14451264  0.40669394  1
+  Cr  Cr9  1  0.15592267  0.98096538  0.06903765  1
+  Cr  Cr10  1  0.65500897  0.27637216  0.79938275  1
+  O  O11  1  0.65492040  0.91439956  0.20208864  1
+  O  O12  1  0.65470159  0.47062466  0.93428147  1
+  O  O13  1  0.15529056  0.55612910  0.42223260  1
+  V  V14  1  0.15852028  0.98018789  0.56795824  1
+  O  O15  1  0.15647322  0.81559640  0.73116404  1
+  O  O16  1  0.15427598  0.40251204  0.71046478  1
+  O  O17  1  0.65546930  0.49241903  0.20151153  1
+  O  O18  1  0.65662944  0.83458370  0.50073397  1
+  Li  Li19  1  0.65581465  0.47289568  0.56769985  1

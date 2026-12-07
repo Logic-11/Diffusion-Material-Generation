@@ -1,0 +1,31 @@
+# generated using pymatgen
+data_TlAgBiTeAs
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.62613310
+_cell_length_b   4.63173974
+_cell_length_c   8.01423464
+_cell_angle_alpha   90.18413334
+_cell_angle_beta   89.79574329
+_cell_angle_gamma   119.83377572
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   TlAgBiTeAs
+_chemical_formula_sum   'Tl1 Ag1 Bi1 Te1 As1'
+_cell_volume   148.96237989
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Bi  Bi0  1  0.19965869  0.08263619  0.48252815  1
+  As  As1  1  0.20149869  0.08374672  0.15818295  1
+  Tl  Tl2  1  0.86771828  0.41584185  0.96240318  1
+  Ag  Ag3  1  0.53463292  0.74938774  0.24483654  1
+  Te  Te4  1  0.53384781  0.75014251  0.66598785  1

@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_GeBiO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.94976407
+_cell_length_b   6.01204071
+_cell_length_c   7.23773234
+_cell_angle_alpha   91.51854525
+_cell_angle_beta   103.01561507
+_cell_angle_gamma   117.26994397
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   GeBiO4
+_chemical_formula_sum   'Ge2 Bi2 O8'
+_cell_volume   221.68061218
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.30288342  0.99255413  0.51980138  1
+  O  O1  1  0.89993072  0.94736129  0.79513299  1
+  O  O2  1  0.52718657  0.53605980  0.93915880  1
+  O  O3  1  0.55463976  0.07427970  0.04767681  1
+  O  O4  1  0.04247233  0.85295165  0.15773503  1
+  O  O5  1  0.80182338  0.51078618  0.40037212  1
+  Bi  Bi6  1  0.63065499  0.10561286  0.77736944  1
+  Bi  Bi7  1  0.42299041  0.32236865  0.17877115  1
+  O  O8  1  0.95598513  0.49824214  0.85374743  1
+  O  O9  1  0.29405621  0.56599098  0.34004557  1
+  Ge  Ge10  1  0.10994426  0.70861489  0.36004734  1
+  Ge  Ge11  1  0.84883642  0.70031089  0.92729390  1

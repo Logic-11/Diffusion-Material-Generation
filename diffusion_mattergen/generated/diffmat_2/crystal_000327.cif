@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_NbIO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.95615385
+_cell_length_b   3.96713219
+_cell_length_c   7.20548677
+_cell_angle_alpha   90.17961459
+_cell_angle_beta   90.26002896
+_cell_angle_gamma   90.41361150
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NbIO4
+_chemical_formula_sum   'Nb1 I1 O4'
+_cell_volume   113.08244789
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.47750029  0.45348310  0.17462349  1
+  O  O1  1  0.97756267  0.95375496  0.17409067  1
+  O  O2  1  0.47804138  0.95306373  0.91318947  1
+  I  I3  1  0.97858834  0.45400855  0.67831022  1
+  Nb  Nb4  1  0.47816890  0.95313019  0.17871691  1
+  O  O5  1  0.47915566  0.95262396  0.44103000  1

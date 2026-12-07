@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_Dy3Zn
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.20506848
+_cell_length_b   5.19425556
+_cell_length_c   5.21481880
+_cell_angle_alpha   60.10083028
+_cell_angle_beta   60.33318872
+_cell_angle_gamma   60.41672604
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Dy3Zn
+_chemical_formula_sum   'Dy3 Zn1'
+_cell_volume   100.33335240
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Dy  Dy0  1  0.45280197  0.18445770  0.64262623  1
+  Dy  Dy1  1  0.20239341  0.93527126  0.39177912  1
+  Dy  Dy2  1  0.70282829  0.43519789  0.89126647  1
+  Zn  Zn3  1  0.95253247  0.68533128  0.14134693  1

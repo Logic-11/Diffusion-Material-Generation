@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_Ca2Tl3CdBiO11
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.79862495
+_cell_length_b   3.79919233
+_cell_length_c   22.00308930
+_cell_angle_alpha   90.11837415
+_cell_angle_beta   90.16277328
+_cell_angle_gamma   120.36648763
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ca2Tl3CdBiO11
+_chemical_formula_sum   'Ca2 Tl3 Cd1 Bi1 O11'
+_cell_volume   273.97500615
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Tl  Tl0  1  0.18873300  0.23158106  0.91172904  1
+  Ca  Ca1  1  0.85846943  0.56531334  0.76909119  1
+  O  O2  1  0.18993199  0.22949696  0.58866572  1
+  Ca  Ca3  1  0.85496891  0.55979538  0.32895568  1
+  Bi  Bi4  1  0.52382791  0.89697212  0.62477881  1
+  O  O5  1  0.52307695  0.89612532  0.51633054  1
+  Tl  Tl6  1  0.18564646  0.22765903  0.20236713  1
+  O  O7  1  0.19127019  0.23163199  0.80433351  1
+  Cd  Cd8  1  0.52094388  0.89335603  0.06242969  1
+  O  O9  1  0.85727918  0.56207830  0.42911258  1
+  O  O10  1  0.18925638  0.22714725  0.30600366  1
+  O  O11  1  0.85571069  0.56307232  0.21628451  1
+  O  O12  1  0.85635871  0.56231624  0.65472859  1
+  O  O13  1  0.52433962  0.89866793  0.72509646  1
+  O  O14  1  0.85804248  0.56479907  0.88504148  1
+  Tl  Tl15  1  0.18945582  0.22834693  0.47821736  1
+  O  O16  1  0.52255410  0.89701986  0.96569729  1
+  O  O17  1  0.18687071  0.22812454  0.10087745  1

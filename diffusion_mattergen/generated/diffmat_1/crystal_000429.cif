@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_SrCa7Si4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.98423984
+_cell_length_b   7.67258405
+_cell_length_c   7.99308135
+_cell_angle_alpha   88.13279134
+_cell_angle_beta   90.20475449
+_cell_angle_gamma   90.07831290
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SrCa7Si4
+_chemical_formula_sum   'Sr1 Ca7 Si4'
+_cell_volume   366.80150267
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca  Ca0  1  0.84497249  0.13315862  0.69225061  1
+  Sr  Sr1  1  0.34548399  0.63131016  0.19143848  1
+  Ca  Ca2  1  0.84518558  0.35898700  0.32745728  1
+  Ca  Ca3  1  0.34459102  0.00748655  0.44005957  1
+  Si  Si4  1  0.34477836  0.90799809  0.86869109  1
+  Ca  Ca5  1  0.84431708  0.91011208  0.05937805  1
+  Ca  Ca6  1  0.60136837  0.63505685  0.69043458  1
+  Si  Si7  1  0.84393519  0.84954721  0.40777370  1
+  Si  Si8  1  0.84563780  0.41673297  0.97702545  1
+  Si  Si9  1  0.34638602  0.35633874  0.52051920  1
+  Ca  Ca10  1  0.08799028  0.63287830  0.69581318  1
+  Ca  Ca11  1  0.34594026  0.25819111  0.94474947  1

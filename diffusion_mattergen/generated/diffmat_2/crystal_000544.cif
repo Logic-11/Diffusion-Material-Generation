@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_NiRh3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.78326208
+_cell_length_b   3.76072536
+_cell_length_c   11.39607018
+_cell_angle_alpha   89.72017309
+_cell_angle_beta   89.68889645
+_cell_angle_gamma   89.58174183
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NiRh3
+_chemical_formula_sum   'Ni3 Rh9'
+_cell_volume   162.13250418
+_cell_formula_units_Z   3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rh  Rh0  1  0.65430069  0.32778504  0.13247111  1
+  Rh  Rh1  1  0.15516664  0.82586998  0.45981690  1
+  Rh  Rh2  1  0.65550226  0.32828879  0.45746747  1
+  Rh  Rh3  1  0.65477419  0.82703078  0.29214150  1
+  Ni  Ni4  1  0.15493278  0.82756650  0.79822296  1
+  Ni  Ni5  1  0.15493245  0.32756865  0.29356641  1
+  Rh  Rh6  1  0.15388900  0.32776755  0.63064104  1
+  Ni  Ni7  1  0.15449691  0.82695955  0.12916009  1
+  Rh  Rh8  1  0.65539443  0.32661805  0.79750431  1
+  Rh  Rh9  1  0.65572906  0.82693207  0.96276689  1
+  Rh  Rh10  1  0.65481496  0.82817614  0.63052332  1
+  Rh  Rh11  1  0.15520780  0.32658333  0.96281475  1

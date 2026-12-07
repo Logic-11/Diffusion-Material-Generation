@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_HfSnRh2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.59647549
+_cell_length_b   4.59682569
+_cell_length_c   4.59690309
+_cell_angle_alpha   59.99900186
+_cell_angle_beta   60.07745996
+_cell_angle_gamma   59.89617165
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   HfSnRh2
+_chemical_formula_sum   'Hf1 Sn1 Rh2'
+_cell_volume   68.66593071
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rh  Rh0  1  0.55372554  0.93699634  0.99627984  1
+  Hf  Hf1  1  0.80403960  0.18700488  0.24581482  1
+  Sn  Sn2  1  0.30406988  0.68709004  0.74530119  1
+  Rh  Rh3  1  0.05421224  0.43703482  0.49508417  1

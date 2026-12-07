@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_SrLa4Se2O5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.10565938
+_cell_length_b   4.11404065
+_cell_length_c   16.49911197
+_cell_angle_alpha   89.72671596
+_cell_angle_beta   90.12035280
+_cell_angle_gamma   119.47615637
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SrLa4Se2O5
+_chemical_formula_sum   'Sr1 La4 Se2 O5'
+_cell_volume   242.60854139
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  La  La0  1  0.66998655  0.35677183  0.11686058  1
+  O  O1  1  0.33803958  0.69089687  0.19569214  1
+  O  O2  1  0.00420482  0.02258112  0.13590690  1
+  La  La3  1  0.33847260  0.68882519  0.63736176  1
+  La  La4  1  0.00655004  0.02132872  0.87241727  1
+  O  O5  1  0.33900216  0.69033635  0.40834403  1
+  La  La6  1  0.00371695  0.02411980  0.28375387  1
+  O  O7  1  0.67151898  0.35716021  0.28543770  1
+  Se  Se8  1  0.33696550  0.68814170  0.97764039  1
+  Sr  Sr9  1  0.67238516  0.35815406  0.46458286  1
+  Se  Se10  1  0.67237186  0.35477617  0.76018125  1
+  O  O11  1  0.00609614  0.02075501  0.57489926  1

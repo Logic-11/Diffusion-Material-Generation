@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_La4In4IrRh
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.96859675
+_cell_length_b   8.02188618
+_cell_length_c   9.11090024
+_cell_angle_alpha   106.09289875
+_cell_angle_beta   89.84795981
+_cell_angle_gamma   89.96710435
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   La4In4IrRh
+_chemical_formula_sum   'La4 In4 Ir1 Rh1'
+_cell_volume   278.68393350
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  La  La0  1  0.56609464  0.03313622  0.97792774  1
+  Rh  Rh1  1  0.06611754  0.17096019  0.75764203  1
+  La  La2  1  0.56501079  0.02928879  0.47247580  1
+  La  La3  1  0.56651157  0.52542859  0.84435982  1
+  In  In4  1  0.06528985  0.78770679  0.66237396  1
+  La  La5  1  0.56344110  0.52399862  0.34385285  1
+  Ir  Ir6  1  0.06538083  0.17031561  0.25889063  1
+  In  In7  1  0.06398724  0.37805611  0.05923548  1
+  In  In8  1  0.06500413  0.37564358  0.55982471  1
+  In  In9  1  0.06494898  0.78506827  0.16164766  1

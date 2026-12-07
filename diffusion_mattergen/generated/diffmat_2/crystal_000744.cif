@@ -1,0 +1,37 @@
+# generated using pymatgen
+data_Bi2Pb2O7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.91273187
+_cell_length_b   3.92275933
+_cell_length_c   11.00931223
+_cell_angle_alpha   89.29503074
+_cell_angle_beta   89.94981082
+_cell_angle_gamma   89.07412965
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Bi2Pb2O7
+_chemical_formula_sum   'Bi2 Pb2 O7'
+_cell_volume   168.94380077
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Pb  Pb0  1  0.30529326  0.40782014  0.88369572  1
+  O  O1  1  0.30788717  0.41307622  0.23718545  1
+  O  O2  1  0.80400616  0.41043028  0.50295633  1
+  Pb  Pb3  1  0.30363613  0.41041937  0.40918958  1
+  Bi  Bi4  1  0.80330223  0.90920442  0.63860899  1
+  Bi  Bi5  1  0.80671012  0.90864164  0.12000647  1
+  O  O6  1  0.80576044  0.40855366  0.01204083  1
+  O  O7  1  0.30628768  0.90831578  0.01202186  1
+  O  O8  1  0.30408922  0.91015303  0.50425178  1
+  O  O9  1  0.30392140  0.90831435  0.75661427  1
+  O  O10  1  0.80368876  0.40817758  0.75664729  1

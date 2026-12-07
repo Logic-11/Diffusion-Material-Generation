@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_YbDyZn2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.91766750
+_cell_length_b   4.91522677
+_cell_length_c   4.92801189
+_cell_angle_alpha   60.50949392
+_cell_angle_beta   60.45540553
+_cell_angle_gamma   60.39441951
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   YbDyZn2
+_chemical_formula_sum   'Yb1 Dy1 Zn2'
+_cell_volume   85.09118597
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Zn  Zn0  1  0.28512320  0.96178299  0.87205654  1
+  Zn  Zn1  1  0.78488922  0.46083421  0.37278271  1
+  Yb  Yb2  1  0.03521919  0.71112984  0.62213165  1
+  Dy  Dy3  1  0.53477007  0.21202317  0.12217460  1

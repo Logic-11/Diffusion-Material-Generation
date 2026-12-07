@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_ErCu6S5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.58031278
+_cell_length_b   6.61621748
+_cell_length_c   6.78079124
+_cell_angle_alpha   82.96055117
+_cell_angle_beta   68.46584869
+_cell_angle_gamma   70.08173414
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ErCu6S5
+_chemical_formula_sum   'Er1 Cu6 S5'
+_cell_volume   218.94426446
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Er  Er0  1  0.66850030  0.64115101  0.69565618  1
+  Cu  Cu1  1  0.66599905  0.52548480  0.14165819  1
+  Cu  Cu2  1  0.36584118  0.20370626  0.10132065  1
+  Cu  Cu3  1  0.18579036  0.05297631  0.82846302  1
+  Cu  Cu4  1  0.13582039  0.63664651  0.04091142  1
+  Cu  Cu5  1  0.25436744  0.34205067  0.50412029  1
+  S  S6  1  0.95976543  0.43742460  0.31290323  1
+  S  S7  1  0.75811052  0.26232651  0.90240830  1
+  S  S8  1  0.36322552  0.85124695  0.08738806  1
+  Cu  Cu9  1  0.32250977  0.87539512  0.43161929  1
+  S  S10  1  0.16491510  0.64693600  0.69318688  1
+  S  S11  1  0.56387603  0.03739231  0.51796687  1

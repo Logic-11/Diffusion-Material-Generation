@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Mg3Ga7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.15995909
+_cell_length_b   4.19946334
+_cell_length_c   10.63975660
+_cell_angle_alpha   100.88266757
+_cell_angle_beta   89.86423689
+_cell_angle_gamma   90.07112192
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Mg3Ga7
+_chemical_formula_sum   'Mg3 Ga7'
+_cell_volume   182.52892358
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mg  Mg0  1  0.67546380  0.78587967  0.83935297  1
+  Ga  Ga1  1  0.17508639  0.28586802  0.83974516  1
+  Mg  Mg2  1  0.67545354  0.98134446  0.23108628  1
+  Ga  Ga3  1  0.17515318  0.08555848  0.43879500  1
+  Ga  Ga4  1  0.67514968  0.38538513  0.03923123  1
+  Ga  Ga5  1  0.17512792  0.48598176  0.23941536  1
+  Ga  Ga6  1  0.67450440  0.18539752  0.63922459  1
+  Ga  Ga7  1  0.17541635  0.88552964  0.03910360  1
+  Ga  Ga8  1  0.17417884  0.68594611  0.63999778  1
+  Mg  Mg9  1  0.67503077  0.59027439  0.44841525  1

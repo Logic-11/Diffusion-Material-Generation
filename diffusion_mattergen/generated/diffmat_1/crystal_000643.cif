@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_Li2TlAg
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.65943892
+_cell_length_b   4.66144492
+_cell_length_c   4.66063762
+_cell_angle_alpha   60.03962357
+_cell_angle_beta   60.06286519
+_cell_angle_gamma   60.05141645
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li2TlAg
+_chemical_formula_sum   'Li2 Tl1 Ag1'
+_cell_volume   71.66204060
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.34338486  0.22541223  0.59499127  1
+  Li  Li1  1  0.84273666  0.72541672  0.09492427  1
+  Tl  Tl2  1  0.59347373  0.47574568  0.84410036  1
+  Ag  Ag3  1  0.09311636  0.97536421  0.34479567  1

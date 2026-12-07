@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_CaMgVN3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.31997350
+_cell_length_b   4.09953264
+_cell_length_c   5.75548480
+_cell_angle_alpha   110.91750944
+_cell_angle_beta   106.91038869
+_cell_angle_gamma   90.02215317
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CaMgVN3
+_chemical_formula_sum   'Ca1 Mg1 V1 N3'
+_cell_volume   69.52985197
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  N  N0  1  0.27902570  0.50263268  0.56686097  1
+  V  V1  1  0.67967260  0.40554151  0.36889949  1
+  N  N2  1  0.49912015  0.23086751  0.02353578  1
+  Ca  Ca3  1  0.99877715  0.72500437  0.01029550  1
+  N  N4  1  0.68439144  0.91001087  0.38186684  1
+  Mg  Mg5  1  0.30586413  0.03136738  0.62270582  1

@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_LiLa2Zn
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.33351156
+_cell_length_b   5.33906537
+_cell_length_c   5.33904668
+_cell_angle_alpha   60.08570427
+_cell_angle_beta   60.06099303
+_cell_angle_gamma   60.05269244
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiLa2Zn
+_chemical_formula_sum   'Li1 La2 Zn1'
+_cell_volume   107.66654772
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  La  La0  1  0.53319049  0.38469195  0.13914922  1
+  Zn  Zn1  1  0.78336668  0.63418478  0.38935784  1
+  La  La2  1  0.03307767  0.88451850  0.63862026  1
+  Li  Li3  1  0.28323981  0.13458650  0.88939047  1

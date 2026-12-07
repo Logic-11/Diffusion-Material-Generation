@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_LaZn2Ge
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.14946610
+_cell_length_b   4.16050007
+_cell_length_c   6.08548177
+_cell_angle_alpha   109.54380610
+_cell_angle_beta   109.93908153
+_cell_angle_gamma   90.09223801
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LaZn2Ge
+_chemical_formula_sum   'La1 Zn2 Ge1'
+_cell_volume   92.27412377
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ge  Ge0  1  0.15093695  0.89226562  0.08707605  1
+  Zn  Zn1  1  0.00054184  0.24122924  0.78543532  1
+  Zn  Zn2  1  0.50122494  0.74384427  0.78690594  1
+  La  La3  1  0.75777537  0.49887341  0.29795352  1

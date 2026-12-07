@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_Hf3TaAlW
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   2.93922607
+_cell_length_b   2.93124986
+_cell_length_c   14.04403818
+_cell_angle_alpha   89.99490613
+_cell_angle_beta   89.92593930
+_cell_angle_gamma   107.88138419
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Hf3TaAlW
+_chemical_formula_sum   'Hf3 Ta1 Al1 W1'
+_cell_volume   115.15288969
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ta  Ta0  1  0.21596268  0.12616190  0.47909349  1
+  W  W1  1  0.71766776  0.62557632  0.96455407  1
+  Hf  Hf2  1  0.21739458  0.12561989  0.12770519  1
+  Hf  Hf3  1  0.71629739  0.62580353  0.30832800  1
+  Hf  Hf4  1  0.21809326  0.12554559  0.80038911  1
+  Al  Al5  1  0.71583670  0.62595183  0.63263786  1

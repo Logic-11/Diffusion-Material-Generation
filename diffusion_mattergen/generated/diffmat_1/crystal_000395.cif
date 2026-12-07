@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_V3Cu3OF13
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.63114387
+_cell_length_b   6.43375535
+_cell_length_c   7.73016743
+_cell_angle_alpha   85.74260700
+_cell_angle_beta   82.38818282
+_cell_angle_gamma   91.16712562
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   V3Cu3OF13
+_chemical_formula_sum   'V3 Cu3 O1 F13'
+_cell_volume   276.69629160
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cu  Cu0  1  0.45535758  0.83031744  0.03277311  1
+  F  F1  1  0.66333318  0.84993017  0.82266307  1
+  Cu  Cu2  1  0.26928934  0.67517632  0.47992548  1
+  F  F3  1  0.22113183  0.77451158  0.23455226  1
+  V  V4  1  0.20938754  0.34156421  0.84674329  1
+  F  F5  1  0.37960699  0.40978628  0.37530470  1
+  V  V6  1  0.64784032  0.38265041  0.19946465  1
+  F  F7  1  0.82513171  0.25653183  0.39350384  1
+  F  F8  1  0.45859483  0.92807317  0.51273501  1
+  Cu  Cu9  1  0.93532282  0.93781167  0.19821747  1
+  F  F10  1  0.93207860  0.85916770  0.49813288  1
+  O  O11  1  0.21587795  0.57567656  0.72205055  1
+  F  F12  1  0.71723938  0.68647581  0.19936901  1
+  F  F13  1  0.19088870  0.06491893  0.99915051  1
+  F  F14  1  0.99954093  0.18650937  0.71286821  1
+  F  F15  1  0.64541739  0.08864576  0.13653572  1
+  F  F16  1  0.94134629  0.41387582  0.01256150  1
+  F  F17  1  0.51103705  0.24191339  0.72915578  1
+  F  F18  1  0.42562675  0.46141326  0.01227676  1
+  V  V19  1  0.72942311  0.04932929  0.61244917  1

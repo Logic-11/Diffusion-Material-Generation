@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_LiZrTi2O6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.03920877
+_cell_length_b   5.02611422
+_cell_length_c   5.42008064
+_cell_angle_alpha   97.49508112
+_cell_angle_beta   117.69071398
+_cell_angle_gamma   73.39778653
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiZrTi2O6
+_chemical_formula_sum   'Li1 Zr1 Ti2 O6'
+_cell_volume   116.48737599
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.84415269  0.86869311  0.44565007  1
+  Ti  Ti1  1  0.55960423  0.61888349  0.36595124  1
+  O  O2  1  0.46179253  0.86759865  0.66113281  1
+  O  O3  1  0.17190544  0.86853367  0.09586626  1
+  O  O4  1  0.67858744  0.36911708  0.09424025  1
+  Zr  Zr5  1  0.76516753  0.12024757  0.77569973  1
+  O  O6  1  0.95904022  0.36696216  0.66417807  1
+  Ti  Ti7  1  0.07403434  0.12025999  0.39520821  1
+  O  O8  1  0.35358629  0.37014571  0.44302106  1
+  Li  Li9  1  0.25167570  0.61861414  0.74749732  1

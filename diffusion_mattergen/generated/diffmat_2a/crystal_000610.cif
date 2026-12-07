@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_Ti2Pb
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.67885335
+_cell_length_b   8.10779353
+_cell_length_c   8.92856063
+_cell_angle_alpha   90.33509013
+_cell_angle_beta   90.62379997
+_cell_angle_gamma   90.78252915
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ti2Pb
+_chemical_formula_sum   'Ti12 Pb6'
+_cell_volume   338.64877358
+_cell_formula_units_Z   6
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ti  Ti0  1  0.63954866  0.29683828  0.38015482  1
+  Ti  Ti1  1  0.64309758  0.96347970  0.55548191  1
+  Ti  Ti2  1  0.14074069  0.79868555  0.04619359  1
+  Ti  Ti3  1  0.63928777  0.62886536  0.21521954  1
+  Pb  Pb4  1  0.14039443  0.13049586  0.89093632  1
+  Ti  Ti5  1  0.63865650  0.29642174  0.04601164  1
+  Pb  Pb6  1  0.13994168  0.46574664  0.21484970  1
+  Ti  Ti7  1  0.13840450  0.79581404  0.37933531  1
+  Ti  Ti8  1  0.14330040  0.46528280  0.87569177  1
+  Ti  Ti9  1  0.63966811  0.29652539  0.71591091  1
+  Pb  Pb10  1  0.64161742  0.63039589  0.89256680  1
+  Ti  Ti11  1  0.14082775  0.13010198  0.20873478  1
+  Pb  Pb12  1  0.63873363  0.62977028  0.53211391  1
+  Pb  Pb13  1  0.63944757  0.96498990  0.21687168  1
+  Ti  Ti14  1  0.13858570  0.46481133  0.55531287  1
+  Ti  Ti15  1  0.64079928  0.96417189  0.87274468  1
+  Pb  Pb16  1  0.14198287  0.13042454  0.52878034  1
+  Ti  Ti17  1  0.13854247  0.79815710  0.71224332  1

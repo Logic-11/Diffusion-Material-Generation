@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_CuSb2O7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.23034859
+_cell_length_b   5.06372045
+_cell_length_c   5.43021134
+_cell_angle_alpha   102.79772200
+_cell_angle_beta   88.55007753
+_cell_angle_gamma   77.60845951
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CuSb2O7
+_chemical_formula_sum   'Cu1 Sb2 O7'
+_cell_volume   136.57821375
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.18859836  0.21623395  0.96913362  1
+  O  O1  1  0.75918931  0.94205308  0.83127111  1
+  O  O2  1  0.39829114  0.06268793  0.50800544  1
+  O  O3  1  0.96267360  0.80451012  0.37836599  1
+  Sb  Sb4  1  0.65294361  0.68815559  0.49118906  1
+  Sb  Sb5  1  0.07584241  0.01441161  0.68142915  1
+  Cu  Cu6  1  0.49354607  0.31784669  0.85789323  1
+  O  O7  1  0.33527383  0.66002262  0.70679599  1
+  O  O8  1  0.81678033  0.36402923  0.63757449  1
+  O  O9  1  0.57814729  0.50808847  0.17845085  1

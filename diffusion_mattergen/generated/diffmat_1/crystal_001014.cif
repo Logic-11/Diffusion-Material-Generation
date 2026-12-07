@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_DyAl3Pt2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.33367668
+_cell_length_b   5.41822105
+_cell_length_c   9.26629827
+_cell_angle_alpha   89.85966022
+_cell_angle_beta   90.00655292
+_cell_angle_gamma   89.95996918
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   DyAl3Pt2
+_chemical_formula_sum   'Dy2 Al6 Pt4'
+_cell_volume   217.57955799
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Pt  Pt0  1  0.44783157  0.66650546  0.58755785  1
+  Al  Al1  1  0.94860113  0.91239387  0.16841443  1
+  Al  Al2  1  0.94818467  0.42237616  0.16862282  1
+  Al  Al3  1  0.94858015  0.41488913  0.67650211  1
+  Al  Al4  1  0.94758797  0.67150474  0.42157888  1
+  Pt  Pt5  1  0.44854856  0.66833436  0.24708162  1
+  Dy  Dy6  1  0.44877440  0.16824748  0.42054489  1
+  Al  Al7  1  0.44827360  0.16700277  0.07758433  1
+  Pt  Pt8  1  0.94818932  0.16875732  0.92910528  1
+  Dy  Dy9  1  0.44860613  0.66742009  0.91498154  1
+  Pt  Pt10  1  0.44780812  0.16505419  0.74181801  1
+  Al  Al11  1  0.94743091  0.91847837  0.67825925  1

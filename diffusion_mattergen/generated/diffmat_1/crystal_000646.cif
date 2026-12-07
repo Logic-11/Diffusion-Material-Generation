@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Rb2TeMoO8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.77409216
+_cell_length_b   5.76357189
+_cell_length_c   7.60619916
+_cell_angle_alpha   92.22315762
+_cell_angle_beta   90.62595676
+_cell_angle_gamma   90.10308089
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Rb2TeMoO8
+_chemical_formula_sum   'Rb2 Te1 Mo1 O8'
+_cell_volume   252.92346154
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.15195315  0.17551805  0.33160424  1
+  Rb  Rb1  1  0.88953054  0.67226362  0.20559281  1
+  Mo  Mo2  1  0.88848621  0.68354195  0.70549917  1
+  Rb  Rb3  1  0.38912022  0.18056795  0.70448631  1
+  O  O4  1  0.39021090  0.92829615  0.07014488  1
+  Te  Te5  1  0.39055365  0.17365648  0.20495073  1
+  O  O6  1  0.88813251  0.44323593  0.83201462  1
+  O  O7  1  0.12885807  0.68108898  0.57599276  1
+  O  O8  1  0.88982725  0.93095475  0.84148669  1
+  O  O9  1  0.63006377  0.17418078  0.33502394  1
+  O  O10  1  0.39128500  0.41226712  0.07658213  1
+  O  O11  1  0.64416438  0.68007761  0.57304150  1

@@ -1,0 +1,45 @@
+# generated using pymatgen
+data_La4Mg3TiO11
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.66111102
+_cell_length_b   5.59335278
+_cell_length_c   7.95202430
+_cell_angle_alpha   90.04944779
+_cell_angle_beta   89.86852980
+_cell_angle_gamma   89.60806838
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   La4Mg3TiO11
+_chemical_formula_sum   'La4 Mg3 Ti1 O11'
+_cell_volume   251.79094645
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mg  Mg0  1  0.47789174  0.30780482  0.07647312  1
+  O  O1  1  0.20427915  0.51486504  0.63341153  1
+  O  O2  1  0.19648366  0.52461064  0.05676034  1
+  La  La3  1  0.95082545  0.31920740  0.85238242  1
+  Ti  Ti4  1  0.47807252  0.30475459  0.60968351  1
+  Mg  Mg5  1  0.97895384  0.81162995  0.09367274  1
+  Mg  Mg6  1  0.98047382  0.80998981  0.59317321  1
+  La  La7  1  0.01262534  0.29975975  0.33741388  1
+  La  La8  1  0.43784451  0.79175162  0.85071152  1
+  O  O9  1  0.75118762  0.10800791  0.54178989  1
+  O  O10  1  0.27427265  0.04450756  0.54146689  1
+  O  O11  1  0.75847822  0.10209617  0.14376983  1
+  O  O12  1  0.68641490  0.59499580  0.05676255  1
+  O  O13  1  0.26330462  0.03632255  0.14431049  1
+  O  O14  1  0.99783897  0.89597178  0.84191996  1
+  O  O15  1  0.95872009  0.72522020  0.34511164  1
+  La  La16  1  0.52670419  0.83111572  0.33452219  1
+  O  O17  1  0.68102002  0.58298397  0.63237160  1
+  O  O18  1  0.49631074  0.22456099  0.83327109  1

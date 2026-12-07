@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Ba2TiSnO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.11190331
+_cell_length_b   4.11233053
+_cell_length_c   8.17587334
+_cell_angle_alpha   90.05992059
+_cell_angle_beta   89.98353409
+_cell_angle_gamma   89.88823542
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba2TiSnO6
+_chemical_formula_sum   'Ba2 Ti1 Sn1 O6'
+_cell_volume   138.24963104
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba0  1  0.40932676  0.88990861  0.43337974  1
+  Ba  Ba1  1  0.41032133  0.88933593  0.92373860  1
+  Ti  Ti2  1  0.91114932  0.38971701  0.67882031  1
+  Sn  Sn3  1  0.90981579  0.38959482  0.17954406  1
+  O  O4  1  0.91072142  0.89023584  0.67980510  1
+  O  O5  1  0.90891325  0.38939130  0.92256379  1
+  O  O6  1  0.91055340  0.88901615  0.17888322  1
+  O  O7  1  0.91066551  0.38922626  0.43624640  1
+  O  O8  1  0.41018745  0.38972691  0.67882997  1
+  O  O9  1  0.40831888  0.38990685  0.17770350  1

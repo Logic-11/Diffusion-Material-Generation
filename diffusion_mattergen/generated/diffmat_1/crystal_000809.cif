@@ -1,0 +1,33 @@
+# generated using pymatgen
+data_CsEuCl5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.28274599
+_cell_length_b   7.63160252
+_cell_length_c   8.34927479
+_cell_angle_alpha   117.68912830
+_cell_angle_beta   89.99271220
+_cell_angle_gamma   90.63396444
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CsEuCl5
+_chemical_formula_sum   'Cs1 Eu1 Cl5'
+_cell_volume   298.03709509
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Eu  Eu0  1  0.50067151  0.59294403  0.73844731  1
+  Cl  Cl1  1  0.00020409  0.59153157  0.73391438  1
+  Cl  Cl2  1  0.49974948  0.48176149  0.99150521  1
+  Cl  Cl3  1  0.50076461  0.72049248  0.50086433  1
+  Cl  Cl4  1  0.50210929  0.95681304  0.99391061  1
+  Cl  Cl5  1  0.50321466  0.22483598  0.50109643  1
+  Cs  Cs6  1  0.00116411  0.85878402  0.27133632  1

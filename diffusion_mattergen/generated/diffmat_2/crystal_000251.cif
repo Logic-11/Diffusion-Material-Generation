@@ -1,0 +1,29 @@
+# generated using pymatgen
+data_Re2Ir
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   2.78519806
+_cell_length_b   2.77817658
+_cell_length_c   6.19678566
+_cell_angle_alpha   103.04176259
+_cell_angle_beta   102.55112000
+_cell_angle_gamma   89.97463586
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Re2Ir
+_chemical_formula_sum   'Re2 Ir1'
+_cell_volume   45.53661227
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Re  Re0  1  0.62802255  0.29546669  0.88882953  1
+  Ir  Ir1  1  0.95723915  0.62411886  0.54802358  1
+  Re  Re2  1  0.28759238  0.95409858  0.20666362  1

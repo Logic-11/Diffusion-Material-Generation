@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_CsSbI3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.55864238
+_cell_length_b   8.56546576
+_cell_length_c   8.53886170
+_cell_angle_alpha   119.11576778
+_cell_angle_beta   89.31482986
+_cell_angle_gamma   89.78814972
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CsSbI3
+_chemical_formula_sum   'Cs2 Sb2 I6'
+_cell_volume   482.91381346
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.51942539  0.76035058  0.69060338  1
+  Sb  Sb1  1  0.26952592  0.42857271  0.02497903  1
+  I  I2  1  0.52425003  0.76411533  0.19244081  1
+  I  I3  1  0.52163094  0.26100925  0.19149579  1
+  I  I4  1  0.01778699  0.59749377  0.85756242  1
+  Cs  Cs5  1  0.02131266  0.09815177  0.35921299  1
+  Sb  Sb6  1  0.77147132  0.43119434  0.02501188  1
+  I  I7  1  0.01892583  0.09519835  0.85745215  1
+  I  I8  1  0.01836033  0.59835428  0.35922351  1
+  I  I9  1  0.52191800  0.26071119  0.69078505  1

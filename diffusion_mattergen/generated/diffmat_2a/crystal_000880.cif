@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Er(AlCu)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.35034092
+_cell_length_b   7.28473345
+_cell_length_c   6.82397776
+_cell_angle_alpha   89.26523422
+_cell_angle_beta   90.21776699
+_cell_angle_gamma   90.40431279
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Er(AlCu)2
+_chemical_formula_sum   'Er2 Al4 Cu4'
+_cell_volume   166.52933779
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Al  Al0  1  0.67538488  0.85437453  0.20616339  1
+  Er  Er1  1  0.17406335  0.50835460  0.24493538  1
+  Al  Al2  1  0.67571491  0.28148767  0.56718576  1
+  Al  Al3  1  0.17569886  0.02223257  0.42231861  1
+  Cu  Cu4  1  0.67541343  0.36146352  0.91381854  1
+  Cu  Cu5  1  0.67550313  0.18465135  0.21313043  1
+  Er  Er6  1  0.17612804  0.03131608  0.87796068  1
+  Cu  Cu7  1  0.67673182  0.69330990  0.92131937  1
+  Cu  Cu8  1  0.67550105  0.77739835  0.56208438  1
+  Al  Al9  1  0.17654093  0.54888511  0.72105646  1

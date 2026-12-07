@@ -1,0 +1,37 @@
+# generated using pymatgen
+data_RbSrIrRuO7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.90017123
+_cell_length_b   3.90221100
+_cell_length_c   10.81318822
+_cell_angle_alpha   90.06623766
+_cell_angle_beta   90.16015864
+_cell_angle_gamma   90.10795826
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   RbSrIrRuO7
+_chemical_formula_sum   'Rb1 Sr1 Ir1 Ru1 O7'
+_cell_volume   164.56801278
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb  Rb0  1  0.89443922  0.19598196  0.28167236  1
+  O  O1  1  0.89518213  0.69409138  0.96048439  1
+  O  O2  1  0.39511028  0.69373834  0.41244826  1
+  Ir  Ir3  1  0.39444333  0.69337809  0.58673662  1
+  Sr  Sr4  1  0.89439481  0.19250207  0.78226054  1
+  Ru  Ru5  1  0.39612991  0.69362587  0.97953558  1
+  O  O6  1  0.39585659  0.69459146  0.15202112  1
+  O  O7  1  0.39294288  0.19319603  0.60412985  1
+  O  O8  1  0.39482909  0.69290763  0.78232479  1
+  O  O9  1  0.89333713  0.69299257  0.60325658  1
+  O  O10  1  0.39602864  0.19414905  0.96052188  1

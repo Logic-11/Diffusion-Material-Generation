@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Ba4Na3Ge5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.37104919
+_cell_length_b   6.54115776
+_cell_length_c   9.70997638
+_cell_angle_alpha   76.91031346
+_cell_angle_beta   90.99574209
+_cell_angle_gamma   78.02694780
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba4Na3Ge5
+_chemical_formula_sum   'Ba4 Na3 Ge5'
+_cell_volume   384.68469704
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ge  Ge0  1  0.96226466  0.98521417  0.58882672  1
+  Ge  Ge1  1  0.58399755  0.48431069  0.14906327  1
+  Ba  Ba2  1  0.24260443  0.91044551  0.92057806  1
+  Ge  Ge3  1  0.40685391  0.37743735  0.93789208  1
+  Ge  Ge4  1  0.69016743  0.17746830  0.78173751  1
+  Ba  Ba5  1  0.74745882  0.92488563  0.21391100  1
+  Ba  Ba6  1  0.14871319  0.27689886  0.24943298  1
+  Na  Na7  1  0.82896137  0.58277810  0.89515281  1
+  Ba  Ba8  1  0.13873640  0.45771098  0.62052000  1
+  Ge  Ge9  1  0.30378851  0.72238135  0.28511518  1
+  Na  Na10  1  0.49749449  0.83387047  0.58762115  1
+  Na  Na11  1  0.64409798  0.35706791  0.45390871  1

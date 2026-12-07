@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_AsP2PdO8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.24294120
+_cell_length_b   5.15305224
+_cell_length_c   5.16441566
+_cell_angle_alpha   89.30375226
+_cell_angle_beta   90.10593439
+_cell_angle_gamma   90.24619073
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   AsP2PdO8
+_chemical_formula_sum   'As1 P2 Pd1 O8'
+_cell_volume   192.73647745
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Pd  Pd0  1  0.22787482  0.09117971  0.95590222  1
+  P  P1  1  0.48229745  0.59759480  0.05542770  1
+  O  O2  1  0.00302042  0.02788152  0.15969908  1
+  O  O3  1  0.65024728  0.50934917  0.87594259  1
+  P  P4  1  0.97592723  0.99261951  0.45135349  1
+  O  O5  1  0.31251645  0.44530243  0.00369658  1
+  O  O6  1  0.91721416  0.69357198  0.51645732  1
+  As  As7  1  0.73150486  0.48429906  0.56069809  1
+  O  O8  1  0.80263531  0.15998386  0.53969133  1
+  O  O9  1  0.45137322  0.88482064  0.01550818  1
+  O  O10  1  0.55223596  0.53716469  0.34685099  1
+  O  O11  1  0.14804956  0.06131575  0.59453988  1

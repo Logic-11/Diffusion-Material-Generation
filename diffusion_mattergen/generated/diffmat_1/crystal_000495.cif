@@ -1,0 +1,37 @@
+# generated using pymatgen
+data_Sb2Pb(SI3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.11548651
+_cell_length_b   8.91430300
+_cell_length_c   12.25708976
+_cell_angle_alpha   86.31978519
+_cell_angle_beta   99.36273407
+_cell_angle_gamma   89.85592497
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sb2Pb(SI3)2
+_chemical_formula_sum   'Sb2 Pb1 S2 I6'
+_cell_volume   442.72837081
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  I  I0  1  0.61305529  0.95677489  0.37184709  1
+  Sb  Sb1  1  0.73916191  0.41735601  0.62442917  1
+  I  I2  1  0.83633840  0.96613151  0.82141566  1
+  S  S3  1  0.24064183  0.22278112  0.63672483  1
+  I  I4  1  0.23023188  0.67215180  0.60566354  1
+  Pb  Pb5  1  0.06272444  0.73147619  0.26837727  1
+  I  I6  1  0.60347646  0.45382583  0.35148087  1
+  S  S7  1  0.84498304  0.41819715  0.83588594  1
+  I  I8  1  0.46374318  0.70955521  0.07042114  1
+  Sb  Sb9  1  0.35267255  0.20996492  0.86790627  1
+  I  I10  1  0.97512299  0.18398027  0.09956715  1

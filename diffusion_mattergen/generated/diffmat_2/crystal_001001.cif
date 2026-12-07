@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_Cd3Sn
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.09852715
+_cell_length_b   5.10145827
+_cell_length_c   5.08533404
+_cell_angle_alpha   60.27528202
+_cell_angle_beta   60.21185396
+_cell_angle_gamma   60.28888582
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cd3Sn
+_chemical_formula_sum   'Cd3 Sn1'
+_cell_volume   94.07593866
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cd  Cd0  1  0.25195643  0.04796246  0.28952187  1
+  Cd  Cd1  1  0.50228989  0.29821730  0.53851676  1
+  Cd  Cd2  1  0.75243372  0.54790568  0.78923994  1
+  Sn  Sn3  1  0.00234432  0.79723614  0.03875653  1

@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_HoNi2BRuC
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.83897876
+_cell_length_b   3.80038282
+_cell_length_c   5.98049111
+_cell_angle_alpha   106.37843158
+_cell_angle_beta   105.90224380
+_cell_angle_gamma   89.59115984
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   HoNi2BRuC
+_chemical_formula_sum   'Ho1 Ni2 B1 Ru1 C1'
+_cell_volume   80.27573310
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ho  Ho0  1  0.26554623  0.17080869  0.91531819  1
+  Ni  Ni1  1  0.51201934  0.91850746  0.41321772  1
+  C  C2  1  0.58349925  0.48844206  0.55620623  1
+  Ru  Ru3  1  0.75013679  0.65410483  0.87969440  1
+  B  B4  1  0.92311579  0.83007401  0.23250653  1
+  Ni  Ni5  1  0.01345947  0.41802943  0.41431251  1

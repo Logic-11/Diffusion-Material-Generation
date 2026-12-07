@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_MnFeSi2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.90837598
+_cell_length_b   3.91215036
+_cell_length_c   3.91210702
+_cell_angle_alpha   60.07587478
+_cell_angle_beta   60.08249125
+_cell_angle_gamma   60.09533093
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   MnFeSi2
+_chemical_formula_sum   'Mn1 Fe1 Si2'
+_cell_volume   42.37785927
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mn  Mn0  1  0.46591440  0.85748011  0.26187044  1
+  Fe  Fe1  1  0.96590328  0.35637963  0.76253706  1
+  Si  Si2  1  0.71588123  0.10705812  0.51156986  1
+  Si  Si3  1  0.21581747  0.60769862  0.01208677  1

@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Cs2AgBiCl6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.74343369
+_cell_length_b   7.76824689
+_cell_length_c   7.67836835
+_cell_angle_alpha   119.50462798
+_cell_angle_beta   119.15088998
+_cell_angle_gamma   89.94855651
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs2AgBiCl6
+_chemical_formula_sum   'Cs2 Ag1 Bi1 Cl6'
+_cell_volume   333.25649741
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Bi  Bi0  1  0.62168616  0.39987400  0.87839228  1
+  Ag  Ag1  1  0.12332618  0.89874727  0.87898910  1
+  Cs  Cs2  1  0.37401378  0.64789343  0.37433010  1
+  Cl  Cl3  1  0.37645543  0.64858568  0.87679207  1
+  Cs  Cs4  1  0.87375706  0.15095851  0.38178897  1
+  Cl  Cl5  1  0.87266475  0.64636791  0.37180689  1
+  Cl  Cl6  1  0.87119401  0.15071705  0.88026494  1
+  Cl  Cl7  1  0.37569833  0.15185224  0.38342196  1
+  Cl  Cl8  1  0.37568533  0.14966461  0.87847745  1
+  Cl  Cl9  1  0.87144208  0.64682722  0.88020903  1

@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_CoCu3Se4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.41718237
+_cell_length_b   6.78208813
+_cell_length_c   7.82818956
+_cell_angle_alpha   89.63009409
+_cell_angle_beta   89.72694671
+_cell_angle_gamma   89.80346448
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CoCu3Se4
+_chemical_formula_sum   'Co2 Cu6 Se8'
+_cell_volume   340.68471688
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Co  Co0  1  0.50075358  0.25184786  0.10606203  1
+  Co  Co1  1  0.49890497  0.75067210  0.35170233  1
+  Cu  Cu2  1  0.99944878  0.91962290  0.10576496  1
+  Cu  Cu3  1  0.00390428  0.91819113  0.60350734  1
+  Cu  Cu4  1  0.50174350  0.74947196  0.85549700  1
+  Cu  Cu5  1  0.00361604  0.41688055  0.35288107  1
+  Cu  Cu6  1  0.50171894  0.24853189  0.60146135  1
+  Se  Se7  1  0.62713891  0.91282701  0.59752572  1
+  Se  Se8  1  0.12888385  0.25005776  0.60386217  1
+  Se  Se9  1  0.13583784  0.75071788  0.35320407  1
+  Se  Se10  1  0.62302190  0.92326933  0.10890738  1
+  Se  Se11  1  0.62757474  0.41297796  0.85923052  1
+  Se  Se12  1  0.13015796  0.75222659  0.85588521  1
+  Cu  Cu13  1  0.00525264  0.41794637  0.85568202  1
+  Se  Se14  1  0.62567842  0.42227453  0.34854105  1
+  Se  Se15  1  0.13930728  0.25018361  0.10485134  1

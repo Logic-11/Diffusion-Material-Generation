@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Sc3Si2Ir
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.15596764
+_cell_length_b   6.82559337
+_cell_length_c   7.80451523
+_cell_angle_alpha   89.92236500
+_cell_angle_beta   105.65254344
+_cell_angle_gamma   90.02522787
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sc3Si2Ir
+_chemical_formula_sum   'Sc6 Si4 Ir2'
+_cell_volume   213.17992323
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Si  Si0  1  0.31229302  0.24412072  0.41968936  1
+  Sc  Sc1  1  0.39849430  0.63607383  0.59317100  1
+  Sc  Sc2  1  0.12778036  0.13393334  0.04902314  1
+  Si  Si3  1  0.97535068  0.86063778  0.74731547  1
+  Ir  Ir4  1  0.07192500  0.54891300  0.93824029  1
+  Sc  Sc5  1  0.79518241  0.96001226  0.38708749  1
+  Ir  Ir6  1  0.45323259  0.04789044  0.70288968  1
+  Sc  Sc7  1  0.59712577  0.79998809  0.98990369  1
+  Si  Si8  1  0.21352001  0.74560887  0.22201623  1
+  Sc  Sc9  1  0.73047650  0.45883104  0.25450695  1
+  Sc  Sc10  1  0.92780191  0.30091181  0.65208268  1
+  Si  Si11  1  0.54909289  0.35977089  0.89537007  1

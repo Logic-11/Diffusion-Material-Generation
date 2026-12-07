@@ -1,0 +1,41 @@
+# generated using pymatgen
+data_Al6Fe7Ge2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.28617580
+_cell_length_b   4.72023489
+_cell_length_c   7.21998798
+_cell_angle_alpha   101.27964538
+_cell_angle_beta   101.87715393
+_cell_angle_gamma   70.40492313
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Al6Fe7Ge2
+_chemical_formula_sum   'Al6 Fe7 Ge2'
+_cell_volume   195.63490139
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Al  Al0  1  0.95527393  0.23955517  0.59921181  1
+  Al  Al1  1  0.37836823  0.34280017  0.22626859  1
+  Al  Al2  1  0.22872394  0.98037326  0.34982219  1
+  Fe  Fe3  1  0.22262311  0.46811590  0.85537195  1
+  Ge  Ge4  1  0.35272890  0.84596175  0.74088758  1
+  Al  Al5  1  0.82136625  0.35171852  0.22639006  1
+  Fe  Fe6  1  0.47293308  0.73485708  0.09760201  1
+  Fe  Fe7  1  0.09995957  0.10666636  0.98160577  1
+  Al  Al8  1  0.48415032  0.24752535  0.60257638  1
+  Fe  Fe9  1  0.59556359  0.09710838  0.96602547  1
+  Al  Al10  1  0.96388108  0.72423548  0.10638403  1
+  Fe  Fe11  1  0.72726697  0.47164822  0.85999572  1
+  Ge  Ge12  1  0.85357779  0.84449750  0.73545694  1
+  Fe  Fe13  1  0.09861088  0.60737145  0.47671926  1
+  Fe  Fe14  1  0.59385061  0.63806391  0.48563486  1

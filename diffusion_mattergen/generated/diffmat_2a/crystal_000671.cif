@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_Gd3Ho
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.05197390
+_cell_length_b   5.06157558
+_cell_length_c   6.25730028
+_cell_angle_alpha   113.33141228
+_cell_angle_beta   113.36431252
+_cell_angle_gamma   89.79131562
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Gd3Ho
+_chemical_formula_sum   'Gd3 Ho1'
+_cell_volume   132.62129461
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ho  Ho0  1  0.55982918  0.04641660  0.32976976  1
+  Gd  Gd1  1  0.05922038  0.54615003  0.32942802  1
+  Gd  Gd2  1  0.81022477  0.79614669  0.82899690  1
+  Gd  Gd3  1  0.31009302  0.29712304  0.83009869  1

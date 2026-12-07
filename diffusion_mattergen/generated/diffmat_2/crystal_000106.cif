@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_NdNiGe3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.27849971
+_cell_length_b   4.28608325
+_cell_length_c   10.01548282
+_cell_angle_alpha   89.65165893
+_cell_angle_beta   89.74223489
+_cell_angle_gamma   89.73048546
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NdNiGe3
+_chemical_formula_sum   'Nd2 Ni2 Ge6'
+_cell_volume   183.65672202
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ge  Ge0  1  0.50126976  0.89755410  0.89714259  1
+  Ge  Ge1  1  0.49963418  0.39541289  0.23222736  1
+  Ni  Ni2  1  0.00186431  0.89611012  0.78608710  1
+  Ge  Ge3  1  0.50088209  0.89676440  0.39569259  1
+  Nd  Nd4  1  0.00163841  0.89627427  0.13757305  1
+  Ni  Ni5  1  0.50169504  0.39698106  0.00814157  1
+  Ge  Ge6  1  0.00229299  0.89986324  0.56058162  1
+  Ge  Ge7  1  0.00125456  0.39734724  0.39562568  1
+  Nd  Nd8  1  0.50218791  0.39625293  0.65600759  1
+  Ge  Ge9  1  0.00156075  0.39659196  0.89725721  1

@@ -1,0 +1,43 @@
+# generated using pymatgen
+data_BaEu2Co2(NiO5)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.27659643
+_cell_length_b   6.67708138
+_cell_length_c   6.89671304
+_cell_angle_alpha   109.12166144
+_cell_angle_beta   93.21888841
+_cell_angle_gamma   111.32473410
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BaEu2Co2(NiO5)2
+_chemical_formula_sum   'Ba1 Eu2 Co2 Ni2 O10'
+_cell_volume   209.57807548
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Eu  Eu0  1  0.33756736  0.07641894  0.66937488  1
+  O  O1  1  0.69933581  0.77535290  0.98746014  1
+  O  O2  1  0.08587163  0.78879040  0.78075385  1
+  O  O3  1  0.36866179  0.69563466  0.45069763  1
+  Co  Co4  1  0.40996727  0.34876516  0.34077668  1
+  O  O5  1  0.38239789  0.26849169  0.03492016  1
+  Ba  Ba6  1  0.03829814  0.51994407  0.01296662  1
+  O  O7  1  0.79290009  0.62357020  0.40216580  1
+  O  O8  1  0.28418833  0.41810584  0.62049705  1
+  Co  Co9  1  0.67001575  0.69675612  0.68267614  1
+  Ni  Ni10  1  0.04354592  0.02182733  0.01378743  1
+  O  O11  1  0.27635169  0.00916042  0.26803160  1
+  Eu  Eu12  1  0.73877686  0.96395564  0.35316899  1
+  O  O13  1  0.80483735  0.03093911  0.75136787  1
+  Ni  Ni14  1  0.03974942  0.52216613  0.51310414  1
+  O  O15  1  0.99565846  0.25411597  0.24599130  1
+  O  O16  1  0.70979565  0.35295159  0.57680792  1

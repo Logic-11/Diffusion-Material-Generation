@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Tm2MgCoO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.24407130
+_cell_length_b   5.58781138
+_cell_length_c   5.24136928
+_cell_angle_alpha   82.47098764
+_cell_angle_beta   74.31272352
+_cell_angle_gamma   62.06982649
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Tm2MgCoO6
+_chemical_formula_sum   'Tm2 Mg1 Co1 O6'
+_cell_volume   130.64103314
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.45824167  0.23576699  0.05865565  1
+  Tm  Tm1  1  0.84777319  0.91793466  0.78830069  1
+  O  O2  1  0.75279051  0.59777576  0.04663181  1
+  Tm  Tm3  1  0.35175291  0.91093373  0.28895056  1
+  Mg  Mg4  1  0.15354899  0.31035319  0.79289389  1
+  O  O5  1  0.91877443  0.23747084  0.52243018  1
+  O  O6  1  0.54073566  0.02884683  0.54326850  1
+  O  O7  1  0.26263800  0.59762233  0.53547972  1
+  Co  Co8  1  0.65957129  0.29534483  0.29150960  1
+  O  O9  1  0.04016954  0.02666938  0.04407297  1

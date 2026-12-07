@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_Li2GeAu
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.48402482
+_cell_length_b   4.48221051
+_cell_length_c   4.48517531
+_cell_angle_alpha   59.89539433
+_cell_angle_beta   59.90854238
+_cell_angle_gamma   60.05334692
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li2GeAu
+_chemical_formula_sum   'Li2 Ge1 Au1'
+_cell_volume   63.67278292
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.86733896  0.91499811  0.41249901  1
+  Li  Li1  1  0.36683592  0.41437161  0.91316515  1
+  Ge  Ge2  1  0.61757201  0.66418070  0.16268221  1
+  Au  Au3  1  0.11470672  0.16449940  0.66215551  1

@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_BaLiMn2TeMo2O13
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.79054271
+_cell_length_b   6.55400228
+_cell_length_c   6.76292556
+_cell_angle_alpha   89.72009272
+_cell_angle_beta   74.09539712
+_cell_angle_gamma   83.40358569
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BaLiMn2TeMo2O13
+_chemical_formula_sum   'Ba1 Li1 Mn2 Te1 Mo2 O13'
+_cell_volume   287.43593667
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.28855297  0.01461178  0.84782928  1
+  Ba  Ba1  1  0.59908152  0.62151933  0.79393160  1
+  Te  Te2  1  0.77467579  0.69777799  0.25292072  1
+  O  O3  1  0.94971579  0.71453846  0.98586571  1
+  Mo  Mo4  1  0.33746451  0.07997698  0.08297098  1
+  O  O5  1  0.31911486  0.59535980  0.59362358  1
+  Mn  Mn6  1  0.28813028  0.53151244  0.31127003  1
+  Mn  Mn7  1  0.95458275  0.02590592  0.89448035  1
+  O  O8  1  0.61727077  0.03984017  0.00870306  1
+  O  O9  1  0.63155431  0.50746250  0.17548777  1
+  Li  Li10  1  0.13840424  0.46986309  0.82674223  1
+  O  O11  1  0.65828866  0.24492493  0.54747635  1
+  O  O12  1  0.25071472  0.20464905  0.36192796  1
+  Mo  Mo13  1  0.92418307  0.18977401  0.47802076  1
+  O  O14  1  0.31789610  0.37164617  0.01146150  1
+  O  O15  1  0.94980848  0.30905285  0.72672457  1
+  O  O16  1  0.93958616  0.51805544  0.37563762  1
+  O  O17  1  0.30953318  0.82034791  0.18054156  1
+  O  O18  1  0.98055214  0.11400893  0.20227477  1
+  O  O19  1  0.95119029  0.93657535  0.58344579  1

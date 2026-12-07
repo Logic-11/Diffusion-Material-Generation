@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Ca4(GePt)3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.51742152
+_cell_length_b   7.12917466
+_cell_length_c   7.11996640
+_cell_angle_alpha   90.34340440
+_cell_angle_beta   88.99587285
+_cell_angle_gamma   88.25535132
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ca4(GePt)3
+_chemical_formula_sum   'Ca4 Ge3 Pt3'
+_cell_volume   229.15560594
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca  Ca0  1  0.15627277  0.44566494  0.34423807  1
+  Ge  Ge1  1  0.65487659  0.14195494  0.39475071  1
+  Pt  Pt2  1  0.65655720  0.39451879  0.64711154  1
+  Ca  Ca3  1  0.15526354  0.93810368  0.19006030  1
+  Ca  Ca4  1  0.15708174  0.59322184  0.84491754  1
+  Ge  Ge5  1  0.65606105  0.26706117  0.01702161  1
+  Pt  Pt6  1  0.65598726  0.63205743  0.15114510  1
+  Ge  Ge7  1  0.65592247  0.76554918  0.51798010  1
+  Ca  Ca8  1  0.15576911  0.08958621  0.69555265  1
+  Pt  Pt9  1  0.65612876  0.90237129  0.88793474  1

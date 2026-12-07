@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_VCrMo2H3O13
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.01814936
+_cell_length_b   6.44088795
+_cell_length_c   8.78570514
+_cell_angle_alpha   89.43967760
+_cell_angle_beta   95.05200769
+_cell_angle_gamma   88.73044883
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   VCrMo2H3O13
+_chemical_formula_sum   'V1 Cr1 Mo2 H3 O13'
+_cell_volume   339.12369416
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cr  Cr0  1  0.78975594  0.23760840  0.21725823  1
+  Mo  Mo1  1  0.08710980  0.90659684  0.97544861  1
+  O  O2  1  0.91787618  0.70864272  0.91103953  1
+  O  O3  1  0.21324538  0.04579776  0.82224548  1
+  H  H4  1  0.09036840  0.67214459  0.58616936  1
+  H  H5  1  0.46930689  0.32930875  0.03612539  1
+  O  O6  1  0.48414779  0.45273831  0.92220670  1
+  O  O7  1  0.87625116  0.47231522  0.22182970  1
+  O  O8  1  0.28455582  0.81329364  0.10810105  1
+  O  O9  1  0.60673404  0.74181908  0.48026460  1
+  O  O10  1  0.36919183  0.13478926  0.50884408  1
+  Mo  Mo11  1  0.62682521  0.00366902  0.51549035  1
+  O  O12  1  0.10651520  0.83362305  0.56308275  1
+  H  H13  1  0.58049214  0.57653642  0.94572365  1
+  O  O14  1  0.84920424  0.11151627  0.39931419  1
+  V  V15  1  0.08778821  0.11758221  0.61132532  1
+  O  O16  1  0.91571307  0.09649126  0.06626488  1
+  O  O17  1  0.77254379  0.05406197  0.69223338  1
+  O  O18  1  0.50315922  0.23621170  0.16089711  1
+  O  O19  1  0.04258262  0.36295319  0.62586898  1

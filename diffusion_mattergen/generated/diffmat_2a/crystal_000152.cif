@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Li2Ce3NiSb4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.54209176
+_cell_length_b   4.56731662
+_cell_length_c   14.36651857
+_cell_angle_alpha   89.86734708
+_cell_angle_beta   89.78649940
+_cell_angle_gamma   119.54918107
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li2Ce3NiSb4
+_chemical_formula_sum   'Li2 Ce3 Ni1 Sb4'
+_cell_volume   259.26640758
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.17537038  0.06161523  0.33507687  1
+  Ni  Ni1  1  0.50722706  0.72724134  0.43015903  1
+  Ce  Ce2  1  0.17448530  0.06070598  0.58526629  1
+  Li  Li3  1  0.50793374  0.72449863  0.94119829  1
+  Sb  Sb4  1  0.17396599  0.05835655  0.98241758  1
+  Sb  Sb5  1  0.50784814  0.72628742  0.71909195  1
+  Sb  Sb6  1  0.84293699  0.39526796  0.45698240  1
+  Ce  Ce7  1  0.84122461  0.39187378  0.83547443  1
+  Ce  Ce8  1  0.84199572  0.39064652  0.12235583  1
+  Sb  Sb9  1  0.50774831  0.72757101  0.24541228  1

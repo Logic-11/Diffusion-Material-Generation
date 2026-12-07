@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_Cs2Fe(Mo2S3)3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.87460406
+_cell_length_b   8.52807794
+_cell_length_c   8.66307087
+_cell_angle_alpha   96.17018461
+_cell_angle_beta   104.75635274
+_cell_angle_gamma   100.66366781
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs2Fe(Mo2S3)3
+_chemical_formula_sum   'Cs2 Fe1 Mo6 S9'
+_cell_volume   476.22706005
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  S  S0  1  0.58952874  0.42338207  0.72410864  1
+  Mo  Mo1  1  0.68695879  0.64048475  0.96049041  1
+  Mo  Mo2  1  0.97575635  0.54732341  0.41884339  1
+  S  S3  1  0.00281990  0.78625023  0.96699899  1
+  Mo  Mo4  1  0.30178222  0.72294015  0.94374979  1
+  Cs  Cs5  1  0.80620944  0.11522422  0.85817063  1
+  Cs  Cs6  1  0.30436307  0.10133795  0.34630433  1
+  S  S7  1  0.99440694  0.33702281  0.55431908  1
+  S  S8  1  0.40157750  0.80383390  0.72511506  1
+  S  S9  1  0.59464973  0.84523636  0.14156091  1
+  S  S10  1  0.86439800  0.74930573  0.54198527  1
+  Mo  Mo11  1  0.55091435  0.63660997  0.57076025  1
+  S  S12  1  0.28196058  0.60417485  0.34575206  1
+  Fe  Fe13  1  0.46767318  0.59176385  0.17342533  1
+  S  S14  1  0.21035986  0.44272292  0.95285100  1
+  Mo  Mo15  1  0.28931922  0.51589030  0.71978366  1
+  S  S16  1  0.73329562  0.46956474  0.16399159  1
+  Mo  Mo17  1  0.91848105  0.56761110  0.72935587  1

@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_Mn2GeAs
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.49259058
+_cell_length_b   5.57239016
+_cell_length_c   6.10434372
+_cell_angle_alpha   89.94697777
+_cell_angle_beta   89.88535258
+_cell_angle_gamma   90.08261471
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Mn2GeAs
+_chemical_formula_sum   'Mn4 Ge2 As2'
+_cell_volume   118.80279731
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mn  Mn0  1  0.07368939  0.98739713  0.68843699  1
+  Mn  Mn1  1  0.57298386  0.47112447  0.18808378  1
+  Mn  Mn2  1  0.07418548  0.47844517  0.80538219  1
+  Mn  Mn3  1  0.57303101  0.97566307  0.30446675  1
+  Ge  Ge4  1  0.07023385  0.67021781  0.41924986  1
+  As  As5  1  0.57446647  0.28703976  0.57708061  1
+  Ge  Ge6  1  0.57428628  0.78120053  0.91396183  1
+  As  As7  1  0.07272164  0.16968645  0.07948992  1

@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_CeY2Fe3O8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.44842467
+_cell_length_b   8.18620977
+_cell_length_c   5.46101107
+_cell_angle_alpha   92.08885321
+_cell_angle_beta   90.36380296
+_cell_angle_gamma   92.11557542
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CeY2Fe3O8
+_chemical_formula_sum   'Ce1 Y2 Fe3 O8'
+_cell_volume   243.23674462
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Y  Y0  1  0.96852833  0.79630113  0.29596603  1
+  Fe  Fe1  1  0.47797254  0.01498222  0.30712759  1
+  Ce  Ce2  1  0.46704614  0.79435992  0.79502463  1
+  Fe  Fe3  1  0.45531258  0.57812041  0.28513056  1
+  O  O4  1  0.21306334  0.63622797  0.53342414  1
+  O  O5  1  0.70404375  0.63601458  0.53450447  1
+  Y  Y6  1  0.98151278  0.06901530  0.81026089  1
+  O  O7  1  0.23529755  0.95971483  0.06238341  1
+  O  O8  1  0.21366614  0.63739419  0.04080837  1
+  O  O9  1  0.71372396  0.96314555  0.54643166  1
+  O  O10  1  0.70409238  0.64292598  0.04027160  1
+  Fe  Fe11  1  0.95547318  0.57275379  0.78567106  1
+  O  O12  1  0.71454126  0.96316004  0.06340659  1
+  O  O13  1  0.23695818  0.96011919  0.54669893  1

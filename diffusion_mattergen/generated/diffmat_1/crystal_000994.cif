@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_DyNb2CrClO7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.28212383
+_cell_length_b   5.05235742
+_cell_length_c   10.05769033
+_cell_angle_alpha   95.68361489
+_cell_angle_beta   90.02746015
+_cell_angle_gamma   90.01435701
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   DyNb2CrClO7
+_chemical_formula_sum   'Dy1 Nb2 Cr1 Cl1 O7'
+_cell_volume   165.96133986
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cr  Cr0  1  0.62906832  0.69093108  0.76933163  1
+  Nb  Nb1  1  0.13085346  0.15412456  0.54890412  1
+  O  O2  1  0.12905307  0.90838915  0.85849380  1
+  O  O3  1  0.13019651  0.47097230  0.68404496  1
+  Dy  Dy4  1  0.63032085  0.75360489  0.25141159  1
+  O  O5  1  0.63052666  0.00101233  0.60553408  1
+  O  O6  1  0.13016924  0.55293173  0.12626810  1
+  Cl  Cl7  1  0.13087764  0.49336073  0.40988931  1
+  O  O8  1  0.62928915  0.39059240  0.90952718  1
+  O  O9  1  0.63028383  0.07393531  0.09799992  1
+  Nb  Nb10  1  0.12978278  0.22703141  0.99924898  1
+  O  O11  1  0.13108945  0.98272961  0.36359143  1

@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_PrAl3Au2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.38857740
+_cell_length_b   6.49924210
+_cell_length_c   8.08919064
+_cell_angle_alpha   98.54595521
+_cell_angle_beta   90.43468632
+_cell_angle_gamma   90.72930905
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   PrAl3Au2
+_chemical_formula_sum   'Pr2 Al6 Au4'
+_cell_volume   228.13266195
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Pr  Pr0  1  0.42005187  0.62692112  0.65455008  1
+  Al  Al1  1  0.92085230  0.82544822  0.90316778  1
+  Au  Au2  1  0.42026561  0.36366302  0.30727297  1
+  Au  Au3  1  0.92033762  0.40269506  0.85435569  1
+  Al  Al4  1  0.41975576  0.50783032  0.02366523  1
+  Al  Al5  1  0.42057976  0.02172790  0.43158224  1
+  Pr  Pr6  1  0.92026693  0.70975494  0.27188355  1
+  Al  Al7  1  0.91985494  0.19645236  0.12549800  1
+  Au  Au8  1  0.91933471  0.97399276  0.62033844  1
+  Au  Au9  1  0.42000982  0.92961526  0.07301752  1
+  Al  Al10  1  0.91894484  0.31559160  0.49631128  1
+  Al  Al11  1  0.41941121  0.13556409  0.80400074  1

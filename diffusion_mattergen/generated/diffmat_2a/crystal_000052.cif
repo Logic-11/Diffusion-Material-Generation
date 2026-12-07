@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_Zn(AgAs)4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.20460478
+_cell_length_b   6.05566374
+_cell_length_c   8.66423298
+_cell_angle_alpha   98.65672653
+_cell_angle_beta   111.85264143
+_cell_angle_gamma   108.51708958
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Zn(AgAs)4
+_chemical_formula_sum   'Zn1 Ag4 As4'
+_cell_volume   184.88166752
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Zn  Zn0  1  0.46874642  0.38630337  0.88499296  1
+  As  As1  1  0.21072498  0.22281370  0.53771031  1
+  As  As2  1  0.63464940  0.86973953  0.05795542  1
+  As  As3  1  0.77833021  0.77984196  0.48621869  1
+  Ag  Ag4  1  0.51250905  0.14846323  0.29809693  1
+  Ag  Ag5  1  0.02425754  0.63387263  0.26961929  1
+  Ag  Ag6  1  0.99703354  0.63241625  0.75938314  1
+  Ag  Ag7  1  0.62205189  0.99115872  0.71763492  1
+  As  As8  1  0.05449836  0.29408169  0.04915357  1

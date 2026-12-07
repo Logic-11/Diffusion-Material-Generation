@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_KMnS2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.73654789
+_cell_length_b   8.21818717
+_cell_length_c   11.06238330
+_cell_angle_alpha   97.47716341
+_cell_angle_beta   90.04725006
+_cell_angle_gamma   89.96917792
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   KMnS2
+_chemical_formula_sum   'K4 Mn4 S8'
+_cell_volume   336.81111440
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mn  Mn0  1  0.66683394  0.10027266  0.15525328  1
+  K  K1  1  0.66550338  0.59928960  0.15336443  1
+  Mn  Mn2  1  0.16783544  0.85082561  0.90337741  1
+  K  K3  1  0.16603401  0.35030788  0.90086573  1
+  K  K4  1  0.16849963  0.84803915  0.40529022  1
+  S  S5  1  0.66663104  0.13859415  0.38226974  1
+  K  K6  1  0.66230285  0.09965407  0.65357387  1
+  Mn  Mn7  1  0.66449285  0.59994978  0.65561420  1
+  S  S8  1  0.16381855  0.39404061  0.63564777  1
+  S  S9  1  0.16739927  0.30368957  0.17374577  1
+  S  S10  1  0.16558309  0.89263201  0.13513792  1
+  Mn  Mn11  1  0.16585957  0.34601042  0.40355501  1
+  S  S12  1  0.66639817  0.05851125  0.92885506  1
+  S  S13  1  0.16508766  0.80242300  0.67381370  1
+  S  S14  1  0.66623294  0.64226609  0.88165611  1
+  S  S15  1  0.66365343  0.55541664  0.43027991  1

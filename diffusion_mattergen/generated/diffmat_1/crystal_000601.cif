@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Mg6Mo3O11
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.27324229
+_cell_length_b   6.79178285
+_cell_length_c   6.76894539
+_cell_angle_alpha   107.66844318
+_cell_angle_beta   97.66997517
+_cell_angle_gamma   104.91282430
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Mg6Mo3O11
+_chemical_formula_sum   'Mg6 Mo3 O11'
+_cell_volume   217.23906269
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mg  Mg0  1  0.14396963  0.71057081  0.15840296  1
+  O  O1  1  0.63682961  0.22446039  0.15196311  1
+  Mo  Mo2  1  0.95771486  0.97282034  0.50056469  1
+  Mo  Mo3  1  0.85660142  0.62576985  0.69697851  1
+  Mg  Mg4  1  0.51698440  0.15235208  0.40762389  1
+  O  O5  1  0.12211491  0.02941298  0.24906357  1
+  Mg  Mg6  1  0.04764727  0.33945397  0.32387477  1
+  Mg  Mg7  1  0.76760221  0.22804762  0.88434017  1
+  Mg  Mg8  1  0.24905159  0.06155476  0.97058159  1
+  O  O9  1  0.86737210  0.95350081  0.78163409  1
+  Mo  Mo10  1  0.32955655  0.44979852  0.79043186  1
+  O  O11  1  0.91047859  0.29426813  0.59756446  1
+  Mg  Mg12  1  0.58504182  0.52853817  0.23594971  1
+  O  O13  1  0.45837250  0.46021539  0.50136083  1
+  O  O14  1  0.36090025  0.12865078  0.69681180  1
+  O  O15  1  0.24200591  0.74433529  0.89532745  1
+  O  O16  1  0.98085481  0.65106332  0.40709418  1
+  O  O17  1  0.18709482  0.39037105  0.06394947  1
+  O  O18  1  0.56322438  0.84596497  0.33710149  1
+  O  O19  1  0.74078012  0.54883319  0.96391636  1

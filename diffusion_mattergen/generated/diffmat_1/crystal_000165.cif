@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_NiAs2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.85296861
+_cell_length_b   7.78793435
+_cell_length_c   7.55053340
+_cell_angle_alpha   114.04599200
+_cell_angle_beta   90.28044590
+_cell_angle_gamma   112.04832689
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NiAs2
+_chemical_formula_sum   'Ni6 As12'
+_cell_volume   286.20800204
+_cell_formula_units_Z   6
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  As  As0  1  0.28454360  0.79196405  0.32879978  1
+  As  As1  1  0.03066253  0.27561301  0.12067015  1
+  Ni  Ni2  1  0.59705186  0.12151258  0.39585063  1
+  As  As3  1  0.88880438  0.47411481  0.53065306  1
+  Ni  Ni4  1  0.87049836  0.69810528  0.86524898  1
+  As  As5  1  0.86910570  0.96356839  0.18575734  1
+  Ni  Ni6  1  0.00840995  0.94903648  0.46945658  1
+  As  As7  1  0.15390155  0.95293546  0.76688319  1
+  As  As8  1  0.77487755  0.11742003  0.65560937  1
+  As  As9  1  0.61583364  0.44574940  0.97479653  1
+  Ni  Ni10  1  0.18063104  0.28938562  0.83479309  1
+  As  As11  1  0.32087466  0.28394076  0.54279196  1
+  Ni  Ni12  1  0.59190750  0.11512245  0.91076612  1
+  As  As13  1  0.19426076  0.62791979  0.95900482  1
+  As  As14  1  0.68730223  0.60992736  0.34549570  1
+  Ni  Ni15  1  0.29095680  0.53994936  0.44113874  1
+  As  As16  1  0.52845824  0.76144600  0.77725327  1
+  As  As17  1  0.36466023  0.12305117  0.15201120  1

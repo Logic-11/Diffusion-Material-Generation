@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Ba4HgPt3O8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.85345336
+_cell_length_b   5.83731133
+_cell_length_c   8.26397474
+_cell_angle_alpha   89.99532465
+_cell_angle_beta   89.94960399
+_cell_angle_gamma   87.96842665
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba4HgPt3O8
+_chemical_formula_sum   'Ba4 Hg1 Pt3 O8'
+_cell_volume   282.18944636
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.40040183  0.01416961  0.76558310  1
+  Ba  Ba1  1  0.64968657  0.27048272  0.98938096  1
+  O  O2  1  0.41023567  0.52291334  0.24368204  1
+  Ba  Ba3  1  0.64837432  0.26966456  0.50954789  1
+  Hg  Hg4  1  0.15110792  0.26384279  0.24989220  1
+  Pt  Pt5  1  0.65542674  0.76911020  0.24917920  1
+  Pt  Pt6  1  0.64492518  0.75654322  0.75109959  1
+  O  O7  1  0.65864140  0.77439511  0.49998185  1
+  O  O8  1  0.89926869  0.01175498  0.23874302  1
+  Pt  Pt9  1  0.16370788  0.27527121  0.74826664  1
+  O  O10  1  0.39755356  0.50719321  0.76181549  1
+  Ba  Ba11  1  0.15773731  0.76151776  0.51130360  1
+  O  O12  1  0.66426057  0.77401221  0.00045645  1
+  O  O13  1  0.14174564  0.25609696  0.51266038  1
+  O  O14  1  0.90316570  0.51393306  0.76137525  1
+  Ba  Ba15  1  0.15932801  0.76119667  0.98957437  1

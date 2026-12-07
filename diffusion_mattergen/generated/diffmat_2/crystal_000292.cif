@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_NbC
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.51522066
+_cell_length_b   5.54341430
+_cell_length_c   5.52072464
+_cell_angle_alpha   80.83159111
+_cell_angle_beta   113.41021466
+_cell_angle_gamma   113.14902681
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NbC
+_chemical_formula_sum   'Nb5 C5'
+_cell_volume   116.59698376
+_cell_formula_units_Z   5
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Nb  Nb0  1  0.92590499  0.09610548  0.75180417  1
+  Nb  Nb1  1  0.52593601  0.49616885  0.55369312  1
+  C  C2  1  0.42473105  0.09690540  0.75701511  1
+  C  C3  1  0.82673234  0.69517785  0.95217413  1
+  C  C4  1  0.62831813  0.89602089  0.35319591  1
+  Nb  Nb5  1  0.72695243  0.29695126  0.15364191  1
+  Nb  Nb6  1  0.12646504  0.89711118  0.35445362  1
+  C  C7  1  0.02758817  0.49723861  0.55229813  1
+  C  C8  1  0.22757460  0.29506528  0.15767801  1
+  Nb  Nb9  1  0.32636505  0.69631261  0.95237136  1

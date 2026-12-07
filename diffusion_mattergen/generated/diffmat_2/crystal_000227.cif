@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_Dy2Sn5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.45000163
+_cell_length_b   7.55691319
+_cell_length_c   11.24515761
+_cell_angle_alpha   92.09805592
+_cell_angle_beta   89.44280143
+_cell_angle_gamma   89.42825671
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Dy2Sn5
+_chemical_formula_sum   'Dy4 Sn10'
+_cell_volume   377.86368336
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sn  Sn0  1  0.44914791  0.60856217  0.82296759  1
+  Dy  Dy1  1  0.94866860  0.75059360  0.03243569  1
+  Dy  Dy2  1  0.94875288  0.21082817  0.19843785  1
+  Sn  Sn3  1  0.45019576  0.15660764  0.67072874  1
+  Dy  Dy4  1  0.94901615  0.29776144  0.86644602  1
+  Sn  Sn5  1  0.94883257  0.46140519  0.60450035  1
+  Sn  Sn6  1  0.94863302  0.62600774  0.31762841  1
+  Sn  Sn7  1  0.94957328  0.88203901  0.74770743  1
+  Sn  Sn8  1  0.44875911  0.35154727  0.39612755  1
+  Sn  Sn9  1  0.44900551  0.89809871  0.24121475  1
+  Dy  Dy10  1  0.44851795  0.75418544  0.53264874  1
+  Sn  Sn11  1  0.44900271  0.44880697  0.07269321  1
+  Sn  Sn12  1  0.94864315  0.04380452  0.45967895  1
+  Sn  Sn13  1  0.44782618  0.05285823  0.98882395  1

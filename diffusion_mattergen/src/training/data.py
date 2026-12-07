@@ -10,7 +10,7 @@ import numpy as np
 import torch
 from torch.utils.data import DataLoader, DistributedSampler, Subset
 
-from data import CrystalDataset, collate_crystals
+from data.scripts import CrystalDataset, collate_crystals
 
 
 def training_statistics(dataset, output_dir, *, limit_density=None):
@@ -78,12 +78,13 @@ def training_loaders(cache_dir, data_cfg, loader_cfg, *, rank=0, world_size=1, s
         yield tuple(loaders)
 
 
-def loader_signature(train_loader, shuffle):
+def loader_signature(train_loader, shuffle, *, accumulate_grad_batches=1):
     cache_metadata = json.dumps(train_loader.dataset.metadata, sort_keys=True).encode('utf-8')
     signature = {
         'cache_metadata_sha256': hashlib.sha256(cache_metadata).hexdigest(),
         'batch_size': train_loader.batch_size,
         'shuffle': shuffle,
+        'accumulate_grad_batches': accumulate_grad_batches,
     }
     sampler = train_loader.sampler
     if isinstance(sampler, DistributedSampler):

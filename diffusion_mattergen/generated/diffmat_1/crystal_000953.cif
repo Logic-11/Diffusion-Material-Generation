@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_Sm3Dy
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.10289392
+_cell_length_b   5.10247038
+_cell_length_c   5.10908126
+_cell_angle_alpha   89.94163642
+_cell_angle_beta   90.12722477
+_cell_angle_gamma   90.09379350
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sm3Dy
+_chemical_formula_sum   'Sm3 Dy1'
+_cell_volume   133.02643922
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sm  Sm0  1  0.71898466  0.11367962  0.77603269  1
+  Sm  Sm1  1  0.72005916  0.61304855  0.27627543  1
+  Sm  Sm2  1  0.22064963  0.11299250  0.27632836  1
+  Dy  Dy3  1  0.21892227  0.61406267  0.77741301  1

@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_LaSiI6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.65579531
+_cell_length_b   7.66582933
+_cell_length_c   7.62533986
+_cell_angle_alpha   79.78888920
+_cell_angle_beta   59.65850121
+_cell_angle_gamma   70.25726240
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LaSiI6
+_chemical_formula_sum   'La1 Si1 I6'
+_cell_volume   363.50519647
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  I  I0  1  0.15119687  0.72567374  0.17147458  1
+  I  I1  1  0.68328673  0.20936561  0.16631199  1
+  I  I2  1  0.37915531  0.21506086  0.78680748  1
+  I  I3  1  0.99154651  0.20552042  0.47651967  1
+  I  I4  1  0.83839703  0.72144437  0.78731638  1
+  La  La5  1  0.43015277  0.96629399  0.14213648  1
+  Si  Si6  1  0.76418602  0.96845108  0.47544345  1
+  I  I7  1  0.53016710  0.73324609  0.48309597  1

@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_K9Ti2O9
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.66850772
+_cell_length_b   6.84655914
+_cell_length_c   9.42929591
+_cell_angle_alpha   101.71085071
+_cell_angle_beta   100.42269209
+_cell_angle_gamma   77.45855855
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   K9Ti2O9
+_chemical_formula_sum   'K9 Ti2 O9'
+_cell_volume   407.24895616
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.71956301  0.93924791  0.75260949  1
+  K  K1  1  0.57871616  0.31917098  0.69346905  1
+  O  O2  1  0.83350056  0.81086588  0.04065367  1
+  O  O3  1  0.93199074  0.34455553  0.27904460  1
+  O  O4  1  0.92373413  0.38667920  0.61012363  1
+  K  K5  1  0.19094622  0.52178353  0.19624129  1
+  K  K6  1  0.83759326  0.73080707  0.46883965  1
+  K  K7  1  0.40244794  0.74056512  0.53805649  1
+  Ti  Ti8  1  0.60663003  0.92034072  0.91259795  1
+  K  K9  1  0.07772332  0.61521387  0.82744461  1
+  O  O10  1  0.44644558  0.17218080  0.98880607  1
+  K  K11  1  0.08513667  0.08392794  0.77103186  1
+  O  O12  1  0.47910851  0.75407571  0.27627981  1
+  K  K13  1  0.65334058  0.50212824  0.07369964  1
+  Ti  Ti14  1  0.07039930  0.26685986  0.45363605  1
+  K  K15  1  0.63997501  0.11205495  0.28309083  1
+  K  K16  1  0.16885015  0.99096739  0.13679737  1
+  O  O17  1  0.06962809  0.99399513  0.45002413  1
+  O  O18  1  0.42474157  0.74741369  0.85333413  1
+  O  O19  1  0.31666258  0.34355727  0.45909929  1

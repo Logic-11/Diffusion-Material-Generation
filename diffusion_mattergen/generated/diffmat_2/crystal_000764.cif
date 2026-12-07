@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Cs2GaP(HO3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.75725375
+_cell_length_b   6.34969064
+_cell_length_c   7.18991480
+_cell_angle_alpha   111.62967378
+_cell_angle_beta   67.26249072
+_cell_angle_gamma   85.74907873
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs2GaP(HO3)2
+_chemical_formula_sum   'Cs2 Ga1 P1 H2 O6'
+_cell_volume   218.03444054
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.38224986  0.59311712  0.83280891  1
+  Ga  Ga1  1  0.12624516  0.46306249  0.36236036  1
+  O  O2  1  0.86007780  0.61433744  0.33651510  1
+  O  O3  1  0.26726547  0.14598215  0.18218189  1
+  H  H4  1  0.36414650  0.09350324  0.27074134  1
+  H  H5  1  0.88940901  0.58618402  0.80289304  1
+  O  O6  1  0.75678802  0.73118109  0.07365473  1
+  Cs  Cs7  1  0.88554788  0.09821813  0.83382142  1
+  O  O8  1  0.40498373  0.61234218  0.33796754  1
+  O  O9  1  0.52653921  0.01851998  0.48296624  1
+  O  O10  1  0.97515303  0.49590302  0.64446336  1
+  P  P11  1  0.63375288  0.75299889  0.31488281  1

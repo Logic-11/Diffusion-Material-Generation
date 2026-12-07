@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_TaVNiGe2H3O10
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.63618561
+_cell_length_b   5.39996854
+_cell_length_c   6.46565477
+_cell_angle_alpha   83.99944134
+_cell_angle_beta   106.65953064
+_cell_angle_gamma   112.91332372
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   TaVNiGe2H3O10
+_chemical_formula_sum   'Ta1 V1 Ni1 Ge2 H3 O10'
+_cell_volume   204.45117486
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ge  Ge0  1  0.03717824  0.37228850  0.38771471  1
+  Ni  Ni1  1  0.46833932  0.67284971  0.81285489  1
+  O  O2  1  0.58003718  0.42967451  0.70716727  1
+  O  O3  1  0.86364108  0.47546706  0.50184304  1
+  O  O4  1  0.42039955  0.20730056  0.26836896  1
+  O  O5  1  0.01642073  0.75431198  0.90098226  1
+  O  O6  1  0.87413049  0.27741277  0.12863746  1
+  Ge  Ge7  1  0.16128875  0.03123378  0.77925414  1
+  O  O8  1  0.06123354  0.05697872  0.49419636  1
+  H  H9  1  0.38378233  0.01440103  0.31487682  1
+  O  O10  1  0.16676106  0.35191023  0.84495157  1
+  O  O11  1  0.61065298  0.70342225  0.15354507  1
+  Ta  Ta12  1  0.84826034  0.35935655  0.82419574  1
+  O  O13  1  0.30775377  0.60093683  0.42406827  1
+  H  H14  1  0.71610451  0.89330572  0.16744216  1
+  O  O15  1  0.71181172  0.00653126  0.74421817  1
+  V  V16  1  0.55995953  0.50566769  0.39630967  1
+  H  H17  1  0.37707460  0.95710242  0.81919390  1

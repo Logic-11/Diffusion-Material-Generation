@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_LaSbO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.41177787
+_cell_length_b   5.85725574
+_cell_length_c   5.76929604
+_cell_angle_alpha   86.15250686
+_cell_angle_beta   101.55328055
+_cell_angle_gamma   106.50066015
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LaSbO3
+_chemical_formula_sum   'La2 Sb2 O6'
+_cell_volume   203.52399617
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sb  Sb0  1  0.46609089  0.71855706  0.83317131  1
+  La  La1  1  0.86858398  0.79328758  0.45945829  1
+  La  La2  1  0.44364709  0.17831419  0.39586189  1
+  O  O3  1  0.06929922  0.13446426  0.23890772  1
+  O  O4  1  0.24410032  0.84118509  0.62110108  1
+  O  O5  1  0.73641628  0.45351651  0.21181330  1
+  O  O6  1  0.61018693  0.97153014  0.15049760  1
+  O  O7  1  0.70261919  0.99784565  0.70485783  1
+  Sb  Sb8  1  0.84768140  0.25297827  0.02092968  1
+  O  O9  1  0.57542765  0.51676393  0.64129657  1

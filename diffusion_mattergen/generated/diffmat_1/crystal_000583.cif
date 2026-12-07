@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Hf3Si8Ni4W
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.92263692
+_cell_length_b   5.32343323
+_cell_length_c   10.63358748
+_cell_angle_alpha   96.67049110
+_cell_angle_beta   89.97870638
+_cell_angle_gamma   90.08754415
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Hf3Si8Ni4W
+_chemical_formula_sum   'Hf3 Si8 Ni4 W1'
+_cell_volume   220.54606319
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ni  Ni0  1  0.99839008  0.70059425  0.22485794  1
+  Si  Si1  1  0.49810281  0.96156073  0.85307527  1
+  Si  Si2  1  0.99842113  0.20604843  0.22821726  1
+  Ni  Ni3  1  0.99828619  0.20673728  0.97653043  1
+  Si  Si4  1  0.49903837  0.95755494  0.35351562  1
+  Si  Si5  1  0.99875659  0.69573742  0.96955079  1
+  W  W6  1  0.49891555  0.46125010  0.85374147  1
+  Hf  Hf7  1  0.49795860  0.97162694  0.60685313  1
+  Si  Si8  1  0.49860609  0.44872111  0.09623891  1
+  Ni  Ni9  1  0.99804562  0.21469931  0.48304433  1
+  Si  Si10  1  0.99803907  0.22782956  0.73617041  1
+  Hf  Hf11  1  0.49868831  0.45820117  0.35351586  1
+  Si  Si12  1  0.99807906  0.71282321  0.48052311  1
+  Hf  Hf13  1  0.49835968  0.94863653  0.10044296  1
+  Si  Si14  1  0.49766487  0.47035301  0.61053890  1
+  Ni  Ni15  1  0.99929148  0.71622467  0.73054856  1

@@ -1,0 +1,33 @@
+# generated using pymatgen
+data_ScGa4SiPd
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.92693351
+_cell_length_b   3.90013990
+_cell_length_c   7.74179824
+_cell_angle_alpha   90.00540486
+_cell_angle_beta   104.83558044
+_cell_angle_gamma   90.02185492
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ScGa4SiPd
+_chemical_formula_sum   'Sc1 Ga4 Si1 Pd1'
+_cell_volume   114.61760870
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ga  Ga0  1  0.28112495  0.20035529  0.97018659  1
+  Pd  Pd1  1  0.53612465  0.70076066  0.48278564  1
+  Ga  Ga2  1  0.67194813  0.20046149  0.75015610  1
+  Ga  Ga3  1  0.02933378  0.20018065  0.46488854  1
+  Sc  Sc4  1  0.85655338  0.70046502  0.12255270  1
+  Si  Si5  1  0.43046796  0.20076519  0.26907668  1
+  Ga  Ga6  1  0.16996463  0.70071316  0.74626255  1

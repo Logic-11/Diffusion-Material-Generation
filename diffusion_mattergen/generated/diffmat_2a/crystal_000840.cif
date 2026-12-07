@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Tl5O3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.78547132
+_cell_length_b   7.81617715
+_cell_length_c   8.60938876
+_cell_angle_alpha   102.50912799
+_cell_angle_beta   97.40541954
+_cell_angle_gamma   106.25077588
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Tl5O3
+_chemical_formula_sum   'Tl10 O6'
+_cell_volume   419.12296566
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.88645089  0.87739503  0.44921264  1
+  Tl  Tl1  1  0.84450692  0.65523791  0.59910929  1
+  Tl  Tl2  1  0.64168477  0.26412588  0.20791763  1
+  Tl  Tl3  1  0.24564219  0.96212119  0.39894107  1
+  O  O4  1  0.10075337  0.79135704  0.85087764  1
+  Tl  Tl5  1  0.63519585  0.75594181  0.20850748  1
+  Tl  Tl6  1  0.43844545  0.86058736  0.81166559  1
+  Tl  Tl7  1  0.05694855  0.55429685  0.00435064  1
+  Tl  Tl8  1  0.85485417  0.17106014  0.60482067  1
+  O  O9  1  0.49459431  0.60222894  0.66914147  1
+  Tl  Tl10  1  0.04686554  0.07300299  0.01104022  1
+  O  O11  1  0.68092197  0.96973968  0.04949264  1
+  O  O12  1  0.69668269  0.49739757  0.05143033  1
+  Tl  Tl13  1  0.43519145  0.36114347  0.80799639  1
+  Tl  Tl14  1  0.25005218  0.46161836  0.39729553  1
+  O  O15  1  0.49222234  0.07659575  0.66798568  1

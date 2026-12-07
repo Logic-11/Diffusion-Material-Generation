@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Rb3Tl2Br3Cl2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.76590855
+_cell_length_b   6.76087064
+_cell_length_c   12.64172159
+_cell_angle_alpha   74.52529824
+_cell_angle_beta   100.76867405
+_cell_angle_gamma   89.89893425
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Rb3Tl2Br3Cl2
+_chemical_formula_sum   'Rb3 Tl2 Br3 Cl2'
+_cell_volume   385.08408345
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Br  Br0  1  0.81920463  0.56357706  0.74515450  1
+  Rb  Rb1  1  0.01994431  0.86331886  0.14684832  1
+  Cl  Cl2  1  0.42104572  0.96257085  0.94799548  1
+  Rb  Rb3  1  0.81995475  0.06028464  0.74881101  1
+  Br  Br4  1  0.21514709  0.16558874  0.54226530  1
+  Tl  Tl5  1  0.21753232  0.66250837  0.54721111  1
+  Br  Br6  1  0.62502664  0.76237053  0.35155204  1
+  Rb  Rb7  1  0.42417839  0.46031195  0.95186067  1
+  Tl  Tl8  1  0.61785215  0.26331487  0.34443170  1
+  Cl  Cl9  1  0.02073479  0.36219862  0.14977941  1

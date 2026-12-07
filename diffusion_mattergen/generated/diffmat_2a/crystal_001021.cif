@@ -1,0 +1,33 @@
+# generated using pymatgen
+data_Ca3CeCdAg2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.06202768
+_cell_length_b   6.42201551
+_cell_length_c   6.20426938
+_cell_angle_alpha   121.25406735
+_cell_angle_beta   102.59416727
+_cell_angle_gamma   90.44295110
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ca3CeCdAg2
+_chemical_formula_sum   'Ca3 Ce1 Cd1 Ag2'
+_cell_volume   199.38838756
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca  Ca0  1  0.77464175  0.32993612  0.75139338  1
+  Ca  Ca1  1  0.17496802  0.89333153  0.38162291  1
+  Ca  Ca2  1  0.17495725  0.39497337  0.38566679  1
+  Ag  Ag3  1  0.31371114  0.40506235  0.92304140  1
+  Cd  Cd4  1  0.67089427  0.64366096  0.38368434  1
+  Ce  Ce5  1  0.56687450  0.95746368  0.01576773  1
+  Ag  Ag6  1  0.03328485  0.88783944  0.84865159  1

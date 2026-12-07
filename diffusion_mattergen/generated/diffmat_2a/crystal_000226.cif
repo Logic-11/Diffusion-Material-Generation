@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Yb6PbAu5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.06467875
+_cell_length_b   6.20751351
+_cell_length_c   8.80492175
+_cell_angle_alpha   92.25011634
+_cell_angle_beta   92.12589394
+_cell_angle_gamma   92.50472406
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Yb6PbAu5
+_chemical_formula_sum   'Yb6 Pb1 Au5'
+_cell_volume   276.13185095
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Pb  Pb0  1  0.45816943  0.74560207  0.78393966  1
+  Yb  Yb1  1  0.95753729  0.92173409  0.60385984  1
+  Au  Au2  1  0.95947409  0.07334449  0.95109355  1
+  Au  Au3  1  0.45748439  0.40880501  0.11890848  1
+  Au  Au4  1  0.95903665  0.40934315  0.61984491  1
+  Yb  Yb5  1  0.45704418  0.24132192  0.78398204  1
+  Yb  Yb6  1  0.95701694  0.24308169  0.27950579  1
+  Yb  Yb7  1  0.45912138  0.56703997  0.44449335  1
+  Au  Au8  1  0.45783874  0.07942907  0.45167834  1
+  Au  Au9  1  0.95749861  0.74058402  0.28337294  1
+  Yb  Yb10  1  0.95659518  0.57066244  0.95753151  1
+  Yb  Yb11  1  0.45850319  0.91650301  0.13042685  1

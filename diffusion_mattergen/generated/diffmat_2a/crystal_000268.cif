@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_CaP2H2O7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.09186879
+_cell_length_b   5.58152534
+_cell_length_c   6.53162598
+_cell_angle_alpha   88.01024541
+_cell_angle_beta   87.11367876
+_cell_angle_gamma   63.68958963
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CaP2H2O7
+_chemical_formula_sum   'Ca1 P2 H2 O7'
+_cell_volume   166.17403182
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca  Ca0  1  0.01372697  0.16612501  0.73752689  1
+  P  P1  1  0.29367140  0.49109191  0.98572356  1
+  H  H2  1  0.67219454  0.44014868  0.17780273  1
+  O  O3  1  0.85402393  0.54417235  0.55009389  1
+  P  P4  1  0.73856205  0.81264591  0.49040318  1
+  O  O5  1  0.50702929  0.29426813  0.83117998  1
+  H  H6  1  0.33064142  0.90788341  0.33839062  1
+  O  O7  1  0.89313924  0.95817983  0.47077945  1
+  O  O8  1  0.18218984  0.78217751  0.91728866  1
+  O  O9  1  0.04712330  0.40557182  0.03489835  1
+  O  O10  1  0.40932047  0.95967740  0.46130475  1
+  O  O11  1  0.46719319  0.46176791  0.19180289  1

@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Co2As3Rh6S5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.47179736
+_cell_length_b   6.47238635
+_cell_length_c   7.53378532
+_cell_angle_alpha   90.21998989
+_cell_angle_beta   90.61887816
+_cell_angle_gamma   109.72481129
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Co2As3Rh6S5
+_chemical_formula_sum   'Co2 As3 Rh6 S5'
+_cell_volume   297.03174805
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  As  As0  1  0.40897927  0.11206529  0.15359965  1
+  Rh  Rh1  1  0.53143877  0.99161863  0.89882547  1
+  S  S2  1  0.91993070  0.60228699  0.64580435  1
+  Co  Co3  1  0.03756335  0.48564452  0.39996096  1
+  S  S4  1  0.91893452  0.60528594  0.15056379  1
+  Rh  Rh5  1  0.53930098  0.98445326  0.40535820  1
+  As  As6  1  0.40614152  0.60909951  0.89744323  1
+  As  As7  1  0.91723037  0.11993340  0.89147335  1
+  Rh  Rh8  1  0.54242045  0.48890075  0.64756322  1
+  Rh  Rh9  1  0.03674528  0.98148024  0.64506674  1
+  S  S10  1  0.91676468  0.11898981  0.40091980  1
+  Rh  Rh11  1  0.54202551  0.49508816  0.15283209  1
+  Co  Co12  1  0.02923623  0.49435565  0.90069515  1
+  S  S13  1  0.40509269  0.60741651  0.40098023  1
+  Rh  Rh14  1  0.03003317  0.98174673  0.15352336  1
+  S  S15  1  0.41345456  0.11096959  0.64256978  1

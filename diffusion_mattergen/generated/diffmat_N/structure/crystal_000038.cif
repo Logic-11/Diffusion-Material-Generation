@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_BaLaMgMnO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.49431127
+_cell_length_b   5.47703414
+_cell_length_c   5.50728199
+_cell_angle_alpha   60.51267213
+_cell_angle_beta   60.45133246
+_cell_angle_gamma   60.35423451
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BaLaMgMnO6
+_chemical_formula_sum   'Ba1 La1 Mg1 Mn1 O6'
+_cell_volume   118.35118591
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  La  La0  1  0.93101358  0.91849422  0.80921513  1
+  Mn  Mn1  1  0.68106300  0.66825640  0.55962580  1
+  Mg  Mg2  1  0.18123287  0.16851872  0.05947990  1
+  O  O3  1  0.92171538  0.90914148  0.31909186  1
+  Ba  Ba4  1  0.43123275  0.41810152  0.31051880  1
+  O  O5  1  0.92192131  0.42744440  0.80025619  1
+  O  O6  1  0.43980452  0.42818975  0.80112237  1
+  O  O7  1  0.43922421  0.90879154  0.80144596  1
+  O  O8  1  0.92217356  0.42759866  0.31861845  1
+  O  O9  1  0.44065401  0.90926057  0.31864688  1

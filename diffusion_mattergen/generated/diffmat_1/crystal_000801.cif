@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_CeGa5Ru2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.19744443
+_cell_length_b   5.78334939
+_cell_length_c   5.80211578
+_cell_angle_alpha   93.01678927
+_cell_angle_beta   89.77148203
+_cell_angle_gamma   90.03660650
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CeGa5Ru2
+_chemical_formula_sum   'Ce1 Ga5 Ru2'
+_cell_volume   140.65170448
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ga  Ga0  1  0.89885503  0.17996821  0.17654173  1
+  Ce  Ce1  1  0.39765757  0.46909925  0.44476277  1
+  Ru  Ru2  1  0.39858037  0.92467034  0.99327898  1
+  Ga  Ga3  1  0.89847893  0.73770100  0.73380494  1
+  Ga  Ga4  1  0.39887929  0.42299259  0.93588269  1
+  Ru  Ru5  1  0.89885890  0.20562175  0.71131068  1
+  Ga  Ga6  1  0.89858758  0.72383988  0.19043408  1
+  Ga  Ga7  1  0.39937019  0.97931659  0.49332085  1

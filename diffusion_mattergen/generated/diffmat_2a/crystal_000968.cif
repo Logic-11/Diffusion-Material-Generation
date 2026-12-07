@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_CeZr2CoO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.79547566
+_cell_length_b   3.79093983
+_cell_length_c   9.58057842
+_cell_angle_alpha   89.53824068
+_cell_angle_beta   90.22014687
+_cell_angle_gamma   119.13075166
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CeZr2CoO6
+_chemical_formula_sum   'Ce1 Zr2 Co1 O6'
+_cell_volume   120.40905286
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Co  Co0  1  0.33083504  0.06897947  0.48202971  1
+  Zr  Zr1  1  0.66606325  0.73514706  0.30328166  1
+  O  O2  1  0.66212595  0.73755956  0.56055391  1
+  O  O3  1  0.99820912  0.40190208  0.40225205  1
+  Ce  Ce4  1  0.33042374  0.06869183  0.98080385  1
+  O  O5  1  0.33203980  0.06909943  0.24406609  1
+  O  O6  1  0.66566837  0.73494357  0.07418169  1
+  O  O7  1  0.32870418  0.06842970  0.71933973  1
+  O  O8  1  0.99589962  0.40254319  0.88930780  1
+  Zr  Zr9  1  0.99431813  0.40118378  0.65918815  1

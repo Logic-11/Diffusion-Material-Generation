@@ -1,0 +1,31 @@
+# generated using pymatgen
+data_PrIn4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.62328263
+_cell_length_b   4.61953466
+_cell_length_c   6.48561194
+_cell_angle_alpha   89.69157132
+_cell_angle_beta   89.75187154
+_cell_angle_gamma   89.62580191
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   PrIn4
+_chemical_formula_sum   'Pr1 In4'
+_cell_volume   138.50966238
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Pr  Pr0  1  0.05137689  0.05058376  0.32751626  1
+  In  In1  1  0.55181897  0.54940373  0.53214806  1
+  In  In2  1  0.55212748  0.55014640  0.13146129  1
+  In  In3  1  0.55167878  0.04966249  0.83101249  1
+  In  In4  1  0.05183088  0.55035436  0.83123791  1

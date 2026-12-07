@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_LuSnPd2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.78968666
+_cell_length_b   4.78942246
+_cell_length_c   4.79233688
+_cell_angle_alpha   59.99686758
+_cell_angle_beta   59.95848071
+_cell_angle_gamma   60.00982963
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LuSnPd2
+_chemical_formula_sum   'Lu1 Sn1 Pd2'
+_cell_volume   77.71557886
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Lu  Lu0  1  0.97787523  0.66596651  0.64045012  1
+  Pd  Pd1  1  0.72781110  0.41528022  0.39053875  1
+  Sn  Sn2  1  0.47771353  0.16594459  0.14085430  1
+  Pd  Pd3  1  0.22795843  0.91618389  0.89038235  1

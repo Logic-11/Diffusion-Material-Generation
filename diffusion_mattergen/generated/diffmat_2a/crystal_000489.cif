@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_ErCu3Te2SeF
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.95737273
+_cell_length_b   4.06318125
+_cell_length_c   9.89414098
+_cell_angle_alpha   89.78571914
+_cell_angle_beta   89.77329464
+_cell_angle_gamma   89.83294010
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ErCu3Te2SeF
+_chemical_formula_sum   'Er1 Cu3 Te2 Se1 F1'
+_cell_volume   159.09003677
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Se  Se0  1  0.39050180  0.91070670  0.45736030  1
+  Cu  Cu1  1  0.38911510  0.91272926  0.70493281  1
+  Er  Er2  1  0.88908511  0.40961897  0.45278400  1
+  Te  Te3  1  0.89019120  0.41058785  0.15138820  1
+  Cu  Cu4  1  0.39086604  0.90966058  0.20801944  1
+  Te  Te5  1  0.88903606  0.41166416  0.75747705  1
+  Cu  Cu6  1  0.38854083  0.41314355  0.95383978  1
+  F  F7  1  0.38993013  0.91214126  0.95391673  1

@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Dy7Te2Ir3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.14658914
+_cell_length_b   9.30000678
+_cell_length_c   7.95767669
+_cell_angle_alpha   96.30349770
+_cell_angle_beta   91.11635923
+_cell_angle_gamma   90.37254382
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Dy7Te2Ir3
+_chemical_formula_sum   'Dy7 Te2 Ir3'
+_cell_volume   304.94962126
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Dy  Dy0  1  0.79556304  0.04850983  0.60898787  1
+  Dy  Dy1  1  0.79876953  0.31579009  0.98708993  1
+  Dy  Dy2  1  0.29769087  0.47776067  0.29476881  1
+  Ir  Ir3  1  0.29645672  0.54421568  0.93679434  1
+  Dy  Dy4  1  0.79666090  0.73430800  0.14054331  1
+  Dy  Dy5  1  0.79614812  0.57502645  0.65658122  1
+  Dy  Dy6  1  0.29613963  0.84054708  0.85015428  1
+  Dy  Dy7  1  0.29604772  0.08753318  0.23299794  1
+  Ir  Ir8  1  0.79783982  0.00797698  0.98429519  1
+  Te  Te9  1  0.29716128  0.30936065  0.64293081  1
+  Te  Te10  1  0.29559070  0.80376250  0.45564234  1
+  Ir  Ir11  1  0.79691219  0.29752025  0.39427677  1

@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_NdMg5CoSn3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.24945261
+_cell_length_b   7.67128413
+_cell_length_c   7.81406514
+_cell_angle_alpha   104.81190220
+_cell_angle_beta   90.13024323
+_cell_angle_gamma   106.12184476
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NdMg5CoSn3
+_chemical_formula_sum   'Nd1 Mg5 Co1 Sn3'
+_cell_volume   235.84232828
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Nd  Nd0  1  0.90571833  0.53165466  0.30419496  1
+  Mg  Mg1  1  0.21715702  0.15831375  0.48979589  1
+  Mg  Mg2  1  0.04671153  0.81188029  0.79982722  1
+  Sn  Sn3  1  0.84760845  0.41677150  0.67797858  1
+  Co  Co4  1  0.42857593  0.57710695  0.63240081  1
+  Mg  Mg5  1  0.71427190  0.15051274  0.86824054  1
+  Mg  Mg6  1  0.59483922  0.91005123  0.16008207  1
+  Mg  Mg7  1  0.38867104  0.50110328  0.93627739  1
+  Sn  Sn8  1  0.57280391  0.86734921  0.52020627  1
+  Sn  Sn9  1  0.22908497  0.17877531  0.11421966  1

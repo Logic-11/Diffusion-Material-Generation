@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_NiBiPb2Se3O
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.11376903
+_cell_length_b   3.79234361
+_cell_length_c   8.23032799
+_cell_angle_alpha   89.82989179
+_cell_angle_beta   92.04783618
+_cell_angle_gamma   89.64067861
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NiBiPb2Se3O
+_chemical_formula_sum   'Ni1 Bi1 Pb2 Se3 O1'
+_cell_volume   190.69778081
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Pb  Pb0  1  0.85122198  0.82950163  0.49036905  1
+  Ni  Ni1  1  0.41322392  0.33027816  0.70291632  1
+  Bi  Bi2  1  0.83329982  0.82972664  0.91134107  1
+  Se  Se3  1  0.83603030  0.32746300  0.20838985  1
+  Se  Se4  1  0.34835878  0.82906711  0.50562429  1
+  Pb  Pb5  1  0.33584642  0.32916144  0.20395385  1
+  Se  Se6  1  0.33049268  0.83016974  0.90085334  1
+  O  O7  1  0.76174593  0.32679719  0.73440289  1

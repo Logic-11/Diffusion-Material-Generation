@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_CaAlCu4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.84089710
+_cell_length_b   5.50833216
+_cell_length_c   6.40017130
+_cell_angle_alpha   68.94669479
+_cell_angle_beta   73.12895627
+_cell_angle_gamma   62.84618173
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CaAlCu4
+_chemical_formula_sum   'Ca2 Al2 Cu8'
+_cell_volume   197.93657969
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca  Ca0  1  0.68810040  0.45037588  0.90433043  1
+  Ca  Ca1  1  0.97933716  0.27235469  0.34653014  1
+  Cu  Cu2  1  0.22601077  0.04778962  0.76648778  1
+  Al  Al3  1  0.17608812  0.75959700  0.15253130  1
+  Cu  Cu4  1  0.89909595  0.85079414  0.90753675  1
+  Cu  Cu5  1  0.43877396  0.67233741  0.47000471  1
+  Cu  Cu6  1  0.38813719  0.27240452  0.35118285  1
+  Cu  Cu7  1  0.26578489  0.46473798  0.88062143  1
+  Cu  Cu8  1  0.47489369  0.96927184  0.08137827  1
+  Al  Al9  1  0.59559888  0.10924743  0.66168952  1
+  Cu  Cu10  1  0.75503212  0.88389874  0.33033025  1
+  Cu  Cu11  1  0.05190157  0.61743557  0.57518768  1

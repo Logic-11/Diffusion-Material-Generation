@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Nd3Al5O12
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.42812510
+_cell_length_b   5.72865664
+_cell_length_c   8.46849130
+_cell_angle_alpha   106.75018290
+_cell_angle_beta   88.81961097
+_cell_angle_gamma   101.81656487
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Nd3Al5O12
+_chemical_formula_sum   'Nd3 Al5 O12'
+_cell_volume   246.61069882
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Al  Al0  1  0.29744026  0.11657477  0.45082125  1
+  O  O1  1  0.12900290  0.46741953  0.16377059  1
+  Al  Al2  1  0.17892905  0.72871453  0.06342296  1
+  O  O3  1  0.53693396  0.88584554  0.47152647  1
+  O  O4  1  0.05979239  0.36560386  0.51511717  1
+  O  O5  1  0.55646366  0.38277498  0.62783450  1
+  O  O6  1  0.45826057  0.67183816  0.93995756  1
+  O  O7  1  0.70710254  0.11623207  0.79432875  1
+  O  O8  1  0.64500207  0.42535827  0.08238365  1
+  Al  Al9  1  0.35476881  0.29165599  0.13912530  1
+  Nd  Nd10  1  0.80048335  0.04001366  0.04807738  1
+  O  O11  1  0.05955558  0.94871867  0.57622099  1
+  Nd  Nd12  1  0.30124286  0.74798220  0.70772475  1
+  O  O13  1  0.95145214  0.63073987  0.88512623  1
+  Nd  Nd14  1  0.83010119  0.59275931  0.37344036  1
+  O  O15  1  0.51191014  0.21674719  0.29804713  1
+  Al  Al16  1  0.65107155  0.43972504  0.86397237  1
+  Al  Al17  1  0.80035472  0.13818346  0.58687133  1
+  O  O18  1  0.05353549  0.92531085  0.25403702  1
+  O  O19  1  0.23961620  0.02566535  0.98106945  1

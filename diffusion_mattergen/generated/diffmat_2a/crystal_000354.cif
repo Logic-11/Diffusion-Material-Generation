@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Nb5Al2Cr2FeSn2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.80184165
+_cell_length_b   5.97270912
+_cell_length_c   8.96405995
+_cell_angle_alpha   91.08366801
+_cell_angle_beta   89.94899357
+_cell_angle_gamma   90.11832444
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Nb5Al2Cr2FeSn2
+_chemical_formula_sum   'Nb5 Al2 Cr2 Fe1 Sn2'
+_cell_volume   203.51263394
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Nb  Nb0  1  0.63813764  0.84336197  0.28570288  1
+  Nb  Nb1  1  0.13826267  0.58769643  0.45318380  1
+  Nb  Nb2  1  0.63960266  0.85093588  0.92108607  1
+  Nb  Nb3  1  0.63960910  0.31657755  0.61511809  1
+  Cr  Cr4  1  0.13855259  0.58767289  0.75991285  1
+  Sn  Sn5  1  0.63902962  0.30662715  0.28630832  1
+  Al  Al6  1  0.63663071  0.82313436  0.60375124  1
+  Fe  Fe7  1  0.13988402  0.08517932  0.09740246  1
+  Sn  Sn8  1  0.13915747  0.60432410  0.09834740  1
+  Al  Al9  1  0.13963267  0.08777605  0.77890491  1
+  Nb  Nb10  1  0.63888747  0.33418852  0.93867916  1
+  Cr  Cr11  1  0.13801312  0.05991549  0.45896852  1

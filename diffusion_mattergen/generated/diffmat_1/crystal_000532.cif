@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_Li2FePbO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.24324315
+_cell_length_b   5.47670608
+_cell_length_c   5.28410822
+_cell_angle_alpha   102.89251693
+_cell_angle_beta   89.70691619
+_cell_angle_gamma   73.03630649
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li2FePbO4
+_chemical_formula_sum   'Li2 Fe1 Pb1 O4'
+_cell_volume   87.26241593
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Fe  Fe0  1  0.80799103  0.08785166  0.41595387  1
+  Li  Li1  1  0.55873317  0.58185303  0.18171132  1
+  Li  Li2  1  0.30734286  0.09193023  0.94892138  1
+  O  O3  1  0.93034011  0.83967221  0.06859154  1
+  O  O4  1  0.43063903  0.83849627  0.56051147  1
+  O  O5  1  0.68081331  0.33717075  0.79382890  1
+  Pb  Pb6  1  0.05294422  0.59301633  0.69011199  1
+  O  O7  1  0.19381881  0.32396638  0.31594819  1

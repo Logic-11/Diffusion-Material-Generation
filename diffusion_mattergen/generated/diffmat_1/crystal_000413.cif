@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_Zn3Pt3O8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.42919395
+_cell_length_b   5.85967028
+_cell_length_c   8.53224247
+_cell_angle_alpha   90.21427254
+_cell_angle_beta   90.05158919
+_cell_angle_gamma   90.28707417
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Zn3Pt3O8
+_chemical_formula_sum   'Zn3 Pt3 O8'
+_cell_volume   171.44299472
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Zn  Zn0  1  0.91800749  0.65211678  0.42945975  1
+  O  O1  1  0.91822433  0.97962219  0.79803658  1
+  O  O2  1  0.91764325  0.30701262  0.54346287  1
+  O  O3  1  0.41873404  0.47288090  0.31919548  1
+  O  O4  1  0.91778952  0.99497879  0.31719047  1
+  O  O5  1  0.91717273  0.31951368  0.02050386  1
+  Pt  Pt6  1  0.91673338  0.31530872  0.78059208  1
+  Zn  Zn7  1  0.41869119  0.48150927  0.08926573  1
+  O  O8  1  0.41817197  0.82838631  0.54281634  1
+  O  O9  1  0.41720870  0.81532526  0.02356442  1
+  O  O10  1  0.41803688  0.48164034  0.78419399  1
+  Pt  Pt11  1  0.41788545  0.15065601  0.43069771  1
+  Pt  Pt12  1  0.41643110  0.81702352  0.77997482  1
+  Zn  Zn13  1  0.91836786  0.98565894  0.08282807  1

@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_ZrV2CuO8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.74024173
+_cell_length_b   4.91210370
+_cell_length_c   5.70169238
+_cell_angle_alpha   91.14655932
+_cell_angle_beta   89.92773329
+_cell_angle_gamma   88.53986048
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ZrV2CuO8
+_chemical_formula_sum   'Zr1 V2 Cu1 O8'
+_cell_volume   132.69150277
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.36756876  0.70947033  0.02796195  1
+  Zr  Zr1  1  0.62248725  0.83983600  0.32730100  1
+  O  O2  1  0.32296976  0.14394377  0.75497574  1
+  V  V3  1  0.11978269  0.33938017  0.49092051  1
+  O  O4  1  0.87624663  0.96837407  0.02844027  1
+  O  O5  1  0.91763353  0.53918737  0.75135148  1
+  Cu  Cu6  1  0.61769760  0.34248224  0.94078338  1
+  V  V7  1  0.12544794  0.84013349  0.82710087  1
+  O  O8  1  0.34162188  0.64955658  0.54519910  1
+  O  O9  1  0.90218192  0.03241504  0.54219490  1
+  O  O10  1  0.88143480  0.48787016  0.29182380  1
+  O  O11  1  0.36443418  0.18948047  0.29513374  1

@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Fe2O2F
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.92686474
+_cell_length_b   4.18172338
+_cell_length_c   7.85365614
+_cell_angle_alpha   104.93616445
+_cell_angle_beta   90.32634539
+_cell_angle_gamma   90.20906834
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Fe2O2F
+_chemical_formula_sum   'Fe4 O4 F2'
+_cell_volume   124.60432906
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  F  F0  1  0.86543757  0.59204602  0.29706272  1
+  Fe  Fe1  1  0.86672956  0.38122898  0.88468397  1
+  Fe  Fe2  1  0.86750770  0.74439138  0.60299468  1
+  Fe  Fe3  1  0.36437142  0.58093333  0.28089285  1
+  O  O4  1  0.36656770  0.43793878  0.00128508  1
+  Fe  Fe5  1  0.36637905  0.92029250  0.96418250  1
+  O  O6  1  0.86719370  0.87863153  0.87950414  1
+  O  O7  1  0.86689937  0.25435430  0.62680840  1
+  O  O8  1  0.36678314  0.70849848  0.53044468  1
+  F  F9  1  0.36643803  0.06711260  0.25132254  1

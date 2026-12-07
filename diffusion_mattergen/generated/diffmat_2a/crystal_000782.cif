@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_TmLuGa6Ni
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.18688255
+_cell_length_b   4.16780531
+_cell_length_c   9.46573715
+_cell_angle_alpha   89.82655966
+_cell_angle_beta   89.70232323
+_cell_angle_gamma   89.28219685
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   TmLuGa6Ni
+_chemical_formula_sum   'Tm1 Lu1 Ga6 Ni1'
+_cell_volume   165.16225076
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ga  Ga0  1  0.26574653  0.88405389  0.05500279  1
+  Ga  Ga1  1  0.26632509  0.88372678  0.59218740  1
+  Ga  Ga2  1  0.76472831  0.88436610  0.42390776  1
+  Lu  Lu3  1  0.26616806  0.38400504  0.31165895  1
+  Ga  Ga4  1  0.26564789  0.38383335  0.82182741  1
+  Tm  Tm5  1  0.76580638  0.88404375  0.82506031  1
+  Ga  Ga6  1  0.76618147  0.38402978  0.59272212  1
+  Ni  Ni7  1  0.76611280  0.88358629  0.17405804  1
+  Ga  Ga8  1  0.76514024  0.38404217  0.05535974  1

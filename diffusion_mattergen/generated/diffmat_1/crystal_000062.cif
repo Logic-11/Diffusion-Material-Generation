@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_La4Al2GaFe2I3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.23907898
+_cell_length_b   4.24096197
+_cell_length_c   23.22152178
+_cell_angle_alpha   89.83601571
+_cell_angle_beta   90.02769827
+_cell_angle_gamma   120.03156299
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   La4Al2GaFe2I3
+_chemical_formula_sum   'La4 Al2 Ga1 Fe2 I3'
+_cell_volume   361.42395983
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  La  La0  1  0.48844892  0.54938161  0.54798216  1
+  Fe  Fe1  1  0.82135689  0.21455541  0.48310292  1
+  La  La2  1  0.15461861  0.88429594  0.41827253  1
+  La  La3  1  0.15630606  0.88591456  0.19906582  1
+  Fe  Fe4  1  0.49185556  0.55520844  0.11145600  1
+  Al  Al5  1  0.82464099  0.22288166  0.88935417  1
+  Ga  Ga6  1  0.49182630  0.55614221  0.92175609  1
+  Al  Al7  1  0.82456708  0.22092858  0.11487406  1
+  La  La8  1  0.15753062  0.88859171  0.02119478  1
+  I  I9  1  0.49017853  0.55190438  0.30757466  1
+  I  I10  1  0.15287746  0.88245410  0.64617717  1
+  I  I11  1  0.48661819  0.55123556  0.79660827  1

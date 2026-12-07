@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Rb3FeF6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.32914217
+_cell_length_b   6.41530399
+_cell_length_c   5.58578895
+_cell_angle_alpha   90.03125844
+_cell_angle_beta   89.93740222
+_cell_angle_gamma   89.81041182
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Rb3FeF6
+_chemical_formula_sum   'Rb3 Fe1 F6'
+_cell_volume   226.80045017
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb  Rb0  1  0.00929619  0.64597106  0.50770974  1
+  Rb  Rb1  1  0.00812311  0.14768900  0.99927938  1
+  Fe  Fe2  1  0.50893849  0.64744502  0.05000369  1
+  Rb  Rb3  1  0.50741214  0.14568080  0.50822085  1
+  F  F4  1  0.50626880  0.94039047  0.00537552  1
+  F  F5  1  0.80153370  0.64807606  0.00104249  1
+  F  F6  1  0.00839337  0.14402568  0.49745736  1
+  F  F7  1  0.21670276  0.64743119  0.99669111  1
+  F  F8  1  0.50821424  0.64512420  0.38525844  1
+  F  F9  1  0.51045591  0.35493061  0.00119615  1

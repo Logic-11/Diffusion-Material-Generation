@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Sr3Li2Fe2Co3O10
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.89477321
+_cell_length_b   6.52572004
+_cell_length_c   7.49831841
+_cell_angle_alpha   91.54168232
+_cell_angle_beta   80.14594256
+_cell_angle_gamma   88.03170740
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sr3Li2Fe2Co3O10
+_chemical_formula_sum   'Sr3 Li2 Fe2 Co3 O10'
+_cell_volume   283.86205695
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr  Sr0  1  0.07007634  0.12391412  0.76981455  1
+  O  O1  1  0.41145775  0.80237269  0.15770884  1
+  Fe  Fe2  1  0.65742630  0.92274612  0.99671328  1
+  Sr  Sr3  1  0.38827088  0.42743656  0.21683486  1
+  Co  Co4  1  0.81640476  0.22431524  0.35097930  1
+  Li  Li5  1  0.04389691  0.78396291  0.16840047  1
+  O  O6  1  0.50428110  0.92825639  0.78870040  1
+  O  O7  1  0.94623137  0.76792735  0.90934324  1
+  Li  Li8  1  0.94690508  0.44856730  0.02109159  1
+  Co  Co9  1  0.27751490  0.67540300  0.78589320  1
+  Fe  Fe10  1  0.32336059  0.91753542  0.39022532  1
+  O  O11  1  0.94184780  0.50529933  0.26981127  1
+  O  O12  1  0.00325025  0.96720922  0.39104784  1
+  Co  Co13  1  0.52448153  0.22900100  0.72056621  1
+  Sr  Sr14  1  0.80944508  0.68914163  0.56764740  1
+  O  O15  1  0.35265937  0.67402846  0.51707214  1
+  O  O16  1  0.28660089  0.39736089  0.89065033  1
+  O  O17  1  0.75191081  0.18889160  0.07456436  1
+  O  O18  1  0.80831629  0.32855591  0.62779129  1
+  O  O19  1  0.44689202  0.16721123  0.46022967  1

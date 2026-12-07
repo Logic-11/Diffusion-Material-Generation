@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_GdGaCo3O7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.36089670
+_cell_length_b   3.38477773
+_cell_length_c   15.11044655
+_cell_angle_alpha   90.26497476
+_cell_angle_beta   89.24131388
+_cell_angle_gamma   118.56226989
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   GdGaCo3O7
+_chemical_formula_sum   'Gd1 Ga1 Co3 O7'
+_cell_volume   150.96129801
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Co  Co0  1  0.13114740  0.95783645  0.55767119  1
+  Gd  Gd1  1  0.46391764  0.62682521  0.76678759  1
+  Co  Co2  1  0.79925114  0.28430471  0.39802974  1
+  O  O3  1  0.79639482  0.29007030  0.53217852  1
+  O  O4  1  0.46538448  0.61118639  0.14783968  1
+  O  O5  1  0.13147293  0.95285946  0.99479437  1
+  O  O6  1  0.12938318  0.96066588  0.69166523  1
+  O  O7  1  0.79928964  0.27937061  0.27291015  1
+  O  O8  1  0.79810327  0.29292682  0.84303856  1
+  O  O9  1  0.13190037  0.95115328  0.40697184  1
+  Co  Co10  1  0.79754514  0.28666124  0.97351646  1
+  Ga  Ga11  1  0.13378428  0.94322759  0.20090744  1

@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_Al6W
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.50224211
+_cell_length_b   5.42833185
+_cell_length_c   9.31094389
+_cell_angle_alpha   95.15556883
+_cell_angle_beta   76.02683457
+_cell_angle_gamma   90.04297575
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Al6W
+_chemical_formula_sum   'Al12 W2'
+_cell_volume   219.87767448
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Al  Al0  1  0.18906733  0.22434326  0.80704373  1
+  Al  Al1  1  0.47566974  0.76356047  0.23551397  1
+  Al  Al2  1  0.04650936  0.38692337  0.09315737  1
+  W  W3  1  0.90307182  0.61302716  0.37938541  1
+  W  W4  1  0.62057471  0.54509908  0.94447899  1
+  Al  Al5  1  0.61966050  0.04669826  0.94929546  1
+  Al  Al6  1  0.04508811  0.86600322  0.09564243  1
+  Al  Al7  1  0.47653884  0.28569034  0.23416637  1
+  Al  Al8  1  0.76056629  0.81576651  0.66447753  1
+  Al  Al9  1  0.76295114  0.33142239  0.65937579  1
+  Al  Al10  1  0.33328530  0.95544440  0.52074730  1
+  Al  Al11  1  0.18880290  0.71297437  0.80972922  1
+  Al  Al12  1  0.33285552  0.46805769  0.51798880  1
+  Al  Al13  1  0.90457630  0.11180790  0.37493908  1

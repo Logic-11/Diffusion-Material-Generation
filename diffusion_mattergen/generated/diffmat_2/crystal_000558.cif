@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_LiCaV2ZnCd2CoO11F
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.11771709
+_cell_length_b   7.17715050
+_cell_length_c   6.31847516
+_cell_angle_alpha   95.67495281
+_cell_angle_beta   99.81614191
+_cell_angle_gamma   98.70908237
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiCaV2ZnCd2CoO11F
+_chemical_formula_sum   'Li1 Ca1 V2 Zn1 Cd2 Co1 O11 F1'
+_cell_volume   267.99287434
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Zn  Zn0  1  0.51229715  0.51472086  0.83230281  1
+  O  O1  1  0.73709613  0.34116307  0.96530819  1
+  V  V2  1  0.07716356  0.20891565  0.48506048  1
+  O  O3  1  0.35041496  0.35204065  0.53724962  1
+  Cd  Cd4  1  0.79084736  0.02294906  0.89725029  1
+  O  O5  1  0.50044805  0.99396837  0.11365104  1
+  V  V6  1  0.44456938  0.82965177  0.29856870  1
+  Cd  Cd7  1  0.95225489  0.69870520  0.50469655  1
+  O  O8  1  0.79953909  0.69032758  0.82086051  1
+  F  F9  1  0.24705765  0.69194973  0.78880107  1
+  O  O10  1  0.61730683  0.66097754  0.27552021  1
+  Li  Li11  1  0.31223875  0.96281654  0.80864763  1
+  O  O12  1  0.16357055  0.70058900  0.24609213  1
+  O  O13  1  0.88332039  0.35944107  0.49566031  1
+  O  O14  1  0.25519291  0.38423517  0.96605325  1
+  O  O15  1  0.03212840  0.02722132  0.64792335  1
+  O  O16  1  0.50040966  0.95256984  0.56110924  1
+  O  O17  1  0.05278888  0.09909671  0.22531484  1
+  Ca  Ca18  1  0.52495396  0.31362268  0.24839218  1
+  Co  Co19  1  0.00529646  0.52097464  0.94405818  1

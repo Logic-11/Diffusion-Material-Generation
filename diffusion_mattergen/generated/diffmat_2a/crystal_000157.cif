@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Cs4KNa3Bi2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.03653682
+_cell_length_b   9.45868074
+_cell_length_c   9.51784448
+_cell_angle_alpha   89.98318074
+_cell_angle_beta   90.07202580
+_cell_angle_gamma   89.68670491
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs4KNa3Bi2
+_chemical_formula_sum   'Cs4 K1 Na3 Bi2'
+_cell_volume   543.43820859
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K  K0  1  0.39445731  0.81394178  0.54109126  1
+  Na  Na1  1  0.39333311  0.34965643  0.03757256  1
+  Cs  Cs2  1  0.89316732  0.64087707  0.87547308  1
+  Na  Na3  1  0.39328039  0.21513541  0.42681056  1
+  Cs  Cs4  1  0.89329129  0.16682805  0.72624421  1
+  Cs  Cs5  1  0.89304870  0.50993687  0.37060398  1
+  Cs  Cs6  1  0.89227277  0.00020544  0.21588804  1
+  Bi  Bi7  1  0.39458942  0.43648127  0.67653614  1
+  Na  Na8  1  0.39393333  0.94868284  0.93551445  1
+  Bi  Bi9  1  0.39453599  0.70419371  0.16462292  1

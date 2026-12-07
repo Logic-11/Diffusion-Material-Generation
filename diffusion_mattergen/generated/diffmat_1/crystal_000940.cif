@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_NaLaZr2WO7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.70143126
+_cell_length_b   4.12279218
+_cell_length_c   11.37060515
+_cell_angle_alpha   90.31550940
+_cell_angle_beta   99.66821662
+_cell_angle_gamma   89.98389260
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NaLaZr2WO7
+_chemical_formula_sum   'Na1 La1 Zr2 W1 O7'
+_cell_volume   171.05092591
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  W  W0  1  0.87852776  0.67663252  0.64298892  1
+  O  O1  1  0.86706454  0.17645147  0.62872499  1
+  O  O2  1  0.17014425  0.67727751  0.24268718  1
+  Na  Na3  1  0.30129537  0.17795493  0.49785441  1
+  O  O4  1  0.42925271  0.67532718  0.74936044  1
+  O  O5  1  0.29280517  0.67763460  0.48778126  1
+  Zr  Zr6  1  0.50981712  0.67348373  0.92303103  1
+  La  La7  1  0.11429651  0.17541762  0.12961306  1
+  Zr  Zr8  1  0.72380042  0.67806435  0.34246504  1
+  O  O9  1  0.03876069  0.67283678  0.98069656  1
+  O  O10  1  0.54412323  0.17443632  0.99464834  1
+  O  O11  1  0.70023537  0.17747939  0.29942742  1

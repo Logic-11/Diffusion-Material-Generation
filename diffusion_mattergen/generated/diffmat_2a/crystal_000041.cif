@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_SmCo10B7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.19936733
+_cell_length_b   5.94667724
+_cell_length_c   5.70231400
+_cell_angle_alpha   92.74994720
+_cell_angle_beta   88.10769865
+_cell_angle_gamma   90.91093125
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SmCo10B7
+_chemical_formula_sum   'Sm1 Co10 B7'
+_cell_volume   175.99245125
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Co  Co0  1  0.57409322  0.82075667  0.65306830  1
+  Co  Co1  1  0.37283382  0.44048959  0.47681203  1
+  Co  Co2  1  0.36488441  0.31440946  0.95974785  1
+  B  B3  1  0.35859579  0.72971642  0.33734068  1
+  Co  Co4  1  0.56442463  0.67831320  0.06667509  1
+  B  B5  1  0.35885993  0.11140080  0.67388946  1
+  Sm  Sm6  1  0.87019807  0.30052346  0.69248796  1
+  Co  Co7  1  0.37212044  0.05289961  0.32825676  1
+  Co  Co8  1  0.86125952  0.95442528  0.26284954  1
+  Co  Co9  1  0.06192677  0.58960623  0.14734498  1
+  Co  Co10  1  0.06860513  0.77687585  0.57286233  1
+  B  B11  1  0.73800761  0.63317895  0.38166642  1
+  B  B12  1  0.29264256  0.60508466  0.80871624  1
+  B  B13  1  0.08976583  0.24152635  0.19528072  1
+  B  B14  1  0.59781867  0.02228613  0.00081824  1
+  Co  Co15  1  0.21449476  0.93463516  0.94885540  1
+  B  B16  1  0.86332589  0.81518024  0.89360881  1
+  Co  Co17  1  0.72018528  0.31980360  0.20711513  1

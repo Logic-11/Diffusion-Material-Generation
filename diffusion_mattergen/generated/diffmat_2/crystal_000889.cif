@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Te5Mo2W2S3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.27638531
+_cell_length_b   3.29755281
+_cell_length_c   57.79687606
+_cell_angle_alpha   91.07930998
+_cell_angle_beta   92.03398752
+_cell_angle_gamma   120.13550623
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Te5Mo2W2S3
+_chemical_formula_sum   'Te5 Mo2 W2 S3'
+_cell_volume   539.21561510
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Te  Te0  1  0.38136360  0.96950090  0.24687397  1
+  W  W1  1  0.08935546  0.38312539  0.60397917  1
+  Te  Te2  1  0.03114701  0.24129915  0.95906419  1
+  Mo  Mo3  1  0.39102998  0.93167472  0.98779523  1
+  Te  Te4  1  0.11296190  0.28177279  0.18851997  1
+  S  S5  1  0.44338372  0.06866586  0.62069571  1
+  Te  Te6  1  0.08879429  0.29114741  0.02017105  1
+  S  S7  1  0.41793242  0.97492701  0.10990024  1
+  W  W8  1  0.10203675  0.31502044  0.13365029  1
+  Te  Te9  1  0.32107487  0.05003804  0.75416452  1
+  S  S10  1  0.23727326  0.98291993  0.69162017  1
+  Mo  Mo11  1  0.93165010  0.34098661  0.71505874  1

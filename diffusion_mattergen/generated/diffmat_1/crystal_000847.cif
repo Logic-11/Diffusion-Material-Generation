@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Mn5V3Si4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.06239404
+_cell_length_b   4.96188859
+_cell_length_c   7.03241569
+_cell_angle_alpha   90.02751263
+_cell_angle_beta   90.03369569
+_cell_angle_gamma   89.97730173
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Mn5V3Si4
+_chemical_formula_sum   'Mn5 V3 Si4'
+_cell_volume   141.75338243
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Si  Si0  1  0.39603999  0.96605742  0.54270840  1
+  Mn  Mn1  1  0.39417997  0.46687737  0.54173315  1
+  V  V2  1  0.39482585  0.21612924  0.20745236  1
+  Mn  Mn3  1  0.89349991  0.46680021  0.04160853  1
+  Mn  Mn4  1  0.89395952  0.72132051  0.70698202  1
+  Mn  Mn5  1  0.89575529  0.97269523  0.37298399  1
+  V  V6  1  0.89318526  0.21938190  0.70649153  1
+  Mn  Mn7  1  0.39355391  0.97131252  0.87272477  1
+  Si  Si8  1  0.89433861  0.47257161  0.37554148  1
+  Si  Si9  1  0.39477345  0.47188827  0.87364858  1
+  V  V10  1  0.39488873  0.72079486  0.20710942  1
+  Si  Si11  1  0.89423490  0.96692711  0.03783761  1

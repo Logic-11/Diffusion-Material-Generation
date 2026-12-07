@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_ErZnIn
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.65752053
+_cell_length_b   5.89124106
+_cell_length_c   5.96949078
+_cell_angle_alpha   87.06025530
+_cell_angle_beta   67.13443313
+_cell_angle_gamma   66.70698791
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ErZnIn
+_chemical_formula_sum   'Er2 Zn2 In2'
+_cell_volume   137.60436986
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Zn  Zn0  1  0.35849556  0.56405532  0.36896819  1
+  Er  Er1  1  0.06352580  0.16820660  0.35470238  1
+  Er  Er2  1  0.57236952  0.73469049  0.76797044  1
+  In  In3  1  0.86637020  0.72939306  0.18686475  1
+  In  In4  1  0.76970237  0.17297253  0.93590152  1
+  Zn  Zn5  1  0.27739665  0.33886442  0.75360417  1

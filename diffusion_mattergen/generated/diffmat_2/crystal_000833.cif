@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Cs2NaGaF6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.73655543
+_cell_length_b   6.24178061
+_cell_length_c   6.25602626
+_cell_angle_alpha   89.24492238
+_cell_angle_beta   89.30529814
+_cell_angle_gamma   89.09479218
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs2NaGaF6
+_chemical_formula_sum   'Cs2 Na1 Ga1 F6'
+_cell_volume   184.90426109
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.34693375  0.20394810  0.10749738  1
+  Cs  Cs1  1  0.84858131  0.70517856  0.10804111  1
+  Ga  Ga2  1  0.37928507  0.70528364  0.60790169  1
+  F  F3  1  0.34615719  0.92152363  0.38933745  1
+  F  F4  1  0.34394753  0.48938009  0.39074165  1
+  Cs  Cs5  1  0.84878659  0.20469218  0.60771269  1
+  F  F6  1  0.34445176  0.48696506  0.82685596  1
+  F  F7  1  0.84466791  0.20545153  0.10787667  1
+  F  F8  1  0.78489244  0.70429468  0.60621953  1
+  F  F9  1  0.34463269  0.92067784  0.82438934  1

@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Ce7Sn9
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.74154148
+_cell_length_b   10.08474827
+_cell_length_c   9.27818731
+_cell_angle_alpha   91.22536957
+_cell_angle_beta   90.59576562
+_cell_angle_gamma   90.67967038
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ce7Sn9
+_chemical_formula_sum   'Ce7 Sn9'
+_cell_volume   443.49958017
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sn  Sn0  1  0.25845388  0.14891428  0.35662815  1
+  Ce  Ce1  1  0.26102489  0.38960096  0.09955020  1
+  Ce  Ce2  1  0.75954384  0.65799868  0.11423216  1
+  Sn  Sn3  1  0.75952888  0.64226627  0.60496026  1
+  Ce  Ce4  1  0.75919312  0.89019042  0.85078305  1
+  Ce  Ce5  1  0.75932229  0.11613172  0.10199964  1
+  Sn  Sn6  1  0.25950980  0.13850832  0.84392565  1
+  Ce  Ce7  1  0.75792199  0.14301564  0.59998536  1
+  Ce  Ce8  1  0.26045391  0.41513622  0.60566491  1
+  Sn  Sn9  1  0.75895011  0.38542980  0.34946677  1
+  Sn  Sn10  1  0.25768140  0.64185989  0.86143482  1
+  Sn  Sn11  1  0.75731510  0.89595735  0.36066911  1
+  Sn  Sn12  1  0.25947255  0.88604635  0.09849425  1
+  Sn  Sn13  1  0.25929123  0.63332486  0.34655443  1
+  Ce  Ce14  1  0.25781462  0.86936879  0.59311533  1
+  Sn  Sn15  1  0.75926065  0.38649747  0.85551763  1

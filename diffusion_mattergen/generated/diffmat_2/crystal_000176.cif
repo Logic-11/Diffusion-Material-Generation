@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_Gd2ZnIr
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.94951953
+_cell_length_b   4.94654019
+_cell_length_c   4.94071646
+_cell_angle_alpha   59.91522742
+_cell_angle_beta   59.83242215
+_cell_angle_gamma   59.88205433
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Gd2ZnIr
+_chemical_formula_sum   'Gd2 Zn1 Ir1'
+_cell_volume   85.29450084
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Gd  Gd0  1  0.14736220  0.78696370  0.01740146  1
+  Zn  Zn1  1  0.39754567  0.03698045  0.26736954  1
+  Ir  Ir2  1  0.89751917  0.53711313  0.76690561  1
+  Gd  Gd3  1  0.64738971  0.28700694  0.51697505  1

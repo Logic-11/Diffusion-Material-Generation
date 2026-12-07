@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Ce3Mg(AgSe3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.21988843
+_cell_length_b   8.20636067
+_cell_length_c   9.34483500
+_cell_angle_alpha   103.91852871
+_cell_angle_beta   103.11573880
+_cell_angle_gamma   90.24430643
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ce3Mg(AgSe3)2
+_chemical_formula_sum   'Ce3 Mg1 Ag2 Se6'
+_cell_volume   305.32204182
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mg  Mg0  1  0.61507154  0.97242260  0.90359139  1
+  Ag  Ag1  1  0.27589750  0.80602485  0.23189464  1
+  Ce  Ce2  1  0.61690617  0.48639101  0.90504837  1
+  Se  Se3  1  0.10978991  0.21811448  0.90548062  1
+  Se  Se4  1  0.78135800  0.56144738  0.24032588  1
+  Ce  Ce5  1  0.28025404  0.30751842  0.24185926  1
+  Ag  Ag6  1  0.94826084  0.62957954  0.56885695  1
+  Se  Se7  1  0.77144927  0.05004156  0.22161472  1
+  Ce  Ce8  1  0.94363350  0.11370087  0.56380492  1
+  Se  Se9  1  0.11589154  0.73662150  0.89783281  1
+  Se  Se10  1  0.44556504  0.38321498  0.57157695  1
+  Se  Se11  1  0.45630267  0.88520563  0.58767122  1

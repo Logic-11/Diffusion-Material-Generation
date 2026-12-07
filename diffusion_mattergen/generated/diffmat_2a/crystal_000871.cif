@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_K2NaTbCl6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.60539364
+_cell_length_b   7.59164222
+_cell_length_c   7.63444201
+_cell_angle_alpha   90.07712936
+_cell_angle_beta   119.81810272
+_cell_angle_gamma   119.52720129
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   K2NaTbCl6
+_chemical_formula_sum   'K2 Na1 Tb1 Cl6'
+_cell_volume   314.54056880
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K  K0  1  0.50322622  0.37633064  0.39047101  1
+  Tb  Tb1  1  0.00276274  0.62728631  0.13849480  1
+  Cl  Cl2  1  0.49157909  0.87264335  0.38250646  1
+  Cl  Cl3  1  0.00281618  0.38312531  0.89348865  1
+  K  K4  1  0.50252658  0.87650406  0.88890028  1
+  Cl  Cl5  1  0.51377738  0.38316196  0.89268702  1
+  Na  Na6  1  0.00294340  0.12728477  0.63870811  1
+  Cl  Cl7  1  0.00298736  0.38292354  0.38296115  1
+  Cl  Cl8  1  0.00337104  0.87146926  0.89436078  1
+  Cl  Cl9  1  0.00342025  0.87187761  0.38316274  1

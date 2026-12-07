@@ -1,0 +1,37 @@
+# generated using pymatgen
+data_LiTi2(NiO3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   2.97635534
+_cell_length_b   5.20054268
+_cell_length_c   7.80051998
+_cell_angle_alpha   97.94064871
+_cell_angle_beta   100.50808015
+_cell_angle_gamma   105.75208576
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiTi2(NiO3)2
+_chemical_formula_sum   'Li1 Ti2 Ni2 O6'
+_cell_volume   111.98918247
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.38343740  0.31435013  0.43896312  1
+  Ni  Ni1  1  0.81025386  0.07144678  0.53636688  1
+  Ni  Ni2  1  0.29342037  0.54383850  0.02836235  1
+  Ti  Ti3  1  0.96991229  0.54698604  0.37673637  1
+  Li  Li4  1  0.13080226  0.03969759  0.20419259  1
+  Ti  Ti5  1  0.45235240  0.02022024  0.86877906  1
+  O  O6  1  0.02642855  0.23810227  0.80522895  1
+  O  O7  1  0.22249073  0.82253718  0.60668290  1
+  O  O8  1  0.88884479  0.80787599  0.95332146  1
+  O  O9  1  0.71848691  0.30595446  0.11716503  1
+  O  O10  1  0.53866941  0.76772887  0.29450378  1

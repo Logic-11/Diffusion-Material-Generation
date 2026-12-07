@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Na3Gd2Ta3O12
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.50012969
+_cell_length_b   6.90063964
+_cell_length_c   7.14160728
+_cell_angle_alpha   78.00200239
+_cell_angle_beta   90.87809542
+_cell_angle_gamma   93.97476036
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na3Gd2Ta3O12
+_chemical_formula_sum   'Na3 Gd2 Ta3 O12'
+_cell_volume   264.49641911
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.55332392  0.54824799  0.10716598  1
+  O  O1  1  0.85326505  0.21628529  0.19313018  1
+  Gd  Gd2  1  0.07877450  0.76849383  0.34985894  1
+  O  O3  1  0.84167790  0.36673126  0.55310893  1
+  Ta  Ta4  1  0.05289782  0.85756868  0.80037600  1
+  Na  Na5  1  0.55342311  0.04811945  0.60932428  1
+  Ta  Ta6  1  0.05556753  0.24048007  0.41550437  1
+  Ta  Ta7  1  0.55493522  0.04526024  0.10964000  1
+  O  O8  1  0.66609645  0.80384129  0.25571212  1
+  O  O9  1  0.21260232  0.15495905  0.67144275  1
+  O  O10  1  0.78859425  0.02213873  0.90092832  1
+  O  O11  1  0.44567028  0.29032120  0.96423662  1
+  O  O12  1  0.86938870  0.61705166  0.89053625  1
+  O  O13  1  0.23906410  0.47941217  0.32248259  1
+  O  O14  1  0.25672796  0.87845373  0.02622584  1
+  O  O15  1  0.32256183  0.07248811  0.31636280  1
+  Na  Na16  1  0.55557811  0.54876357  0.60835063  1
+  O  O17  1  0.89954108  0.94597512  0.54503834  1
+  O  O18  1  0.26672640  0.73255223  0.66376758  1
+  Gd  Gd19  1  0.03186480  0.32647020  0.87009209  1

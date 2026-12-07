@@ -1,0 +1,41 @@
+# generated using pymatgen
+data_Li3CoSiH3O7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.78337926
+_cell_length_b   5.42129389
+_cell_length_c   6.03162093
+_cell_angle_alpha   92.43289753
+_cell_angle_beta   90.99979033
+_cell_angle_gamma   87.08188214
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li3CoSiH3O7
+_chemical_formula_sum   'Li3 Co1 Si1 H3 O7'
+_cell_volume   188.67420686
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  H  H0  1  0.55534488  0.64687872  0.47075763  1
+  O  O1  1  0.55138433  0.43125352  0.91506010  1
+  Li  Li2  1  0.74819416  0.66372120  0.06500403  1
+  Li  Li3  1  0.26597607  0.66316473  0.90051168  1
+  O  O4  1  0.05842783  0.53972811  0.11867309  1
+  Co  Co5  1  0.01345021  0.50416440  0.39480278  1
+  H  H6  1  0.19037895  0.12083598  0.48835918  1
+  O  O7  1  0.73090279  0.97696376  0.90371180  1
+  H  H8  1  0.16917723  0.15508306  0.05386765  1
+  O  O9  1  0.16422425  0.68072885  0.58701283  1
+  O  O10  1  0.71433836  0.66961884  0.40942466  1
+  O  O11  1  0.30844533  0.03826896  0.99675977  1
+  Li  Li12  1  0.87785816  0.92698693  0.61524028  1
+  O  O13  1  0.02169371  0.18011825  0.46367279  1
+  Si  Si14  1  0.54179150  0.16449490  0.93746889  1

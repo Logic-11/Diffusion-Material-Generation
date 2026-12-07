@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Ba2TbBiO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.21026914
+_cell_length_b   6.20197099
+_cell_length_c   6.20398303
+_cell_angle_alpha   59.90121690
+_cell_angle_beta   59.85283501
+_cell_angle_gamma   60.01210637
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba2TbBiO6
+_chemical_formula_sum   'Ba2 Tb1 Bi1 O6'
+_cell_volume   168.66517469
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.40126544  0.78467244  0.79779309  1
+  O  O1  1  0.88870746  0.27146623  0.30998054  1
+  O  O2  1  0.40130502  0.27094096  0.79751468  1
+  O  O3  1  0.40206423  0.27157658  0.31083196  1
+  Ba  Ba4  1  0.39495274  0.77800345  0.30404177  1
+  Ba  Ba5  1  0.89464790  0.27807817  0.80400014  1
+  Tb  Tb6  1  0.14562580  0.52902246  0.05487889  1
+  O  O7  1  0.88766432  0.78481114  0.31173894  1
+  Bi  Bi8  1  0.64477712  0.02797414  0.55369979  1
+  O  O9  1  0.88837218  0.78499490  0.79686576  1

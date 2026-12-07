@@ -3,8 +3,7 @@ from numbers import Integral
 
 import torch
 
-
-_GRAPH_CHUNK_SIZE = 65_536
+from .neighbor_search import _GRAPH_CHUNK_SIZE, _periodic_candidates
 
 
 def _validate_batch(batch, num_nodes, num_graphs, device):
@@ -91,45 +90,6 @@ def _max_neighbor_mask(center, distance_squared, max_neighbor):
         discarded_ids = row_starts[:, None] + discarded
         keep[discarded_ids[discarded < row_counts[:, None]]] = False
     return keep
-
-
-@torch.no_grad()
-def _periodic_candidates(cart, lattice, batch, cutoff, image_cap):
-    """Enumerate candidates in MatterGen's center, neighbor, then image order."""
-    inverse, info = torch.linalg.inv_ex(lattice.double())
-    if info.any() or not torch.isfinite(inverse).all():
-        raise ValueError("lattice must be nonsingular")
-    # Bound |delta_frac[k]| by cutoff times the norm of inverse column k.
-    limits = (cutoff * torch.linalg.vector_norm(inverse, dim=-2)).ceil()
-    limits = limits.clamp_max(image_cap).long()
-
-    indices, shifts, squared_distances = [], [], []
-    cutoff_squared = cutoff * cutoff
-    for graph_id, bounds in enumerate(limits.tolist()):
-        nodes = (batch == graph_id).nonzero(as_tuple=True)[0]
-        num_nodes = nodes.numel()
-        if num_nodes == 0:
-            continue
-        axes = [torch.arange(-m, m + 1, device=batch.device) for m in bounds]
-        images = torch.cartesian_prod(*axes)
-        offsets = images.to(cart) @ lattice[graph_id]
-        num_pairs = num_nodes * num_nodes
-        pairs_per_chunk = max(1, _GRAPH_CHUNK_SIZE // images.shape[0])
-        for start in range(0, num_pairs, pairs_per_chunk):
-            pairs = torch.arange(start, min(start + pairs_per_chunk, num_pairs), device=batch.device)
-            centers = nodes[pairs // num_nodes]
-            neighbors = nodes[pairs % num_nodes]
-            neighbor_positions = cart[neighbors, None, :] + offsets
-            distance_squared = (cart[centers, None, :] - neighbor_positions).square().sum(dim=-1)
-            valid = (distance_squared > 0.0001) & (distance_squared <= cutoff_squared)
-            pair, image = valid.nonzero(as_tuple=True)
-            indices.append(torch.stack((centers[pair], neighbors[pair])))
-            shifts.append(images[image])
-            squared_distances.append(distance_squared[pair, image])
-
-    if not indices:
-        return batch.new_empty((2, 0)), batch.new_empty((0, 3)), cart.new_empty(0)
-    return torch.cat(indices, dim=1), torch.cat(shifts), torch.cat(squared_distances)
 
 
 def build_periodic_graph(frac, lattice, cutoff=7.0, batch=None, max_neighbor=50,

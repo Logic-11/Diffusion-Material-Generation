@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_Ti2CoNi2Ge2Pt
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.80781985
+_cell_length_b   3.89068155
+_cell_length_c   7.22882682
+_cell_angle_alpha   90.12782055
+_cell_angle_beta   90.00139168
+_cell_angle_gamma   89.99607132
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ti2CoNi2Ge2Pt
+_chemical_formula_sum   'Ti2 Co1 Ni2 Ge2 Pt1'
+_cell_volume   107.09490667
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ti  Ti0  1  0.86643606  0.59154385  0.99658412  1
+  Ni  Ni1  1  0.86696374  0.08976568  0.77009559  1
+  Ge  Ge2  1  0.86683935  0.58969551  0.55539125  1
+  Ge  Ge3  1  0.36682522  0.09057754  0.99994147  1
+  Pt  Pt4  1  0.36666650  0.58945340  0.27269927  1
+  Co  Co5  1  0.36688840  0.59018707  0.76722431  1
+  Ti  Ti6  1  0.86680973  0.08850723  0.29425192  1
+  Ni  Ni7  1  0.36685121  0.08871476  0.54331386  1

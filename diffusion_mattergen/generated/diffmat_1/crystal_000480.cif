@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_TaS2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.34168880
+_cell_length_b   3.34123452
+_cell_length_c   13.12217646
+_cell_angle_alpha   89.97891841
+_cell_angle_beta   89.94794342
+_cell_angle_gamma   120.13936890
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   TaS2
+_chemical_formula_sum   'Ta2 S4'
+_cell_volume   126.70608310
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  S  S0  1  0.18728077  0.60509562  0.72602630  1
+  Ta  Ta1  1  0.85451204  0.93861419  0.60526180  1
+  S  S2  1  0.85280544  0.93918175  0.98562157  1
+  Ta  Ta3  1  0.51954806  0.27267215  0.10468822  1
+  S  S4  1  0.85230011  0.93894380  0.22445574  1
+  S  S5  1  0.18661217  0.60516739  0.48486957  1

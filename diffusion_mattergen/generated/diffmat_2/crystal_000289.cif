@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_La2NiSn3Rh2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.37716369
+_cell_length_b   7.50450848
+_cell_length_c   10.94425721
+_cell_angle_alpha   98.59505987
+_cell_angle_beta   90.51767196
+_cell_angle_gamma   90.47122549
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   La2NiSn3Rh2
+_chemical_formula_sum   'La4 Ni2 Sn6 Rh4'
+_cell_volume   355.43337215
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sn  Sn0  1  0.82150710  0.32072738  0.88973820  1
+  Rh  Rh1  1  0.81982791  0.64055848  0.06424863  1
+  Ni  Ni2  1  0.32035074  0.84710097  0.14384077  1
+  La  La3  1  0.82106751  0.70127881  0.33660570  1
+  Sn  Sn4  1  0.31900913  0.45487434  0.49693251  1
+  La  La5  1  0.32030055  0.32439888  0.13049272  1
+  Rh  Rh6  1  0.82089758  0.31159559  0.37053546  1
+  Sn  Sn7  1  0.32026052  0.67275614  0.92975968  1
+  Rh  Rh8  1  0.32083175  0.02736105  0.82638776  1
+  Rh  Rh9  1  0.32132623  0.37478527  0.75489247  1
+  Sn  Sn10  1  0.81922251  0.97884053  0.98029929  1
+  Ni  Ni11  1  0.82001615  0.02083614  0.21529034  1
+  Sn  Sn12  1  0.32105091  0.85449231  0.57294947  1
+  Sn  Sn13  1  0.32058656  0.05913458  0.35476476  1
+  La  La14  1  0.82068384  0.15894383  0.60321289  1
+  La  La15  1  0.81913942  0.66621214  0.71816266  1

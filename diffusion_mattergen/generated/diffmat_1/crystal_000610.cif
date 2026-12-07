@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_KNaNdTi4O11
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.79903684
+_cell_length_b   3.83014907
+_cell_length_c   16.14303629
+_cell_angle_alpha   90.51193666
+_cell_angle_beta   90.69654138
+_cell_angle_gamma   90.79261771
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   KNaNdTi4O11
+_chemical_formula_sum   'K1 Na1 Nd1 Ti4 O11'
+_cell_volume   234.84577609
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ti  Ti0  1  0.90088099  0.20331988  0.50134981  1
+  O  O1  1  0.90371138  0.70347774  0.75755817  1
+  Ti  Ti2  1  0.89854187  0.20334975  0.24278520  1
+  Na  Na3  1  0.39746800  0.70214224  0.13659622  1
+  O  O4  1  0.89901257  0.70359772  0.24053727  1
+  Ti  Ti5  1  0.89697784  0.20276035  0.99914467  1
+  O  O6  1  0.89955974  0.20344687  0.11151809  1
+  K  K7  1  0.39929393  0.70254838  0.36876485  1
+  O  O8  1  0.40251082  0.20430663  0.49834856  1
+  Nd  Nd9  1  0.39979264  0.70280749  0.86122024  1
+  O  O10  1  0.90114915  0.70252627  0.49967304  1
+  O  O11  1  0.90105814  0.20339496  0.36613184  1
+  O  O12  1  0.89773291  0.20018169  0.87497413  1
+  O  O13  1  0.90166038  0.20600404  0.62419152  1
+  O  O14  1  0.39829499  0.20335123  0.23856808  1
+  O  O15  1  0.40220705  0.20362134  0.76058251  1
+  Ti  Ti16  1  0.90208131  0.20482664  0.72857767  1
+  O  O17  1  0.89534348  0.70180464  0.98004466  1

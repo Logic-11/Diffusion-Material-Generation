@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_HoP5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.39803200
+_cell_length_b   5.52352310
+_cell_length_c   8.53895439
+_cell_angle_alpha   110.01547118
+_cell_angle_beta   97.96843355
+_cell_angle_gamma   101.50305280
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   HoP5
+_chemical_formula_sum   'Ho2 P10'
+_cell_volume   228.42182471
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ho  Ho0  1  0.88143808  0.66199279  0.78967953  1
+  Ho  Ho1  1  0.43168223  0.29882362  0.24438277  1
+  P  P2  1  0.96520102  0.82750946  0.16707273  1
+  P  P3  1  0.86688185  0.21644600  0.91322380  1
+  P  P4  1  0.95070058  0.42919815  0.18598871  1
+  P  P5  1  0.26185581  0.16071558  0.87123030  1
+  P  P6  1  0.72144490  0.17481127  0.50387967  1
+  P  P7  1  0.56169033  0.79534614  0.53920686  1
+  P  P8  1  0.19046879  0.86853367  0.59060323  1
+  P  P9  1  0.09135550  0.11331893  0.44731650  1
+  P  P10  1  0.53311938  0.76650000  0.12894259  1
+  P  P11  1  0.38513863  0.55446601  0.85383803  1

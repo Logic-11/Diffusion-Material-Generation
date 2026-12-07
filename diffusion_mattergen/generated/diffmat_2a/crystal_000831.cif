@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Sm3Dy3(CuO6)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.57879763
+_cell_length_b   6.12131835
+_cell_length_c   7.90066468
+_cell_angle_alpha   93.38922253
+_cell_angle_beta   90.63302949
+_cell_angle_gamma   90.57246651
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sm3Dy3(CuO6)2
+_chemical_formula_sum   'Sm3 Dy3 Cu2 O12'
+_cell_volume   269.30086066
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Dy  Dy0  1  0.24416400  0.90620744  0.42573625  1
+  O  O1  1  0.02879290  0.56815833  0.98596168  1
+  Sm  Sm2  1  0.23161435  0.33231214  0.15698332  1
+  O  O3  1  0.11834468  0.85193229  0.69307512  1
+  Sm  Sm4  1  0.25471449  0.48131076  0.69603539  1
+  O  O5  1  0.56804615  0.72929078  0.49437019  1
+  Dy  Dy6  1  0.75604677  0.83129036  0.15632050  1
+  O  O7  1  0.06902114  0.58381343  0.36285445  1
+  O  O8  1  0.86741203  0.34947768  0.69244981  1
+  Cu  Cu9  1  0.24525709  0.90713954  0.92756808  1
+  O  O10  1  0.37904534  0.96272743  0.15958765  1
+  O  O11  1  0.91721594  0.08181407  0.35550052  1
+  Dy  Dy12  1  0.74264050  0.40691087  0.42624831  1
+  O  O13  1  0.45632693  0.24797606  0.86964965  1
+  O  O14  1  0.52861243  0.74758959  0.87052155  1
+  O  O15  1  0.95881778  0.06207938  0.98710054  1
+  Cu  Cu16  1  0.74285001  0.40850109  0.92718190  1
+  O  O17  1  0.61820465  0.47173661  0.16045053  1
+  Sm  Sm18  1  0.73117417  0.98267186  0.69769716  1
+  O  O19  1  0.41538951  0.23120259  0.48998314  1

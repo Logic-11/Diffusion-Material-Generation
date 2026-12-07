@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_Li3Ir
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.26594428
+_cell_length_b   4.26381825
+_cell_length_c   4.25002481
+_cell_angle_alpha   59.87228829
+_cell_angle_beta   59.78175029
+_cell_angle_gamma   59.86132917
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li3Ir
+_chemical_formula_sum   'Li3 Ir1'
+_cell_volume   54.46211416
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.49350262  0.17830595  0.73700637  1
+  Li  Li1  1  0.24328624  0.92863774  0.48658159  1
+  Ir  Ir2  1  0.74294859  0.42802060  0.98743063  1
+  Li  Li3  1  0.99276745  0.67783815  0.23834848  1

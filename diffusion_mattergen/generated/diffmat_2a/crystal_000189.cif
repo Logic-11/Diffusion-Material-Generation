@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_BaLaCo3O7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.79217153
+_cell_length_b   5.97267993
+_cell_length_c   5.99527563
+_cell_angle_alpha   90.82819637
+_cell_angle_beta   102.30067509
+_cell_angle_gamma   100.87180240
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BaLaCo3O7
+_chemical_formula_sum   'Ba1 La1 Co3 O7'
+_cell_volume   198.68387503
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Co  Co0  1  0.14602108  0.88338012  0.19758821  1
+  Co  Co1  1  0.17284049  0.73965597  0.72817284  1
+  O  O2  1  0.40064237  0.54539573  0.72390938  1
+  O  O3  1  0.96649909  0.76215649  0.41318673  1
+  Ba  Ba4  1  0.65160304  0.41265753  0.12617414  1
+  O  O5  1  0.39188483  0.06097200  0.76343149  1
+  O  O6  1  0.41981620  0.76156825  0.23566571  1
+  Co  Co7  1  0.22343065  0.26401258  0.57769674  1
+  La  La8  1  0.66946620  0.89289409  0.60036784  1
+  O  O9  1  0.90051174  0.25541189  0.56013495  1
+  O  O10  1  0.25072312  0.19739220  0.27283242  1
+  O  O11  1  0.94336188  0.77465701  0.91860813  1

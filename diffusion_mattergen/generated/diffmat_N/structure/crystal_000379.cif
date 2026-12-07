@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Eu2O3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.80894582
+_cell_length_b   6.56990751
+_cell_length_c   5.91411261
+_cell_angle_alpha   90.10480491
+_cell_angle_beta   89.82061205
+_cell_angle_gamma   89.95805806
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Eu2O3
+_chemical_formula_sum   'Eu4 O6'
+_cell_volume   147.99623499
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Eu  Eu0  1  0.52298337  0.84132314  0.20003237  1
+  Eu  Eu1  1  0.52392936  0.50759202  0.70420581  1
+  Eu  Eu2  1  0.02293134  0.00550377  0.70513868  1
+  O  O3  1  0.02371738  0.34221122  0.60079151  1
+  O  O4  1  0.52380085  0.50684673  0.30666482  1
+  Eu  Eu5  1  0.02450283  0.34035710  0.19977959  1
+  O  O6  1  0.02233256  0.00703948  0.30528432  1
+  O  O7  1  0.52306050  0.84170228  0.60027587  1
+  O  O8  1  0.02321365  0.67518723  0.95338064  1
+  O  O9  1  0.52293605  0.17489368  0.95413005  1

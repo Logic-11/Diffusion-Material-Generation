@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_TaSi
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.68125763
+_cell_length_b   3.67886135
+_cell_length_c   8.77486768
+_cell_angle_alpha   89.94779092
+_cell_angle_beta   89.78524415
+_cell_angle_gamma   120.26969818
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   TaSi
+_chemical_formula_sum   'Ta3 Si3'
+_cell_volume   102.63342368
+_cell_formula_units_Z   3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ta  Ta0  1  0.77570343  0.61867005  0.97709334  1
+  Si  Si1  1  0.77704436  0.61795825  0.47876909  1
+  Ta  Ta2  1  0.44328654  0.94975680  0.64393455  1
+  Si  Si3  1  0.11049282  0.28534374  0.80843282  1
+  Ta  Ta4  1  0.11040397  0.28392458  0.30991971  1
+  Si  Si5  1  0.44294965  0.95290703  0.14336516  1

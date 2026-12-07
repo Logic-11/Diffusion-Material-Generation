@@ -1,0 +1,31 @@
+# generated using pymatgen
+data_SrFeO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.90008259
+_cell_length_b   3.90446514
+_cell_length_c   3.91554944
+_cell_angle_alpha   90.19890770
+_cell_angle_beta   89.96005914
+_cell_angle_gamma   90.00225570
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SrFeO3
+_chemical_formula_sum   'Sr1 Fe1 O3'
+_cell_volume   59.62458125
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.95972174  0.95044255  0.21032938  1
+  Sr  Sr1  1  0.45851606  0.44941422  0.21062018  1
+  Fe  Fe2  1  0.96098715  0.95097572  0.71076608  1
+  O  O3  1  0.45974216  0.95115143  0.70973378  1
+  O  O4  1  0.96051496  0.45080900  0.71034795  1

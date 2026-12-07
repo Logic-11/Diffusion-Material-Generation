@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_YCu3P2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.90575008
+_cell_length_b   6.40306811
+_cell_length_c   7.37274825
+_cell_angle_alpha   91.05210014
+_cell_angle_beta   89.85069236
+_cell_angle_gamma   89.66317886
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   YCu3P2
+_chemical_formula_sum   'Y2 Cu6 P4'
+_cell_volume   184.34851765
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cu  Cu0  1  0.59354645  0.87089044  0.68306065  1
+  P  P1  1  0.59233761  0.09105480  0.40809026  1
+  Y  Y2  1  0.59244382  0.37482172  0.81150556  1
+  Cu  Cu3  1  0.09228470  0.70645744  0.94870746  1
+  Cu  Cu4  1  0.09435406  0.17545083  0.57770842  1
+  Cu  Cu5  1  0.59246266  0.98449033  0.07366124  1
+  P  P6  1  0.09195395  0.60173094  0.61935622  1
+  Cu  Cu7  1  0.09327826  0.82333893  0.34148192  1
+  Cu  Cu8  1  0.59277308  0.52304852  0.44709197  1
+  Y  Y9  1  0.09200093  0.31637341  0.21360418  1
+  P  P10  1  0.59188688  0.62166733  0.13818149  1
+  P  P11  1  0.09307136  0.06999034  0.88735318  1

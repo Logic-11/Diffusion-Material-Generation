@@ -1,0 +1,33 @@
+# generated using pymatgen
+data_Cu2Pb2Se3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.70719040
+_cell_length_b   5.99018009
+_cell_length_c   7.02088832
+_cell_angle_alpha   115.41221535
+_cell_angle_beta   101.46837455
+_cell_angle_gamma   90.63463261
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cu2Pb2Se3
+_chemical_formula_sum   'Cu2 Pb2 Se3'
+_cell_volume   174.20057606
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Pb  Pb0  1  0.46154681  0.42357433  0.00436690  1
+  Cu  Cu1  1  0.60158873  0.08271044  0.32412273  1
+  Se  Se2  1  0.90103108  0.24322651  0.64093441  1
+  Se  Se3  1  0.10204186  0.58209294  0.32345343  1
+  Cu  Cu4  1  0.10101176  0.08615345  0.32379934  1
+  Se  Se5  1  0.30085418  0.92635232  0.00570533  1
+  Pb  Pb6  1  0.74461395  0.74351776  0.64215493  1

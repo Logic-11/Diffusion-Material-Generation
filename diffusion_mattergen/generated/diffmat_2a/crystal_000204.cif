@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_SrAu2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.93708693
+_cell_length_b   5.93952324
+_cell_length_c   5.93024078
+_cell_angle_alpha   59.91269668
+_cell_angle_beta   59.91416392
+_cell_angle_gamma   59.88981438
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SrAu2
+_chemical_formula_sum   'Sr2 Au4'
+_cell_volume   147.55393674
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr  Sr0  1  0.15747888  0.84779310  0.72287613  1
+  Au  Au1  1  0.78305441  0.97234786  0.34772232  1
+  Au  Au2  1  0.78278238  0.47232851  0.34755412  1
+  Sr  Sr3  1  0.40835753  0.09765955  0.97293228  1
+  Au  Au4  1  0.78317744  0.47244555  0.84749037  1
+  Au  Au5  1  0.28238869  0.47303444  0.34754255  1

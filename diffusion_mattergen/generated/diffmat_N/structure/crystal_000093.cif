@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Ba3MoO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.36051827
+_cell_length_b   6.35521051
+_cell_length_c   6.37564281
+_cell_angle_alpha   60.42618624
+_cell_angle_beta   60.38685172
+_cell_angle_gamma   60.19962051
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba3MoO6
+_chemical_formula_sum   'Ba3 Mo1 O6'
+_cell_volume   183.62490030
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba0  1  0.00076586  0.09484897  0.67109680  1
+  Ba  Ba1  1  0.75024825  0.84553385  0.41968700  1
+  O  O2  1  0.03393298  0.56136805  0.70454967  1
+  O  O3  1  0.03624018  0.12897098  0.13286555  1
+  O  O4  1  0.46614036  0.12951984  0.13580774  1
+  O  O5  1  0.46410704  0.12937947  0.70624405  1
+  Ba  Ba6  1  0.49931839  0.59660906  0.16868676  1
+  Mo  Mo7  1  0.25007582  0.34580475  0.91995746  1
+  O  O8  1  0.46513206  0.56134558  0.70641023  1
+  O  O9  1  0.03535497  0.56116068  0.13515715  1

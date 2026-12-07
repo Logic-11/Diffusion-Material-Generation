@@ -1,0 +1,39 @@
+# generated using pymatgen
+data_K4Sn2Se5O2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.74018972
+_cell_length_b   8.16942817
+_cell_length_c   7.45236710
+_cell_angle_alpha   90.86976647
+_cell_angle_beta   97.14346901
+_cell_angle_gamma   97.73789365
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   K4Sn2Se5O2
+_chemical_formula_sum   'K4 Sn2 Se5 O2'
+_cell_volume   403.24792933
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K  K0  1  0.22673669  0.58070612  0.53062361  1
+  Se  Se1  1  0.48459682  0.16868843  0.48644340  1
+  Sn  Sn2  1  0.69541687  0.52979875  0.35272744  1
+  K  K3  1  0.59955096  0.38742787  0.86632466  1
+  O  O4  1  0.17284304  0.36527562  0.81502819  1
+  Sn  Sn5  1  0.15320973  0.48347765  0.03832949  1
+  Se  Se6  1  0.91865307  0.80732858  0.26057786  1
+  O  O7  1  0.43461722  0.55188197  0.16619842  1
+  Se  Se8  1  0.96499896  0.73884994  0.95186484  1
+  Se  Se9  1  0.92126900  0.31324336  0.23113947  1
+  K  K10  1  0.01183668  0.08690047  0.62486172  1
+  K  K11  1  0.45859432  0.90981740  0.12367906  1
+  Se  Se12  1  0.51045394  0.95616388  0.67931485  1

@@ -1,0 +1,37 @@
+# generated using pymatgen
+data_Rb2Hg(AsCl3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.65701991
+_cell_length_b   7.67609597
+_cell_length_c   8.08100788
+_cell_angle_alpha   61.78080176
+_cell_angle_beta   61.85398594
+_cell_angle_gamma   60.36415072
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Rb2Hg(AsCl3)2
+_chemical_formula_sum   'Rb2 Hg1 As2 Cl6'
+_cell_volume   345.77374138
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Hg  Hg0  1  0.88534582  0.05193289  0.18874419  1
+  As  As1  1  0.44272971  0.60912412  0.51233196  1
+  Cl  Cl2  1  0.63571507  0.29823124  0.43013698  1
+  Rb  Rb3  1  0.64149779  0.80850303  0.91958994  1
+  Cl  Cl4  1  0.63561934  0.30015889  0.94150966  1
+  Rb  Rb5  1  0.12843484  0.29444098  0.45801947  1
+  Cl  Cl6  1  0.63843888  0.80039537  0.42586121  1
+  Cl  Cl7  1  0.13250798  0.30512363  0.94772571  1
+  Cl  Cl8  1  0.13417117  0.80994302  0.94219548  1
+  As  As9  1  0.32310292  0.49364373  0.87633109  1
+  Cl  Cl10  1  0.14019226  0.80460215  0.42946762  1

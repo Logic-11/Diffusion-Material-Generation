@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_SmGe3Rh2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.19325712
+_cell_length_b   4.30380016
+_cell_length_c   6.68757511
+_cell_angle_alpha   108.38328803
+_cell_angle_beta   89.43316564
+_cell_angle_gamma   90.02285265
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SmGe3Rh2
+_chemical_formula_sum   'Sm1 Ge3 Rh2'
+_cell_volume   114.52513448
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ge  Ge0  1  0.93732065  0.62829971  0.48126522  1
+  Ge  Ge1  1  0.43780574  0.13939761  0.50244761  1
+  Sm  Sm2  1  0.93821460  0.33511552  0.89435762  1
+  Rh  Rh3  1  0.43755990  0.73609275  0.69634545  1
+  Rh  Rh4  1  0.93895406  0.02931070  0.28382799  1
+  Ge  Ge5  1  0.43847892  0.92363942  0.07125647  1

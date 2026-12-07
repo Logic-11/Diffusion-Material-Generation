@@ -1,0 +1,39 @@
+# generated using pymatgen
+data_CeTi3Cu5Sn4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.13352554
+_cell_length_b   4.17074053
+_cell_length_c   14.02880108
+_cell_angle_alpha   90.01411494
+_cell_angle_beta   90.02910059
+_cell_angle_gamma   89.95436406
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CeTi3Cu5Sn4
+_chemical_formula_sum   'Ce1 Ti3 Cu5 Sn4'
+_cell_volume   241.85448669
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cu  Cu0  1  0.68206036  0.58107787  0.52268600  1
+  Ti  Ti1  1  0.68194914  0.57976633  0.81533885  1
+  Ce  Ce2  1  0.18098667  0.08042268  0.15191245  1
+  Cu  Cu3  1  0.18113156  0.58103532  0.95759356  1
+  Ti  Ti4  1  0.18269402  0.08046924  0.82066441  1
+  Sn  Sn5  1  0.18090244  0.08088636  0.50001705  1
+  Sn  Sn6  1  0.68080533  0.58010966  0.24827689  1
+  Cu  Cu7  1  0.68176419  0.08068618  0.66667712  1
+  Ti  Ti8  1  0.18043953  0.58118832  0.36764938  1
+  Cu  Cu9  1  0.68081743  0.58040750  0.06355874  1
+  Sn  Sn10  1  0.68149519  0.07999982  0.95772064  1
+  Cu  Cu11  1  0.68173248  0.07957917  0.36585048  1
+  Sn  Sn12  1  0.18211427  0.58122253  0.67387909  1

@@ -1,0 +1,37 @@
+# generated using pymatgen
+data_Rb2InCuPdCl6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.38523774
+_cell_length_b   7.51509776
+_cell_length_c   7.47343116
+_cell_angle_alpha   59.54121095
+_cell_angle_beta   60.69931948
+_cell_angle_gamma   59.76010715
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Rb2InCuPdCl6
+_chemical_formula_sum   'Rb2 In1 Cu1 Pd1 Cl6'
+_cell_volume   293.22801172
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb  Rb0  1  0.33309257  0.12130785  0.40245199  1
+  In  In1  1  0.55369043  0.40041468  0.68930805  1
+  Cl  Cl2  1  0.80715573  0.14476766  0.43441811  1
+  Cl  Cl3  1  0.27953506  0.16267742  0.92536795  1
+  Rb  Rb4  1  0.77235901  0.67856503  0.97426140  1
+  Pd  Pd5  1  0.05273279  0.90026867  0.18970451  1
+  Cl  Cl6  1  0.29950374  0.65326411  0.94524860  1
+  Cu  Cu7  1  0.05217922  0.39961511  0.69294697  1
+  Cl  Cl8  1  0.30684420  0.65942091  0.43156672  1
+  Cl  Cl9  1  0.79811054  0.13720454  0.94985795  1
+  Cl  Cl10  1  0.82692784  0.63580817  0.45275018  1

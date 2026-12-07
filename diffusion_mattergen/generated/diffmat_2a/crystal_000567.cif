@@ -1,0 +1,33 @@
+# generated using pymatgen
+data_Ag(PbCl2)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.17217069
+_cell_length_b   4.52814963
+_cell_length_c   11.16145548
+_cell_angle_alpha   90.03796732
+_cell_angle_beta   90.03130303
+_cell_angle_gamma   89.87744655
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ag(PbCl2)2
+_chemical_formula_sum   'Ag1 Pb2 Cl4'
+_cell_volume   210.86403628
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cl  Cl0  1  0.81594074  0.97041750  0.78463346  1
+  Cl  Cl1  1  0.81548285  0.47096589  0.04851148  1
+  Cl  Cl2  1  0.31576544  0.47022042  0.58380091  1
+  Pb  Pb3  1  0.31568164  0.47075576  0.85160446  1
+  Pb  Pb4  1  0.81284410  0.97057587  0.51476568  1
+  Cl  Cl5  1  0.31519076  0.97235119  0.31069669  1
+  Ag  Ag6  1  0.81616998  0.97043765  0.16205606  1

@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_TmCl4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.57736984
+_cell_length_b   7.68630713
+_cell_length_c   7.57379261
+_cell_angle_alpha   59.54973715
+_cell_angle_beta   61.15248543
+_cell_angle_gamma   59.48798536
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   TmCl4
+_chemical_formula_sum   'Tm2 Cl8'
+_cell_volume   312.19100189
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cl  Cl0  1  0.33092409  0.85434306  0.80802214  1
+  Cl  Cl1  1  0.85436589  0.32733542  0.33335555  1
+  Cl  Cl2  1  0.34133473  0.86005765  0.31722668  1
+  Cl  Cl3  1  0.83097750  0.85403216  0.30644262  1
+  Cl  Cl4  1  0.34014782  0.32377809  0.32028878  1
+  Tm  Tm5  1  0.09345981  0.09041311  0.56910211  1
+  Tm  Tm6  1  0.59060788  0.09143711  0.07023176  1
+  Cl  Cl7  1  0.84052420  0.86148512  0.81788296  1
+  Cl  Cl8  1  0.84304124  0.32181790  0.81817341  1
+  Cl  Cl9  1  0.35385543  0.32757530  0.83258504  1

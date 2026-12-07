@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Zr3V7Sn2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.44816833
+_cell_length_b   4.85954078
+_cell_length_c   8.30649060
+_cell_angle_alpha   90.41512358
+_cell_angle_beta   72.05285626
+_cell_angle_gamma   90.46639704
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Zr3V7Sn2
+_chemical_formula_sum   'Zr3 V7 Sn2'
+_cell_volume   209.20875320
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Zr  Zr0  1  0.01368062  0.21529725  0.36103484  1
+  Zr  Zr1  1  0.98771489  0.21871597  0.95224959  1
+  V  V2  1  0.32486323  0.71760398  0.77527714  1
+  Zr  Zr3  1  0.39435136  0.21274970  0.61371702  1
+  V  V4  1  0.70467597  0.71554929  0.43128082  1
+  V  V5  1  0.84261888  0.95424831  0.69483471  1
+  Sn  Sn6  1  0.13841785  0.71604264  0.12586115  1
+  V  V7  1  0.67186010  0.71864063  0.02203644  1
+  V  V8  1  0.46409425  0.21915290  0.94680882  1
+  V  V9  1  0.84005684  0.47735968  0.69471282  1
+  V  V10  1  0.24534534  0.71369427  0.44341317  1
+  Sn  Sn11  1  0.55850637  0.21709615  0.25622901  1

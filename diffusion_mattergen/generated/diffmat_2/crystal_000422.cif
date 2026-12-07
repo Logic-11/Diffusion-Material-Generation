@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_Cs2BaSb
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.43891361
+_cell_length_b   6.45345178
+_cell_length_c   6.42961830
+_cell_angle_alpha   60.38325026
+_cell_angle_beta   60.27092405
+_cell_angle_gamma   60.30785837
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs2BaSb
+_chemical_formula_sum   'Cs2 Ba1 Sb1'
+_cell_volume   190.28902599
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.09757366  0.46202150  0.43751770  1
+  Sb  Sb1  1  0.34727794  0.71259624  0.68742359  1
+  Cs  Cs2  1  0.84772110  0.21282944  0.18835202  1
+  Ba  Ba3  1  0.59857333  0.96289289  0.93881416  1

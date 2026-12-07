@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_YCu2BP2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.83607460
+_cell_length_b   6.54769639
+_cell_length_c   3.87216647
+_cell_angle_alpha   107.34348095
+_cell_angle_beta   90.09675461
+_cell_angle_gamma   107.00663277
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   YCu2BP2
+_chemical_formula_sum   'Y1 Cu2 B1 P2'
+_cell_volume   88.35554516
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Y  Y0  1  0.93641567  0.52908629  0.20346071  1
+  Cu  Cu1  1  0.68724418  0.02786783  0.45303741  1
+  B  B2  1  0.43705028  0.53004485  0.70363235  1
+  P  P3  1  0.30210623  0.25938374  0.56758457  1
+  Cu  Cu4  1  0.18910307  0.03236549  0.95530802  1
+  P  P5  1  0.57193738  0.80083394  0.83756363  1

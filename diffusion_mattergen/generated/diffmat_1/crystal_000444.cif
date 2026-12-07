@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_MnZnRh2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.33164823
+_cell_length_b   4.32775478
+_cell_length_c   4.32966573
+_cell_angle_alpha   60.02151205
+_cell_angle_beta   59.96143208
+_cell_angle_gamma   60.06702546
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   MnZnRh2
+_chemical_formula_sum   'Mn1 Zn1 Rh2'
+_cell_volume   57.41408061
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Zn  Zn0  1  0.77038246  0.92014450  0.99774277  1
+  Mn  Mn1  1  0.27212676  0.41915444  0.49770468  1
+  Rh  Rh2  1  0.01985699  0.16890202  0.24693289  1
+  Rh  Rh3  1  0.52112865  0.66983002  0.74786568  1

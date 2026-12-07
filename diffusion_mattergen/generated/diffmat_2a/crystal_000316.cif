@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_TbH3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.67976585
+_cell_length_b   3.68310006
+_cell_length_c   5.20282497
+_cell_angle_alpha   90.15859321
+_cell_angle_beta   90.83447912
+_cell_angle_gamma   90.00577765
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   TbH3
+_chemical_formula_sum   'Tb2 H6'
+_cell_volume   70.50585560
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Tb  Tb0  1  0.55465192  0.18635516  0.70191455  1
+  H  H1  1  0.05258222  0.18653683  0.45383626  1
+  H  H2  1  0.05342866  0.18627986  0.95429063  1
+  Tb  Tb3  1  0.05401022  0.68604505  0.20309819  1
+  H  H4  1  0.05413064  0.68684107  0.70258719  1
+  H  H5  1  0.55551445  0.68604952  0.95296615  1
+  H  H6  1  0.55554640  0.68462062  0.45172167  1
+  H  H7  1  0.55233610  0.18695804  0.20305637  1

@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_AlNi4Ge
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   2.65668142
+_cell_length_b   2.66718008
+_cell_length_c   10.26552976
+_cell_angle_alpha   90.22369643
+_cell_angle_beta   89.55605108
+_cell_angle_gamma   90.21508260
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   AlNi4Ge
+_chemical_formula_sum   'Al1 Ni4 Ge1'
+_cell_volume   72.73673890
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Al  Al0  1  0.25124252  0.66841364  0.68274325  1
+  Ni  Ni1  1  0.75011867  0.16850999  0.18075912  1
+  Ge  Ge2  1  0.24955483  0.66913968  0.34338748  1
+  Ni  Ni3  1  0.75013441  0.16826488  0.51402897  1
+  Ni  Ni4  1  0.25102475  0.66950351  0.01176818  1
+  Ni  Ni5  1  0.75261194  0.16937728  0.84501356  1

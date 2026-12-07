@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_Hf7C2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.23338116
+_cell_length_b   5.12218192
+_cell_length_c   10.09257376
+_cell_angle_alpha   105.47893200
+_cell_angle_beta   90.04510495
+_cell_angle_gamma   89.91855438
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Hf7C2
+_chemical_formula_sum   'Hf7 C2'
+_cell_volume   161.08983220
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Hf  Hf0  1  0.09579031  0.96278703  0.18380037  1
+  Hf  Hf1  1  0.59716111  0.41401774  0.07519375  1
+  Hf  Hf2  1  0.09626886  0.26907763  0.77070135  1
+  C  C3  1  0.59605235  0.75302529  0.27405009  1
+  Hf  Hf4  1  0.59708995  0.68702847  0.62767553  1
+  Hf  Hf5  1  0.59625781  0.84457010  0.91172749  1
+  Hf  Hf6  1  0.59689099  0.10680176  0.46587983  1
+  Hf  Hf7  1  0.09618632  0.54237831  0.35999960  1
+  C  C8  1  0.09593244  0.60750836  0.97789830  1

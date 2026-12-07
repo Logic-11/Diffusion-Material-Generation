@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_RuO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.51346956
+_cell_length_b   5.88648837
+_cell_length_c   7.10687478
+_cell_angle_alpha   92.61082490
+_cell_angle_beta   87.99593675
+_cell_angle_gamma   89.65004017
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   RuO3
+_chemical_formula_sum   'Ru4 O12'
+_cell_volume   230.26623361
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.66446370  0.22728822  0.44388184  1
+  Ru  Ru1  1  0.49904719  0.28887489  0.70987880  1
+  Ru  Ru2  1  0.25436720  0.65465313  0.12723224  1
+  O  O3  1  0.13906372  0.96598834  0.24331896  1
+  O  O4  1  0.93817687  0.92014480  0.57508695  1
+  Ru  Ru5  1  0.74624628  0.85588968  0.79630530  1
+  O  O6  1  0.52035004  0.82122564  0.00794120  1
+  O  O7  1  0.65949744  0.56459391  0.68655431  1
+  O  O8  1  0.19420631  0.34051666  0.58020270  1
+  O  O9  1  0.35637802  0.39423674  0.95340741  1
+  O  O10  1  0.43679762  0.98062056  0.69151884  1
+  O  O11  1  0.01957689  0.45284364  0.24421668  1
+  O  O12  1  0.01142341  0.73077536  0.92839611  1
+  O  O13  1  0.78323907  0.17503241  0.86067927  1
+  Ru  Ru14  1  0.99411148  0.18424954  0.40637979  1
+  O  O15  1  0.45731443  0.62419850  0.31731173  1

@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Mn4FeSn7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.42369260
+_cell_length_b   6.66927994
+_cell_length_c   7.13969141
+_cell_angle_alpha   101.53733888
+_cell_angle_beta   90.61440982
+_cell_angle_gamma   104.23486221
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Mn4FeSn7
+_chemical_formula_sum   'Mn4 Fe1 Sn7'
+_cell_volume   244.78183881
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Fe  Fe0  1  0.60641938  0.06210338  0.59694368  1
+  Mn  Mn1  1  0.04462089  0.74296427  0.02727579  1
+  Sn  Sn2  1  0.21365245  0.78057617  0.38069975  1
+  Mn  Mn3  1  0.73554957  0.40058228  0.16371572  1
+  Sn  Sn4  1  0.54215759  0.68730843  0.03859787  1
+  Sn  Sn5  1  0.36113876  0.09864224  0.92170012  1
+  Mn  Mn6  1  0.29804480  0.69800669  0.70858383  1
+  Mn  Mn7  1  0.20850328  0.39187053  0.16441675  1
+  Sn  Sn8  1  0.81714958  0.77728969  0.67568833  1
+  Sn  Sn9  1  0.96893215  0.34301063  0.80124247  1
+  Sn  Sn10  1  0.43569177  0.34919170  0.49025464  1
+  Sn  Sn11  1  0.87559003  0.08365565  0.28463882  1

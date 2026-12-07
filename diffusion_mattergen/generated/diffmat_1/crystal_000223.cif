@@ -1,0 +1,41 @@
+# generated using pymatgen
+data_SrBe7O7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.89976635
+_cell_length_b   5.01775995
+_cell_length_c   5.29692220
+_cell_angle_alpha   88.93599971
+_cell_angle_beta   87.98490290
+_cell_angle_gamma   94.48343910
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SrBe7O7
+_chemical_formula_sum   'Sr1 Be7 O7'
+_cell_volume   129.72084412
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr  Sr0  1  0.75746363  0.69821405  0.03996181  1
+  Be  Be1  1  0.40649182  0.14763679  0.04945542  1
+  Be  Be2  1  0.76777297  0.83844078  0.55038506  1
+  Be  Be3  1  0.95893085  0.27530408  0.74659526  1
+  Be  Be4  1  0.26481894  0.82902217  0.76596749  1
+  Be  Be5  1  0.94678944  0.21917950  0.26481271  1
+  O  O6  1  0.27888167  0.82766515  0.09503711  1
+  Be  Be7  1  0.46934989  0.31110281  0.54011095  1
+  O  O8  1  0.76652324  0.20727661  0.01767271  1
+  O  O9  1  0.27129403  0.33000696  0.27308193  1
+  O  O10  1  0.27038234  0.17082967  0.76299959  1
+  Be  Be11  1  0.25020662  0.65137374  0.36018991  1
+  O  O12  1  0.50550067  0.66571832  0.57824373  1
+  O  O13  1  0.77175081  0.15676621  0.51419502  1
+  O  O14  1  0.01459070  0.67808467  0.60668951  1

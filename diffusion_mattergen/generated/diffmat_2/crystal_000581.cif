@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_SmCdCuNi3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.04018237
+_cell_length_b   5.04002697
+_cell_length_c   5.04487957
+_cell_angle_alpha   60.49963809
+_cell_angle_beta   60.70805868
+_cell_angle_gamma   60.58283051
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SmCdCuNi3
+_chemical_formula_sum   'Sm1 Cd1 Cu1 Ni3'
+_cell_volume   91.83902063
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ni  Ni0  1  0.58249366  0.27070236  0.61374938  1
+  Cu  Cu1  1  0.58284670  0.77546376  0.61333424  1
+  Sm  Sm2  1  0.20572895  0.39579809  0.23601505  1
+  Ni  Ni3  1  0.58307844  0.77451181  0.10997231  1
+  Cd  Cd4  1  0.95556575  0.14834043  0.98763639  1
+  Ni  Ni5  1  0.07963055  0.77426457  0.61360037  1

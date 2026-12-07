@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_Rh2NO
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.01759940
+_cell_length_b   3.01394769
+_cell_length_c   4.23265482
+_cell_angle_alpha   89.93525434
+_cell_angle_beta   90.17937154
+_cell_angle_gamma   89.98526148
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Rh2NO
+_chemical_formula_sum   'Rh2 N1 O1'
+_cell_volume   38.49530171
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.57006139  0.28612959  0.03467720  1
+  Rh  Rh1  1  0.06826545  0.78717411  0.03466775  1
+  N  N2  1  0.06999490  0.78728318  0.53461945  1
+  Rh  Rh3  1  0.56834638  0.28811353  0.53470165  1

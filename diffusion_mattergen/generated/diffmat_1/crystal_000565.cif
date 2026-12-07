@@ -1,0 +1,29 @@
+# generated using pymatgen
+data_MgI2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.23449079
+_cell_length_b   4.22044408
+_cell_length_c   7.72666897
+_cell_angle_alpha   89.93446714
+_cell_angle_beta   89.36496133
+_cell_angle_gamma   119.66318741
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   MgI2
+_chemical_formula_sum   'Mg1 I2'
+_cell_volume   119.97947458
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  I  I0  1  0.80504900  0.06420362  0.97373539  1
+  I  I1  1  0.13605344  0.72771037  0.41642040  1
+  Mg  Mg2  1  0.47030452  0.39552385  0.19466418  1

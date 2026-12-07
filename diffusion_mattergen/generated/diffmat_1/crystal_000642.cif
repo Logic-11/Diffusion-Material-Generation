@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_TmTiAlZnIr3CO2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.10457585
+_cell_length_b   3.10563277
+_cell_length_c   14.33827030
+_cell_angle_alpha   89.67275557
+_cell_angle_beta   89.75493749
+_cell_angle_gamma   89.64391232
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   TmTiAlZnIr3CO2
+_chemical_formula_sum   'Tm1 Ti1 Al1 Zn1 Ir3 C1 O2'
+_cell_volume   138.23873840
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.09177368  0.53412831  0.20843251  1
+  O  O1  1  0.59294009  0.03924306  0.48204619  1
+  Ir  Ir2  1  0.09602846  0.53429109  0.57652873  1
+  Ir  Ir3  1  0.09370462  0.53659415  0.38250178  1
+  Ti  Ti4  1  0.59197354  0.03347469  0.25382054  1
+  C  C5  1  0.09725410  0.53135890  0.73112822  1
+  Tm  Tm6  1  0.59712404  0.03233069  0.72180665  1
+  Ir  Ir7  1  0.59268898  0.02919716  0.96679646  1
+  Al  Al8  1  0.09297114  0.52967507  0.87825608  1
+  Zn  Zn9  1  0.09089769  0.52972978  0.07083397  1

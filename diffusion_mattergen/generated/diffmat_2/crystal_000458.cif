@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Ba2Sr2BPd(OF4)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.07739419
+_cell_length_b   6.80482502
+_cell_length_c   8.41434906
+_cell_angle_alpha   85.99105322
+_cell_angle_beta   92.49975623
+_cell_angle_gamma   109.83661722
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba2Sr2BPd(OF4)2
+_chemical_formula_sum   'Ba2 Sr2 B1 Pd1 O2 F8'
+_cell_volume   272.74159827
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr  Sr0  1  0.27019238  0.26162997  0.10695557  1
+  Pd  Pd1  1  0.97451979  0.51207519  0.59934056  1
+  Sr  Sr2  1  0.28259170  0.20306936  0.63883835  1
+  Ba  Ba3  1  0.55839401  0.83009112  0.89370590  1
+  B  B4  1  0.96973848  0.58719534  0.20588076  1
+  F  F5  1  0.75236070  0.56469703  0.07536430  1
+  O  O6  1  0.23731622  0.62772977  0.16675726  1
+  F  F7  1  0.19193634  0.10668502  0.36677831  1
+  F  F8  1  0.16252135  0.44085133  0.82631135  1
+  F  F9  1  0.65006018  0.57971370  0.66279429  1
+  Ba  Ba10  1  0.61230671  0.86949205  0.38582408  1
+  F  F11  1  0.25507066  0.82136947  0.62110597  1
+  F  F12  1  0.76197374  0.16337536  0.61757332  1
+  O  O13  1  0.86339766  0.56155372  0.35562804  1
+  F  F14  1  0.15464652  0.01404370  0.89884931  1
+  F  F15  1  0.70564705  0.10662579  0.12165859  1

@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_GdSn3H8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.69800651
+_cell_length_b   6.04635497
+_cell_length_c   7.04341039
+_cell_angle_alpha   88.81939118
+_cell_angle_beta   89.97415623
+_cell_angle_gamma   89.62044781
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   GdSn3H8
+_chemical_formula_sum   'Gd1 Sn3 H8'
+_cell_volume   157.44995828
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sn  Sn0  1  0.70258242  0.88893825  0.30324176  1
+  Sn  Sn1  1  0.20089597  0.88840550  0.80718935  1
+  H  H2  1  0.19978179  0.26766229  0.78789848  1
+  H  H3  1  0.19966280  0.66985112  0.55797851  1
+  Gd  Gd4  1  0.20041473  0.39008811  0.09969901  1
+  H  H5  1  0.69963902  0.99457371  0.65303117  1
+  Sn  Sn6  1  0.70112687  0.38273954  0.62007254  1
+  H  H7  1  0.70137125  0.50136119  0.26572761  1
+  H  H8  1  0.19928043  0.76607716  0.15415421  1
+  H  H9  1  0.70014542  0.55675727  0.90155572  1
+  H  H10  1  0.70118433  0.13642412  0.06725757  1
+  H  H11  1  0.20077811  0.16073896  0.35982764  1

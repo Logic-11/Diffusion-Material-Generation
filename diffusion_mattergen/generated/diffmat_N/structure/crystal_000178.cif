@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_GdGa7Ni2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.90198012
+_cell_length_b   6.75856467
+_cell_length_c   5.58875809
+_cell_angle_alpha   115.20406395
+_cell_angle_beta   102.37225632
+_cell_angle_gamma   90.16322399
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   GdGa7Ni2
+_chemical_formula_sum   'Gd1 Ga7 Ni2'
+_cell_volume   162.70920885
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ga  Ga0  1  0.85547811  0.85625428  0.52670807  1
+  Ga  Ga1  1  0.33542866  0.57533097  0.51977414  1
+  Ga  Ga2  1  0.12759638  0.26289800  0.63675791  1
+  Ga  Ga3  1  0.19808543  0.10899901  0.03704545  1
+  Ni  Ni4  1  0.38152412  0.95385307  0.62029201  1
+  Ni  Ni5  1  0.87847871  0.56270885  0.67504191  1
+  Gd  Gd6  1  0.72421288  0.39918751  0.07038479  1
+  Ga  Ga7  1  0.23293976  0.72190291  0.11603010  1
+  Ga  Ga8  1  0.59672588  0.19920278  0.46413168  1
+  Ga  Ga9  1  0.70434749  0.88073868  0.99217552  1

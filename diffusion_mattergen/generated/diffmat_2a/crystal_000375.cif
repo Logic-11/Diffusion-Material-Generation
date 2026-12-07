@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_RbCa3PdBr3ClF3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.28076339
+_cell_length_b   9.22269548
+_cell_length_c   7.65538028
+_cell_angle_alpha   91.22495701
+_cell_angle_beta   90.55883493
+_cell_angle_gamma   90.46906297
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   RbCa3PdBr3ClF3
+_chemical_formula_sum   'Rb1 Ca3 Pd1 Br3 Cl1 F3'
+_cell_volume   302.14167238
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca  Ca0  1  0.92380005  0.25361085  0.10236468  1
+  Br  Br1  1  0.92432058  0.78602755  0.37777224  1
+  Br  Br2  1  0.92450249  0.77104127  0.83347356  1
+  Ca  Ca3  1  0.92254937  0.44637042  0.60657626  1
+  Ca  Ca4  1  0.42495319  0.76773328  0.10422391  1
+  Br  Br5  1  0.42263597  0.46034631  0.11206824  1
+  Cl  Cl6  1  0.42464092  0.06552393  0.09990786  1
+  Pd  Pd7  1  0.42372340  0.73263669  0.60305786  1
+  F  F8  1  0.92333180  0.26260340  0.40825841  1
+  F  F9  1  0.92432100  0.26397201  0.79891145  1
+  F  F10  1  0.42251566  0.48847044  0.60605514  1
+  Rb  Rb11  1  0.42715171  0.12045716  0.60320699  1

@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_GdHoNi3B5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.49255336
+_cell_length_b   5.51069953
+_cell_length_c   5.99897991
+_cell_angle_alpha   97.07630171
+_cell_angle_beta   90.18783608
+_cell_angle_gamma   89.99313686
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   GdHoNi3B5
+_chemical_formula_sum   'Gd1 Ho1 Ni3 B5'
+_cell_volume   114.57876680
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ho  Ho0  1  0.22356588  0.93135065  0.22205737  1
+  Gd  Gd1  1  0.22302619  0.36850548  0.77541053  1
+  Ni  Ni2  1  0.72314292  0.64229721  0.50335705  1
+  B  B3  1  0.72293377  0.72821754  0.89664412  1
+  Ni  Ni4  1  0.22351038  0.86900967  0.73329061  1
+  B  B5  1  0.22441852  0.43894276  0.33962932  1
+  B  B6  1  0.72247827  0.02825002  0.58230215  1
+  B  B7  1  0.72317135  0.03972955  0.89284748  1
+  Ni  Ni8  1  0.72380465  0.41382682  0.12610528  1
+  B  B9  1  0.72306824  0.27412897  0.42197028  1

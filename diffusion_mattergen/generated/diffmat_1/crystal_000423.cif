@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Li5TaO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.15821757
+_cell_length_b   5.18987936
+_cell_length_c   5.19362239
+_cell_angle_alpha   120.15595853
+_cell_angle_beta   99.74856902
+_cell_angle_gamma   70.55292610
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li5TaO6
+_chemical_formula_sum   'Li5 Ta1 O6'
+_cell_volume   113.36011160
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.78930485  0.44654340  0.31189939  1
+  O  O1  1  0.31214419  0.60395855  0.62622947  1
+  Li  Li2  1  0.55119908  0.17238092  0.29278770  1
+  Li  Li3  1  0.05121548  0.34107926  0.62582785  1
+  Li  Li4  1  0.05131257  0.65741551  0.26936188  1
+  O  O5  1  0.30993941  0.23372166  0.94214278  1
+  Li  Li6  1  0.05061091  0.01998281  0.98237425  1
+  O  O7  1  0.78705835  0.07660649  0.62679148  1
+  O  O8  1  0.30876493  0.91817439  0.31222156  1
+  Li  Li9  1  0.54810375  0.50682634  0.96195900  1
+  O  O10  1  0.79076898  0.76210898  0.94212353  1
+  Ta  Ta11  1  0.55099237  0.83985800  0.62742317  1

@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_SrCa3Mg2(SiO4)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.59911522
+_cell_length_b   7.11285378
+_cell_length_c   5.91052470
+_cell_angle_alpha   88.51906184
+_cell_angle_beta   88.69052493
+_cell_angle_gamma   89.19873734
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SrCa3Mg2(SiO4)2
+_chemical_formula_sum   'Sr1 Ca3 Mg2 Si2 O8'
+_cell_volume   235.22950636
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca  Ca0  1  0.13148092  0.38280782  0.76396996  1
+  Si  Si1  1  0.11734998  0.13450223  0.28285620  1
+  O  O2  1  0.20511048  0.11228170  0.00329920  1
+  Si  Si3  1  0.62147617  0.63220018  0.91647536  1
+  Mg  Mg4  1  0.62072510  0.38920206  0.41844791  1
+  O  O5  1  0.70222533  0.60462177  0.19504851  1
+  Sr  Sr6  1  0.63228631  0.88467646  0.43705654  1
+  O  O7  1  0.17417881  0.93079293  0.43894932  1
+  Ca  Ca8  1  0.63065577  0.13958225  0.94839120  1
+  Ca  Ca9  1  0.12955688  0.62996334  0.25157177  1
+  O  O10  1  0.70384735  0.43535656  0.75679171  1
+  O  O11  1  0.31239238  0.65677166  0.89947051  1
+  Mg  Mg12  1  0.12016194  0.88612676  0.78790122  1
+  O  O13  1  0.75550723  0.83961314  0.82287306  1
+  O  O14  1  0.81308186  0.16820587  0.29184651  1
+  O  O15  1  0.25549307  0.33098382  0.39781269  1

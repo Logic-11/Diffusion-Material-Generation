@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_RbAgRuF7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.14106231
+_cell_length_b   6.14427746
+_cell_length_c   6.14955525
+_cell_angle_alpha   60.10712855
+_cell_angle_beta   59.91396971
+_cell_angle_gamma   60.07716495
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   RbAgRuF7
+_chemical_formula_sum   'Rb1 Ag1 Ru1 F7'
+_cell_volume   164.19597653
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  F  F0  1  0.48682797  0.28824276  0.85246772  1
+  F  F1  1  0.01002734  0.26541302  0.37601164  1
+  F  F2  1  0.00942667  0.81093645  0.83162963  1
+  F  F3  1  0.46318278  0.81006300  0.83066952  1
+  F  F4  1  0.46361348  0.26504219  0.37589052  1
+  F  F5  1  0.46391404  0.81110990  0.37579197  1
+  Rb  Rb6  1  0.98717558  0.78695649  0.35319808  1
+  F  F7  1  0.00966804  0.26477778  0.83059072  1
+  Ru  Ru8  1  0.23675239  0.03845560  0.60270870  1
+  Ag  Ag9  1  0.73804432  0.53842306  0.10310944  1

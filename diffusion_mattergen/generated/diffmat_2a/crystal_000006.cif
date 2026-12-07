@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_Li2BeH6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.39188725
+_cell_length_b   4.51745376
+_cell_length_c   4.95274217
+_cell_angle_alpha   67.16653103
+_cell_angle_beta   70.47110074
+_cell_angle_gamma   63.58733045
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li2BeH6
+_chemical_formula_sum   'Li2 Be1 H6'
+_cell_volume   79.53853012
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Be  Be0  1  0.59134358  0.25931856  0.07914125  1
+  Li  Li1  1  0.90335274  0.43123499  0.39932474  1
+  H  H2  1  0.28418261  0.25734001  0.04350282  1
+  H  H3  1  0.14117597  0.95032966  0.61075836  1
+  H  H4  1  0.72034347  0.48439577  0.81807292  1
+  Li  Li5  1  0.30685705  0.87753135  0.96215779  1
+  H  H6  1  0.19806428  0.75708359  0.59435344  1
+  H  H7  1  0.82796800  0.91829491  0.17212200  1
+  H  H8  1  0.47985271  0.43635276  0.29713291  1

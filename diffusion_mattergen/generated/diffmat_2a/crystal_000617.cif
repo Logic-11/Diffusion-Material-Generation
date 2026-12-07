@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_PbS
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.28533028
+_cell_length_b   4.28426242
+_cell_length_c   7.37449864
+_cell_angle_alpha   73.00922674
+_cell_angle_beta   72.89149159
+_cell_angle_gamma   59.77641787
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   PbS
+_chemical_formula_sum   'Pb2 S2'
+_cell_volume   110.09491053
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Pb  Pb0  1  0.58910906  0.74073219  0.64002848  1
+  Pb  Pb1  1  0.08948634  0.24107520  0.14051305  1
+  S  S2  1  0.33981150  0.49079055  0.38893867  1
+  S  S3  1  0.83995587  0.99137092  0.88879919  1

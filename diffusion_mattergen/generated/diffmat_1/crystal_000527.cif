@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Bi3Te4Pb2S
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.47785667
+_cell_length_b   4.47121394
+_cell_length_c   18.59476748
+_cell_angle_alpha   83.04468312
+_cell_angle_beta   83.04884803
+_cell_angle_gamma   59.97419231
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Bi3Te4Pb2S
+_chemical_formula_sum   'Bi3 Te4 Pb2 S1'
+_cell_volume   319.16847773
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Bi  Bi0  1  0.90565711  0.61770034  0.60029626  1
+  Te  Te1  1  0.80777520  0.51658553  0.89857250  1
+  S  S2  1  0.00310475  0.71086037  0.31046909  1
+  Bi  Bi3  1  0.30921274  0.01819394  0.39219052  1
+  Te  Te4  1  0.40321854  0.11121485  0.11325552  1
+  Pb  Pb5  1  0.70231181  0.40905595  0.21723285  1
+  Bi  Bi6  1  0.50464439  0.21517013  0.80561715  1
+  Te  Te7  1  0.60879397  0.31874156  0.49511459  1
+  Pb  Pb8  1  0.10518034  0.81165200  0.00976703  1
+  Te  Te9  1  0.20674103  0.91716093  0.69902724  1

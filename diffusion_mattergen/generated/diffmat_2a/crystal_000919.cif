@@ -1,0 +1,41 @@
+# generated using pymatgen
+data_Ba3Fe5O7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.74705164
+_cell_length_b   7.97881502
+_cell_length_c   8.21053836
+_cell_angle_alpha   90.32209133
+_cell_angle_beta   90.25559620
+_cell_angle_gamma   90.08379760
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba3Fe5O7
+_chemical_formula_sum   'Ba3 Fe5 O7'
+_cell_volume   245.46413475
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.95432401  0.64590245  0.51948327  1
+  O  O1  1  0.45297396  0.00120600  0.46122569  1
+  Fe  Fe2  1  0.95071721  0.02921276  0.30641720  1
+  Fe  Fe3  1  0.45132613  0.75056422  0.46262169  1
+  Fe  Fe4  1  0.95380050  0.54853678  0.26250273  1
+  Ba  Ba5  1  0.45381096  0.28623590  0.03194082  1
+  Fe  Fe6  1  0.45220020  0.79527694  0.05327719  1
+  O  O7  1  0.95265174  0.31200057  0.78493023  1
+  O  O8  1  0.45308086  0.60502666  0.21561216  1
+  Fe  Fe9  1  0.95204520  0.56975669  0.77685338  1
+  O  O10  1  0.95205295  0.28947085  0.27218959  1
+  Ba  Ba11  1  0.45233917  0.33639523  0.52408946  1
+  O  O12  1  0.45308366  0.69500881  0.82699686  1
+  Ba  Ba13  1  0.95263684  0.96383905  0.72892219  1
+  O  O14  1  0.95002258  0.91513616  0.07642715  1

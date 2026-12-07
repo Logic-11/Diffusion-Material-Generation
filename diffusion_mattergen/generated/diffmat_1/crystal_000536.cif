@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Er5Ge6Ru5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.05030924
+_cell_length_b   4.00743839
+_cell_length_c   18.78139578
+_cell_angle_alpha   90.15919467
+_cell_angle_beta   90.07348296
+_cell_angle_gamma   90.03464140
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Er5Ge6Ru5
+_chemical_formula_sum   'Er5 Ge6 Ru5'
+_cell_volume   304.84620084
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ge  Ge0  1  0.90657872  0.55204964  0.43056777  1
+  Ge  Ge1  1  0.40657067  0.05019919  0.67596662  1
+  Ge  Ge2  1  0.40870836  0.05302841  0.43441591  1
+  Er  Er3  1  0.90988696  0.04924527  0.99761510  1
+  Er  Er4  1  0.90728873  0.04996175  0.55515355  1
+  Er  Er5  1  0.90790451  0.05183428  0.29181305  1
+  Er  Er6  1  0.90657794  0.04939875  0.77957451  1
+  Ru  Ru7  1  0.40811357  0.05076729  0.13505474  1
+  Ru  Ru8  1  0.40790415  0.55020994  0.01715302  1
+  Ge  Ge9  1  0.40719435  0.55226910  0.22938608  1
+  Ru  Ru10  1  0.40782183  0.55219889  0.35580751  1
+  Ge  Ge11  1  0.90270472  0.54970700  0.88680714  1
+  Er  Er12  1  0.90754485  0.55025125  0.12837033  1
+  Ru  Ru13  1  0.40776101  0.04680097  0.89403969  1
+  Ge  Ge14  1  0.40794924  0.55311561  0.57988048  1
+  Ru  Ru15  1  0.40345713  0.54904348  0.78115559  1

@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_Mg7Tl
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.24853380
+_cell_length_b   6.36994677
+_cell_length_c   6.38022127
+_cell_angle_alpha   119.85790481
+_cell_angle_beta   89.72371510
+_cell_angle_gamma   89.76663282
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Mg7Tl
+_chemical_formula_sum   'Mg7 Tl1'
+_cell_volume   184.98780024
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mg  Mg0  1  0.08897892  0.91062742  0.82260418  1
+  Mg  Mg1  1  0.58868665  0.24248351  0.49082673  1
+  Mg  Mg2  1  0.08896597  0.41024777  0.32258555  1
+  Tl  Tl3  1  0.58827049  0.74289572  0.99013740  1
+  Mg  Mg4  1  0.58818758  0.24231099  0.99064565  1
+  Mg  Mg5  1  0.08852740  0.40536290  0.82141447  1
+  Mg  Mg6  1  0.08909944  0.91101491  0.32725739  1
+  Mg  Mg7  1  0.58823848  0.74240208  0.49050191  1

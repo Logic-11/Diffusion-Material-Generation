@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_BaSrYbReO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.89775968
+_cell_length_b   5.90678595
+_cell_length_c   5.90044343
+_cell_angle_alpha   60.07100263
+_cell_angle_beta   60.05356086
+_cell_angle_gamma   60.09605879
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BaSrYbReO6
+_chemical_formula_sum   'Ba1 Sr1 Yb1 Re1 O6'
+_cell_volume   145.58982414
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr  Sr0  1  0.38602015  0.98111355  0.40767050  1
+  Ba  Ba1  1  0.88552946  0.48060533  0.90894359  1
+  Re  Re2  1  0.13568442  0.73107910  0.15838470  1
+  O  O3  1  0.36675048  0.49959156  0.38937333  1
+  Yb  Yb4  1  0.63613307  0.23086347  0.65711987  1
+  O  O5  1  0.90404296  0.49985871  0.39040330  1
+  O  O6  1  0.90340275  0.96171343  0.38993394  1
+  O  O7  1  0.36780846  0.96210390  0.92691165  1
+  O  O8  1  0.36764881  0.49886429  0.92523044  1
+  O  O9  1  0.90332049  0.96291661  0.92580354  1

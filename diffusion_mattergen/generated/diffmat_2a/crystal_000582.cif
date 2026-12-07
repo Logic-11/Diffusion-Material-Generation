@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_SmDyIr2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.90262667
+_cell_length_b   4.90947216
+_cell_length_c   4.90991289
+_cell_angle_alpha   60.01042048
+_cell_angle_beta   60.03216580
+_cell_angle_gamma   60.05623790
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SmDyIr2
+_chemical_formula_sum   'Sm1 Dy1 Ir2'
+_cell_volume   83.62698619
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ir  Ir0  1  0.86538154  0.41731253  0.36070812  1
+  Ir  Ir1  1  0.36474794  0.91817003  0.86054420  1
+  Sm  Sm2  1  0.61566573  0.16640691  0.11069643  1
+  Dy  Dy3  1  0.11540532  0.66653943  0.61100376  1

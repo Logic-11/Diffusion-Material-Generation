@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Ba2EuCr2O7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.71965711
+_cell_length_b   5.73036188
+_cell_length_c   7.73685198
+_cell_angle_alpha   110.88239069
+_cell_angle_beta   69.01660058
+_cell_angle_gamma   117.11752443
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba2EuCr2O7
+_chemical_formula_sum   'Ba2 Eu1 Cr2 O7'
+_cell_volume   204.96237999
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Eu  Eu0  1  0.55770391  0.91737896  0.66068602  1
+  O  O1  1  0.46597955  0.48213142  0.36752042  1
+  Cr  Cr2  1  0.19187164  0.28389975  0.83340949  1
+  Cr  Cr3  1  0.33918926  0.13473991  0.27957582  1
+  Ba  Ba4  1  0.95468134  0.51983023  0.42673436  1
+  O  O5  1  0.07690168  0.40112624  0.05335741  1
+  Ba  Ba6  1  0.75050861  0.72456366  0.05576148  1
+  O  O7  1  0.03685992  0.95007122  0.74931443  1
+  O  O8  1  0.47556537  0.99981374  0.36078706  1
+  O  O9  1  0.52414316  0.44057256  0.74754286  1
+  O  O10  1  0.98973280  0.00364077  0.36501598  1
+  O  O11  1  0.42356446  0.05246004  0.03017467  1

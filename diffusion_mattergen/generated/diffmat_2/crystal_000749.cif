@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_Na(PrI3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.02119652
+_cell_length_b   8.69642471
+_cell_length_c   7.96939781
+_cell_angle_alpha   62.63942359
+_cell_angle_beta   60.23216666
+_cell_angle_gamma   62.62540144
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na(PrI3)2
+_chemical_formula_sum   'Na1 Pr2 I6'
+_cell_volume   408.77214427
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Pr  Pr0  1  0.93512553  0.64304274  0.15862161  1
+  Pr  Pr1  1  0.11705284  0.10300036  0.34026024  1
+  I  I2  1  0.85398817  0.87694752  0.75253791  1
+  I  I3  1  0.71296740  0.37593663  0.25098363  1
+  Na  Na4  1  0.43802318  0.13436326  0.66129130  1
+  I  I5  1  0.19339469  0.87373579  0.07997654  1
+  I  I6  1  0.02797823  0.37962699  0.55672032  1
+  I  I7  1  0.32952419  0.37978691  0.93464780  1
+  I  I8  1  0.52799690  0.87353653  0.41495109  1

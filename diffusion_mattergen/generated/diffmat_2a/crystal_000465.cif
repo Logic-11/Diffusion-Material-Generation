@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Rb2AgI2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.70959286
+_cell_length_b   7.39252864
+_cell_length_c   9.16861505
+_cell_angle_alpha   113.74927569
+_cell_angle_beta   114.62382367
+_cell_angle_gamma   90.24472353
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Rb2AgI2
+_chemical_formula_sum   'Rb4 Ag2 I4'
+_cell_volume   425.40487721
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  I  I0  1  0.77673143  0.53727287  0.00378908  1
+  Rb  Rb1  1  0.86322135  0.00903532  0.94531745  1
+  Ag  Ag2  1  0.69001335  0.89674932  0.22514218  1
+  Rb  Rb3  1  0.23777087  0.50887692  0.94590181  1
+  I  I4  1  0.59411955  0.75486034  0.44389969  1
+  I  I5  1  0.00373477  0.25552002  0.44435430  1
+  Rb  Rb6  1  0.13654137  0.78396267  0.50202811  1
+  Ag  Ag7  1  0.68959767  0.39581579  0.22478288  1
+  Rb  Rb8  1  0.51961797  0.28456748  0.50257236  1
+  I  I9  1  0.38116232  0.03663621  0.00379066  1

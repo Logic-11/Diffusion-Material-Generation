@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_Ho2InCu3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.46084378
+_cell_length_b   4.39726678
+_cell_length_c   7.79713345
+_cell_angle_alpha   90.06618693
+_cell_angle_beta   89.91783624
+_cell_angle_gamma   90.20380858
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ho2InCu3
+_chemical_formula_sum   'Ho2 In1 Cu3'
+_cell_volume   118.65780121
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cu  Cu0  1  0.06957395  0.05004977  0.44190919  1
+  Ho  Ho1  1  0.57243955  0.05137694  0.14096500  1
+  Cu  Cu2  1  0.07022794  0.55094922  0.27502036  1
+  Ho  Ho3  1  0.56934905  0.55062407  0.57789844  1
+  In  In4  1  0.06830033  0.05108002  0.78476423  1
+  Cu  Cu5  1  0.07004805  0.55048567  0.95364708  1

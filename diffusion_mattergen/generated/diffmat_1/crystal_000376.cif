@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_Dy2CuSi3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.04587466
+_cell_length_b   4.04459172
+_cell_length_c   7.81150035
+_cell_angle_alpha   89.92767369
+_cell_angle_beta   90.02391153
+_cell_angle_gamma   120.04380522
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Dy2CuSi3
+_chemical_formula_sum   'Dy2 Cu1 Si3'
+_cell_volume   110.65217881
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cu  Cu0  1  0.08226791  0.13895801  0.81100500  1
+  Dy  Dy1  1  0.41571212  0.80586946  0.06024939  1
+  Si  Si2  1  0.74870265  0.47259173  0.31098786  1
+  Dy  Dy3  1  0.41594118  0.80541372  0.56420588  1
+  Si  Si4  1  0.74903435  0.47207168  0.81202656  1
+  Si  Si5  1  0.08206156  0.13882433  0.31397966  1

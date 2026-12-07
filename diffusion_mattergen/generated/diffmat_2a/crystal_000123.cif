@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_GdCdI4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.35024416
+_cell_length_b   4.36259404
+_cell_length_c   15.03121990
+_cell_angle_alpha   89.21519032
+_cell_angle_beta   89.85581307
+_cell_angle_gamma   119.23352871
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   GdCdI4
+_chemical_formula_sum   'Gd1 Cd1 I4'
+_cell_volume   248.89781955
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  I  I0  1  0.22498044  0.14906211  0.31253698  1
+  Cd  Cd1  1  0.56203437  0.82120574  0.69313115  1
+  Gd  Gd2  1  0.89312875  0.48334935  0.19303155  1
+  I  I3  1  0.89727485  0.48992148  0.57776564  1
+  I  I4  1  0.22846499  0.15369079  0.80527955  1
+  I  I5  1  0.56031477  0.81914288  0.07062460  1

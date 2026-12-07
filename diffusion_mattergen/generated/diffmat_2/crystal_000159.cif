@@ -1,0 +1,39 @@
+# generated using pymatgen
+data_Lu(AlNi2)4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.78207084
+_cell_length_b   6.33439514
+_cell_length_c   6.36501185
+_cell_angle_alpha   82.01191399
+_cell_angle_beta   68.30181436
+_cell_angle_gamma   68.01894071
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Lu(AlNi2)4
+_chemical_formula_sum   'Lu1 Al4 Ni8'
+_cell_volume   166.12204518
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ni  Ni0  1  0.83673197  0.04885692  0.91531819  1
+  Ni  Ni1  1  0.33876735  0.54851079  0.41585767  1
+  Lu  Lu2  1  0.84184521  0.04935220  0.41261899  1
+  Ni  Ni3  1  0.83939248  0.54848677  0.41596326  1
+  Ni  Ni4  1  0.34406281  0.04852254  0.91604161  1
+  Ni  Ni5  1  0.19561772  0.69643331  0.05608254  1
+  Al  Al6  1  0.48756987  0.40581658  0.76078796  1
+  Ni  Ni7  1  0.33918750  0.83114183  0.63493067  1
+  Al  Al8  1  0.84371138  0.69295567  0.76126385  1
+  Ni  Ni9  1  0.12181903  0.26559880  0.63377243  1
+  Al  Al10  1  0.56751323  0.81405681  0.19674198  1
+  Al  Al11  1  0.33257332  0.28571004  0.19476023  1
+  Ni  Ni12  1  0.84524566  0.39997777  0.05686536  1

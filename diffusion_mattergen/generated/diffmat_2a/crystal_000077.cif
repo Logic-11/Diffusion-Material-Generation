@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_K3FeF6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.31502835
+_cell_length_b   6.32581905
+_cell_length_c   6.32457701
+_cell_angle_alpha   59.97617831
+_cell_angle_beta   59.93473836
+_cell_angle_gamma   59.91255353
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   K3FeF6
+_chemical_formula_sum   'K3 Fe1 F6'
+_cell_volume   178.41373133
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K  K0  1  0.18535449  0.79945391  0.62878746  1
+  Fe  Fe1  1  0.68557775  0.29967323  0.12849769  1
+  F  F2  1  0.90771031  0.07765437  0.35057175  1
+  K  K3  1  0.43547606  0.04943668  0.87866282  1
+  F  F4  1  0.90722972  0.07832793  0.90704656  1
+  F  F5  1  0.46361721  0.52169293  0.35039985  1
+  F  F6  1  0.46374562  0.52161020  0.90656036  1
+  F  F7  1  0.90777951  0.52108335  0.90624058  1
+  F  F8  1  0.46349302  0.07820023  0.35058013  1
+  K  K9  1  0.93568242  0.54917043  0.37908432  1

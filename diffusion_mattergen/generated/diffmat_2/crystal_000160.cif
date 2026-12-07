@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_LiBi2Te5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.32046990
+_cell_length_b   6.31456280
+_cell_length_c   6.36556178
+_cell_angle_alpha   89.69071728
+_cell_angle_beta   89.78793112
+_cell_angle_gamma   89.43925943
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiBi2Te5
+_chemical_formula_sum   'Li1 Bi2 Te5'
+_cell_volume   254.03840297
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Te  Te0  1  0.12853229  0.54610986  0.17750664  1
+  Te  Te1  1  0.12960313  0.54811209  0.67860126  1
+  Te  Te2  1  0.62935787  0.54704690  0.17457078  1
+  Te  Te3  1  0.12852001  0.04671490  0.17830186  1
+  Li  Li4  1  0.62784052  0.04696745  0.17793798  1
+  Bi  Bi5  1  0.12794302  0.04761061  0.67895800  1
+  Te  Te6  1  0.62836826  0.04978043  0.67712396  1
+  Bi  Bi7  1  0.62909800  0.54596847  0.67876977  1

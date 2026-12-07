@@ -1,0 +1,31 @@
+# generated using pymatgen
+data_FeGePd2Rh
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.04766491
+_cell_length_b   5.04910110
+_cell_length_c   5.05032462
+_cell_angle_alpha   50.99872953
+_cell_angle_beta   50.95642031
+_cell_angle_gamma   50.92738646
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   FeGePd2Rh
+_chemical_formula_sum   'Fe1 Ge1 Pd2 Rh1'
+_cell_volume   71.61850666
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Fe  Fe0  1  0.64076626  0.22058029  0.48185384  1
+  Pd  Pd1  1  0.84165692  0.42469823  0.68683225  1
+  Rh  Rh2  1  0.43524674  0.01681686  0.28026706  1
+  Ge  Ge3  1  0.04012745  0.62157655  0.88344830  1
+  Pd  Pd4  1  0.23626052  0.81568241  0.07887074  1

@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_GdHo7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.59245687
+_cell_length_b   7.16310399
+_cell_length_c   7.16276203
+_cell_angle_alpha   120.00063574
+_cell_angle_beta   90.04360816
+_cell_angle_gamma   89.94694918
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   GdHo7
+_chemical_formula_sum   'Gd1 Ho7'
+_cell_volume   248.49179872
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ho  Ho0  1  0.93326998  0.45249233  0.17878003  1
+  Ho  Ho1  1  0.92966175  0.95074582  0.17791776  1
+  Ho  Ho2  1  0.43113491  0.28565994  0.84651238  1
+  Ho  Ho3  1  0.42846960  0.78152156  0.34456670  1
+  Ho  Ho4  1  0.43042979  0.27882305  0.34134763  1
+  Gd  Gd5  1  0.93332320  0.45044041  0.67682385  1
+  Ho  Ho6  1  0.92989641  0.95309210  0.67746669  1
+  Ho  Ho7  1  0.42882112  0.78740674  0.84884578  1

@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_SmRe3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.43363268
+_cell_length_b   5.43519165
+_cell_length_c   7.66651256
+_cell_angle_alpha   89.87998118
+_cell_angle_beta   89.71534132
+_cell_angle_gamma   89.76214091
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SmRe3
+_chemical_formula_sum   'Sm3 Re9'
+_cell_volume   226.40861799
+_cell_formula_units_Z   3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Re  Re0  1  0.94817966  0.13522741  0.89559835  1
+  Re  Re1  1  0.44890258  0.13612933  0.38678545  1
+  Re  Re2  1  0.94741505  0.62654710  0.89695245  1
+  Re  Re3  1  0.44777271  0.62802464  0.38863444  1
+  Sm  Sm4  1  0.94944459  0.88212109  0.50966942  1
+  Re  Re5  1  0.70258659  0.88043153  0.14644541  1
+  Re  Re6  1  0.19512017  0.88122779  0.14688900  1
+  Re  Re7  1  0.19508758  0.38242251  0.63641578  1
+  Sm  Sm8  1  0.44909891  0.38199377  0.02180368  1
+  Re  Re9  1  0.94886565  0.38163069  0.26683363  1
+  Re  Re10  1  0.70284110  0.38091409  0.63538831  1
+  Sm  Sm11  1  0.44820127  0.88242906  0.76714534  1

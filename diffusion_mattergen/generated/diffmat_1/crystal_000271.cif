@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_MgTi3O6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.12375882
+_cell_length_b   5.12721958
+_cell_length_c   5.52558732
+_cell_angle_alpha   117.61131490
+_cell_angle_beta   90.04649590
+_cell_angle_gamma   120.04549877
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   MgTi3O6
+_chemical_formula_sum   'Mg1 Ti3 O6'
+_cell_volume   106.08945944
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ti  Ti0  1  0.11956853  0.57927722  0.17873687  1
+  O  O1  1  0.83284587  0.38149062  0.37916481  1
+  Mg  Mg2  1  0.41556662  0.17026867  0.06412040  1
+  Ti  Ti3  1  0.91915369  0.17563653  0.57470107  1
+  O  O4  1  0.32952547  0.67131573  0.87597281  1
+  O  O5  1  0.00241087  0.06611563  0.87523818  1
+  Ti  Ti6  1  0.62104368  0.58206642  0.68366802  1
+  O  O7  1  0.51686823  0.68888986  0.37900150  1
+  O  O8  1  0.21042749  0.06802821  0.37999919  1
+  O  O9  1  0.72460091  0.39310297  0.87514359  1

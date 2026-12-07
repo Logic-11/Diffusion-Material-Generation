@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Al7Si2Au3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.08514994
+_cell_length_b   4.09588711
+_cell_length_c   11.89783620
+_cell_angle_alpha   89.79131583
+_cell_angle_beta   89.57791555
+_cell_angle_gamma   89.47548412
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Al7Si2Au3
+_chemical_formula_sum   'Al7 Si2 Au3'
+_cell_volume   199.06330334
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Al  Al0  1  0.49487248  0.84258008  0.26329386  1
+  Al  Al1  1  0.49333560  0.84285378  0.59529364  1
+  Au  Au2  1  0.99431318  0.84236383  0.09980614  1
+  Au  Au3  1  0.49479046  0.34306452  0.09831083  1
+  Si  Si4  1  0.49382901  0.34351662  0.42825386  1
+  Al  Al5  1  0.49351901  0.34347868  0.76521921  1
+  Al  Al6  1  0.99338126  0.34293032  0.93340605  1
+  Au  Au7  1  0.99318469  0.84300584  0.42846596  1
+  Al  Al8  1  0.99422795  0.34232906  0.26077652  1
+  Al  Al9  1  0.99323738  0.34293798  0.59492600  1
+  Al  Al10  1  0.49371040  0.84272242  0.93479967  1
+  Si  Si11  1  0.99314308  0.84360701  0.76535285  1

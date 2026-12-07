@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_PrHoMg2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.41606133
+_cell_length_b   5.41681229
+_cell_length_c   5.41670342
+_cell_angle_alpha   59.96088540
+_cell_angle_beta   60.00124192
+_cell_angle_gamma   59.97070875
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   PrHoMg2
+_chemical_formula_sum   'Pr1 Ho1 Mg2'
+_cell_volume   112.31215756
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Pr  Pr0  1  0.07067014  0.62611902  0.33595020  1
+  Mg  Mg1  1  0.32083014  0.87605393  0.58606058  1
+  Ho  Ho2  1  0.57075959  0.12622021  0.83599395  1
+  Mg  Mg3  1  0.82065696  0.37635598  0.08601931  1

@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_Na5As3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.47802561
+_cell_length_b   6.53874475
+_cell_length_c   7.63880363
+_cell_angle_alpha   76.90528952
+_cell_angle_beta   89.78541096
+_cell_angle_gamma   109.66836835
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na5As3
+_chemical_formula_sum   'Na5 As3'
+_cell_volume   204.36097323
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.94794738  0.78452629  0.85857147  1
+  Na  Na1  1  0.47283685  0.83278877  0.18887514  1
+  Na  Na2  1  0.19505097  0.27659091  0.11862532  1
+  Na  Na3  1  0.28090018  0.45151228  0.61447984  1
+  Na  Na4  1  0.59498149  0.07925422  0.52202111  1
+  As  As5  1  0.82028782  0.52786016  0.27823499  1
+  As  As6  1  0.96764135  0.82451171  0.44978279  1
+  As  As7  1  0.64365405  0.17433761  0.86755079  1

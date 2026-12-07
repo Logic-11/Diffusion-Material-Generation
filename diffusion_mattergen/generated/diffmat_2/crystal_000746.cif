@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_NaCl
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.03685843
+_cell_length_b   4.04323384
+_cell_length_c   9.93535608
+_cell_angle_alpha   90.33260598
+_cell_angle_beta   89.07424954
+_cell_angle_gamma   90.64597679
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NaCl
+_chemical_formula_sum   'Na3 Cl3'
+_cell_volume   162.13047425
+_cell_formula_units_Z   3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.89507353  0.53057295  0.11773480  1
+  Na  Na1  1  0.40647364  0.02484544  0.84010184  1
+  Cl  Cl2  1  0.88625151  0.53346217  0.39853320  1
+  Cl  Cl3  1  0.90356904  0.52537310  0.83317524  1
+  Cl  Cl4  1  0.39467111  0.03049527  0.11850273  1
+  Na  Na5  1  0.38418105  0.03427147  0.39396498  1

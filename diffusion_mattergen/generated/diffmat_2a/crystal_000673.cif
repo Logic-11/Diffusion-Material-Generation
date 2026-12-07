@@ -1,0 +1,33 @@
+# generated using pymatgen
+data_Ga(CuTe2)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.91977067
+_cell_length_b   7.11618725
+_cell_length_c   5.88246603
+_cell_angle_alpha   114.51777819
+_cell_angle_beta   90.13181172
+_cell_angle_gamma   114.71921410
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ga(CuTe2)2
+_chemical_formula_sum   'Ga1 Cu2 Te4'
+_cell_volume   200.11367042
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Te  Te0  1  0.78070009  0.20261277  0.85407138  1
+  Te  Te1  1  0.55014461  0.69197828  0.09739279  1
+  Te  Te2  1  0.02529131  0.69342029  0.62423527  1
+  Cu  Cu3  1  0.91496468  0.94772613  0.48896661  1
+  Ga  Ga4  1  0.16480561  0.44821638  0.23908991  1
+  Cu  Cu5  1  0.41380364  0.94672787  0.98958290  1
+  Te  Te6  1  0.30190653  0.20080195  0.37720075  1

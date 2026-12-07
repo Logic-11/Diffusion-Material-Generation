@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Nd4InCu7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.25969351
+_cell_length_b   5.21676583
+_cell_length_c   11.29334948
+_cell_angle_alpha   100.66560458
+_cell_angle_beta   89.73103059
+_cell_angle_gamma   89.69172879
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Nd4InCu7
+_chemical_formula_sum   'Nd4 In1 Cu7'
+_cell_volume   246.61557011
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cu  Cu0  1  0.04393989  0.80102986  0.38671115  1
+  Nd  Nd1  1  0.04370020  0.29834792  0.91925615  1
+  Cu  Cu2  1  0.54274905  0.14669265  0.09609748  1
+  Cu  Cu3  1  0.54463267  0.21407050  0.71747386  1
+  Nd  Nd4  1  0.04486708  0.69578224  0.67485482  1
+  Cu  Cu5  1  0.04494092  0.14896981  0.58951491  1
+  Cu  Cu6  1  0.04291986  0.21487184  0.22079387  1
+  Nd  Nd7  1  0.54417473  0.30700305  0.41528204  1
+  Cu  Cu8  1  0.54447836  0.86828691  0.51710916  1
+  Cu  Cu9  1  0.04292610  0.86062640  0.02357932  1
+  In  In10  1  0.54391342  0.78682739  0.88178092  1
+  Nd  Nd11  1  0.54256541  0.69671243  0.19376540  1

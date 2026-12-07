@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_CeVGe2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.05597405
+_cell_length_b   4.09708796
+_cell_length_c   9.69379440
+_cell_angle_alpha   89.95990981
+_cell_angle_beta   101.91637402
+_cell_angle_gamma   89.79930274
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CeVGe2
+_chemical_formula_sum   'Ce2 V2 Ge4'
+_cell_volume   157.61581112
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  V  V0  1  0.71455610  0.42016461  0.47148111  1
+  Ce  Ce1  1  0.36294916  0.41895691  0.76547199  1
+  Ge  Ge2  1  0.13636445  0.41799235  0.31509846  1
+  V  V3  1  0.21182431  0.91864520  0.46821687  1
+  Ge  Ge4  1  0.79116535  0.92083913  0.62686431  1
+  Ce  Ce5  1  0.56227481  0.92000979  0.17086397  1
+  Ge  Ge6  1  0.00025275  0.42064965  0.04344478  1
+  Ge  Ge7  1  0.92734647  0.91964775  0.89720863  1

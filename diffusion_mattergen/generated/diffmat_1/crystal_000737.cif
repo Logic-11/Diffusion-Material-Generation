@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_EuScTa2O8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.83640836
+_cell_length_b   5.25709144
+_cell_length_c   5.04792787
+_cell_angle_alpha   87.10121813
+_cell_angle_beta   89.98803406
+_cell_angle_gamma   90.13277652
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   EuScTa2O8
+_chemical_formula_sum   'Eu1 Sc1 Ta2 O8'
+_cell_volume   154.68460355
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ta  Ta0  1  0.33919168  0.95310307  0.09859815  1
+  O  O1  1  0.41800201  0.64936191  0.90816391  1
+  Sc  Sc2  1  0.83502257  0.95229661  0.59870666  1
+  Ta  Ta3  1  0.69036466  0.45275861  0.09879648  1
+  O  O4  1  0.12278517  0.82450092  0.35840923  1
+  O  O5  1  0.12344351  0.07977389  0.83835262  1
+  O  O6  1  0.61922908  0.14635202  0.86929405  1
+  O  O7  1  0.41854388  0.25526980  0.28892976  1
+  O  O8  1  0.88708544  0.29194653  0.35461736  1
+  O  O9  1  0.61915475  0.75832152  0.32806990  1
+  O  O10  1  0.88626772  0.61291671  0.84121388  1
+  Eu  Eu11  1  0.20431788  0.45268586  0.59826505  1

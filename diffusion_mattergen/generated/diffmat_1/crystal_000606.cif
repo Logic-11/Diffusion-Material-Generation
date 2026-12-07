@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_ErGa2Pt
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.25407348
+_cell_length_b   6.74847729
+_cell_length_c   7.68714513
+_cell_angle_alpha   87.42329066
+_cell_angle_beta   90.14512078
+_cell_angle_gamma   90.17462238
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ErGa2Pt
+_chemical_formula_sum   'Er3 Ga6 Pt3'
+_cell_volume   220.46175844
+_cell_formula_units_Z   3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ga  Ga0  1  0.35077205  0.80151379  0.10488643  1
+  Ga  Ga1  1  0.85124564  0.10406743  0.98494023  1
+  Er  Er2  1  0.84989160  0.97206593  0.37070233  1
+  Ga  Ga3  1  0.84987003  0.58732945  0.61359751  1
+  Er  Er4  1  0.35030842  0.42773545  0.85444593  1
+  Pt  Pt5  1  0.85058004  0.73678255  0.91519612  1
+  Er  Er6  1  0.84928656  0.47222328  0.22640733  1
+  Ga  Ga7  1  0.35026604  0.27998364  0.48449209  1
+  Ga  Ga8  1  0.35015559  0.67596900  0.44012210  1
+  Pt  Pt9  1  0.84974468  0.19974963  0.66862154  1
+  Ga  Ga10  1  0.35053724  0.91986251  0.71840531  1
+  Pt  Pt11  1  0.35010749  0.18258074  0.16798675  1

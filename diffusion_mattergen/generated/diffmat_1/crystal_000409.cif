@@ -1,0 +1,31 @@
+# generated using pymatgen
+data_GaNi3N
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.76709829
+_cell_length_b   3.76629994
+_cell_length_c   3.76089072
+_cell_angle_alpha   90.11354938
+_cell_angle_beta   89.93872882
+_cell_angle_gamma   90.09280242
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   GaNi3N
+_chemical_formula_sum   'Ga1 Ni3 N1'
+_cell_volume   53.35939552
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ni  Ni0  1  0.98732209  0.30525038  0.36130899  1
+  Ga  Ga1  1  0.98669881  0.80545717  0.86185861  1
+  Ni  Ni2  1  0.48705605  0.30515975  0.86132360  1
+  N  N3  1  0.48657727  0.30535793  0.36143991  1
+  Ni  Ni4  1  0.48634720  0.80501384  0.36143306  1

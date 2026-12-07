@@ -1,0 +1,33 @@
+# generated using pymatgen
+data_Ce2TmLu4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.45472219
+_cell_length_b   5.52883816
+_cell_length_c   11.07913851
+_cell_angle_alpha   104.70590504
+_cell_angle_beta   90.28377178
+_cell_angle_gamma   90.63552186
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ce2TmLu4
+_chemical_formula_sum   'Ce2 Tm1 Lu4'
+_cell_volume   204.66672335
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Lu  Lu0  1  0.24116178  0.83766848  0.13376203  1
+  Tm  Tm1  1  0.74054456  0.11327701  0.68368858  1
+  Lu  Lu2  1  0.24186461  0.25727344  0.96959633  1
+  Lu  Lu3  1  0.23700745  0.55856305  0.57582343  1
+  Ce  Ce4  1  0.74040902  0.70154274  0.86174983  1
+  Ce  Ce5  1  0.74172258  0.40803209  0.27384213  1
+  Lu  Lu6  1  0.24279939  0.97737592  0.41492727  1

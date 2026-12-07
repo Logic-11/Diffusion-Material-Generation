@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_CeMgTl2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.29308826
+_cell_length_b   5.29174443
+_cell_length_c   5.29082750
+_cell_angle_alpha   59.93541038
+_cell_angle_beta   59.93316482
+_cell_angle_gamma   60.00661096
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CeMgTl2
+_chemical_formula_sum   'Ce1 Mg1 Tl2'
+_cell_volume   104.69023542
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mg  Mg0  1  0.65263039  0.18391617  0.55374515  1
+  Ce  Ce1  1  0.15293656  0.68347013  0.05373607  1
+  Tl  Tl2  1  0.90283453  0.43379259  0.80394483  1
+  Tl  Tl3  1  0.40243343  0.93373656  0.30428025  1

@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Ca2Sn3(TeO4)3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.73340371
+_cell_length_b   7.77676205
+_cell_length_c   7.65606092
+_cell_angle_alpha   100.08622969
+_cell_angle_beta   88.80038745
+_cell_angle_gamma   85.34354465
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ca2Sn3(TeO4)3
+_chemical_formula_sum   'Ca2 Sn3 Te3 O12'
+_cell_volume   334.76323935
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca  Ca0  1  0.99105942  0.45864058  0.50483251  1
+  O  O1  1  0.67254078  0.77399588  0.13872683  1
+  O  O2  1  0.17487964  0.18567063  0.65274912  1
+  O  O3  1  0.72271889  0.70112211  0.50055569  1
+  Te  Te4  1  0.98122030  0.04622404  0.47919238  1
+  Ca  Ca5  1  0.98090672  0.18465120  0.97247386  1
+  Sn  Sn6  1  0.48166952  0.82478040  0.74314523  1
+  Te  Te7  1  0.99281919  0.59557909  0.00035441  1
+  Sn  Sn8  1  0.48566473  0.32341230  0.73864174  1
+  O  O9  1  0.79643381  0.46334964  0.81979614  1
+  Te  Te10  1  0.53562856  0.62220943  0.29193929  1
+  O  O11  1  0.26134697  0.40931749  0.97221494  1
+  O  O12  1  0.63839281  0.10939665  0.82977110  1
+  O  O13  1  0.30544668  0.86088514  0.34821066  1
+  Sn  Sn14  1  0.44269270  0.04462291  0.19118690  1
+  O  O15  1  0.33560163  0.53676504  0.64572841  1
+  O  O16  1  0.08285936  0.17222358  0.29384479  1
+  O  O17  1  0.70537323  0.23321602  0.50689352  1
+  O  O18  1  0.87858737  0.47542858  0.18827151  1
+  O  O19  1  0.24042772  0.94778019  0.96064270  1

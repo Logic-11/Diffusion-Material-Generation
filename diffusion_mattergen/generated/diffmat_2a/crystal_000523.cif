@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_Eu2Ti2C3N
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.29035608
+_cell_length_b   6.09206877
+_cell_length_c   5.67726469
+_cell_angle_alpha   98.93261852
+_cell_angle_beta   90.01581486
+_cell_angle_gamma   105.68534842
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Eu2Ti2C3N
+_chemical_formula_sum   'Eu2 Ti2 C3 N1'
+_cell_volume   108.12765026
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  C  C0  1  0.26381248  0.85984421  0.69818783  1
+  Ti  Ti1  1  0.35795915  0.04805955  0.06353816  1
+  Ti  Ti2  1  0.85821617  0.05119103  0.56116188  1
+  Eu  Eu3  1  0.11119664  0.55572724  0.31202376  1
+  N  N4  1  0.76332581  0.85848844  0.19635379  1
+  Eu  Eu5  1  0.60864305  0.55001813  0.81557947  1
+  C  C6  1  0.45492616  0.24109104  0.42605895  1
+  C  C7  1  0.95568150  0.24254009  0.93030578  1

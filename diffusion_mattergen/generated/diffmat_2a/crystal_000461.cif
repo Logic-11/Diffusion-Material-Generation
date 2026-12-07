@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Si5Rh7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.17759087
+_cell_length_b   6.52620506
+_cell_length_c   5.17981883
+_cell_angle_alpha   103.69657491
+_cell_angle_beta   111.64151787
+_cell_angle_gamma   91.43750824
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Si5Rh7
+_chemical_formula_sum   'Si5 Rh7'
+_cell_volume   156.83287498
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rh  Rh0  1  0.93039310  0.68661356  0.20019889  1
+  Si  Si1  1  0.72568023  0.99361140  0.08221135  1
+  Si  Si2  1  0.04423539  0.33453313  0.93787140  1
+  Rh  Rh3  1  0.74888664  0.00051558  0.56132996  1
+  Rh  Rh4  1  0.23710415  0.01468994  0.07220101  1
+  Si  Si5  1  0.25446910  0.98401552  0.53330052  1
+  Rh  Rh6  1  0.55252939  0.29611081  0.90126550  1
+  Si  Si7  1  0.94471806  0.67569458  0.70079184  1
+  Rh  Rh8  1  0.44033173  0.69088191  0.71261752  1
+  Rh  Rh9  1  0.03176813  0.32538271  0.43601701  1
+  Si  Si10  1  0.53584504  0.34593365  0.43288395  1
+  Rh  Rh11  1  0.41131893  0.62801719  0.19256589  1

@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_Ga11FeRu2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.51979181
+_cell_length_b   5.13243270
+_cell_length_c   7.21916773
+_cell_angle_alpha   99.24125727
+_cell_angle_beta   78.08207350
+_cell_angle_gamma   103.64285165
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ga11FeRu2
+_chemical_formula_sum   'Ga11 Fe1 Ru2'
+_cell_volume   228.09873168
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ga  Ga0  1  0.23494911  0.88337165  0.28212699  1
+  Ga  Ga1  1  0.95068645  0.98472667  0.96478277  1
+  Ga  Ga2  1  0.35758799  0.00649500  0.66895318  1
+  Ga  Ga3  1  0.73663414  0.03101492  0.37095633  1
+  Ga  Ga4  1  0.71595764  0.40459821  0.79044485  1
+  Ga  Ga5  1  0.46726730  0.50467324  0.45617744  1
+  Ru  Ru6  1  0.14620863  0.34514645  0.24028102  1
+  Ga  Ga7  1  0.47738573  0.13479748  0.04322480  1
+  Ga  Ga8  1  0.85755014  0.51010567  0.16382191  1
+  Ga  Ga9  1  0.26665550  0.54410118  0.88701224  1
+  Ga  Ga10  1  0.96881545  0.64153868  0.54496378  1
+  Fe  Fe11  1  0.65433890  0.85901076  0.72774643  1
+  Ga  Ga12  1  0.04705350  0.18386047  0.59895349  1
+  Ru  Ru13  1  0.56525588  0.67998916  0.10481138  1

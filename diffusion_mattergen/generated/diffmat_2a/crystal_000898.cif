@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_TmMn7Ge4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.74770591
+_cell_length_b   6.27137368
+_cell_length_c   7.47177650
+_cell_angle_alpha   90.96379281
+_cell_angle_beta   89.90341145
+_cell_angle_gamma   90.18864194
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   TmMn7Ge4
+_chemical_formula_sum   'Tm1 Mn7 Ge4'
+_cell_volume   175.58510755
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Tm  Tm0  1  0.25312790  0.42069510  0.81542319  1
+  Mn  Mn1  1  0.75301832  0.23406070  0.53965610  1
+  Ge  Ge2  1  0.75332975  0.64571691  0.60845280  1
+  Ge  Ge3  1  0.75319439  0.10458882  0.86003959  1
+  Mn  Mn4  1  0.75294584  0.84349531  0.31066853  1
+  Ge  Ge5  1  0.25343296  0.13128898  0.36054531  1
+  Mn  Mn6  1  0.25286803  0.01048679  0.05035065  1
+  Mn  Mn7  1  0.25368747  0.92157543  0.66443384  1
+  Ge  Ge8  1  0.25305784  0.63591635  0.13680980  1
+  Mn  Mn9  1  0.25403488  0.52063018  0.42912164  1
+  Mn  Mn10  1  0.75275099  0.74091309  0.94081920  1
+  Mn  Mn11  1  0.75351000  0.33429196  0.17147662  1

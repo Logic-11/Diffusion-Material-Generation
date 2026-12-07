@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_TiCu5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.23602646
+_cell_length_b   4.42897264
+_cell_length_c   4.45280236
+_cell_angle_alpha   119.08290652
+_cell_angle_beta   90.19862081
+_cell_angle_gamma   90.07504281
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   TiCu5
+_chemical_formula_sum   'Ti1 Cu5'
+_cell_volume   73.00628441
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cu  Cu0  1  0.94297850  0.75737464  0.14255267  1
+  Cu  Cu1  1  0.44253945  0.42409706  0.12958546  1
+  Cu  Cu2  1  0.44321576  0.76931751  0.81847048  1
+  Cu  Cu3  1  0.44360775  0.08048065  0.47342449  1
+  Ti  Ti4  1  0.94264603  0.42489859  0.47599095  1
+  Cu  Cu5  1  0.94291180  0.09189153  0.80842513  1

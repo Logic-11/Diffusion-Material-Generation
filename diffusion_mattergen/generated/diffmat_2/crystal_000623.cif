@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_Ce4H2Br5N3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.32556860
+_cell_length_b   6.77979526
+_cell_length_c   6.98432903
+_cell_angle_alpha   92.24335905
+_cell_angle_beta   92.81334821
+_cell_angle_gamma   87.09201007
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ce4H2Br5N3
+_chemical_formula_sum   'Ce4 H2 Br5 N3'
+_cell_volume   298.58231416
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ce  Ce0  1  0.47574762  0.54563421  0.12528461  1
+  Ce  Ce1  1  0.19558784  0.61018479  0.67956430  1
+  Ce  Ce2  1  0.17307685  0.98682004  0.20544522  1
+  N  N3  1  0.39510274  0.79384267  0.42335644  1
+  H  H4  1  0.56367534  0.82775480  0.40054750  1
+  N  N5  1  0.30369160  0.79425973  0.94670308  1
+  Ce  Ce6  1  0.45853612  0.01036543  0.74695951  1
+  N  N7  1  0.27160865  0.31477252  0.92155159  1
+  Br  Br8  1  0.73267406  0.10130097  0.07896630  1
+  Br  Br9  1  0.73217726  0.58101475  0.78714466  1
+  Br  Br10  1  0.40675110  0.29179886  0.44241428  1
+  Br  Br11  1  0.95202190  0.03615581  0.59635746  1
+  Br  Br12  1  0.94473612  0.58495432  0.28534633  1
+  H  H13  1  0.10473970  0.30321205  0.92956311  1

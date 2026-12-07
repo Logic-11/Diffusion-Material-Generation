@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_NaCaZr2BiO7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.21907824
+_cell_length_b   4.16330765
+_cell_length_c   10.75551003
+_cell_angle_alpha   101.12053733
+_cell_angle_beta   79.22995069
+_cell_angle_gamma   90.19767038
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NaCaZr2BiO7
+_chemical_formula_sum   'Na1 Ca1 Zr2 Bi1 O7'
+_cell_volume   182.00714821
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Bi  Bi0  1  0.02816738  0.36727139  0.61621374  1
+  Zr  Zr1  1  0.90595382  0.54171515  0.03022942  1
+  O  O2  1  0.81036204  0.63994718  0.23138730  1
+  O  O3  1  0.09724116  0.43660298  0.81666094  1
+  O  O4  1  0.20245348  0.72878319  0.44601873  1
+  Na  Na5  1  0.30290973  0.14319544  0.23887816  1
+  O  O6  1  0.68835294  0.24944554  0.44952261  1
+  Ca  Ca7  1  0.44062951  0.96198231  0.86514199  1
+  O  O8  1  0.91780508  0.03177675  0.01096039  1
+  O  O9  1  0.42266643  0.53193951  0.01221650  1
+  O  O10  1  0.68756574  0.84427381  0.64668089  1
+  Zr  Zr11  1  0.70135581  0.74168110  0.42688638  1

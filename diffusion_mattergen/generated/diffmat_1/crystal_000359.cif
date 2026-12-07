@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_CoCO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.68122700
+_cell_length_b   4.80981050
+_cell_length_c   6.10091498
+_cell_angle_alpha   89.62274684
+_cell_angle_beta   107.93773679
+_cell_angle_gamma   89.98865539
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CoCO3
+_chemical_formula_sum   'Co2 C2 O6'
+_cell_volume   102.76951858
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.29323444  0.42778617  0.76163661  1
+  O  O1  1  0.67399901  0.20957100  0.40748540  1
+  Co  Co2  1  0.67201865  0.77559394  0.90670824  1
+  C  C3  1  0.16706461  0.28142029  0.90304208  1
+  Co  Co4  1  0.17385064  0.44139418  0.40265638  1
+  C  C5  1  0.67811757  0.93466729  0.40645826  1
+  O  O6  1  0.54896641  0.78932160  0.54780543  1
+  O  O7  1  0.80944735  0.79532611  0.26400483  1
+  O  O8  1  0.17359325  0.00703957  0.90178704  1
+  O  O9  1  0.03506173  0.41928741  0.04636592  1

@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_KRbSrInFe2(MoO6)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.45561841
+_cell_length_b   6.17422833
+_cell_length_c   7.52941276
+_cell_angle_alpha   102.01480810
+_cell_angle_beta   84.79582516
+_cell_angle_gamma   101.77757430
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   KRbSrInFe2(MoO6)2
+_chemical_formula_sum   'K1 Rb1 Sr1 In1 Fe2 Mo2 O12'
+_cell_volume   331.44845117
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mo  Mo0  1  0.10284106  0.97942007  0.15614538  1
+  Mo  Mo1  1  0.52066475  0.03467088  0.57967007  1
+  O  O2  1  0.57517296  0.77272666  0.42636049  1
+  K  K3  1  0.98836058  0.00721377  0.68747985  1
+  O  O4  1  0.68087596  0.14976470  0.75584126  1
+  In  In5  1  0.80865681  0.50802159  0.87338501  1
+  O  O6  1  0.22695908  0.74758452  0.18161592  1
+  Fe  Fe7  1  0.28249857  0.49543986  0.97406870  1
+  O  O8  1  0.00834227  0.09478845  0.36283189  1
+  O  O9  1  0.79847324  0.45033216  0.15733843  1
+  O  O10  1  0.87184680  0.57077402  0.58279473  1
+  Sr  Sr11  1  0.20900467  0.50924861  0.47366473  1
+  Rb  Rb12  1  0.58685362  0.00837750  0.09532395  1
+  O  O13  1  0.31319791  0.92514902  0.66967356  1
+  O  O14  1  0.92437428  0.86313814  0.99654418  1
+  O  O15  1  0.25612152  0.24123745  0.10025058  1
+  O  O16  1  0.49500149  0.26364550  0.45571119  1
+  Fe  Fe17  1  0.70855176  0.52167994  0.39780131  1
+  O  O18  1  0.52220595  0.57121557  0.88621312  1
+  O  O19  1  0.10119779  0.44221252  0.80563772  1

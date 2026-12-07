@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_Ga9Ge5Ir4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.88938184
+_cell_length_b   8.64216182
+_cell_length_c   9.50019360
+_cell_angle_alpha   91.13754851
+_cell_angle_beta   90.31529126
+_cell_angle_gamma   89.75483326
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ga9Ge5Ir4
+_chemical_formula_sum   'Ga9 Ge5 Ir4'
+_cell_volume   319.25630183
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ga  Ga0  1  0.76426643  0.41038650  0.91972250  1
+  Ir  Ir1  1  0.76421922  0.79463702  0.73219526  1
+  Ga  Ga2  1  0.76509672  0.12079559  0.79213589  1
+  Ga  Ga3  1  0.76389527  0.81510854  0.31670156  1
+  Ge  Ge4  1  0.76347101  0.61041516  0.51502717  1
+  Ga  Ga5  1  0.26531944  0.91448659  0.88663101  1
+  Ga  Ga6  1  0.26357907  0.55985397  0.75057048  1
+  Ga  Ga7  1  0.76367962  0.29566103  0.35413122  1
+  Ge  Ge8  1  0.26466411  0.87396419  0.57960385  1
+  Ga  Ga9  1  0.76529586  0.04898964  0.09156375  1
+  Ir  Ir10  1  0.26351169  0.45146939  0.47780824  1
+  Ir  Ir11  1  0.26467651  0.82943505  0.13896208  1
+  Ge  Ge12  1  0.26459113  0.22946240  0.62417114  1
+  Ga  Ga13  1  0.26283658  0.55735606  0.23507874  1
+  Ge  Ge14  1  0.76377070  0.70013356  0.99547362  1
+  Ge  Ge15  1  0.26479864  0.30174351  0.08896969  1
+  Ir  Ir16  1  0.76428545  0.05130416  0.51667207  1
+  Ga  Ga17  1  0.26261610  0.05832090  0.32143688  1

@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_Ce2(CuSb)3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.34851196
+_cell_length_b   4.36542084
+_cell_length_c   9.45758017
+_cell_angle_alpha   90.14658337
+_cell_angle_beta   90.04828587
+_cell_angle_gamma   90.00904112
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ce2(CuSb)3
+_chemical_formula_sum   'Ce2 Cu3 Sb3'
+_cell_volume   179.53339225
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ce  Ce0  1  0.99497879  0.42464009  0.32955927  1
+  Ce  Ce1  1  0.99667048  0.42563123  0.82861292  1
+  Cu  Cu2  1  0.49666473  0.92557186  0.75340056  1
+  Cu  Cu3  1  0.49640226  0.42525169  0.59044671  1
+  Sb  Sb4  1  0.49558514  0.92627889  0.42322063  1
+  Sb  Sb5  1  0.49615434  0.42305031  0.07434212  1
+  Cu  Cu6  1  0.99589717  0.92488700  0.59031969  1
+  Sb  Sb7  1  0.99603236  0.92371553  0.07362865  1

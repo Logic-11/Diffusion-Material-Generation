@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Rb2NaSbCl6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.63954597
+_cell_length_b   7.62585193
+_cell_length_c   7.63684036
+_cell_angle_alpha   59.98398195
+_cell_angle_beta   60.01438859
+_cell_angle_gamma   59.96205920
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Rb2NaSbCl6
+_chemical_formula_sum   'Rb2 Na1 Sb1 Cl6'
+_cell_volume   314.50281854
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cl  Cl0  1  0.65716267  0.52283728  0.61431944  1
+  Sb  Sb1  1  0.90195668  0.76605386  0.37048423  1
+  Cl  Cl2  1  0.65822500  0.01082161  0.12645410  1
+  Cl  Cl3  1  0.14657764  0.52266443  0.61436582  1
+  Cl  Cl4  1  0.65761036  0.00952975  0.61496139  1
+  Na  Na5  1  0.40165034  0.26707798  0.87059444  1
+  Rb  Rb6  1  0.15136968  0.01534155  0.62128526  1
+  Cl  Cl7  1  0.14526428  0.01097073  0.12636983  1
+  Cl  Cl8  1  0.14582649  0.52150375  0.12668741  1
+  Rb  Rb9  1  0.65174621  0.51567835  0.12109406  1

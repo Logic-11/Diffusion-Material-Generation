@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Ba2Zn4NiSn3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.73990695
+_cell_length_b   6.39564246
+_cell_length_c   9.28142883
+_cell_angle_alpha   108.11567752
+_cell_angle_beta   75.41978190
+_cell_angle_gamma   111.69089411
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba2Zn4NiSn3
+_chemical_formula_sum   'Ba2 Zn4 Ni1 Sn3'
+_cell_volume   245.48185816
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba0  1  0.46950641  0.42396978  0.77846146  1
+  Zn  Zn1  1  0.23286942  0.81749249  0.64406562  1
+  Ni  Ni2  1  0.84665287  0.98969543  0.58936238  1
+  Sn  Sn3  1  0.08428209  0.35459718  0.47720885  1
+  Zn  Zn4  1  0.73142648  0.59113473  0.42330092  1
+  Zn  Zn5  1  0.22847885  0.31702623  0.16523229  1
+  Zn  Zn6  1  0.72838974  0.04086504  0.87277436  1
+  Ba  Ba7  1  0.47973886  0.94392782  0.28036040  1
+  Sn  Sn8  1  0.10042277  0.88125587  0.96543431  1
+  Sn  Sn9  1  0.84579128  0.48037326  0.09319713  1

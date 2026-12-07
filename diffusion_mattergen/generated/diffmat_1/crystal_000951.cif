@@ -1,0 +1,41 @@
+# generated using pymatgen
+data_Fe8Si2B5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.13621068
+_cell_length_b   5.43951529
+_cell_length_c   6.28379281
+_cell_angle_alpha   88.42370326
+_cell_angle_beta   90.25579514
+_cell_angle_gamma   100.03273907
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Fe8Si2B5
+_chemical_formula_sum   'Fe8 Si2 B5'
+_cell_volume   139.16433175
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Fe  Fe0  1  0.70119947  0.79741049  0.34628713  1
+  B  B1  1  0.90818012  0.50957638  0.53606421  1
+  B  B2  1  0.91474336  0.83111304  0.00473143  1
+  B  B3  1  0.83377236  0.17007333  0.44356796  1
+  Fe  Fe4  1  0.60226530  0.44455013  0.06647334  1
+  Fe  Fe5  1  0.44534817  0.92558891  0.00906662  1
+  B  B6  1  0.50432813  0.12310433  0.28222638  1
+  Fe  Fe7  1  0.12290819  0.54705870  0.85116130  1
+  Si  Si8  1  0.65091068  0.71657127  0.72481537  1
+  B  B9  1  0.30418900  0.20869949  0.82561994  1
+  Si  Si10  1  0.15723120  0.61210769  0.23022212  1
+  Fe  Fe11  1  0.03368502  0.18111680  0.13914010  1
+  Fe  Fe12  1  0.21727507  0.91082567  0.56649905  1
+  Fe  Fe13  1  0.36298558  0.36653706  0.50477010  1
+  Fe  Fe14  1  0.80235863  0.16090855  0.74622750  1

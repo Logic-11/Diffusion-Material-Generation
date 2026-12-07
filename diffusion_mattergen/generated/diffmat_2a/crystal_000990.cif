@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Rb2NaLuCl6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.58309071
+_cell_length_b   5.37322457
+_cell_length_c   7.60258143
+_cell_angle_alpha   89.99741832
+_cell_angle_beta   90.03753909
+_cell_angle_gamma   89.90205654
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Rb2NaLuCl6
+_chemical_formula_sum   'Rb2 Na1 Lu1 Cl6'
+_cell_volume   309.77159735
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cl  Cl0  1  0.41312101  0.76396048  0.65983123  1
+  Rb  Rb1  1  0.67371202  0.26376224  0.89844602  1
+  Cl  Cl2  1  0.17392503  0.26404309  0.89777088  1
+  Na  Na3  1  0.67402476  0.76275659  0.39876264  1
+  Cl  Cl4  1  0.93409240  0.76272279  0.13778368  1
+  Rb  Rb5  1  0.17314158  0.26304558  0.39835995  1
+  Cl  Cl6  1  0.67373508  0.26359272  0.39870763  1
+  Cl  Cl7  1  0.41338253  0.76380169  0.13799505  1
+  Lu  Lu8  1  0.17386875  0.76410758  0.89892322  1
+  Cl  Cl9  1  0.93412769  0.76195407  0.65990049  1

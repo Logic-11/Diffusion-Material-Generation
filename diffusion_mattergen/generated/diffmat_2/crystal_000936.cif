@@ -1,0 +1,39 @@
+# generated using pymatgen
+data_Hf5Al4CrC3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.32202647
+_cell_length_b   6.92820663
+_cell_length_c   8.98729587
+_cell_angle_alpha   96.75734856
+_cell_angle_beta   90.11341162
+_cell_angle_gamma   104.04697309
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Hf5Al4CrC3
+_chemical_formula_sum   'Hf5 Al4 Cr1 C3'
+_cell_volume   199.16930995
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Al  Al0  1  0.16098976  0.19179289  0.42843428  1
+  Hf  Hf1  1  0.48836467  0.84751672  0.51141322  1
+  C  C2  1  0.71046907  0.29569519  0.29263848  1
+  Cr  Cr3  1  0.81193137  0.49386320  0.46719986  1
+  Al  Al4  1  0.72341305  0.31815571  0.92385644  1
+  Al  Al5  1  0.95342755  0.77822107  0.27510640  1
+  Hf  Hf6  1  0.57880944  0.02760062  0.13110316  1
+  C  C7  1  0.92259520  0.71643585  0.64090598  1
+  Al  Al8  1  0.91780579  0.70164603  0.98780888  1
+  Hf  Hf9  1  0.33219221  0.53449547  0.72763056  1
+  C  C10  1  0.68029618  0.23261908  0.64263237  1
+  Hf  Hf11  1  0.28524086  0.44144532  0.18414196  1
+  Hf  Hf12  1  0.07207646  0.01654530  0.78739619  1

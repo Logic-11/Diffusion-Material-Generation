@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_Tb3NiGe5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.16498318
+_cell_length_b   4.15787972
+_cell_length_c   13.10566243
+_cell_angle_alpha   90.00499558
+_cell_angle_beta   89.97304111
+_cell_angle_gamma   120.13895268
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Tb3NiGe5
+_chemical_formula_sum   'Tb3 Ni1 Ge5'
+_cell_volume   196.27497619
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Tb  Tb0  1  0.50520492  0.65400243  0.62521046  1
+  Ge  Ge1  1  0.83781064  0.32026756  0.50089443  1
+  Tb  Tb2  1  0.17175119  0.98773545  0.37480399  1
+  Tb  Tb3  1  0.83897662  0.31875804  0.12421230  1
+  Ni  Ni4  1  0.17333420  0.98798501  0.79821211  1
+  Ge  Ge5  1  0.83955491  0.31961983  0.75231373  1
+  Ge  Ge6  1  0.50855452  0.65411013  0.24577332  1
+  Ge  Ge7  1  0.50580668  0.65274793  0.90226495  1
+  Ge  Ge8  1  0.17247424  0.98599690  0.99567765  1

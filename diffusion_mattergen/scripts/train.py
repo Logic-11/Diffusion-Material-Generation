@@ -69,27 +69,42 @@ def check_gradients(model, *, report_missing=True):
 def train_step(
     model: CrystalDiffusion, optimizer, batch, *, trainer: DictConfig | None = None,
     process: TrainingProcess | None = None, loss_fn=None,
+    zero_grad=True, optimizer_step=True, loss_weight=1.0, gradient_divisor=1.0,
 ):
+    """Backpropagate one batch; normalize and update only at an accumulation boundary."""
     trainer = default_trainer() if trainer is None else trainer
     model.train()
-    optimizer.zero_grad(set_to_none=True)
+    if zero_grad:
+        optimizer.zero_grad(set_to_none=True)
     if loss_fn is None:
         loss_fn = model.compute_loss
-    loss, metrics = loss_fn(batch, t_min=trainer.t_min)
-    finite = torch.isfinite(loss)
-    if not (finite.item() if process is None else process.all_finite(finite)):
-        if process is not None and process.distributed:
-            raise RuntimeError("Training loss is not finite on at least one GPU")
-        raise RuntimeError(f"Training loss={loss.detach().item()} is not a finite value")
-    loss.backward()
-    if process is not None:
-        process.synchronize_gradients(model)
-    if trainer.check_gradients:
-        check_gradients(model, report_missing=process is None or process.is_primary)
-    if trainer.gradient_clip_val:
-        clip = GRADIENT_CLIPPERS[trainer.gradient_clip_algorithm]
-        clip(model.parameters(), trainer.gradient_clip_val)
-    optimizer.step()
+    # DDP requires both forward and backward inside no_sync for intermediate batches.
+    sync_context = (loss_fn.no_sync() if not optimizer_step and hasattr(loss_fn, 'no_sync')
+                    else nullcontext())
+    with sync_context:
+        loss, metrics = loss_fn(batch, t_min=trainer.t_min)
+        finite = torch.isfinite(loss)
+        if not (finite.item() if process is None else process.all_finite(finite)):
+            if process is not None and process.distributed:
+                raise RuntimeError("Training loss is not finite on at least one GPU")
+            raise RuntimeError(f"Training loss={loss.detach().item()} is not a finite value")
+        (loss * loss_weight).backward()
+
+    if optimizer_step:
+        if process is not None:
+            process.synchronize_gradients(model)
+        # Weight batch means by their crystal counts, including a smaller final batch.
+        if gradient_divisor != 1:
+            with torch.no_grad():
+                for parameter in model.parameters():
+                    if parameter.grad is not None:
+                        parameter.grad.div_(gradient_divisor)
+        if trainer.check_gradients:
+            check_gradients(model, report_missing=process is None or process.is_primary)
+        if trainer.gradient_clip_val:
+            clip = GRADIENT_CLIPPERS[trainer.gradient_clip_algorithm]
+            clip(model.parameters(), trainer.gradient_clip_val)
+        optimizer.step()
 
     logged_metrics = {name: value.detach().item() for name, value in metrics.items()}
     return loss.detach().item(), logged_metrics
@@ -132,7 +147,10 @@ def fit(
     model: CrystalDiffusion, optimizer, lr_scheduler, train_loader, val_loader, *,
     trainer: DictConfig, device: torch.device, state: TrainingState, save_checkpoint,
     latest_path=None, save_interval=None, process: TrainingProcess | None = None, loss_fn=None,
+    accumulate_grad_batches=1,
 ) -> None:
+    if type(accumulate_grad_batches) is not int or accumulate_grad_batches < 1:
+        raise ValueError("accumulate_grad_batches must be a positive integer")
     if process is None:
         process = TrainingProcess(device)
     num_batches = len(train_loader)
@@ -143,7 +161,9 @@ def fit(
 
         total_batches = num_batches - progress.batches_completed
         if max_steps is not None:
-            total_batches = min(total_batches, max(0, max_steps - state.global_step))
+            total_batches = min(
+                total_batches, max(0, max_steps - state.global_step) * accumulate_grad_batches,
+            )
         if total_batches == 0:
             break
 
@@ -151,6 +171,8 @@ def fit(
             train_loader, progress.batches_completed, progress.loader_rng_state, epoch=epoch,
         )
         epoch_lr = optimizer.param_groups[0]['lr']
+        accumulated_batches = 0
+        accumulated_crystals = 0
         description = f"Train epoch {epoch + 1}" + (" (rank 0)" if process.distributed else "")
         with tqdm(total=progress.batches_completed + total_batches,
                   initial=progress.batches_completed,
@@ -161,13 +183,25 @@ def fit(
             for batch in batches:
                 batch = _move_batch_to_device(batch, device)
                 batch_size = batch['lattice'].shape[0]
+                accumulated_crystals += batch_size
+                optimizer_step = (
+                    accumulated_batches + 1 == accumulate_grad_batches
+                    or progress.batches_completed + 1 == num_batches
+                )
                 batch_loss, batch_metrics = train_step(
                     model, optimizer, batch, trainer=trainer, process=process, loss_fn=loss_fn,
+                    zero_grad=accumulated_batches == 0, optimizer_step=optimizer_step,
+                    loss_weight=batch_size if accumulate_grad_batches > 1 else 1.0,
+                    gradient_divisor=accumulated_crystals if accumulate_grad_batches > 1 else 1.0,
                 )
                 progress.loss_sum += batch_size * batch_loss
                 progress.num_crystals += batch_size
                 progress.batches_completed += 1
-                state.global_step += 1
+                accumulated_batches += 1
+                if optimizer_step:
+                    state.global_step += 1
+                    accumulated_batches = 0
+                    accumulated_crystals = 0
 
                 field_metrics = {
                     "X": f"{batch_metrics['loss_coord']:.3f}",
@@ -186,7 +220,7 @@ def fit(
 
                 if max_steps is not None and state.global_step >= max_steps:
                     break
-                if (save_interval is not None and state.global_step % save_interval == 0
+                if (optimizer_step and save_interval is not None and state.global_step % save_interval == 0
                         and progress.batches_completed < num_batches):
                     latest_path = save_checkpoint(epoch, progress, state, partial_epoch=True)
         del batches
@@ -265,7 +299,16 @@ def _run_training(cfg: DictConfig, *, output_dir: Path, process: TrainingProcess
                 "Using %d GPUs with %s | train batch=%d/GPU | validation batch=%d/GPU",
                 process.world_size, process.backend, train_loader.batch_size, val_loader.batch_size,
             )
-        signature = loader_signature(train_loader, cfg.dataloader.shuffle.train)
+        accumulation = cfg.data.get('accumulate_grad_batches', 1)
+        if process.is_primary:
+            global_batch_size = train_loader.batch_size * process.world_size
+            logger.info(
+                "Gradient accumulation=%d | global batch per forward=%d | effective batch=%d",
+                accumulation, global_batch_size, global_batch_size * accumulation,
+            )
+        signature = loader_signature(
+            train_loader, cfg.dataloader.shuffle.train, accumulate_grad_batches=accumulation,
+        )
         lattice = cfg.model.lattice_corruption.scheduler
         if checkpoint is None:
             density = None
@@ -331,6 +374,7 @@ def _run_training(cfg: DictConfig, *, output_dir: Path, process: TrainingProcess
             trainer=trainer, device=device, state=state, save_checkpoint=save_checkpoint,
             latest_path=resume_path, save_interval=cfg.resume.save_every_n_steps,
             process=process, loss_fn=loss_fn,
+            accumulate_grad_batches=accumulation,
         )
 
 

@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_CdBi2OsO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.81213549
+_cell_length_b   5.74586721
+_cell_length_c   5.73211598
+_cell_angle_alpha   60.24466007
+_cell_angle_beta   61.01217088
+_cell_angle_gamma   60.86406541
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CdBi2OsO6
+_chemical_formula_sum   'Cd1 Bi2 Os1 O6'
+_cell_volume   137.50650341
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Bi  Bi0  1  0.49088517  0.11249474  0.43900713  1
+  O  O1  1  0.87757546  0.67247206  0.52103841  1
+  Cd  Cd2  1  0.21787399  0.86333346  0.19083466  1
+  O  O3  1  0.55638891  0.05646603  0.86009741  1
+  O  O4  1  0.55682051  0.53026956  0.38312075  1
+  O  O5  1  0.87782091  0.19616871  0.99980861  1
+  Bi  Bi6  1  0.94358432  0.61404824  0.94240046  1
+  O  O7  1  0.05241316  0.13901474  0.46766278  1
+  Os  Os8  1  0.71706659  0.36525133  0.69041747  1
+  O  O9  1  0.38007650  0.58950412  0.91486436  1

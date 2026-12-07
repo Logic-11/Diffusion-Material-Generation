@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Zn6Fe5Mo
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.18054295
+_cell_length_b   5.17222174
+_cell_length_c   7.28951874
+_cell_angle_alpha   90.01209643
+_cell_angle_beta   89.75388671
+_cell_angle_gamma   89.74131451
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Zn6Fe5Mo
+_chemical_formula_sum   'Zn6 Fe5 Mo1'
+_cell_volume   157.61597657
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Fe  Fe0  1  0.93291718  0.41546047  0.52206159  1
+  Zn  Zn1  1  0.43060589  0.91965556  0.02942994  1
+  Fe  Fe2  1  0.43259263  0.08811452  0.35520923  1
+  Fe  Fe3  1  0.93231118  0.58078396  0.85198158  1
+  Zn  Zn4  1  0.93269491  0.92216516  0.51059759  1
+  Fe  Fe5  1  0.93265849  0.25008357  0.19822717  1
+  Zn  Zn6  1  0.43232283  0.57923305  0.35286066  1
+  Zn  Zn7  1  0.43271136  0.74890989  0.68796521  1
+  Zn  Zn8  1  0.93271220  0.08137143  0.85941142  1
+  Fe  Fe9  1  0.93242544  0.74847037  0.18349354  1
+  Zn  Zn10  1  0.43160567  0.42147365  0.02471085  1
+  Mo  Mo11  1  0.43301681  0.25676963  0.67624444  1

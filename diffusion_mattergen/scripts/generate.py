@@ -140,7 +140,7 @@ def _generation_devices(device_name: str | None, num_devices: int, num_samples: 
 
 
 def _cif_path(output_dir: Path, sample_index: int) -> Path:
-    return output_dir / f"crystal_{sample_index:06d}.cif"
+    return output_dir / "structure" / f"crystal_{sample_index:06d}.cif"
 
 
 @contextmanager
@@ -178,7 +178,7 @@ def _generate_cifs(args, statistic_path: Path | None, device: torch.device,
         batch_number = start // args.batch_size + 1
         structures = generate_batch(
             model, sampler, statistic_path, batch_size=len(batch_indices), composition=args.composition,
-            show_progress=args.show_progress,
+            show_progress=True,
             progress_desc=f"Sampling ({device}, batch {batch_number}/{num_batches})",
             progress_position=progress_position,
         )
@@ -196,12 +196,10 @@ def _generate_cifs(args, statistic_path: Path | None, device: torch.device,
 
 
 def _report_progress(logger, args, saved: int, *, device: torch.device | None = None) -> None:
-    message = f"Saved {saved}/{args.num_samples} crystals to {args.output}"
+    message = f"Saved {saved}/{args.num_samples} crystals to {args.output / 'structure'}"
     if device is not None:
         message += f" | device={device}"
     logger.info("%s", message)
-    if not args.show_progress:
-        print(message, flush=True)
 
 
 def _generate_worker(rank, args, statistic_path: Path | None, devices: tuple[torch.device, ...], progress) -> None:
@@ -239,30 +237,37 @@ def _parse_composition(value: str) -> dict[str, int]:
 
 
 def main(argv: list[str] | None = None) -> None:
-    """Generate crystals in batches and write one CIF per structure."""
+    """Generate crystals in batches and write CIFs in the structure subdirectory."""
     parser = argparse.ArgumentParser(description="Generate crystal structures from a training checkpoint.")
-    parser.add_argument("--checkpoint", type=Path, required=True, help="Training checkpoint (.pt).")
-    parser.add_argument("--mode", choices=("joint", "csp"), default="joint",
-                        help="Generation mode. Defaults to joint diffusion.")
-    parser.add_argument("--composition", type=_parse_composition,
-                        help='Exact unit-cell composition for CSP, e.g. {"Na":4,"Cl":4}.')
-    parser.add_argument("--zero-shot", action="store_true",
-                        help="Use a joint checkpoint as a zero-shot CSP baseline.")
-    parser.add_argument("--statistic", type=Path,
-                        help="Path to statistic.json for joint generation. Defaults to the file beside the checkpoint.")
-    parser.add_argument("-o", "--output", type=Path, default=Path("generated"),
-                        help="Directory for CIF files and generate.log. Defaults to generated.")
-    parser.add_argument("-n", "--num-samples", "--num_samples", type=int, default=64,
-                        help="Total crystals to generate. Defaults to 64.")
-    parser.add_argument("-b", "--batch-size", "--batch_size", type=int, default=64,
-                        help="Maximum crystals per batch on each device. Defaults to 64.")
-    parser.add_argument("--device", help="Torch device or first CUDA GPU, e.g. cpu or cuda:0. "
-                                         "Defaults to CUDA if available, else CPU for single-device runs.")
-    parser.add_argument("--devices", type=int, default=1,
+
+    generation = parser.add_argument_group("Generation options")
+    generation.add_argument("-c", "--checkpoint", type=Path, required=True, help="Training checkpoint (.pt).")
+    generation.add_argument("-o", "--output", type=Path, default=Path("generated"),
+                            help="Output directory for structure/*.cif and generate.log. Defaults to generated.")
+    generation.add_argument("-n", "--num-samples", "--num_samples", type=int, default=64,
+                            help="Total crystals to generate. Defaults to 64.")
+    generation.add_argument("-b", "--batch-size", "--batch_size", type=int, default=64,
+                            help="Maximum crystals per batch on each device. Defaults to 64.")
+
+    sampling = parser.add_argument_group("Sampling options")
+    sampling.add_argument("--statistic", "--statistic-path", "--statistic_path", type=Path, metavar="PATH",
+                          help="Statistics JSON path for joint generation. Defaults to statistic.json "
+                               "in the checkpoint directory.")
+    sampling.add_argument("--seed", type=int, default=42, help="Random seed for sampling. Defaults to 42.")
+
+    device = parser.add_argument_group("Device options")
+    device.add_argument("--device", help="Torch device or first CUDA GPU, e.g. cpu or cuda:0. "
+                                        "Defaults to CUDA if available, else CPU for single-device runs.")
+    device.add_argument("--devices", type=int, default=1,
                         help="Maximum CUDA GPUs to use, starting at --device. Defaults to 1.")
-    parser.add_argument("--seed", type=int, default=42, help="Random seed for sampling. Defaults to 42.")
-    parser.add_argument("--no-progress", action="store_false", dest="show_progress",
-                        help="Disable generation and sampling progress bars.")
+
+    csp = parser.add_argument_group("Optional CSP options", "Enable with --mode csp.")
+    csp.add_argument("--mode", choices=("joint", "csp"), default="joint",
+                     help="Set to csp to enable composition-conditioned generation. Defaults to joint.")
+    csp.add_argument("--composition", type=_parse_composition,
+                     help='Exact unit-cell composition for CSP, e.g. {"Na":4,"Cl":4}.')
+    csp.add_argument("--zero-shot", action="store_true",
+                     help="Use a joint checkpoint as a zero-shot CSP baseline.")
     args = parser.parse_args(argv)
 
     if args.num_samples < 1 or args.batch_size < 1:
@@ -290,7 +295,7 @@ def main(argv: list[str] | None = None) -> None:
     except (RuntimeError, ValueError) as exc:
         parser.error(str(exc))
 
-    args.output.mkdir(parents=True, exist_ok=True)
+    (args.output / "structure").mkdir(parents=True, exist_ok=True)
     sample_indices = range(1, args.num_samples + 1)
     for index in sample_indices:
         path = _cif_path(args.output, index)
@@ -308,7 +313,7 @@ def main(argv: list[str] | None = None) -> None:
                 args.num_samples, args.batch_size, ",".join(map(str, devices)), len(devices), args.seed,
             )
             with tqdm(total=args.num_samples, desc="Generating", unit="crystal", dynamic_ncols=True,
-                      position=0, disable=not args.show_progress) as pbar:
+                      position=0) as pbar:
                 if len(devices) > 1:
                     progress = mp.get_context("spawn").Value("q", 0)
                     previous_lock = tqdm.get_lock()

@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Li3Mn2Fe(NiO4)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.84320709
+_cell_length_b   5.11720080
+_cell_length_c   6.03064285
+_cell_angle_alpha   75.16851162
+_cell_angle_beta   61.18039138
+_cell_angle_gamma   73.34590131
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li3Mn2Fe(NiO4)2
+_chemical_formula_sum   'Li3 Mn2 Fe1 Ni2 O8'
+_cell_volume   149.86139021
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.16074330  0.70251036  0.43927461  1
+  Mn  Mn1  1  0.53454608  0.47360277  0.83973891  1
+  Li  Li2  1  0.29251483  0.96877992  0.58253574  1
+  Li  Li3  1  0.78679198  0.96754807  0.58547038  1
+  Fe  Fe4  1  0.27933493  0.96031630  0.11003512  1
+  O  O5  1  0.17277510  0.71815681  0.94491655  1
+  Ni  Ni6  1  0.03188635  0.45930424  0.34709200  1
+  O  O7  1  0.38806236  0.20920590  0.23578584  1
+  Mn  Mn8  1  0.03091065  0.47954419  0.83999872  1
+  O  O9  1  0.88446617  0.23102586  0.75769305  1
+  O  O10  1  0.66154772  0.71276933  0.95774883  1
+  O  O11  1  0.91800094  0.21685830  0.22802716  1
+  Li  Li12  1  0.53432846  0.46118310  0.34761968  1
+  O  O13  1  0.69650692  0.70864123  0.43420601  1
+  O  O14  1  0.38542110  0.23407218  0.75836897  1
+  Ni  Ni15  1  0.77787477  0.96860474  0.10968100  1

@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Fe2Sb2Te
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.28221994
+_cell_length_b   6.71165590
+_cell_length_c   6.52952592
+_cell_angle_alpha   62.03382327
+_cell_angle_beta   89.83720119
+_cell_angle_gamma   90.67062595
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Fe2Sb2Te
+_chemical_formula_sum   'Fe4 Sb4 Te2'
+_cell_volume   204.43247753
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Fe  Fe0  1  0.45811293  0.00523636  0.58317494  1
+  Sb  Sb1  1  0.96498770  0.35420474  0.89044058  1
+  Te  Te2  1  0.46952146  0.00768025  0.95163172  1
+  Fe  Fe3  1  0.71432728  0.68725991  0.89741570  1
+  Te  Te4  1  0.96195346  0.01117264  0.55106980  1
+  Fe  Fe5  1  0.20641129  0.68864107  0.90703088  1
+  Sb  Sb6  1  0.43713522  0.63731360  0.57777405  1
+  Sb  Sb7  1  0.46193105  0.36396143  0.21990390  1
+  Fe  Fe8  1  0.71115166  0.33477193  0.57757300  1
+  Sb  Sb9  1  0.95529574  0.67009479  0.24866155  1

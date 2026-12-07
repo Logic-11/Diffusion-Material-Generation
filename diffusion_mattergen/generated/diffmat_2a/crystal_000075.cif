@@ -1,0 +1,37 @@
+# generated using pymatgen
+data_GdYTi2O7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.45483852
+_cell_length_b   5.08897123
+_cell_length_c   5.59794525
+_cell_angle_alpha   100.93934843
+_cell_angle_beta   101.51616969
+_cell_angle_gamma   85.15831233
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   GdYTi2O7
+_chemical_formula_sum   'Gd1 Y1 Ti2 O7'
+_cell_volume   149.32610667
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Gd  Gd0  1  0.67454845  0.40728682  0.07825717  1
+  O  O1  1  0.09254792  0.15119129  0.32443595  1
+  O  O2  1  0.97521693  0.62596488  0.98605609  1
+  Ti  Ti3  1  0.03345297  0.37429500  0.64642251  1
+  Y  Y4  1  0.50866461  0.89188313  0.56758249  1
+  Ti  Ti5  1  0.15164050  0.92718261  0.00001419  1
+  O  O6  1  0.32441777  0.19084342  0.84911346  1
+  O  O7  1  0.70675021  0.47927877  0.49712875  1
+  O  O8  1  0.21843982  0.67051715  0.66574681  1
+  O  O9  1  0.48103535  0.82777208  0.15697958  1
+  O  O10  1  0.85868144  0.10158300  0.79594076  1

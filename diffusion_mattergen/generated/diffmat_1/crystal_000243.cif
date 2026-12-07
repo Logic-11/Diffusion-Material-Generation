@@ -1,0 +1,37 @@
+# generated using pymatgen
+data_Yb3(GeAu3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.67619553
+_cell_length_b   4.67395544
+_cell_length_c   12.42665714
+_cell_angle_alpha   90.03542442
+_cell_angle_beta   89.95493473
+_cell_angle_gamma   119.92195965
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Yb3(GeAu3)2
+_chemical_formula_sum   'Yb3 Ge2 Au6'
+_cell_volume   235.39813341
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Yb  Yb0  1  0.68805414  0.52720737  0.38427794  1
+  Ge  Ge1  1  0.35528937  0.85881871  0.79218996  1
+  Au  Au2  1  0.02241549  0.19262490  0.51753187  1
+  Ge  Ge3  1  0.35407299  0.86034697  0.53907573  1
+  Yb  Yb4  1  0.35417339  0.85983682  0.08900973  1
+  Au  Au5  1  0.02107565  0.19311972  0.26123995  1
+  Au  Au6  1  0.02236233  0.19203927  0.78675592  1
+  Yb  Yb7  1  0.68865669  0.52630538  0.66121042  1
+  Au  Au8  1  0.68947941  0.52618468  0.14975847  1
+  Au  Au9  1  0.02135834  0.19234335  0.02203110  1
+  Au  Au10  1  0.68763059  0.52582914  0.91069210  1

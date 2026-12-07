@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_TaAgF8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.41359962
+_cell_length_b   5.42210480
+_cell_length_c   5.40567732
+_cell_angle_alpha   89.95472444
+_cell_angle_beta   89.86285720
+_cell_angle_gamma   89.59457533
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   TaAgF8
+_chemical_formula_sum   'Ta1 Ag1 F8'
+_cell_volume   158.66893673
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  F  F0  1  0.15673392  0.62147504  0.23032969  1
+  F  F1  1  0.58924788  0.18570568  0.66128415  1
+  Ag  Ag2  1  0.87499779  0.90435481  0.94489932  1
+  Ta  Ta3  1  0.37276682  0.40554899  0.44597203  1
+  F  F4  1  0.59203082  0.62021208  0.22632344  1
+  F  F5  1  0.15581915  0.18759234  0.66281241  1
+  F  F6  1  0.15647542  0.18813168  0.22961317  1
+  F  F7  1  0.59119636  0.61899459  0.66051817  1
+  F  F8  1  0.15568578  0.62072998  0.66480249  1
+  F  F9  1  0.58994788  0.18800300  0.22914547  1

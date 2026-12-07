@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_Na6CaBiCl10
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.02211781
+_cell_length_b   7.02690422
+_cell_length_c   10.62954335
+_cell_angle_alpha   109.40689427
+_cell_angle_beta   83.62701022
+_cell_angle_gamma   110.13181360
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na6CaBiCl10
+_chemical_formula_sum   'Na6 Ca1 Bi1 Cl10'
+_cell_volume   464.47281611
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.75471461  0.56771666  0.28911194  1
+  Na  Na1  1  0.25348026  0.66374421  0.48454058  1
+  Cl  Cl2  1  0.98721391  0.92130309  0.48570567  1
+  Na  Na3  1  0.75166059  0.76349676  0.68802172  1
+  Cl  Cl4  1  0.00204156  0.52458793  0.68660218  1
+  Na  Na5  1  0.75151950  0.96432298  0.08330213  1
+  Cl  Cl6  1  0.50915122  0.82216430  0.29343084  1
+  Cl  Cl7  1  0.48784259  0.20627625  0.08239567  1
+  Cl  Cl8  1  0.48980519  0.63823396  0.89079291  1
+  Cl  Cl9  1  0.01473672  0.09750114  0.88879114  1
+  Ca  Ca10  1  0.75241750  0.16873236  0.49502644  1
+  Bi  Bi11  1  0.25173479  0.86727411  0.88701266  1
+  Cl  Cl12  1  0.99622124  0.31368005  0.29450160  1
+  Cl  Cl13  1  0.50147045  0.00244129  0.68600333  1
+  Na  Na14  1  0.25068727  0.46702129  0.08959395  1
+  Cl  Cl15  1  0.51886344  0.40717745  0.48447126  1
+  Cl  Cl16  1  0.01478398  0.72182095  0.08433897  1
+  Na  Na17  1  0.25243360  0.06735278  0.29164675  1

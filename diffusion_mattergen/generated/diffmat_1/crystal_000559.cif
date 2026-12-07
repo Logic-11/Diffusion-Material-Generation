@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Mn2PtF7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.17698641
+_cell_length_b   5.16296246
+_cell_length_c   7.67229962
+_cell_angle_alpha   86.85351737
+_cell_angle_beta   83.64495743
+_cell_angle_gamma   111.92576310
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Mn2PtF7
+_chemical_formula_sum   'Mn2 Pt1 F7'
+_cell_volume   151.71387357
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Pt  Pt0  1  0.98763752  0.92247814  0.19859433  1
+  F  F1  1  0.06208269  0.15646479  0.98081946  1
+  F  F2  1  0.26802409  0.72044927  0.08449288  1
+  F  F3  1  0.75394171  0.49637094  0.79869092  1
+  F  F4  1  0.48672295  0.92367941  0.69927239  1
+  Mn  Mn5  1  0.70147699  0.29249266  0.55429596  1
+  Mn  Mn6  1  0.27328905  0.55486405  0.84589142  1
+  F  F7  1  0.90938431  0.68655401  0.41826624  1
+  F  F8  1  0.21910445  0.34844112  0.59873861  1
+  F  F9  1  0.70643234  0.12612151  0.31508166  1

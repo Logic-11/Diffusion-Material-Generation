@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_CaAgBi
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.78473951
+_cell_length_b   5.01838442
+_cell_length_c   8.74333631
+_cell_angle_alpha   90.21933670
+_cell_angle_beta   90.07294879
+_cell_angle_gamma   90.07783636
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CaAgBi
+_chemical_formula_sum   'Ca2 Ag2 Bi2'
+_cell_volume   166.06310960
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ag  Ag0  1  0.39236283  0.50953937  0.50519747  1
+  Ca  Ca1  1  0.89403510  0.51017922  0.83628541  1
+  Ca  Ca2  1  0.89202064  0.01022623  0.33482376  1
+  Bi  Bi3  1  0.39285454  0.00813580  0.66968209  1
+  Ag  Ag4  1  0.39365104  0.00943011  0.00201031  1
+  Bi  Bi5  1  0.39209953  0.50905436  0.17058344  1

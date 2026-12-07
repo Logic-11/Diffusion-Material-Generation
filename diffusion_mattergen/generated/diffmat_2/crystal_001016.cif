@@ -1,0 +1,45 @@
+# generated using pymatgen
+data_Ce4Mg(MoO6)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.34051438
+_cell_length_b   6.62989845
+_cell_length_c   6.48637982
+_cell_angle_alpha   100.33342442
+_cell_angle_beta   99.87784465
+_cell_angle_gamma   98.07739709
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ce4Mg(MoO6)2
+_chemical_formula_sum   'Ce4 Mg1 Mo2 O12'
+_cell_volume   260.10910811
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mo  Mo0  1  0.12911786  0.89097321  0.73986000  1
+  Ce  Ce1  1  0.83664250  0.29596660  0.61219108  1
+  Mg  Mg2  1  0.97903126  0.56445736  0.14347501  1
+  Ce  Ce3  1  0.74630433  0.03119426  0.05020139  1
+  O  O4  1  0.53695655  0.07633641  0.32800797  1
+  Ce  Ce5  1  0.42530897  0.50001222  0.88157564  1
+  O  O6  1  0.82105768  0.94505763  0.67151755  1
+  O  O7  1  0.21100880  0.19629531  0.66078001  1
+  O  O8  1  0.53757352  0.46565899  0.55555153  1
+  O  O9  1  0.05520287  0.59444374  0.81967664  1
+  Mo  Mo10  1  0.27503574  0.22962387  0.34397700  1
+  O  O11  1  0.71840560  0.32439294  0.92917651  1
+  O  O12  1  0.30153343  0.47218636  0.17129661  1
+  O  O13  1  0.95644069  0.30321562  0.31696761  1
+  O  O14  1  0.11268120  0.01240613  0.05647442  1
+  O  O15  1  0.15239018  0.77872711  0.43236712  1
+  O  O16  1  0.43696654  0.85137987  0.81648529  1
+  O  O17  1  0.70987564  0.72033465  0.15456177  1
+  Ce  Ce18  1  0.50962484  0.75856894  0.43040973  1

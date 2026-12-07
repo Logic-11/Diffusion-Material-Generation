@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_HoRe5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.37473465
+_cell_length_b   5.37004471
+_cell_length_c   9.32941509
+_cell_angle_alpha   90.47140203
+_cell_angle_beta   90.10196187
+_cell_angle_gamma   89.93437416
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   HoRe5
+_chemical_formula_sum   'Ho2 Re10'
+_cell_volume   219.16357177
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Re  Re0  1  0.81145161  0.31841314  0.92207277  1
+  Re  Re1  1  0.81214708  0.81650162  0.75213385  1
+  Re  Re2  1  0.81389606  0.31502500  0.25027719  1
+  Re  Re3  1  0.31178752  0.31727576  0.09014805  1
+  Re  Re4  1  0.31138155  0.56874830  0.33821505  1
+  Re  Re5  1  0.31254250  0.81617612  0.58705109  1
+  Re  Re6  1  0.81260604  0.81336492  0.42276368  1
+  Ho  Ho7  1  0.81151527  0.81650376  0.08943146  1
+  Ho  Ho8  1  0.81083858  0.31637084  0.58986109  1
+  Re  Re9  1  0.31083390  0.06271903  0.33591542  1
+  Re  Re10  1  0.31004992  0.56936353  0.83773232  1
+  Re  Re11  1  0.31302339  0.06695861  0.83733428  1

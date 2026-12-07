@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_Yb2AgAu
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.14237056
+_cell_length_b   5.14119010
+_cell_length_c   5.13674332
+_cell_angle_alpha   59.83090039
+_cell_angle_beta   59.76602182
+_cell_angle_gamma   59.68710170
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Yb2AgAu
+_chemical_formula_sum   'Yb2 Ag1 Au1'
+_cell_volume   95.50775811
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ag  Ag0  1  0.10656984  0.18464507  0.82282233  1
+  Au  Au1  1  0.60594332  0.68487984  0.32136708  1
+  Yb  Yb2  1  0.85612726  0.93424267  0.57175428  1
+  Yb  Yb3  1  0.35570726  0.43422019  0.07281515  1

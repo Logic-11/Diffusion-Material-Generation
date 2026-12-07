@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_TiFeF4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.85934854
+_cell_length_b   3.16565223
+_cell_length_c   4.90311849
+_cell_angle_alpha   89.94476185
+_cell_angle_beta   88.83547466
+_cell_angle_gamma   89.31379139
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   TiFeF4
+_chemical_formula_sum   'Ti1 Fe1 F4'
+_cell_volume   75.40370256
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  F  F0  1  0.61814952  0.30747044  0.57852089  1
+  F  F1  1  0.52099419  0.80626184  0.08839007  1
+  Ti  Ti2  1  0.81446689  0.80671340  0.38168865  1
+  F  F3  1  0.10873055  0.80633253  0.67544794  1
+  Fe  Fe4  1  0.31512210  0.30551642  0.88126749  1
+  F  F5  1  0.01075038  0.30587602  0.18412428  1

@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_TmMg3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.17522173
+_cell_length_b   5.17218456
+_cell_length_c   5.18034781
+_cell_angle_alpha   60.18763091
+_cell_angle_beta   60.04375483
+_cell_angle_gamma   60.08079647
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   TmMg3
+_chemical_formula_sum   'Tm1 Mg3'
+_cell_volume   98.28068680
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mg  Mg0  1  0.49915630  0.61250269  0.87971365  1
+  Mg  Mg1  1  0.74901384  0.86185724  0.12959565  1
+  Tm  Tm2  1  0.99883848  0.11186923  0.37960112  1
+  Mg  Mg3  1  0.24868374  0.36149374  0.62998283  1

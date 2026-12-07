@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Nd12DyIn2Co5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.06612727
+_cell_length_b   9.07899501
+_cell_length_c   10.02812493
+_cell_angle_alpha   92.89355284
+_cell_angle_beta   81.25060017
+_cell_angle_gamma   95.60841660
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Nd12DyIn2Co5
+_chemical_formula_sum   'Nd12 Dy1 In2 Co5'
+_cell_volume   542.89614633
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Nd  Nd0  1  0.87141192  0.87177849  0.09734143  1
+  Nd  Nd1  1  0.30587253  0.62822926  0.05254907  1
+  Nd  Nd2  1  0.24394865  0.87814295  0.75008392  1
+  Co  Co3  1  0.04223571  0.12023447  0.31020656  1
+  In  In4  1  0.76859635  0.44524959  0.01052467  1
+  Nd  Nd5  1  0.74088597  0.60343724  0.32126591  1
+  Nd  Nd6  1  0.18349686  0.45624101  0.73619372  1
+  Nd  Nd7  1  0.68970942  0.35163212  0.57407212  1
+  Dy  Dy8  1  0.64681292  0.18507032  0.23545453  1
+  Co  Co9  1  0.44832325  0.92993319  0.03286444  1
+  Nd  Nd10  1  0.70434833  0.68422568  0.77605188  1
+  Co  Co11  1  0.41693589  0.64918393  0.54764432  1
+  Nd  Nd12  1  0.27992538  0.84527016  0.34128094  1
+  Nd  Nd13  1  0.24019268  0.21254428  0.02575110  1
+  Co  Co14  1  0.37500629  0.17088386  0.73855251  1
+  Nd  Nd15  1  0.75045145  0.94394571  0.51162362  1
+  Nd  Nd16  1  0.76595891  0.11544066  0.84313470  1
+  Co  Co17  1  0.02387562  0.65226847  0.54535633  1
+  Nd  Nd18  1  0.19834054  0.42266896  0.35420442  1
+  In  In19  1  0.21728568  0.14638813  0.53233927  1

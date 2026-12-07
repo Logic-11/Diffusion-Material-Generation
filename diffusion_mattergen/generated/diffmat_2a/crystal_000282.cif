@@ -1,0 +1,31 @@
+# generated using pymatgen
+data_Nb3AlC
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.27630726
+_cell_length_b   4.28440585
+_cell_length_c   4.28638035
+_cell_angle_alpha   90.01080290
+_cell_angle_beta   89.98491165
+_cell_angle_gamma   89.97295394
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Nb3AlC
+_chemical_formula_sum   'Nb3 Al1 C1'
+_cell_volume   78.53262963
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Nb  Nb0  1  0.45361689  0.25600454  0.01032734  1
+  Nb  Nb1  1  0.45281470  0.75578612  0.51082861  1
+  Nb  Nb2  1  0.95320773  0.25550291  0.51048911  1
+  Al  Al3  1  0.95309395  0.75526637  0.01105424  1
+  C  C4  1  0.45285571  0.25634706  0.51009429  1

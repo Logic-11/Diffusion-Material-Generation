@@ -1,0 +1,31 @@
+# generated using pymatgen
+data_Dy2O3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.64105726
+_cell_length_b   3.66289775
+_cell_length_c   5.85265708
+_cell_angle_alpha   89.83688932
+_cell_angle_beta   90.06902407
+_cell_angle_gamma   60.01526370
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Dy2O3
+_chemical_formula_sum   'Dy2 O3'
+_cell_volume   67.60814709
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.05522337  0.95602924  0.71229553  1
+  O  O1  1  0.38916394  0.29074445  0.00898354  1
+  Dy  Dy2  1  0.38868052  0.29160473  0.61301088  1
+  O  O3  1  0.72196871  0.62334597  0.36198607  1
+  Dy  Dy4  1  0.05741971  0.95403159  0.11418902  1

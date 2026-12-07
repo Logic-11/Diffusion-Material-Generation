@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_LiDy2CdO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.35012461
+_cell_length_b   4.55569269
+_cell_length_c   6.69708845
+_cell_angle_alpha   90.16090035
+_cell_angle_beta   90.07547213
+_cell_angle_gamma   90.18217551
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiDy2CdO4
+_chemical_formula_sum   'Li1 Dy2 Cd1 O4'
+_cell_volume   102.21087973
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Dy  Dy0  1  0.59658587  0.63452405  0.66109669  1
+  O  O1  1  0.59843832  0.13471033  0.65418476  1
+  Li  Li2  1  0.09765698  0.13516526  0.89898115  1
+  O  O3  1  0.59455073  0.13421750  0.14038697  1
+  Cd  Cd4  1  0.09658028  0.13497967  0.39718068  1
+  Dy  Dy5  1  0.59709579  0.63448173  0.13409282  1
+  O  O6  1  0.09650443  0.63478702  0.89830470  1
+  O  O7  1  0.09476758  0.63384789  0.39662689  1

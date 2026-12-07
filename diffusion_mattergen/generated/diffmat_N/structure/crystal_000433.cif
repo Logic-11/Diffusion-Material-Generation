@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Na8TmBr11
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.39478432
+_cell_length_b   7.37000451
+_cell_length_c   11.30023456
+_cell_angle_alpha   90.15975628
+_cell_angle_beta   95.91433698
+_cell_angle_gamma   100.14341963
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na8TmBr11
+_chemical_formula_sum   'Na8 Tm1 Br11'
+_cell_volume   602.86754311
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.91866177  0.54135185  0.04224759  1
+  Na  Na1  1  0.20574003  0.08218895  0.13433963  1
+  Na  Na2  1  0.66126055  0.99440056  0.95516026  1
+  Br  Br3  1  0.37423670  0.96852833  0.36873007  1
+  Br  Br4  1  0.29555693  0.76726818  0.99793547  1
+  Na  Na5  1  0.39884841  0.44836316  0.86702985  1
+  Na  Na6  1  0.11044129  0.90024173  0.77149403  1
+  Br  Br7  1  0.63399041  0.48182485  0.45682284  1
+  Br  Br8  1  0.02257428  0.21972272  0.90744144  1
+  Br  Br9  1  0.46996406  0.13744891  0.71311849  1
+  Br  Br10  1  0.96253186  0.05203045  0.54486078  1
+  Br  Br11  1  0.84188700  0.85219461  0.18016970  1
+  Br  Br12  1  0.12506053  0.40024498  0.28330377  1
+  Na  Na13  1  0.01569777  0.72447973  0.40691194  1
+  Na  Na14  1  0.48731333  0.63622111  0.22814529  1
+  Tm  Tm15  1  0.29485068  0.26501685  0.49786946  1
+  Na  Na16  1  0.84302026  0.36025479  0.68138021  1
+  Br  Br17  1  0.56381482  0.31136283  0.08685372  1
+  Br  Br18  1  0.75611496  0.67455965  0.81857944  1
+  Br  Br19  1  0.20150530  0.56190705  0.62781852  1

@@ -1,0 +1,39 @@
+# generated using pymatgen
+data_Ta3Be10
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.50548357
+_cell_length_b   5.73094180
+_cell_length_c   6.59228930
+_cell_angle_alpha   97.49157150
+_cell_angle_beta   90.18784484
+_cell_angle_gamma   90.17267745
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ta3Be10
+_chemical_formula_sum   'Ta3 Be10'
+_cell_volume   131.30528742
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ta  Ta0  1  0.19249107  0.14315957  0.31334201  1
+  Be  Be1  1  0.19127299  0.47233957  0.05022267  1
+  Ta  Ta2  1  0.69244099  0.14271742  0.93943763  1
+  Be  Be3  1  0.69244069  0.24029820  0.57591194  1
+  Ta  Ta4  1  0.69220668  0.62465119  0.79969078  1
+  Be  Be5  1  0.19300088  0.93674004  0.66916758  1
+  Be  Be6  1  0.19286855  0.30874562  0.72986150  1
+  Be  Be7  1  0.19333905  0.53889513  0.53077167  1
+  Be  Be8  1  0.19258849  0.84675175  0.00426434  1
+  Be  Be9  1  0.69295263  0.85134661  0.48876670  1
+  Be  Be10  1  0.69291270  0.81504029  0.16393104  1
+  Be  Be11  1  0.69174677  0.47308746  0.27648497  1
+  Be  Be12  1  0.19206183  0.71272433  0.30499405  1

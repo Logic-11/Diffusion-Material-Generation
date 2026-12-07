@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Na3Pt5RhO11
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.14710032
+_cell_length_b   6.34096146
+_cell_length_c   7.60206869
+_cell_angle_alpha   97.62421149
+_cell_angle_beta   86.99158230
+_cell_angle_gamma   92.95528982
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na3Pt5RhO11
+_chemical_formula_sum   'Na3 Pt5 Rh1 O11'
+_cell_volume   292.99527901
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.00288981  0.18924111  0.78975415  1
+  O  O1  1  0.06330641  0.53605634  0.17454734  1
+  Na  Na2  1  0.96792960  0.57118613  0.73414600  1
+  Pt  Pt3  1  0.88804412  0.79259056  0.23631054  1
+  O  O4  1  0.93081486  0.83218884  0.49127048  1
+  Pt  Pt5  1  0.12928303  0.04337391  0.57990736  1
+  O  O6  1  0.57000190  0.71229941  0.25709769  1
+  O  O7  1  0.18845443  0.28247261  0.45295966  1
+  Pt  Pt8  1  0.95784676  0.34209892  0.32929969  1
+  Na  Na9  1  0.49503225  0.11910296  0.28934860  1
+  Na  Na10  1  0.62289810  0.20662668  0.75462168  1
+  Rh  Rh11  1  0.12793988  0.09562458  0.98481315  1
+  O  O12  1  0.15987809  0.79967010  0.96776062  1
+  O  O13  1  0.88641161  0.08459096  0.17346673  1
+  O  O14  1  0.40746319  0.93742967  0.59694457  1
+  Pt  Pt15  1  0.37843636  0.58882397  0.03238615  1
+  Pt  Pt16  1  0.53593105  0.65072805  0.54452693  1
+  O  O17  1  0.58234251  0.60884017  0.80761313  1
+  O  O18  1  0.39868701  0.26419491  0.02323495  1
+  O  O19  1  0.71359801  0.38554114  0.49199519  1

@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_Ti3Al5Ir
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.62675752
+_cell_length_b   3.84637163
+_cell_length_c   10.45390299
+_cell_angle_alpha   90.09658645
+_cell_angle_beta   89.79491716
+_cell_angle_gamma   90.06831085
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ti3Al5Ir
+_chemical_formula_sum   'Ti3 Al5 Ir1'
+_cell_volume   145.82921022
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Al  Al0  1  0.91261029  0.03495214  0.93653458  1
+  Al  Al1  1  0.91116899  0.53443497  0.70537609  1
+  Ir  Ir2  1  0.91071856  0.53582281  0.08852284  1
+  Ti  Ti3  1  0.91182792  0.03463059  0.50441033  1
+  Al  Al4  1  0.41240969  0.03508481  0.70629436  1
+  Al  Al5  1  0.41186526  0.53332490  0.49702442  1
+  Ti  Ti6  1  0.41301337  0.53460115  0.90790313  1
+  Ti  Ti7  1  0.41187227  0.03623368  0.18644157  1
+  Al  Al8  1  0.91230631  0.53445977  0.31591547  1

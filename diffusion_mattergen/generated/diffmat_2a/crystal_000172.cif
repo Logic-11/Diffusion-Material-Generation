@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Sr2ScTiCo5O11
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.57450781
+_cell_length_b   6.37898526
+_cell_length_c   7.74477514
+_cell_angle_alpha   93.45796419
+_cell_angle_beta   94.59829507
+_cell_angle_gamma   81.44565604
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sr2ScTiCo5O11
+_chemical_formula_sum   'Sr2 Sc1 Ti1 Co5 O11'
+_cell_volume   271.13420172
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Co  Co0  1  0.61522740  0.41384035  0.70785207  1
+  Sr  Sr1  1  0.26084426  0.96785629  0.74487895  1
+  Co  Co2  1  0.83129334  0.06640889  0.48156723  1
+  Co  Co3  1  0.54271984  0.46061474  0.30202648  1
+  O  O4  1  0.36963525  0.20854840  0.98144293  1
+  Co  Co5  1  0.72893423  0.70317423  0.02716429  1
+  Ti  Ti6  1  0.06947184  0.52933347  0.49969155  1
+  Sr  Sr7  1  0.24560374  0.04113623  0.23749165  1
+  Sc  Sc8  1  0.19459379  0.51583117  0.99014813  1
+  O  O9  1  0.12202339  0.23608443  0.53221792  1
+  O  O10  1  0.97656578  0.85614312  0.99114794  1
+  O  O11  1  0.27072272  0.56671977  0.72890681  1
+  O  O12  1  0.71647853  0.16506492  0.25291663  1
+  O  O13  1  0.72869080  0.56322485  0.51544458  1
+  O  O14  1  0.47106290  0.68828177  0.12689170  1
+  Co  Co15  1  0.73188806  0.14542173  0.98701125  1
+  O  O16  1  0.08000072  0.81780016  0.46163693  1
+  O  O17  1  0.16883373  0.46213481  0.26635647  1
+  O  O18  1  0.69277215  0.09444131  0.70769036  1
+  O  O19  1  0.84625465  0.43230638  0.93139488  1

@@ -1,0 +1,31 @@
+# generated using pymatgen
+data_Ho2NiSb2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.27997103
+_cell_length_b   4.27721301
+_cell_length_c   7.62286999
+_cell_angle_alpha   89.98989293
+_cell_angle_beta   90.00663568
+_cell_angle_gamma   119.70868274
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ho2NiSb2
+_chemical_formula_sum   'Ho2 Ni1 Sb2'
+_cell_volume   121.20436181
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ho  Ho0  1  0.45182753  0.43363604  0.22065671  1
+  Sb  Sb1  1  0.11851225  0.76785862  0.47800690  1
+  Ho  Ho2  1  0.45118091  0.43387210  0.73420161  1
+  Ni  Ni3  1  0.78515601  0.10000525  0.46990576  1
+  Sb  Sb4  1  0.78541285  0.09889149  0.97793937  1

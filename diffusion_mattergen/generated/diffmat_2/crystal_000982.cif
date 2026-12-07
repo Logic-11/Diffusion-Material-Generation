@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Ba2TlCo(CuO2)4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.80239460
+_cell_length_b   6.96847746
+_cell_length_c   9.46035112
+_cell_angle_alpha   95.16817606
+_cell_angle_beta   89.94295882
+_cell_angle_gamma   90.39451853
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba2TlCo(CuO2)4
+_chemical_formula_sum   'Ba2 Tl1 Co1 Cu4 O8'
+_cell_volume   249.64497467
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Co  Co0  1  0.59895450  0.15949713  0.47458380  1
+  O  O1  1  0.10263735  0.39091697  0.47538370  1
+  Ba  Ba2  1  0.60167301  0.65230906  0.37711990  1
+  Tl  Tl3  1  0.10336702  0.94695324  0.71632618  1
+  O  O4  1  0.10152676  0.25875938  0.79158974  1
+  O  O5  1  0.10373966  0.07322149  0.09532288  1
+  Cu  Cu6  1  0.10291288  0.79291523  0.11367806  1
+  O  O7  1  0.10102392  0.53828716  0.16958486  1
+  O  O8  1  0.10308219  0.95594752  0.47636420  1
+  O  O9  1  0.60245419  0.79498380  0.11676726  1
+  O  O10  1  0.10488254  0.66544360  0.81253898  1
+  Cu  Cu11  1  0.10223888  0.45421267  0.67140031  1
+  Cu  Cu12  1  0.60274732  0.04178052  0.12091627  1
+  O  O13  1  0.60181624  0.24176396  0.27883530  1
+  Cu  Cu14  1  0.10203336  0.29987991  0.25136358  1
+  Ba  Ba15  1  0.60175562  0.43828040  0.95915359  1

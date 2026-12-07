@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_TbAsRh
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.13205417
+_cell_length_b   6.86695098
+_cell_length_c   7.60430531
+_cell_angle_alpha   90.75464759
+_cell_angle_beta   90.91845714
+_cell_angle_gamma   90.66531149
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   TbAsRh
+_chemical_formula_sum   'Tb4 As4 Rh4'
+_cell_volume   215.70770543
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rh  Rh0  1  0.95474744  0.80971682  0.99938476  1
+  As  As1  1  0.95458341  0.68479741  0.68010777  1
+  As  As2  1  0.45411360  0.73004627  0.17802854  1
+  Tb  Tb3  1  0.45542589  0.97594601  0.75773960  1
+  Tb  Tb4  1  0.45592684  0.47579014  0.87523729  1
+  As  As5  1  0.95486069  0.18457380  0.95490438  1
+  Rh  Rh6  1  0.45418471  0.60615385  0.50049609  1
+  Rh  Rh7  1  0.95500195  0.31054509  0.63241565  1
+  Tb  Tb8  1  0.95420533  0.43858433  0.25613675  1
+  As  As9  1  0.45443380  0.23117736  0.45533830  1
+  Tb  Tb10  1  0.95404774  0.93890584  0.37547493  1
+  Rh  Rh11  1  0.45424700  0.10574754  0.13259587  1

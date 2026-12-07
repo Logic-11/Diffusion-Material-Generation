@@ -1,0 +1,37 @@
+# generated using pymatgen
+data_Ce2Ho3In3Ge2C
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.65483602
+_cell_length_b   4.65947445
+_cell_length_c   12.80081312
+_cell_angle_alpha   89.85802017
+_cell_angle_beta   89.94258766
+_cell_angle_gamma   89.99065913
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ce2Ho3In3Ge2C
+_chemical_formula_sum   'Ce2 Ho3 In3 Ge2 C1'
+_cell_volume   277.63698583
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ce  Ce0  1  0.19391789  0.76973635  0.28174791  1
+  Ho  Ho1  1  0.19373830  0.26753491  0.86817855  1
+  Ho  Ho2  1  0.69300079  0.76729763  0.86433810  1
+  Ge  Ge3  1  0.19343078  0.76742494  0.03884552  1
+  Ho  Ho4  1  0.69378728  0.26895800  0.66985494  1
+  In  In5  1  0.19293796  0.26823357  0.49209532  1
+  Ce  Ce6  1  0.69381315  0.26777050  0.07794295  1
+  In  In7  1  0.69298154  0.76827502  0.49311772  1
+  Ge  Ge8  1  0.19282684  0.76778650  0.69109511  1
+  In  In9  1  0.69297868  0.26926386  0.32983935  1
+  C  C10  1  0.69296181  0.26773334  0.86576986  1

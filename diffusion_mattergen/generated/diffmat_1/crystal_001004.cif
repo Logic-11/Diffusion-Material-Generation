@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_K2MgAlF6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.98114141
+_cell_length_b   5.64872981
+_cell_length_c   5.63980394
+_cell_angle_alpha   89.99908402
+_cell_angle_beta   90.01864785
+_cell_angle_gamma   89.99191638
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   K2MgAlF6
+_chemical_formula_sum   'K2 Mg1 Al1 F6'
+_cell_volume   126.83011484
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  F  F0  1  0.48564759  0.61723018  0.17149203  1
+  F  F1  1  0.48572505  0.14564388  0.17150739  1
+  Al  Al2  1  0.48419276  0.38241115  0.40812686  1
+  F  F3  1  0.98569572  0.38135132  0.40706503  1
+  Mg  Mg4  1  0.48527756  0.88059938  0.90688336  1
+  F  F5  1  0.98436916  0.88192874  0.90735179  1
+  K  K6  1  0.98448616  0.38163349  0.90767401  1
+  F  F7  1  0.48464856  0.61618775  0.64249420  1
+  K  K8  1  0.98599130  0.88236505  0.40719149  1
+  F  F9  1  0.48461083  0.14618261  0.64352936  1

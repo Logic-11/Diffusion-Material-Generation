@@ -1,0 +1,33 @@
+# generated using pymatgen
+data_Ca2H4Cl
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.84203478
+_cell_length_b   3.87054074
+_cell_length_c   6.63118876
+_cell_angle_alpha   90.04853005
+_cell_angle_beta   106.23398200
+_cell_angle_gamma   89.85765820
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ca2H4Cl
+_chemical_formula_sum   'Ca2 H4 Cl1'
+_cell_volume   94.67866739
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  H  H0  1  0.75373739  0.79573667  0.90424854  1
+  H  H1  1  0.14246021  0.79568011  0.68609589  1
+  Ca  Ca2  1  0.95752335  0.79533988  0.31770068  1
+  H  H3  1  0.86280364  0.29528216  0.12275750  1
+  Cl  Cl4  1  0.54973257  0.29559240  0.50607288  1
+  Ca  Ca5  1  0.25307950  0.29548103  0.90494156  1
+  H  H6  1  0.36575094  0.79562110  0.12753154  1

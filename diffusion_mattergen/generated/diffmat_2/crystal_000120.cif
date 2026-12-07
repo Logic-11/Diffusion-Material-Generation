@@ -1,0 +1,37 @@
+# generated using pymatgen
+data_Rb4Mn3Te4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.96693113
+_cell_length_b   6.98512407
+_cell_length_c   9.49101644
+_cell_angle_alpha   111.44478647
+_cell_angle_beta   111.29862279
+_cell_angle_gamma   90.39682255
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Rb4Mn3Te4
+_chemical_formula_sum   'Rb4 Mn3 Te4'
+_cell_volume   395.30778996
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb  Rb0  1  0.08425970  0.11682442  0.67885989  1
+  Mn  Mn1  1  0.51664555  0.55174041  0.01257122  1
+  Rb  Rb2  1  0.61597359  0.64688867  0.67272449  1
+  Rb  Rb3  1  0.42059296  0.98268807  0.35481736  1
+  Te  Te4  1  0.84384900  0.87683713  0.19713549  1
+  Te  Te5  1  0.19088282  0.69459331  0.82927036  1
+  Mn  Mn6  1  0.01830084  0.55222833  0.01397836  1
+  Te  Te7  1  0.66534966  0.22515030  0.83401442  1
+  Rb  Rb8  1  0.94846195  0.45274541  0.35099474  1
+  Mn  Mn9  1  0.51814294  0.04934661  0.01415196  1
+  Te  Te10  1  0.36988714  0.40247273  0.19404615  1

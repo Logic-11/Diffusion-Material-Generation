@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Cs2ZrAuI6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.15700332
+_cell_length_b   8.60837459
+_cell_length_c   8.55462357
+_cell_angle_alpha   58.11890455
+_cell_angle_beta   62.58837835
+_cell_angle_gamma   62.33930385
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs2ZrAuI6
+_chemical_formula_sum   'Cs2 Zr1 Au1 I6'
+_cell_volume   432.89352895
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.61494404  0.15417218  0.61250615  1
+  I  I1  1  0.14127959  0.63512588  0.57954031  1
+  I  I2  1  0.63548452  0.63713133  0.58165371  1
+  I  I3  1  0.62394679  0.64574838  0.10170960  1
+  Zr  Zr4  1  0.38953441  0.87811029  0.33717003  1
+  Cs  Cs5  1  0.16658278  0.60106766  0.05891420  1
+  I  I6  1  0.63499767  0.12344454  0.09566272  1
+  I  I7  1  0.14144091  0.12096928  0.09249493  1
+  Au  Au8  1  0.89135867  0.87518293  0.33378372  1
+  I  I9  1  0.15316141  0.11420464  0.57157797  1

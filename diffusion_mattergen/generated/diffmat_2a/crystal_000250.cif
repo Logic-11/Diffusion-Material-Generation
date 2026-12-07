@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Li9Ru2O9
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.49212012
+_cell_length_b   5.72897667
+_cell_length_c   7.53672279
+_cell_angle_alpha   106.80008791
+_cell_angle_beta   80.22311194
+_cell_angle_gamma   93.51314676
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li9Ru2O9
+_chemical_formula_sum   'Li9 Ru2 O9'
+_cell_volume   223.70015945
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.75471520  0.79135829  0.19353740  1
+  Li  Li1  1  0.10123377  0.40183666  0.12991492  1
+  O  O2  1  0.15488978  0.74608713  0.73082513  1
+  Li  Li3  1  0.37288731  0.05591777  0.68628448  1
+  Li  Li4  1  0.99971914  0.42836481  0.75097573  1
+  O  O5  1  0.72535819  0.52225113  0.61683476  1
+  O  O6  1  0.39652187  0.26047233  0.93855053  1
+  Li  Li7  1  0.31266904  0.93145704  0.33161086  1
+  Ru  Ru8  1  0.93510932  0.78924817  0.56949651  1
+  Li  Li9  1  0.56277347  0.56906748  0.89177889  1
+  O  O10  1  0.90072125  0.10950734  0.16455634  1
+  O  O11  1  0.65060174  0.89029729  0.48700646  1
+  Ru  Ru12  1  0.65546507  0.18017200  0.04489773  1
+  Li  Li13  1  0.19036134  0.95415097  0.98082107  1
+  Li  Li14  1  0.43418491  0.60809273  0.52301025  1
+  Li  Li15  1  0.82898152  0.19828072  0.44898233  1
+  O  O16  1  0.82552308  0.46908545  0.01744497  1
+  O  O17  1  0.48017681  0.89331418  0.07757960  1
+  O  O18  1  0.14632094  0.63210440  0.35574415  1
+  O  O19  1  0.08877933  0.10687087  0.57095587  1

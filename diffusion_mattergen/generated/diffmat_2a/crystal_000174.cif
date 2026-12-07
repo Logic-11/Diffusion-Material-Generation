@@ -1,0 +1,41 @@
+# generated using pymatgen
+data_DyY5C9
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.69367574
+_cell_length_b   6.84942469
+_cell_length_c   9.38383092
+_cell_angle_alpha   96.10577327
+_cell_angle_beta   89.95535726
+_cell_angle_gamma   90.12388411
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   DyY5C9
+_chemical_formula_sum   'Dy1 Y5 C9'
+_cell_volume   236.05939419
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Y  Y0  1  0.45207837  0.30637118  0.89337546  1
+  Dy  Dy1  1  0.45272201  0.65970725  0.21943150  1
+  Y  Y2  1  0.95376337  0.16101454  0.21233164  1
+  C  C3  1  0.95271087  0.47815385  0.05933415  1
+  Y  Y4  1  0.45376971  0.94963235  0.57452214  1
+  C  C5  1  0.95269066  0.06053697  0.77068233  1
+  C  C6  1  0.95338839  0.74119347  0.42641902  1
+  C  C7  1  0.95355755  0.88426995  0.35693055  1
+  C  C8  1  0.95273077  0.19237344  0.70149601  1
+  C  C9  1  0.45286834  0.97633976  0.05431758  1
+  C  C10  1  0.45350969  0.37754154  0.34822896  1
+  Y  Y11  1  0.95245636  0.77944928  0.89959389  1
+  Y  Y12  1  0.95285326  0.45888704  0.55555910  1
+  C  C13  1  0.45256540  0.62168241  0.72795308  1
+  C  C14  1  0.45329991  0.23180623  0.42444977  1

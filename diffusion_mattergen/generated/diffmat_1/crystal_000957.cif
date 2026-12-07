@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_NdBiO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.26978709
+_cell_length_b   5.31008500
+_cell_length_c   7.23367835
+_cell_angle_alpha   89.99361796
+_cell_angle_beta   89.99464757
+_cell_angle_gamma   89.76446417
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NdBiO4
+_chemical_formula_sum   'Nd2 Bi2 O8'
+_cell_volume   202.41843451
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Bi  Bi0  1  0.76748568  0.49642321  0.95240927  1
+  Nd  Nd1  1  0.26765212  0.99574679  0.20658894  1
+  O  O2  1  0.56509602  0.69916844  0.72187144  1
+  Nd  Nd3  1  0.76857412  0.49677968  0.45571154  1
+  O  O4  1  0.95393586  0.31056812  0.18787995  1
+  O  O5  1  0.58228731  0.68329805  0.18809070  1
+  Bi  Bi6  1  0.26820698  0.99704766  0.70960861  1
+  O  O7  1  0.08153842  0.81092036  0.47820702  1
+  O  O8  1  0.45307034  0.18275855  0.47629926  1
+  O  O9  1  0.97004527  0.29411259  0.72200173  1
+  O  O10  1  0.46694103  0.19619417  0.93907034  1
+  O  O11  1  0.06742955  0.79680371  0.93718618  1

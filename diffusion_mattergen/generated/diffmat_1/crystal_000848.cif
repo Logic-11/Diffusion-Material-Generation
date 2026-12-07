@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Sr2MnCuO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.87450990
+_cell_length_b   3.88186753
+_cell_length_c   7.74897079
+_cell_angle_alpha   90.09654774
+_cell_angle_beta   89.99043013
+_cell_angle_gamma   90.02056394
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sr2MnCuO6
+_chemical_formula_sum   'Sr2 Mn1 Cu1 O6'
+_cell_volume   116.54693568
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cu  Cu0  1  0.41255939  0.81161308  0.73629063  1
+  Sr  Sr1  1  0.91179305  0.31127366  0.49288827  1
+  O  O2  1  0.91358912  0.81197041  0.73616791  1
+  Mn  Mn3  1  0.41228518  0.81188583  0.23647784  1
+  O  O4  1  0.41265205  0.81212163  0.48134056  1
+  O  O5  1  0.41203663  0.31294101  0.23547998  1
+  O  O6  1  0.91219789  0.81261170  0.23501779  1
+  Sr  Sr7  1  0.91236019  0.31174520  0.98002023  1
+  O  O8  1  0.41190323  0.31106949  0.73608339  1
+  O  O9  1  0.41196117  0.81188369  0.98968005  1

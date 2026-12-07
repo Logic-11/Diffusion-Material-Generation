@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Ba2Tm2Br7O
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.05974732
+_cell_length_b   7.28995405
+_cell_length_c   7.91491242
+_cell_angle_alpha   87.68188922
+_cell_angle_beta   91.90251882
+_cell_angle_gamma   83.86781314
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba2Tm2Br7O
+_chemical_formula_sum   'Ba2 Tm2 Br7 O1'
+_cell_volume   404.39189514
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba0  1  0.70160723  0.49348882  0.12169699  1
+  Br  Br1  1  0.98072499  0.11306012  0.19008638  1
+  Tm  Tm2  1  0.22217472  0.97861063  0.93736261  1
+  Br  Br3  1  0.46107423  0.84067422  0.22295210  1
+  Br  Br4  1  0.01791086  0.66400528  0.89586282  1
+  Tm  Tm5  1  0.21585305  0.40444055  0.66667473  1
+  Br  Br6  1  0.46113428  0.72195083  0.74170160  1
+  Ba  Ba7  1  0.79068732  0.98865217  0.56992769  1
+  Br  Br8  1  0.50186390  0.21501337  0.88204497  1
+  Br  Br9  1  0.98040831  0.59979016  0.42999795  1
+  Br  Br10  1  0.47461072  0.30855933  0.41938403  1
+  O  O11  1  0.07270096  0.14984325  0.72025144  1

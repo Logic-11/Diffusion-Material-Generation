@@ -1,0 +1,37 @@
+# generated using pymatgen
+data_Mn2VO8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.81818436
+_cell_length_b   5.81112586
+_cell_length_c   5.82982947
+_cell_angle_alpha   59.39904333
+_cell_angle_beta   59.29491040
+_cell_angle_gamma   59.21411759
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Mn2VO8
+_chemical_formula_sum   'Mn2 V1 O8'
+_cell_volume   137.16251269
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.50867075  0.67979681  0.25467518  1
+  O  O1  1  0.00077848  0.16773169  0.28267083  1
+  O  O2  1  0.55561620  0.17595387  0.30100450  1
+  Mn  Mn3  1  0.26336744  0.93069553  0.04655690  1
+  O  O4  1  0.51568705  0.13530825  0.79413122  1
+  O  O5  1  0.52271342  0.69192094  0.81148279  1
+  V  V6  1  0.76284766  0.92929089  0.54486501  1
+  O  O7  1  0.96841818  0.68456244  0.79109418  1
+  Mn  Mn8  1  0.76300842  0.43025929  0.04607316  1
+  O  O9  1  0.00848285  0.72444463  0.30013776  1
+  O  O10  1  0.01458815  0.18201596  0.83915520  1

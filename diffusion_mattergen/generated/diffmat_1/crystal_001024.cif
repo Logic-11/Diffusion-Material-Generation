@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Ca2NdTi2O7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.88456393
+_cell_length_b   3.88439174
+_cell_length_c   10.31693660
+_cell_angle_alpha   100.81950602
+_cell_angle_beta   100.74590984
+_cell_angle_gamma   90.08818721
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ca2NdTi2O7
+_chemical_formula_sum   'Ca2 Nd1 Ti2 O7'
+_cell_volume   150.11749008
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ti  Ti0  1  0.01837932  0.76759571  0.98532498  1
+  Nd  Nd1  1  0.62113971  0.37062088  0.19158071  1
+  O  O2  1  0.71514392  0.96503508  0.38284996  1
+  O  O3  1  0.92198551  0.67252988  0.79351568  1
+  Ca  Ca4  1  0.80748248  0.55722868  0.56501979  1
+  Ti  Ti5  1  0.22379413  0.97346359  0.39777738  1
+  O  O6  1  0.21529661  0.46663243  0.38362247  1
+  O  O7  1  0.31863189  0.06788070  0.58904892  1
+  O  O8  1  0.02659451  0.27567258  0.00027663  1
+  O  O9  1  0.52631724  0.77667433  0.99965912  1
+  O  O10  1  0.12087668  0.87157506  0.19148618  1
+  Ca  Ca11  1  0.43440691  0.18406452  0.81818283  1

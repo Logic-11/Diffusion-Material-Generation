@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_GdFe2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.20590173
+_cell_length_b   5.22354246
+_cell_length_c   5.19821875
+_cell_angle_alpha   60.06024051
+_cell_angle_beta   60.01911818
+_cell_angle_gamma   60.16349450
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   GdFe2
+_chemical_formula_sum   'Gd2 Fe4'
+_cell_volume   100.13712944
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Gd  Gd0  1  0.69653773  0.17812726  0.28312954  1
+  Gd  Gd1  1  0.44640246  0.92825586  0.03308148  1
+  Fe  Fe2  1  0.07141821  0.05311030  0.65925848  1
+  Fe  Fe3  1  0.07075077  0.55433756  0.65743333  1
+  Fe  Fe4  1  0.57155740  0.55306071  0.65836453  1
+  Fe  Fe5  1  0.07108769  0.55290949  0.15810855  1

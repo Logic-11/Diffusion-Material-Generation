@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_MnCo4Ge
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.96924868
+_cell_length_b   3.97107636
+_cell_length_c   4.88102510
+_cell_angle_alpha   89.93536727
+_cell_angle_beta   89.45296689
+_cell_angle_gamma   119.55876345
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   MnCo4Ge
+_chemical_formula_sum   'Mn1 Co4 Ge1'
+_cell_volume   66.91792717
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Co  Co0  1  0.40945587  0.19466953  0.17926064  1
+  Ge  Ge1  1  0.40974730  0.19584426  0.68481719  1
+  Co  Co2  1  0.74371362  0.86347854  0.84416449  1
+  Mn  Mn3  1  0.74247408  0.86291003  0.33818552  1
+  Co  Co4  1  0.07513551  0.53026849  0.01628063  1
+  Co  Co5  1  0.07493448  0.53035128  0.51336288  1

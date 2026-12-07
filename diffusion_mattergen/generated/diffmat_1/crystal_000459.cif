@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_YClO
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.72027987
+_cell_length_b   3.71621556
+_cell_length_c   9.77219680
+_cell_angle_alpha   79.34895270
+_cell_angle_beta   79.42632339
+_cell_angle_gamma   60.35713914
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   YClO
+_chemical_formula_sum   'Y2 Cl2 O2'
+_cell_volume   114.72676406
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Y  Y0  1  0.59832621  0.66464663  0.92957914  1
+  Y  Y1  1  0.04064534  0.10265714  0.61172783  1
+  O  O2  1  0.35952026  0.41985294  0.66446567  1
+  Cl  Cl3  1  0.76892197  0.83092219  0.42811975  1
+  O  O4  1  0.95488364  0.02137883  0.86062932  1
+  Cl  Cl5  1  0.20650570  0.27149230  0.10825588  1

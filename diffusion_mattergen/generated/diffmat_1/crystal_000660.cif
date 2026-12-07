@@ -1,0 +1,45 @@
+# generated using pymatgen
+data_La3Ga2CuSe2O11
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.45541379
+_cell_length_b   6.92674126
+_cell_length_c   8.02307480
+_cell_angle_alpha   101.29313505
+_cell_angle_beta   91.41734374
+_cell_angle_gamma   88.42207012
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   La3Ga2CuSe2O11
+_chemical_formula_sum   'La3 Ga2 Cu1 Se2 O11'
+_cell_volume   297.13718237
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ga  Ga0  1  0.27031767  0.02633375  0.24714330  1
+  O  O1  1  0.58073992  0.74120772  0.68540943  1
+  O  O2  1  0.40435183  0.94640440  0.42872050  1
+  Cu  Cu3  1  0.29340744  0.87163591  0.81578994  1
+  La  La4  1  0.78283530  0.04912657  0.58715403  1
+  O  O5  1  0.55351049  0.25583109  0.82637435  1
+  La  La6  1  0.35744363  0.58274966  0.42276818  1
+  La  La7  1  0.76757479  0.24746926  0.12003352  1
+  O  O8  1  0.48203853  0.91586316  0.05233809  1
+  Se  Se9  1  0.77419001  0.76424897  0.07061874  1
+  O  O10  1  0.69355482  0.59138721  0.19690593  1
+  O  O11  1  0.71500182  0.36816627  0.45689744  1
+  O  O12  1  0.05995625  0.76178503  0.62059432  1
+  Se  Se13  1  0.23908655  0.35832694  0.85487348  1
+  O  O14  1  0.13056797  0.36173341  0.64160192  1
+  Ga  Ga15  1  0.84688008  0.55951679  0.64256239  1
+  O  O16  1  0.06481276  0.12574078  0.86675775  1
+  O  O17  1  0.23837818  0.28408992  0.21706961  1
+  O  O18  1  0.91908610  0.95339119  0.24714172  1

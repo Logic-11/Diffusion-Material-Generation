@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_Zn2NiPt2AuO8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.29112798
+_cell_length_b   6.41920836
+_cell_length_c   5.59537402
+_cell_angle_alpha   75.41002053
+_cell_angle_beta   81.70141845
+_cell_angle_gamma   89.57469387
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Zn2NiPt2AuO8
+_chemical_formula_sum   'Zn2 Ni1 Pt2 Au1 O8'
+_cell_volume   181.90885878
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Zn  Zn0  1  0.88939059  0.28584346  0.03531455  1
+  O  O1  1  0.62051672  0.86250955  0.83015764  1
+  O  O2  1  0.11375181  0.56408870  0.85442394  1
+  Ni  Ni3  1  0.89565593  0.76615703  0.07102761  1
+  O  O4  1  0.70202035  0.98041898  0.26373965  1
+  O  O5  1  0.16374901  0.18123396  0.28505856  1
+  O  O6  1  0.08088306  0.06246564  0.84711218  1
+  Zn  Zn7  1  0.39327478  0.52290940  0.55465269  1
+  Pt  Pt8  1  0.39225426  0.52347696  0.05563762  1
+  O  O9  1  0.22514854  0.71885771  0.25641185  1
+  O  O10  1  0.67188805  0.48741019  0.25747034  1
+  Pt  Pt11  1  0.39147782  0.02390631  0.05604999  1
+  O  O12  1  0.55705887  0.32673502  0.85667998  1
+  Au  Au13  1  0.89120102  0.02309771  0.55524719  1

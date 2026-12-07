@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Ag2PtF7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.96614291
+_cell_length_b   6.76832387
+_cell_length_c   6.90865405
+_cell_angle_alpha   111.21470695
+_cell_angle_beta   90.71510969
+_cell_angle_gamma   88.04486058
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ag2PtF7
+_chemical_formula_sum   'Ag2 Pt1 F7'
+_cell_volume   172.78798813
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  F  F0  1  0.03137292  0.43390566  0.30932963  1
+  Ag  Ag1  1  0.98054194  0.75013155  0.35036200  1
+  Pt  Pt2  1  0.48032033  0.74918652  0.85036176  1
+  F  F3  1  0.47411042  0.06334975  0.00820873  1
+  F  F4  1  0.98025072  0.74797893  0.85111821  1
+  F  F5  1  0.48454267  0.69291854  0.11179537  1
+  F  F6  1  0.93189490  0.06666268  0.38842610  1
+  F  F7  1  0.47522932  0.80549675  0.58841467  1
+  Ag  Ag8  1  0.48023424  0.24997652  0.34832790  1
+  F  F9  1  0.48749265  0.43621522  0.69089693  1

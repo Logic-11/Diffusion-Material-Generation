@@ -1,0 +1,37 @@
+# generated using pymatgen
+data_Mn5AsO5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.41385605
+_cell_length_b   4.53406334
+_cell_length_c   7.20559718
+_cell_angle_alpha   108.63781686
+_cell_angle_beta   90.06174895
+_cell_angle_gamma   90.19226085
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Mn5AsO5
+_chemical_formula_sum   'Mn5 As1 O5'
+_cell_volume   136.63998999
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.15260005  0.91720420  0.13892047  1
+  O  O1  1  0.65377456  0.07549103  0.46229324  1
+  Mn  Mn2  1  0.65427101  0.56777412  0.44294229  1
+  Mn  Mn3  1  0.15458643  0.40224865  0.11460587  1
+  Mn  Mn4  1  0.65289450  0.91023445  0.13213521  1
+  O  O5  1  0.65333462  0.39884320  0.11285684  1
+  Mn  Mn6  1  0.15386148  0.07464644  0.45623174  1
+  O  O7  1  0.15300272  0.58236021  0.46099186  1
+  Mn  Mn8  1  0.65428162  0.23645315  0.78475106  1
+  As  As9  1  0.15499678  0.72892153  0.77457595  1
+  O  O10  1  0.15559354  0.32321382  0.78892618  1

@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_NaLaTi2O5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.80527980
+_cell_length_b   3.83318086
+_cell_length_c   8.13757908
+_cell_angle_alpha   90.33833832
+_cell_angle_beta   90.08032257
+_cell_angle_gamma   90.40783988
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NaLaTi2O5
+_chemical_formula_sum   'Na1 La1 Ti2 O5'
+_cell_volume   118.69217852
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ti  Ti0  1  0.18371597  0.30409878  0.45504427  1
+  Na  Na1  1  0.68301815  0.86942941  0.20164829  1
+  O  O2  1  0.18403709  0.89120722  0.95167881  1
+  La  La3  1  0.68219566  0.88293576  0.74326360  1
+  O  O4  1  0.68342412  0.38610846  0.94897544  1
+  O  O5  1  0.18498512  0.41202027  0.69089442  1
+  O  O6  1  0.68600351  0.11432671  0.46896636  1
+  Ti  Ti7  1  0.18339200  0.38819978  0.99832469  1
+  O  O8  1  0.18396261  0.39957887  0.22331621  1

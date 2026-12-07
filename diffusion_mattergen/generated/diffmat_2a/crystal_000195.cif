@@ -1,0 +1,33 @@
+# generated using pymatgen
+data_MnFeNiO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   2.98394484
+_cell_length_b   3.08475512
+_cell_length_c   8.73756372
+_cell_angle_alpha   89.05577071
+_cell_angle_beta   82.46243118
+_cell_angle_gamma   94.09141280
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   MnFeNiO4
+_chemical_formula_sum   'Mn1 Fe1 Ni1 O4'
+_cell_volume   79.50167665
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O  O0  1  0.55840367  0.17810830  0.18014017  1
+  Fe  Fe1  1  0.65062630  0.18833466  0.93659776  1
+  Mn  Mn2  1  0.34407425  0.44066295  0.56808704  1
+  O  O3  1  0.14383987  0.68957406  0.94891483  1
+  O  O4  1  0.94732326  0.67197472  0.44186386  1
+  O  O5  1  0.74039525  0.20506677  0.69967544  1
+  Ni  Ni6  1  0.04540073  0.68024355  0.20649207  1

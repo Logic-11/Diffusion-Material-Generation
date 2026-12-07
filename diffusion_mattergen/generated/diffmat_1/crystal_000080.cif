@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_YMgNi4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.91995892
+_cell_length_b   4.91778835
+_cell_length_c   4.92510812
+_cell_angle_alpha   60.19148600
+_cell_angle_beta   60.14238634
+_cell_angle_gamma   60.12265054
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   YMgNi4
+_chemical_formula_sum   'Y1 Mg1 Ni4'
+_cell_volume   84.55243568
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ni  Ni0  1  0.50131959  0.46893412  0.06589492  1
+  Y  Y1  1  0.87775296  0.34257311  0.44157046  1
+  Ni  Ni2  1  0.50137138  0.96529680  0.06601862  1
+  Ni  Ni3  1  0.00548348  0.96536994  0.06553988  1
+  Mg  Mg4  1  0.12765591  0.59179419  0.69171375  1
+  Ni  Ni5  1  0.50078064  0.96556783  0.57111031  1

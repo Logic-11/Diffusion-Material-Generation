@@ -1,0 +1,31 @@
+# generated using pymatgen
+data_EuZn3Ga
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.20686468
+_cell_length_b   4.21997777
+_cell_length_c   5.69241309
+_cell_angle_alpha   89.89061973
+_cell_angle_beta   89.71527616
+_cell_angle_gamma   89.61577334
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   EuZn3Ga
+_chemical_formula_sum   'Eu1 Zn3 Ga1'
+_cell_volume   101.05300289
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Eu  Eu0  1  0.82556885  0.28470039  0.93344462  1
+  Zn  Zn1  1  0.32524964  0.28513905  0.43207860  1
+  Zn  Zn2  1  0.32481030  0.78509825  0.15180071  1
+  Zn  Zn3  1  0.32455292  0.78425020  0.71373606  1
+  Ga  Ga4  1  0.82502216  0.78376865  0.43179399  1

@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_BaCuIO
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.34250635
+_cell_length_b   9.61713103
+_cell_length_c   7.73727886
+_cell_angle_alpha   94.83417788
+_cell_angle_beta   89.89024025
+_cell_angle_gamma   90.00098597
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BaCuIO
+_chemical_formula_sum   'Ba3 Cu3 I3 O3'
+_cell_volume   321.97770620
+_cell_formula_units_Z   3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba0  1  0.27961761  0.72560143  0.94143945  1
+  O  O1  1  0.77768999  0.18814291  0.30075571  1
+  Ba  Ba2  1  0.77985632  0.04302154  0.60426986  1
+  I  I3  1  0.27990165  0.24236332  0.84291792  1
+  I  I4  1  0.78003043  0.54642999  0.60953850  1
+  O  O5  1  0.78032261  0.54325265  0.10656479  1
+  Ba  Ba6  1  0.28012472  0.36707920  0.27565905  1
+  I  I7  1  0.27950558  0.84472829  0.36970061  1
+  Cu  Cu8  1  0.77958274  0.67667753  0.31467956  1
+  Cu  Cu9  1  0.78031832  0.40963471  0.89766866  1
+  O  O10  1  0.77903062  0.90249735  0.91497505  1
+  Cu  Cu11  1  0.77773684  0.04641790  0.10562471  1

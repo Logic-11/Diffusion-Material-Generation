@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_YGa13Pt4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.38770738
+_cell_length_b   7.57163964
+_cell_length_c   7.80936017
+_cell_angle_alpha   91.35804297
+_cell_angle_beta   83.16874446
+_cell_angle_gamma   90.50856426
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   YGa13Pt4
+_chemical_formula_sum   'Y1 Ga13 Pt4'
+_cell_volume   316.21695075
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ga  Ga0  1  0.44566053  0.56232113  0.73346925  1
+  Y  Y1  1  0.92237729  0.80503231  0.77161980  1
+  Ga  Ga2  1  0.97284967  0.45244777  0.92337668  1
+  Pt  Pt3  1  0.96111608  0.12115934  0.06111259  1
+  Ga  Ga4  1  0.45884344  0.25294080  0.08547343  1
+  Ga  Ga5  1  0.70756567  0.17752326  0.75921357  1
+  Ga  Ga6  1  0.20739698  0.17959367  0.74999398  1
+  Ga  Ga7  1  0.99935049  0.39168516  0.25915533  1
+  Pt  Pt8  1  0.02072627  0.72447222  0.13161035  1
+  Pt  Pt9  1  0.47509396  0.92692977  0.58644557  1
+  Pt  Pt10  1  0.97978622  0.42538074  0.58952379  1
+  Ga  Ga11  1  0.74597591  0.66937280  0.43132794  1
+  Ga  Ga12  1  0.24609858  0.67566741  0.42142674  1
+  Ga  Ga13  1  0.51985258  0.60251331  0.09151946  1
+  Ga  Ga14  1  0.37650046  0.91491288  0.94164139  1
+  Ga  Ga15  1  0.58703470  0.93727016  0.23467025  1
+  Ga  Ga16  1  0.02826009  0.03612864  0.41529658  1
+  Ga  Ga17  1  0.50312948  0.28867206  0.44572380  1

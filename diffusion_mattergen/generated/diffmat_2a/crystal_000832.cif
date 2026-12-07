@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Li2Cu2OF5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.39175187
+_cell_length_b   5.11617072
+_cell_length_c   7.66386540
+_cell_angle_alpha   107.92103736
+_cell_angle_beta   86.12951422
+_cell_angle_gamma   94.35413049
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li2Cu2OF5
+_chemical_formula_sum   'Li2 Cu2 O1 F5'
+_cell_volume   126.03510197
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cu  Cu0  1  0.71466553  0.63337028  0.80424857  1
+  Cu  Cu1  1  0.39674056  0.61184263  0.46677926  1
+  F  F2  1  0.03054182  0.36476928  0.30198115  1
+  Li  Li3  1  0.87808776  0.10761999  0.45084175  1
+  O  O4  1  0.45200047  0.39819288  0.61477828  1
+  F  F5  1  0.36109176  0.86147070  0.33491921  1
+  Li  Li6  1  0.12185127  0.54738367  0.10898927  1
+  F  F7  1  0.13159817  0.81485766  0.94027084  1
+  F  F8  1  0.77337813  0.87599319  0.63768035  1
+  F  F9  1  0.61582565  0.44391584  0.97982913  1

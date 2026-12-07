@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Sc3Si4Ni3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.84212468
+_cell_length_b   3.83712670
+_cell_length_c   10.52761620
+_cell_angle_alpha   89.91262115
+_cell_angle_beta   89.71478308
+_cell_angle_gamma   89.72054731
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sc3Si4Ni3
+_chemical_formula_sum   'Sc3 Si4 Ni3'
+_cell_volume   155.20174535
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Si  Si0  1  0.23443261  0.55543977  0.70988905  1
+  Sc  Sc1  1  0.73374468  0.05484270  0.82058674  1
+  Sc  Sc2  1  0.73487484  0.05523857  0.41352475  1
+  Si  Si3  1  0.23512118  0.55503464  0.42316741  1
+  Si  Si4  1  0.23301308  0.05496024  0.24148242  1
+  Ni  Ni5  1  0.23539512  0.05478995  0.59077716  1
+  Sc  Sc6  1  0.73348343  0.55623728  0.13542098  1
+  Ni  Ni7  1  0.73484761  0.55526489  0.58734167  1
+  Ni  Ni8  1  0.23192792  0.05632227  0.03426378  1
+  Si  Si9  1  0.23296349  0.55572408  0.93347055  1

@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Dy2Al2Si
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.19148183
+_cell_length_b   7.32300560
+_cell_length_c   7.29405206
+_cell_angle_alpha   89.85193860
+_cell_angle_beta   73.34162566
+_cell_angle_gamma   89.98487783
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Dy2Al2Si
+_chemical_formula_sum   'Dy4 Al4 Si2'
+_cell_volume   214.48843260
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Dy  Dy0  1  0.86627758  0.73554927  0.91634464  1
+  Dy  Dy1  1  0.10134154  0.72879207  0.44219702  1
+  Al  Al2  1  0.28408119  0.48642084  0.08019142  1
+  Si  Si3  1  0.48253441  0.49051696  0.68277109  1
+  Dy  Dy4  1  0.86635977  0.24745618  0.91568857  1
+  Si  Si5  1  0.68824089  0.48968416  0.26896581  1
+  Dy  Dy6  1  0.10228783  0.24715731  0.44149217  1
+  Al  Al7  1  0.28627926  0.99044281  0.07480810  1
+  Al  Al8  1  0.68017906  0.99007607  0.28527769  1
+  Al  Al9  1  0.48340660  0.98936284  0.67810309  1

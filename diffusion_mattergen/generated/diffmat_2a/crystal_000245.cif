@@ -1,0 +1,37 @@
+# generated using pymatgen
+data_Ce2B5Ir4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.79435878
+_cell_length_b   6.46407139
+_cell_length_c   5.78526605
+_cell_angle_alpha   100.08529447
+_cell_angle_beta   89.91031606
+_cell_angle_gamma   111.16970273
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ce2B5Ir4
+_chemical_formula_sum   'Ce2 B5 Ir4'
+_cell_volume   164.23686847
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  B  B0  1  0.84175086  0.83995056  0.83657008  1
+  Ce  Ce1  1  0.64566833  0.83532733  0.33552971  1
+  Ce  Ce2  1  0.88960248  0.33301625  0.00255040  1
+  B  B3  1  0.06689376  0.30709490  0.52007633  1
+  Ir  Ir4  1  0.48660743  0.52351934  0.73281246  1
+  B  B5  1  0.19836278  0.94802237  0.01517896  1
+  Ir  Ir6  1  0.04219201  0.63029623  0.59439659  1
+  B  B7  1  0.45281467  0.84423411  0.83460027  1
+  Ir  Ir8  1  0.26064682  0.07587700  0.69424039  1
+  B  B9  1  0.69651955  0.31675264  0.51624256  1
+  Ir  Ir10  1  0.33718082  0.22348191  0.29192320  1

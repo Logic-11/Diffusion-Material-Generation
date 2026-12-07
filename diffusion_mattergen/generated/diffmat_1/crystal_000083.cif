@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Tl3SbClF7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.38777700
+_cell_length_b   6.37418103
+_cell_length_c   6.37803967
+_cell_angle_alpha   86.93124382
+_cell_angle_beta   92.38100534
+_cell_angle_gamma   92.49707901
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Tl3SbClF7
+_chemical_formula_sum   'Tl3 Sb1 Cl1 F7'
+_cell_volume   258.87482345
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Tl  Tl0  1  0.73052675  0.11546705  0.19176236  1
+  Cl  Cl1  1  0.72349387  0.62102479  0.19662480  1
+  Sb  Sb2  1  0.25461793  0.09319740  0.66700733  1
+  F  F3  1  0.43542218  0.90351468  0.87606460  1
+  Tl  Tl4  1  0.23016839  0.61425644  0.19434601  1
+  Tl  Tl5  1  0.72728539  0.61877632  0.69054234  1
+  F  F6  1  0.03895111  0.00113169  0.88326561  1
+  F  F7  1  0.44495034  0.90640688  0.47465509  1
+  F  F8  1  0.44157004  0.30202851  0.48230311  1
+  F  F9  1  0.04337981  0.31095743  0.56504166  1
+  F  F10  1  0.04447596  0.90606356  0.48522055  1
+  F  F11  1  0.35845265  0.30780858  0.87939781  1

@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_NdOs2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.39571893
+_cell_length_b   5.39024311
+_cell_length_c   9.33109506
+_cell_angle_alpha   73.25094385
+_cell_angle_beta   106.79993803
+_cell_angle_gamma   119.97706882
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NdOs2
+_chemical_formula_sum   'Nd4 Os8'
+_cell_volume   221.64175713
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Nd  Nd0  1  0.35514551  0.19169760  0.80794573  1
+  Os  Os1  1  0.29390618  0.75424951  0.12421724  1
+  Os  Os2  1  0.79140651  0.75790173  0.62094295  1
+  Nd  Nd3  1  0.22987720  0.31699577  0.43484303  1
+  Os  Os4  1  0.29370439  0.75575668  0.62204838  1
+  Os  Os5  1  0.54150385  0.00628019  0.37234181  1
+  Os  Os6  1  0.79239410  0.25674132  0.61986613  1
+  Os  Os7  1  0.04182893  0.50436270  0.87309223  1
+  Os  Os8  1  0.79339176  0.25669757  0.12116149  1
+  Os  Os9  1  0.29227746  0.25358546  0.12133636  1
+  Nd  Nd10  1  0.85697478  0.69301677  0.30971810  1
+  Nd  Nd11  1  0.73145986  0.81543428  0.93425030  1

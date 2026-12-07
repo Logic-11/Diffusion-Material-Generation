@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_KNa2AlH7Cl
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.14057894
+_cell_length_b   7.16817994
+_cell_length_c   5.29038053
+_cell_angle_alpha   110.41310046
+_cell_angle_beta   90.48872381
+_cell_angle_gamma   109.82741228
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   KNa2AlH7Cl
+_chemical_formula_sum   'K1 Na2 Al1 H7 Cl1'
+_cell_volume   170.08252154
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.98333532  0.01193633  0.18316251  1
+  K  K1  1  0.26154137  0.45346987  0.90457696  1
+  Na  Na2  1  0.52780008  0.95762777  0.64798445  1
+  Al  Al3  1  0.76209348  0.47999644  0.41506985  1
+  Cl  Cl4  1  0.41500047  0.89497375  0.11472400  1
+  H  H5  1  0.73619288  0.68138278  0.30250594  1
+  H  H6  1  0.08635785  0.05011857  0.70748651  1
+  H  H7  1  0.79203522  0.28164557  0.53555059  1
+  H  H8  1  0.13128941  0.60938120  0.47217512  1
+  H  H9  1  0.39073494  0.34699887  0.35695821  1
+  H  H10  1  0.76915789  0.31820059  0.07629012  1
+  H  H11  1  0.75044936  0.64380586  0.74992061  1

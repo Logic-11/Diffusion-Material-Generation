@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Yb2AgSb
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.45610600
+_cell_length_b   7.45867073
+_cell_length_c   7.46100899
+_cell_angle_alpha   89.80429385
+_cell_angle_beta   89.79849561
+_cell_angle_gamma   89.86743380
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Yb2AgSb
+_chemical_formula_sum   'Yb8 Ag4 Sb4'
+_cell_volume   414.92031802
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Yb  Yb0  1  0.80165178  0.32821542  0.06962603  1
+  Ag  Ag1  1  0.05197150  0.07574148  0.31440514  1
+  Sb  Sb2  1  0.05179723  0.07584801  0.82328743  1
+  Yb  Yb3  1  0.80102575  0.82649970  0.56885892  1
+  Yb  Yb4  1  0.80247527  0.32615051  0.57032698  1
+  Ag  Ag5  1  0.54737163  0.57613379  0.32213512  1
+  Sb  Sb6  1  0.55144751  0.57894206  0.82026201  1
+  Ag  Ag7  1  0.55278170  0.07799134  0.82438809  1
+  Sb  Sb8  1  0.55268002  0.07371493  0.31926104  1
+  Yb  Yb9  1  0.80253404  0.82656819  0.07023459  1
+  Yb  Yb10  1  0.30456942  0.82746774  0.56923449  1
+  Yb  Yb11  1  0.30062625  0.32756263  0.57257056  1
+  Yb  Yb12  1  0.30253336  0.32730633  0.07181920  1
+  Yb  Yb13  1  0.30064514  0.82626611  0.07142664  1
+  Ag  Ag14  1  0.04983874  0.57735473  0.81287318  1
+  Sb  Sb15  1  0.05364950  0.57819486  0.32104799  1

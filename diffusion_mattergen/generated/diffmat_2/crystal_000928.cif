@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_SnHg2Te3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.58707986
+_cell_length_b   4.65895971
+_cell_length_c   8.05364956
+_cell_angle_alpha   106.75040774
+_cell_angle_beta   114.05635794
+_cell_angle_gamma   90.23308095
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SnHg2Te3
+_chemical_formula_sum   'Sn1 Hg2 Te3'
+_cell_volume   214.01657492
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Hg  Hg0  1  0.90593374  0.66780388  0.11496623  1
+  Te  Te1  1  0.15607518  0.16749299  0.11487189  1
+  Te  Te2  1  0.82108182  0.83340019  0.44775590  1
+  Hg  Hg3  1  0.57229799  0.33391336  0.44845241  1
+  Te  Te4  1  0.48611823  0.50055754  0.78111851  1
+  Sn  Sn5  1  0.22877125  0.00149453  0.78217381  1

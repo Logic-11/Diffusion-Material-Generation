@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Cs3MoCl6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.05471236
+_cell_length_b   8.05002970
+_cell_length_c   8.05202422
+_cell_angle_alpha   59.94870662
+_cell_angle_beta   59.93906939
+_cell_angle_gamma   59.86511271
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs3MoCl6
+_chemical_formula_sum   'Cs3 Mo1 Cl6'
+_cell_volume   368.48922782
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.75581008  0.56490141  0.70680028  1
+  Cs  Cs1  1  0.00444545  0.81417477  0.95654511  1
+  Cl  Cl2  1  0.28892735  0.53090155  0.67121917  1
+  Cl  Cl3  1  0.72103238  0.09559056  0.23723590  1
+  Mo  Mo4  1  0.50407869  0.31317431  0.45621610  1
+  Cl  Cl5  1  0.28859365  0.52889866  0.23870736  1
+  Cs  Cs6  1  0.25344858  0.06481075  0.20368348  1
+  Cl  Cl7  1  0.28712773  0.09641927  0.66995066  1
+  Cl  Cl8  1  0.72257507  0.09839097  0.67216170  1
+  Cl  Cl9  1  0.72013205  0.53013700  0.24147083  1

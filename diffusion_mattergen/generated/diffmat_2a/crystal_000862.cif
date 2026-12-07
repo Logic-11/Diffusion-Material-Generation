@@ -1,0 +1,33 @@
+# generated using pymatgen
+data_Sm2Tm4C
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.62943800
+_cell_length_b   6.26743978
+_cell_length_c   8.83738604
+_cell_angle_alpha   103.08694592
+_cell_angle_beta   89.88296206
+_cell_angle_gamma   89.91098259
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sm2Tm4C
+_chemical_formula_sum   'Sm2 Tm4 C1'
+_cell_volume   195.80455748
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  C  C0  1  0.15585856  0.52572763  0.50860482  1
+  Sm  Sm1  1  0.65522045  0.87825036  0.01790440  1
+  Tm  Tm2  1  0.15508571  0.37706023  0.01293885  1
+  Tm  Tm3  1  0.65500492  0.42584419  0.67251617  1
+  Tm  Tm4  1  0.15532911  0.15945420  0.35031351  1
+  Sm  Sm5  1  0.15574597  0.91487634  0.67902827  1
+  Tm  Tm6  1  0.65578860  0.64159256  0.35664409  1

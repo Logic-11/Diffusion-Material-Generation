@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_LiTi5O6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.13976418
+_cell_length_b   5.13782476
+_cell_length_c   5.93615969
+_cell_angle_alpha   106.38495745
+_cell_angle_beta   106.49783143
+_cell_angle_gamma   119.81216131
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiTi5O6
+_chemical_formula_sum   'Li1 Ti5 O6'
+_cell_volume   112.27189271
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ti  Ti0  1  0.72656393  0.96719170  0.81943649  1
+  Ti  Ti1  1  0.06326082  0.63134348  0.81936544  1
+  O  O2  1  0.22651386  0.46447733  0.06997079  1
+  O  O3  1  0.22908895  0.46344322  0.56678581  1
+  Ti  Ti4  1  0.39873520  0.29438940  0.81894505  1
+  Ti  Ti5  1  0.39864466  0.29698893  0.31895986  1
+  O  O6  1  0.89707071  0.80021030  0.07150578  1
+  O  O7  1  0.89324349  0.79493451  0.56530130  1
+  O  O8  1  0.56724048  0.13504882  0.07265491  1
+  O  O9  1  0.56227189  0.12845205  0.56535649  1
+  Li  Li10  1  0.06267759  0.63131058  0.31889215  1
+  Ti  Ti11  1  0.72785950  0.96598786  0.31905499  1

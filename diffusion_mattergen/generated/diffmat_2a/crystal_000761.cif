@@ -1,0 +1,37 @@
+# generated using pymatgen
+data_K3AuSe7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.21472312
+_cell_length_b   6.64666157
+_cell_length_c   11.34438969
+_cell_angle_alpha   92.63424439
+_cell_angle_beta   107.69428588
+_cell_angle_gamma   110.23608919
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   K3AuSe7
+_chemical_formula_sum   'K3 Au1 Se7'
+_cell_volume   346.42130461
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Se  Se0  1  0.80726695  0.37814710  0.31306836  1
+  K  K1  1  0.23102628  0.17176068  0.50758862  1
+  K  K2  1  0.65702057  0.80373883  0.74406230  1
+  Se  Se3  1  0.34821767  0.15929194  0.81349665  1
+  Se  Se4  1  0.75773501  0.76698041  0.06153604  1
+  Se  Se5  1  0.53891671  0.00788186  0.32265159  1
+  Au  Au6  1  0.45179522  0.99062997  0.99203473  1
+  Se  Se7  1  0.77937365  0.60139352  0.48028883  1
+  K  K8  1  0.06223734  0.42169866  0.96707553  1
+  Se  Se9  1  0.95677215  0.45626807  0.65713185  1
+  Se  Se10  1  0.20181024  0.05847291  0.14477243  1

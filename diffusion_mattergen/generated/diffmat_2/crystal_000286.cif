@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_CsHg4I7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.72559486
+_cell_length_b   10.02118448
+_cell_length_c   9.11452744
+_cell_angle_alpha   114.14900711
+_cell_angle_beta   90.03537113
+_cell_angle_gamma   90.43828578
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CsHg4I7
+_chemical_formula_sum   'Cs1 Hg4 I7'
+_cell_volume   560.52254400
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Hg  Hg0  1  0.56835461  0.02965488  0.17793010  1
+  Hg  Hg1  1  0.05887241  0.76723230  0.31456646  1
+  I  I2  1  0.84241319  0.00725681  0.92569053  1
+  I  I3  1  0.32883829  0.27812070  0.79699218  1
+  Hg  Hg4  1  0.41090107  0.45669365  0.13396272  1
+  Cs  Cs5  1  0.81974214  0.52380753  0.68744808  1
+  I  I6  1  0.84000319  0.04023169  0.44258019  1
+  I  I7  1  0.83822501  0.50247437  0.17730081  1
+  I  I8  1  0.32312354  0.75655580  0.56463873  1
+  I  I9  1  0.31885895  0.75616908  0.05026002  1
+  Hg  Hg10  1  0.56882691  0.02231720  0.69052076  1
+  I  I11  1  0.33025593  0.28391102  0.32373032  1

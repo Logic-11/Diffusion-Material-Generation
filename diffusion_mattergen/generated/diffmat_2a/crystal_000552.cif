@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_Ca2CeSb2As
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.39120779
+_cell_length_b   4.38326166
+_cell_length_c   10.63894197
+_cell_angle_alpha   90.07813873
+_cell_angle_beta   90.22308914
+_cell_angle_gamma   120.08649580
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ca2CeSb2As
+_chemical_formula_sum   'Ca2 Ce1 Sb2 As1'
+_cell_volume   177.18411702
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca  Ca0  1  0.22234558  0.66133851  0.45782644  1
+  As  As1  1  0.88883930  0.99419391  0.30804572  1
+  Ce  Ce2  1  0.88836199  0.99425542  0.80624342  1
+  Sb  Sb3  1  0.22263701  0.66086835  0.97353345  1
+  Ca  Ca4  1  0.55903369  0.32591692  0.16037767  1
+  Sb  Sb5  1  0.55670857  0.32702500  0.63968188  1

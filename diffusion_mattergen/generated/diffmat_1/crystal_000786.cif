@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_NaBiO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.85065190
+_cell_length_b   5.84876466
+_cell_length_c   6.09848409
+_cell_angle_alpha   89.79939539
+_cell_angle_beta   118.60515598
+_cell_angle_gamma   119.64201052
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NaBiO3
+_chemical_formula_sum   'Na2 Bi2 O6'
+_cell_volume   151.61125169
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.01839016  0.90043813  0.24889855  1
+  Na  Na1  1  0.45003656  0.11330802  0.89590007  1
+  O  O2  1  0.56444907  0.00645721  0.57338071  1
+  O  O3  1  0.90271729  0.67597950  0.57186258  1
+  O  O4  1  0.23510890  0.33706057  0.57339597  1
+  O  O5  1  0.96631467  0.50665569  0.07445589  1
+  Bi  Bi6  1  0.03251726  0.40579036  0.77132815  1
+  Bi  Bi7  1  0.43461558  0.60666811  0.37424669  1
+  O  O8  1  0.23685482  0.23772773  0.07417002  1
+  O  O9  1  0.50129330  0.77408701  0.07138314  1

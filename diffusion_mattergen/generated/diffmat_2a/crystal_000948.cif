@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_Er2Ga
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.10685599
+_cell_length_b   5.12552565
+_cell_length_c   6.65970575
+_cell_angle_alpha   89.91096365
+_cell_angle_beta   89.95152832
+_cell_angle_gamma   119.40077787
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Er2Ga
+_chemical_formula_sum   'Er4 Ga2'
+_cell_volume   151.86833347
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ga  Ga0  1  0.73837960  0.20946930  0.11095019  1
+  Er  Er1  1  0.40561911  0.54145598  0.11121147  1
+  Er  Er2  1  0.07234180  0.87545329  0.36213109  1
+  Er  Er3  1  0.73799473  0.20897694  0.61207509  1
+  Er  Er4  1  0.07110983  0.87477565  0.86212474  1
+  Ga  Ga5  1  0.40528607  0.54142809  0.61232018  1

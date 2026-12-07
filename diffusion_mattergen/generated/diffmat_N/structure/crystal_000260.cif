@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Ca4(AgAs)3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.49134732
+_cell_length_b   7.61661007
+_cell_length_c   7.46529023
+_cell_angle_alpha   112.62878102
+_cell_angle_beta   89.74059983
+_cell_angle_gamma   90.80679378
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ca4(AgAs)3
+_chemical_formula_sum   'Ca4 Ag3 As3'
+_cell_volume   235.69562865
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca  Ca0  1  0.75443935  0.52560896  0.41193265  1
+  As  As1  1  0.75352049  0.31812978  0.96118456  1
+  Ca  Ca2  1  0.25348121  0.29317731  0.65924883  1
+  Ag  Ag3  1  0.75404674  0.96795934  0.69205201  1
+  Ag  Ag4  1  0.25473145  0.86761773  0.39088756  1
+  Ca  Ca5  1  0.75328922  0.72109646  0.98610479  1
+  Ca  Ca6  1  0.25452313  0.09995070  0.07749912  1
+  Ag  Ag7  1  0.25368491  0.50679797  0.10255577  1
+  As  As8  1  0.75378883  0.08325916  0.35791352  1
+  As  As9  1  0.25366411  0.72529602  0.70873344  1

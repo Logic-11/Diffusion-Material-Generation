@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Er3Hf3Mo2(NO2)4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.39789161
+_cell_length_b   6.41991749
+_cell_length_c   6.52095389
+_cell_angle_alpha   92.02748777
+_cell_angle_beta   91.96792756
+_cell_angle_gamma   92.00267186
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Er3Hf3Mo2(NO2)4
+_chemical_formula_sum   'Er3 Hf3 Mo2 N4 O8'
+_cell_volume   267.34030757
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Er  Er0  1  0.15781324  0.00305287  0.53373396  1
+  Hf  Hf1  1  0.34369567  0.51158214  0.83588237  1
+  Hf  Hf2  1  0.84157735  0.35958958  0.70514208  1
+  Er  Er3  1  0.02164651  0.88023478  0.02458135  1
+  Er  Er4  1  0.65434366  0.69141394  0.35229695  1
+  N  N5  1  0.01251046  0.74046433  0.34156203  1
+  O  O6  1  0.62709540  0.62232870  0.68965966  1
+  O  O7  1  0.28706512  0.83384734  0.81504369  1
+  N  N8  1  0.89139193  0.04237537  0.74475378  1
+  N  N9  1  0.77775210  0.35028398  0.36326435  1
+  Hf  Hf10  1  0.53393430  0.18835190  0.21004526  1
+  N  N11  1  0.16842520  0.37654266  0.58900499  1
+  O  O12  1  0.02191624  0.50907981  0.95797926  1
+  Mo  Mo13  1  0.08510685  0.44786289  0.29094455  1
+  O  O14  1  0.49940690  0.98560226  0.46393493  1
+  O  O15  1  0.67324120  0.91393626  0.09336141  1
+  O  O16  1  0.18747726  0.14029339  0.20385079  1
+  Mo  Mo17  1  0.59506303  0.94376671  0.77846378  1
+  O  O18  1  0.54460883  0.25840852  0.88339478  1
+  O  O19  1  0.39907727  0.50776327  0.18114975  1

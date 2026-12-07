@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_KCaF3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.36622244
+_cell_length_b   6.09041879
+_cell_length_c   6.14874616
+_cell_angle_alpha   104.45379471
+_cell_angle_beta   106.23812989
+_cell_angle_gamma   106.36214260
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   KCaF3
+_chemical_formula_sum   'K2 Ca2 F6'
+_cell_volume   205.19800870
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  F  F0  1  0.75587952  0.07357943  0.26028413  1
+  Ca  Ca1  1  0.50510830  0.66917843  0.16385125  1
+  K  K2  1  0.00573847  0.87933099  0.95279092  1
+  F  F3  1  0.76505178  0.64762753  0.49854407  1
+  F  F4  1  0.74872679  0.50283247  0.02254403  1
+  Ca  Ca5  1  0.00668393  0.47846311  0.35746676  1
+  K  K6  1  0.50526446  0.26990995  0.56807256  1
+  F  F7  1  0.24756862  0.33480510  0.18267573  1
+  F  F8  1  0.26596335  0.81136024  0.33882895  1
+  F  F9  1  0.25541544  0.57305747  0.75903839  1

@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_Na2HoEr2IrO8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.57463337
+_cell_length_b   6.76297189
+_cell_length_c   6.74239221
+_cell_angle_alpha   59.87831017
+_cell_angle_beta   59.01912925
+_cell_angle_gamma   58.64148076
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na2HoEr2IrO8
+_chemical_formula_sum   'Na2 Ho1 Er2 Ir1 O8'
+_cell_volume   207.97134265
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ho  Ho0  1  0.46938616  0.02485802  0.46839219  1
+  O  O1  1  0.68562710  0.29061908  0.22495604  1
+  Na  Na2  1  0.96862406  0.02558323  0.96751124  1
+  Er  Er3  1  0.46975675  0.52461386  0.46792755  1
+  Ir  Ir4  1  0.96890515  0.52631724  0.46831998  1
+  Na  Na5  1  0.96907198  0.52607930  0.96773046  1
+  O  O6  1  0.25327128  0.76019740  0.71124279  1
+  Er  Er7  1  0.46911958  0.52570438  0.96804637  1
+  O  O8  1  0.20186490  0.31456041  0.24965490  1
+  O  O9  1  0.73108155  0.74610353  0.26402730  1
+  O  O10  1  0.20428184  0.72200137  0.24876042  1
+  O  O11  1  0.73477829  0.32827079  0.68880957  1
+  O  O12  1  0.20746048  0.30532068  0.67168665  1
+  O  O13  1  0.73690808  0.73685312  0.68647563  1

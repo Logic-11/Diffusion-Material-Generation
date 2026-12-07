@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Ba2PrReO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.15120699
+_cell_length_b   6.15066044
+_cell_length_c   6.15458510
+_cell_angle_alpha   59.98857155
+_cell_angle_beta   59.96123172
+_cell_angle_gamma   60.05422944
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba2PrReO6
+_chemical_formula_sum   'Ba2 Pr1 Re1 O6'
+_cell_volume   164.65635867
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Pr  Pr0  1  0.20537773  0.08364549  0.51098055  1
+  Ba  Ba1  1  0.45504531  0.33566597  0.75989008  1
+  O  O2  1  0.93614805  0.35492426  0.77907062  1
+  O  O3  1  0.47505352  0.81437755  0.77862829  1
+  O  O4  1  0.93566215  0.81374514  0.78111637  1
+  Ba  Ba5  1  0.95685107  0.83473551  0.25978592  1
+  O  O6  1  0.47490200  0.35395762  0.23983312  1
+  O  O7  1  0.93687922  0.35490370  0.24120140  1
+  Re  Re8  1  0.70513892  0.58415657  0.01162957  1
+  O  O9  1  0.47594106  0.81592548  0.24155423  1

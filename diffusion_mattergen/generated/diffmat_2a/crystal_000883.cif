@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_LiGa(GeN2)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.44087135
+_cell_length_b   5.52570800
+_cell_length_c   4.42048393
+_cell_angle_alpha   113.25989040
+_cell_angle_beta   90.33849549
+_cell_angle_gamma   113.54889386
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiGa(GeN2)2
+_chemical_formula_sum   'Li1 Ga1 Ge2 N4'
+_cell_volume   89.61609526
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ge  Ge0  1  0.19457895  0.85723054  0.34046441  1
+  Ge  Ge1  1  0.69443488  0.85638815  0.83867896  1
+  N  N2  1  0.54981828  0.08678956  0.19432648  1
+  N  N3  1  0.06979501  0.08786023  0.71653885  1
+  N  N4  1  0.33968636  0.62615204  0.46399409  1
+  Li  Li5  1  0.94515771  0.35628775  0.58948815  1
+  N  N6  1  0.82095331  0.62312555  0.98352969  1
+  Ga  Ga7  1  0.44366685  0.35606369  0.09024256  1

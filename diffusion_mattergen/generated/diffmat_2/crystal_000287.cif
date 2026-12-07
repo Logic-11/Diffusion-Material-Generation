@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_AlB2H2O5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.50764851
+_cell_length_b   4.50216427
+_cell_length_c   6.05885339
+_cell_angle_alpha   104.99231525
+_cell_angle_beta   87.84845316
+_cell_angle_gamma   70.29347705
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   AlB2H2O5
+_chemical_formula_sum   'Al1 B2 H2 O5'
+_cell_volume   110.76010313
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  B  B0  1  0.57004118  0.92483628  0.77873325  1
+  Al  Al1  1  0.19306144  0.55909503  0.85901034  1
+  O  O2  1  0.97130126  0.13588044  0.30784017  1
+  O  O3  1  0.86787105  0.69247299  0.70339835  1
+  B  B4  1  0.14923976  0.17957814  0.12765320  1
+  H  H5  1  0.98741269  0.91958803  0.34600499  1
+  H  H6  1  0.90012717  0.33268473  0.45510158  1
+  O  O7  1  0.08212021  0.47807375  0.11292487  1
+  O  O8  1  0.47528821  0.19007942  0.70230085  1
+  O  O9  1  0.36577585  0.88476098  0.95377290  1

@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Cs2LiHoI5Br
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.45217918
+_cell_length_b   8.43441585
+_cell_length_c   8.49914429
+_cell_angle_alpha   59.80087337
+_cell_angle_beta   59.64907540
+_cell_angle_gamma   60.33452593
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs2LiHoI5Br
+_chemical_formula_sum   'Cs2 Li1 Ho1 I5 Br1'
+_cell_volume   427.70185460
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.02330993  0.48352155  0.58147758  1
+  I  I1  1  0.02370313  0.98353231  0.58209550  1
+  I  I2  1  0.52315521  0.48332718  0.08165563  1
+  Ho  Ho3  1  0.77733874  0.23603278  0.32765958  1
+  Br  Br4  1  0.02226542  0.48213947  0.08201736  1
+  Cs  Cs5  1  0.52334929  0.98319137  0.08139862  1
+  I  I6  1  0.52319109  0.98341066  0.58163106  1
+  Li  Li7  1  0.26979890  0.72916019  0.83497918  1
+  I  I8  1  0.02371264  0.98299992  0.08170173  1
+  I  I9  1  0.52355129  0.48368341  0.58092052  1

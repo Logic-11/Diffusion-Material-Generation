@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_Ta5(OsRu)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.44720053
+_cell_length_b   5.27831021
+_cell_length_c   6.89891708
+_cell_angle_alpha   102.83195363
+_cell_angle_beta   90.53601950
+_cell_angle_gamma   115.43375078
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ta5(OsRu)2
+_chemical_formula_sum   'Ta5 Os2 Ru2'
+_cell_volume   141.58321035
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ru  Ru0  1  0.04879363  0.83416092  0.53334749  1
+  Os  Os1  1  0.93439579  0.60075164  0.86482453  1
+  Ta  Ta2  1  0.39011231  0.51483142  0.53686374  1
+  Ta  Ta3  1  0.27091315  0.27305165  0.86780131  1
+  Ru  Ru4  1  0.49050832  0.71031874  0.20016155  1
+  Ta  Ta5  1  0.83330470  0.39617559  0.19946067  1
+  Ta  Ta6  1  0.70986348  0.15041959  0.53656131  1
+  Os  Os7  1  0.60835630  0.95029950  0.87210429  1
+  Ta  Ta8  1  0.15452367  0.03448462  0.19998123  1

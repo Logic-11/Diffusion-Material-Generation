@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_NaHg3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.33097285
+_cell_length_b   5.33135313
+_cell_length_c   5.32994662
+_cell_angle_alpha   60.00557950
+_cell_angle_beta   59.99960586
+_cell_angle_gamma   60.05475909
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NaHg3
+_chemical_formula_sum   'Na1 Hg3'
+_cell_volume   107.16382808
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Hg  Hg0  1  0.46286246  0.73587412  0.75934011  1
+  Hg  Hg1  1  0.71407455  0.98541826  0.00900048  1
+  Hg  Hg2  1  0.21228349  0.48464757  0.50952506  1
+  Na  Na3  1  0.96227694  0.23498785  0.25886223  1

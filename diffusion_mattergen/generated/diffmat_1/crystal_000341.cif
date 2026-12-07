@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_Tl2(FeTe3)3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.95253183
+_cell_length_b   6.69427689
+_cell_length_c   8.30038702
+_cell_angle_alpha   98.73196332
+_cell_angle_beta   81.59668551
+_cell_angle_gamma   84.54221336
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Tl2(FeTe3)3
+_chemical_formula_sum   'Tl2 Fe3 Te9'
+_cell_volume   375.01304164
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Fe  Fe0  1  0.92600793  0.55121052  0.48371273  1
+  Te  Te1  1  0.94517624  0.22959806  0.62369412  1
+  Te  Te2  1  0.68973958  0.75564790  0.72870308  1
+  Tl  Tl3  1  0.09464304  0.99285448  0.93620402  1
+  Te  Te4  1  0.91861612  0.84708542  0.30929464  1
+  Fe  Fe5  1  0.56890565  0.77888179  0.45185968  1
+  Te  Te6  1  0.22951181  0.69300669  0.58575082  1
+  Tl  Tl7  1  0.56528926  0.38279045  0.94390124  1
+  Te  Te8  1  0.19308703  0.32844371  0.26289189  1
+  Te  Te9  1  0.03384948  0.52868307  0.00231740  1
+  Fe  Fe10  1  0.21289536  0.00153208  0.42242759  1
+  Te  Te11  1  0.46005827  0.17030649  0.57174110  1
+  Te  Te12  1  0.46564445  0.84372073  0.17844880  1
+  Te  Te13  1  0.67729354  0.39080426  0.32564270  1

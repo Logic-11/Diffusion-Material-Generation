@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_SmCu3Sn
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.32453658
+_cell_length_b   6.04805170
+_cell_length_c   7.14969451
+_cell_angle_alpha   109.20280514
+_cell_angle_beta   90.06042139
+_cell_angle_gamma   90.17043016
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SmCu3Sn
+_chemical_formula_sum   'Sm2 Cu6 Sn2'
+_cell_volume   176.59456597
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sm  Sm0  1  0.30974916  0.28680146  0.03202295  1
+  Sn  Sn1  1  0.80978388  0.27538183  0.37258410  1
+  Cu  Cu2  1  0.31053919  0.27187899  0.60130358  1
+  Sm  Sm3  1  0.80963850  0.90325373  0.60187936  1
+  Cu  Cu4  1  0.80996788  0.92664528  0.04135963  1
+  Cu  Cu5  1  0.80943549  0.61195129  0.20213085  1
+  Cu  Cu6  1  0.80994421  0.44817069  0.78706586  1
+  Cu  Cu7  1  0.31002945  0.58992904  0.43226358  1
+  Cu  Cu8  1  0.30924794  0.91226304  0.27316746  1
+  Sn  Sn9  1  0.30973724  0.72461998  0.85652131  1
