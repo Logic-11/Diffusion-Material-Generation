@@ -1,0 +1,7 @@
+# [added] Per-atom element VAE, option A (encoder: one-hot element only; decoder: z_i only).
+# Train:  python diffcsp/run.py data=mp_20 model=type_vae expname=type_vae_d8 ...
+_target_: diffcsp.pl_modules.type_vae.AtomTypeVAE
+latent_dim: 8          # d
+hidden_dim: 128
+num_hidden_layers: 2
+beta: 0.01             # weight of KL(q(z|a) || N(0,I)) per atom (summed over d)

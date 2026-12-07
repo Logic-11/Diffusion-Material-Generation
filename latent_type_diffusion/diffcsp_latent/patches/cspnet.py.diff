@@ -1,0 +1,21 @@
+--- a/diffcsp/pl_modules/cspnet.py
++++ b/diffcsp/pl_modules/cspnet.py
+@@ -112,7 +112,8 @@
+         ip = True,
+         smooth = False,
+         pred_type = False,
+-        pred_scalar = False
++        pred_scalar = False,
++        type_dim = MAX_ATOMIC_NUM  # [added] output dim of type head; default keeps old configs/ckpts identical
+     ):
+         super(CSPNet, self).__init__()
+ 
+@@ -144,7 +145,7 @@
+         if self.ln:
+             self.final_layer_norm = nn.LayerNorm(hidden_dim)
+         if self.pred_type:
+-            self.type_out = nn.Linear(hidden_dim, MAX_ATOMIC_NUM)
++            self.type_out = nn.Linear(hidden_dim, type_dim)
+         self.pred_scalar = pred_scalar
+         if self.pred_scalar:
+             self.scalar_out = nn.Linear(hidden_dim, 1)

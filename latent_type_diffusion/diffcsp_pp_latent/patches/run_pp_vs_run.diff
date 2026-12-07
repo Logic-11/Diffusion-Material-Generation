@@ -1,0 +1,18 @@
+--- a/diffcsp/run.py
++++ b/diffcsp/run_pp.py
+@@ -1,3 +1,4 @@
++# [added] copy of diffcsp/run.py with one fix (duplicated ModelCheckpoint kwargs). Otherwise identical.
+ from pathlib import Path
+ from typing import List
+ import sys
+@@ -40,8 +41,8 @@
+         callbacks.append(
+             ModelCheckpoint(
+                 dirpath=Path(HydraConfig.get().runtime.output_dir),
+-                monitor=cfg.train.monitor_metric,
+-                mode=cfg.train.monitor_metric_mode,
++                # [run_pp.py] the original run.py passes monitor=/mode= twice here (SyntaxError in Python 3);
++                # keep the explicit epoch/max pair, as the original comment intends (keep the latest checkpoints)
+                 monitor='epoch',    # monitor the epoch number
+                 mode='max',  
+                 save_top_k=cfg.train.model_checkpoints.save_top_k,

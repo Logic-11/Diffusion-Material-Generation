@@ -1,0 +1,34 @@
+# [added] DiffCSP with latent atom types (option A). Everything except the type channel is copied
+# verbatim from diffusion_w_type.yaml.
+_target_: diffcsp.pl_modules.diffusion_latent_type.CSPLatentDiffusion
+time_dim: 256
+latent_dim: 0          # original meaning (conditioning latent of CSPNet); NOT the type latent
+cost_coord: 1.
+cost_lattice: 1.
+# type loss = MSE(eps_hat, eps) averaged over atoms and the d latent dims, weighted by cost_type.
+# cost_type = 7 (original: 20 on the 100-dim one-hot). Chosen so that the WEIGHTED type term has the same
+# magnitude as in the original model at matched training: short matched runs (batch 64, seed 42) gave a
+# per-dim type-MSE ratio latent/original of 3.79 at 200 steps and 2.95 at 1000 steps -> 20 / 2.95 = 6.8 -> 7.
+# Equivalent to a per-dimension SUM with weight 7/8 = 0.875. Alternatives considered: 20 (type term about 3x
+# the original one), 1.6 (sum with the original per-dim weight 0.2; about 4x smaller).
+# Details: latent_type_diffusion/README.md in the team repo.
+cost_type: 7.
+max_neighbors: 20  # maximum number of neighbors for OTF graph bulding in decoder
+radius: 7.  # maximum search radius for OTF graph building in decoder
+timesteps: 1000
+
+type_latent_dim: 8
+# Copy latent_type_diffusion/weights/type_vae_d8/{vae_state.pt,latent_stats_diffcsp.pt} to $PROJECT_ROOT/latent_type/
+# or override: model.vae_state=... model.latent_stats=...  (vae_ckpt = PL ckpt of AtomTypeVAE, used only if vae_state is null)
+vae_state: ${oc.env:PROJECT_ROOT}/latent_type/vae_state.pt
+vae_ckpt: null
+latent_stats: ${oc.env:PROJECT_ROOT}/latent_type/latent_stats_diffcsp.pt
+
+defaults:
+  - decoder: cspnet
+  - beta_scheduler: cosine
+  - sigma_scheduler: wrapped
+
+decoder:
+  max_atoms: ${model.type_latent_dim}   # CSPNet node-embedding input dim (name is historical)
+  type_dim: ${model.type_latent_dim}    # CSPNet type-head output dim

@@ -1,0 +1,28 @@
+# [added] DiffCSP++ with latent atom types (option A). Everything except the type channel is copied from
+# diffusion_w_type.yaml (DiffCSP++). See latent_type_diffusion/README.md in the team repo.
+_target_: diffcsp.pl_modules.diffusion_latent_type.CSPLatentDiffusion
+time_dim: 256
+latent_dim: 0          # original meaning (conditioning latent of CSPNet); NOT the type latent
+cost_coord: 1.
+cost_lattice: 1.
+cost_type: 4   # calibrated 2026-12-04: 20 / (latent/orig per-dim type-MSE ratio after 1000 matched steps) = 20/5.51 -> 4;
+               # see pipeline/calibrate_cost_type.sh. Converged type-loss share is ~52% (known limitation, see README).
+max_neighbors: 20  # maximum number of neighbors for OTF graph bulding in decoder
+radius: 7.  # maximum search radius for OTF graph building in decoder
+timesteps: 1000
+
+type_latent_dim: 8
+# Copy latent_type_diffusion/weights/type_vae_d8/{vae_state.pt,latent_stats_diffcsp_pp.pt} to $PROJECT_ROOT/latent_type/
+# or override on the command line: model.vae_state=... model.latent_stats=...
+vae_state: ${oc.env:PROJECT_ROOT}/latent_type/vae_state.pt                  # frozen VAE (state_dict export of the PL ckpt)
+latent_stats: ${oc.env:PROJECT_ROOT}/latent_type/latent_stats_diffcsp_pp.pt  # per-dim mean/std over DiffCSP++-preprocessed MP-20 train atoms
+
+defaults:
+  - decoder: cspnet
+  - beta_scheduler: cosine
+  - sigma_scheduler: wrapped
+  - _self_
+
+decoder:
+  max_atoms: ${model.type_latent_dim}   # CSPNet node-embedding input dim (name is historical)
+  type_dim: ${model.type_latent_dim}    # CSPNet type-head output dim

@@ -1,0 +1,89 @@
+{
+ "vae_ckpt": "vae.ckpt (PyTorch Lightning checkpoint, not included; exported to vae_state.pt)",
+ "hparams": {
+  "latent_dim": 8,
+  "hidden_dim": 128,
+  "num_hidden_layers": 2,
+  "beta": 0.01
+ },
+ "latent_mean": [
+  -0.012737796641886234,
+  0.002858928870409727,
+  -0.020337894558906555,
+  0.05389951542019844,
+  -0.007516237907111645,
+  0.0008968848269432783,
+  -0.028505448251962662,
+  -0.006319280248135328
+ ],
+ "latent_std": [
+  0.9190664291381836,
+  0.05657559260725975,
+  0.9683836698532104,
+  1.060066819190979,
+  0.09661026298999786,
+  0.014893349260091782,
+  0.8199511170387268,
+  0.25077566504478455
+ ],
+ "posterior_sigma_median_train": 0.9340737462043762,
+ "acc_train": {
+  "n_atoms": 282847,
+  "from_mu": 1.0,
+  "from_posterior_sample": 0.9993247389793396
+ },
+ "acc_val": {
+  "n_atoms": 93512,
+  "from_mu": 1.0,
+  "from_posterior_sample": 0.999283492565155
+ },
+ "acc_test": {
+  "n_atoms": 93158,
+  "from_mu": 0.9999678134918213,
+  "from_posterior_sample": 0.9993237257003784
+ },
+ "n_elements_in_train": 88,
+ "elements_in_train_reconstructed_from_mu": 88,
+ "elements_in_train_failed": [],
+ "acc_train_noise_std_0.05": 0.9999964833259583,
+ "acc_train_noise_std_0.1": 0.9982852935791016,
+ "acc_train_noise_std_0.2": 0.9192496538162231,
+ "acc_train_noise_std_0.3": 0.7586079835891724,
+ "acc_train_noise_std_0.5": 0.4858315587043762,
+ "min_pairwise_dist_std_units": 1.1751066446304321,
+ "median_nn_dist_std_units": 1.7284082174301147,
+ "top_elements_train": [
+  [
+   "O",
+   53187
+  ],
+  [
+   "F",
+   13006
+  ],
+  [
+   "S",
+   10586
+  ],
+  [
+   "Li",
+   6476
+  ],
+  [
+   "Se",
+   6302
+  ],
+  [
+   "Ni",
+   5994
+  ],
+  [
+   "Cl",
+   5516
+  ],
+  [
+   "Fe",
+   5370
+  ]
+ ]
+}
