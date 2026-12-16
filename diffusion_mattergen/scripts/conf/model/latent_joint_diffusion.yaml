@@ -1,0 +1,23 @@
+# Element types diffused as per-atom VAE latents (option A); coordinates and lattices unchanged.
+# Train with scripts/train_latent.py (not train.py). type_weight is calibrated by loss share
+# (target: the D3PM baseline's 29.7%); set it on the command line, e.g. model.loss_fn.type_weight=0.25.
+defaults:
+  - common/geometry@_here_
+  - _self_
+
+_target_: src.latent.diffusion.LatentJointDiffusion
+denoiser:
+  _target_: src.latent.denoiser.LatentDenoiser
+  latent_dim: 8
+type_vae:
+  _target_: src.latent.type_vae.FrozenTypeVAE
+  # Relative paths resolve against diffusion_mattergen/.
+  vae_state: weights/type_vae_d8/vae_state.pt
+  latent_stats: weights/type_vae_d8/latent_stats_diffcsp.pt
+latent_schedule:
+  _target_: src.latent.schedule.CosineLatentSchedule
+  s: 0.008
+  max_beta: 0.999
+loss_fn:
+  _target_: src.latent.diffusion.LatentJointLoss
+  type_weight: 1.0
