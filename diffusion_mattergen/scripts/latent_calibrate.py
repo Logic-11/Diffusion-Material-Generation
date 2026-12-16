@@ -41,6 +41,7 @@ def main():
     p.add_argument("--seed", type=int, default=42)
     p.add_argument("--device", default="cuda")
     p.add_argument("--max-gpu-gb", type=float, default=None, help="Cap this process's GPU memory.")
+    p.add_argument("--no-warm-start", action="store_true", help="Skip the least-squares warm start of latent_in.")
     p.add_argument("--out", required=True)
     args = p.parse_args()
     device = torch.device(args.device)
@@ -58,7 +59,8 @@ def main():
             f"model.lattice_corruption.scheduler.limit_density={density}",
         ])
     model = instantiate(cfg.model)
-    report = {"init": init_latent_from_joint(model, args.init, cache_dir=args.cache), "train_weight": args.train_weight,
+    report = {"init": init_latent_from_joint(model, args.init, cache_dir=args.cache, warm_start=not args.no_warm_start),
+              "warm_start": not args.no_warm_start, "train_weight": args.train_weight,
               "batch_size": args.batch_size, "target_pct": args.target, "points": []}
     model.to(device)
     optimizer = torch.optim.Adam(model.parameters(), lr=1e-4)
