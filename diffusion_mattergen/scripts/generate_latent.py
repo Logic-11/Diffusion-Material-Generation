@@ -28,7 +28,7 @@ from omegaconf import OmegaConf  # noqa: E402
 from generate import MATTERGEN_ALLOWED_ATOMIC_NUMBERS  # noqa: E402
 from src.diffusion.sampling.pc_sampler import Sampler  # noqa: E402
 from src.diffusion.sampling.prior import sample_n  # noqa: E402
-from src.latent.sampling import build_latent_sampler, finalize_state, sample_latent_prior  # noqa: E402
+from src.latent.sampling import build_latent_sampler, finalize_state, latent_bounds, sample_latent_prior  # noqa: E402
 
 
 def _single_crystal(state, index):
@@ -68,6 +68,9 @@ def main(argv=None):
     parser.add_argument("--skip-invalid", action="store_true",
                         help="Skip crystals that cannot be built (non-finite or singular lattice) instead of "
                              "failing. Their indices stay unused and are listed in OUT/invalid.json.")
+    parser.add_argument("--no-clip-x0", action="store_true",
+                        help="Old latent update (eps form, no z0 clipping). Default: clamp the predicted z0 "
+                             "to the box of allowed-element encodings (+10%%) at every step.")
     args = parser.parse_args(argv)
     statistic = args.statistic or args.checkpoint.with_name("statistic.json")
     if not statistic.is_file():
@@ -85,11 +88,12 @@ def main(argv=None):
     device = torch.device(args.device)
     model = load_latent_model(args.checkpoint, device)
     allowed = None if args.no_whitelist else [z for z in MATTERGEN_ALLOWED_ATOMIC_NUMBERS if z <= model.atom_types]
-    sampler = build_latent_sampler(model, num_steps=args.num_steps)
+    z_bounds = None if args.no_clip_x0 else latent_bounds(model, allowed)
+    sampler = build_latent_sampler(model, num_steps=args.num_steps, z_bounds=z_bounds)
     logger.info("Starting generation | checkpoint=%s | statistic=%s | output=%s | num_samples=%d | "
-                "batch_size=%d | device=%s | seed=%d | num_steps=%d | whitelist=%s",
+                "batch_size=%d | device=%s | seed=%d | num_steps=%d | whitelist=%s | clip_x0=%s",
                 args.checkpoint.resolve(), statistic.resolve(), args.output.resolve(), args.num_samples,
-                args.batch_size, device, args.seed, args.num_steps, allowed is not None)
+                args.batch_size, device, args.seed, args.num_steps, allowed is not None, z_bounds is not None)
     torch.manual_seed(args.seed)
     saved = 0
     failed = []

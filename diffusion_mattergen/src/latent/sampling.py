@@ -17,8 +17,13 @@ from ..diffusion.sampling.prior import sample_geometry_prior
 class LatentTypePredictor:
     """One DDPM step z_t -> z_s with an epsilon prediction (posterior variance, beta clipped)."""
 
-    def __init__(self, schedule):
+    def __init__(self, schedule, z_bounds=None):
+        """z_bounds: optional (low, high) tensors [d]. When given, each step predicts z0 from eps,
+        clamps it to the box and takes the DDPM posterior mean (the usual clip-denoised step).
+        Without it, the first steps near t = 1 multiply eps errors by up to 1/sqrt(1 - max_beta)
+        (about 30x per step), which can blow the latents (and with them the lattice) up."""
         self.schedule = schedule
+        self.z_bounds = z_bounds
 
     @torch.no_grad()
     def latent_predict(self, z, eps, t, s, batch, noise=None):
@@ -32,8 +37,18 @@ class LatentTypePredictor:
         alpha = (abar_t / abar_s).clamp(min=1.0 - max_beta, max=1.0)
         beta = 1.0 - alpha
         one_minus_abar_t = (1.0 - abar_t).clamp_min(1e-12)
-        coef = beta / one_minus_abar_t.sqrt()
-        mean = (z - coef[batch, None] * eps) / alpha.sqrt()[batch, None]
+        if self.z_bounds is None:
+            coef = beta / one_minus_abar_t.sqrt()
+            mean = (z - coef[batch, None] * eps) / alpha.sqrt()[batch, None]
+        else:
+            low, high = (b.to(z) for b in self.z_bounds)
+            z0 = (z - one_minus_abar_t.sqrt()[batch, None] * eps) / abar_t.sqrt().clamp_min(1e-12)[batch, None]
+            z0 = torch.maximum(torch.minimum(z0, high), low)
+            alpha = (abar_t / abar_s).clamp(0.0, 1.0)  # exact step; beta clipping not needed here
+            beta = 1.0 - alpha
+            c0 = abar_s.sqrt() * beta / one_minus_abar_t
+            ct = alpha.sqrt() * (1.0 - abar_s) / one_minus_abar_t
+            mean = c0[batch, None] * z0 + ct[batch, None] * z
         var = (beta * (1.0 - abar_s) / one_minus_abar_t).clamp_min(0.0)
         std = torch.where(s == 0, torch.zeros_like(var), var.sqrt())
         if noise is None:
@@ -75,9 +90,19 @@ class LatentSampler(Sampler):
         return sample_state, mean_state
 
 
-def build_latent_sampler(model, *, num_steps=1000):
+def latent_bounds(model, allowed_atomic_numbers=None, margin=0.1):
+    """Per-dimension box around the standardized encodings of the allowed elements (or 1..100)."""
+    numbers = allowed_atomic_numbers or list(range(1, model.atom_types + 1))
+    device = next(model.parameters()).device
+    z = model.type_vae.encode_std(torch.as_tensor(numbers, dtype=torch.long, device=device))
+    low, high = z.min(0).values, z.max(0).values
+    pad = margin * (high - low)
+    return low - pad, high + pad
+
+
+def build_latent_sampler(model, *, num_steps=1000, z_bounds=None):
     return LatentSampler(
-        LatentTypePredictor(model.latent_schedule),
+        LatentTypePredictor(model.latent_schedule, z_bounds),
         PositionPredictor(model.position_corruption),
         LatticePredictor(model.lattice_corruption),
         LangevinCorrector(),

@@ -148,5 +148,27 @@ class TestInitFromJoint(unittest.TestCase):
         print("init report:", report)
 
 
+
+class TestClippedLatentStep(unittest.TestCase):
+    def test_wide_box_matches_eps_form_and_box_bounds_first_step(self):
+        from src.latent.schedule import CosineLatentSchedule
+        torch.manual_seed(0)
+        sch = CosineLatentSchedule()
+        z, eps = torch.randn(6, 8), torch.randn(6, 8)
+        batch = torch.tensor([0, 0, 1, 1, 2, 2])
+        t, s = torch.full((3,), 0.5), torch.full((3,), 0.499)
+        wide = (torch.full((8,), -1e6), torch.full((8,), 1e6))
+        _, m_eps = LatentTypePredictor(sch).latent_predict(z, eps, t, s, batch, noise=torch.zeros_like(z))
+        _, m_box = LatentTypePredictor(sch, wide).latent_predict(z, eps, t, s, batch, noise=torch.zeros_like(z))
+        self.assertTrue(torch.allclose(m_eps, m_box, atol=1e-4))
+        # first step from t = 1 with a wrong eps: the eps form amplifies, the clipped form stays in the box
+        t1, s1 = torch.ones(3), torch.full((3,), 0.999)
+        bad = z + 1.0
+        _, m_eps = LatentTypePredictor(sch).latent_predict(z, bad, t1, s1, batch, noise=torch.zeros_like(z))
+        box = (torch.full((8,), -3.0), torch.full((8,), 3.0))
+        _, m_box = LatentTypePredictor(sch, box).latent_predict(z, bad, t1, s1, batch, noise=torch.zeros_like(z))
+        self.assertGreater(m_eps.abs().max().item(), 10.0)
+        self.assertLessEqual(m_box.abs().max().item(), 3.0 + 1e-6)
+
 if __name__ == "__main__":
     unittest.main()
