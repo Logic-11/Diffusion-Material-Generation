@@ -68,6 +68,9 @@ def main(argv=None):
     parser.add_argument("--skip-invalid", action="store_true",
                         help="Skip crystals that cannot be built (non-finite or singular lattice) instead of "
                              "failing. Their indices stay unused and are listed in OUT/invalid.json.")
+    parser.add_argument("--save-latents", action="store_true",
+                        help="Also save the final element latents (standardized), decoded atomic numbers and "
+                             "num_atoms of every crystal to OUT/latents.pt (for diagnostics).")
     parser.add_argument("--no-clip-x0", action="store_true",
                         help="Old latent update (eps form, no z0 clipping). Default: clamp the predicted z0 "
                              "to the box of allowed-element encodings (+10%%) at every step.")
@@ -97,6 +100,7 @@ def main(argv=None):
     torch.manual_seed(args.seed)
     saved = 0
     failed = []
+    kept = {"atom_latent": [], "atomic_numbers": [], "num_atoms": []}
     num_batches = (args.num_samples + args.batch_size - 1) // args.batch_size
     with tqdm(total=args.num_samples, desc="Generating", unit="crystal", dynamic_ncols=True) as pbar:
         for batch_index in range(num_batches):
@@ -107,6 +111,10 @@ def main(argv=None):
                                            progress_desc=f"Sampling (batch {batch_index + 1}/{num_batches})",
                                            progress_position=1)
             final = finalize_state(model, mean_state, allowed)
+            if args.save_latents:
+                kept["atom_latent"].append(final["atom_latent"].float().cpu())
+                kept["atomic_numbers"].append(final["atomic_numbers"].cpu())
+                kept["num_atoms"].append(final["num_atoms"].cpu())
             if args.skip_invalid:
                 structures = []
                 for index in range(final["num_atoms"].numel()):
@@ -126,6 +134,11 @@ def main(argv=None):
                     f.write(structure.to(fmt="cif"))
             logger.info("Saved %d/%d crystals to %s", saved, args.num_samples, structure_dir)
             pbar.update(size)
+    if args.save_latents:
+        torch.save({key: torch.cat(value) for key, value in kept.items()}
+                   | {"allowed_atomic_numbers": allowed, "checkpoint": str(args.checkpoint.resolve())},
+                   args.output / "latents.pt")
+        logger.info("Saved final latents to %s", args.output / "latents.pt")
     if args.skip_invalid:
         (args.output / "invalid.json").write_text(json.dumps(
             {"n_attempted": saved, "n_failed": len(failed), "failed_indices": failed}, indent=1))
