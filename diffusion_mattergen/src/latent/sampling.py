@@ -17,13 +17,18 @@ from ..diffusion.sampling.prior import sample_geometry_prior
 class LatentTypePredictor:
     """One DDPM step z_t -> z_s with an epsilon prediction (posterior variance, beta clipped)."""
 
-    def __init__(self, schedule, z_bounds=None):
+    def __init__(self, schedule, z_bounds=None, clip_t_min=0.0, eps_clip=None):
         """z_bounds: optional (low, high) tensors [d]. When given, each step predicts z0 from eps,
         clamps it to the box and takes the DDPM posterior mean (the usual clip-denoised step).
         Without it, the first steps near t = 1 multiply eps errors by up to 1/sqrt(1 - max_beta)
         (about 30x per step), which can blow the latents (and with them the lattice) up."""
         self.schedule = schedule
         self.z_bounds = z_bounds
+        # ablation options (defaults = clip at every step, eps untouched):
+        # clip_t_min: clamp z0 only where t > clip_t_min (elsewhere the same posterior step with unclamped z0);
+        # eps_clip: clamp the predicted eps to [-eps_clip, eps_clip] before the step.
+        self.clip_t_min = float(clip_t_min)
+        self.eps_clip = eps_clip
 
     @torch.no_grad()
     def latent_predict(self, z, eps, t, s, batch, noise=None):
@@ -31,6 +36,8 @@ class LatentTypePredictor:
         s = torch.as_tensor(s, dtype=z.dtype, device=z.device)
         if eps.shape != z.shape or t.shape != s.shape or torch.any(s >= t):
             raise ValueError("eps must match z, and 0 <= s < t per crystal")
+        if self.eps_clip is not None:
+            eps = eps.clamp(-self.eps_clip, self.eps_clip)
         max_beta = self.schedule.max_beta.to(z)
         abar_t = self.schedule.alpha_bar(t)
         abar_s = torch.where(s == 0, torch.ones_like(t), self.schedule.alpha_bar(s))
@@ -43,7 +50,11 @@ class LatentTypePredictor:
         else:
             low, high = (b.to(z) for b in self.z_bounds)
             z0 = (z - one_minus_abar_t.sqrt()[batch, None] * eps) / abar_t.sqrt().clamp_min(1e-12)[batch, None]
-            z0 = torch.maximum(torch.minimum(z0, high), low)
+            z0_clamped = torch.maximum(torch.minimum(z0, high), low)
+            if self.clip_t_min > 0:
+                z0 = torch.where((t > self.clip_t_min)[batch, None], z0_clamped, z0)
+            else:
+                z0 = z0_clamped
             alpha = (abar_t / abar_s).clamp(0.0, 1.0)  # exact step; beta clipping not needed here
             beta = 1.0 - alpha
             c0 = abar_s.sqrt() * beta / one_minus_abar_t
@@ -100,9 +111,9 @@ def latent_bounds(model, allowed_atomic_numbers=None, margin=0.1):
     return low - pad, high + pad
 
 
-def build_latent_sampler(model, *, num_steps=1000, z_bounds=None):
+def build_latent_sampler(model, *, num_steps=1000, z_bounds=None, clip_t_min=0.0, eps_clip=None):
     return LatentSampler(
-        LatentTypePredictor(model.latent_schedule, z_bounds),
+        LatentTypePredictor(model.latent_schedule, z_bounds, clip_t_min=clip_t_min, eps_clip=eps_clip),
         PositionPredictor(model.position_corruption),
         LatticePredictor(model.lattice_corruption),
         LangevinCorrector(),

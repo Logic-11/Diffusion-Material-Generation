@@ -74,6 +74,10 @@ def main(argv=None):
     parser.add_argument("--no-clip-x0", action="store_true",
                         help="Old latent update (eps form, no z0 clipping). Default: clamp the predicted z0 "
                              "to the box of allowed-element encodings (+10%%) at every step.")
+    parser.add_argument("--clip-t-min", type=float, default=0.0,
+                        help="Ablation: clamp z0 only at steps with t > this value (default 0: every step).")
+    parser.add_argument("--eps-clip", type=float, default=None,
+                        help="Ablation: clamp the predicted latent eps to [-v, v] (default: off).")
     args = parser.parse_args(argv)
     statistic = args.statistic or args.checkpoint.with_name("statistic.json")
     if not statistic.is_file():
@@ -92,11 +96,14 @@ def main(argv=None):
     model = load_latent_model(args.checkpoint, device)
     allowed = None if args.no_whitelist else [z for z in MATTERGEN_ALLOWED_ATOMIC_NUMBERS if z <= model.atom_types]
     z_bounds = None if args.no_clip_x0 else latent_bounds(model, allowed)
-    sampler = build_latent_sampler(model, num_steps=args.num_steps, z_bounds=z_bounds)
+    sampler = build_latent_sampler(model, num_steps=args.num_steps, z_bounds=z_bounds,
+                                   clip_t_min=args.clip_t_min, eps_clip=args.eps_clip)
     logger.info("Starting generation | checkpoint=%s | statistic=%s | output=%s | num_samples=%d | "
-                "batch_size=%d | device=%s | seed=%d | num_steps=%d | whitelist=%s | clip_x0=%s",
+                "batch_size=%d | device=%s | seed=%d | num_steps=%d | whitelist=%s | clip_x0=%s | "
+                "clip_t_min=%s | eps_clip=%s",
                 args.checkpoint.resolve(), statistic.resolve(), args.output.resolve(), args.num_samples,
-                args.batch_size, device, args.seed, args.num_steps, allowed is not None, z_bounds is not None)
+                args.batch_size, device, args.seed, args.num_steps, allowed is not None, z_bounds is not None,
+                args.clip_t_min, args.eps_clip)
     torch.manual_seed(args.seed)
     saved = 0
     failed = []
